@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>English Island Quest — Olympiad Arena</title>
+  <meta name="theme-color" content="#134e4a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" type="image/png" href="../../assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon-180.png">
+  <link rel="stylesheet" href="../../core/styles.css">
+  <style>
+    body {
+      background: linear-gradient(180deg, #0ea5e9 0%, #2dd4bf 55%, #115e59 100%);
+      min-height: 100dvh;
+      color: #0f2933;
+    }
+
+    .scr {
+      display: none;
+      min-height: 100dvh;
+      flex-direction: column;
+    }
+
+    .scr.on {
+      display: flex;
+    }
+
+    .map-wrap {
+      max-width: 860px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 18px max(4vw, 14px) 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .map-top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .oa-gh {
+      background: rgba(15, 41, 51, 0.72);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.35);
+    }
+
+    .map-wrap h1 {
+      margin: 0;
+      font-size: clamp(26px, 5vw, 40px);
+      color: #fffbeb;
+      text-align: center;
+      text-shadow: 0 4px 0 #0f5132;
+    }
+
+    .shard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      width: 100%;
+    }
+
+    .shard-tile {
+      background: #fffdf5;
+      color: #163042;
+      border: 3px solid #fde047;
+      border-radius: 24px;
+      padding: 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 0 7px 0 #0f766e;
+    }
+
+    .shard-tile strong {
+      font-size: 20px;
+      color: #0f5132;
+    }
+
+    .shard-tile small {
+      font-size: 13px;
+      color: #3f6270;
+      font-weight: 700;
+    }
+
+    .shard-tile .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 14px;
+      font-weight: 800;
+      color: #b45309;
+    }
+
+    /* Storybook Island Quest Header & Stepping Stone Trail */
+    .quest-wrap {
+      max-width: 820px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 12px max(3vw, 12px) 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .quest-bar {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      border: 3px solid #ffffff;
+      border-radius: 20px;
+      padding: 9px 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      box-shadow: 0 6px 16px rgba(15, 75, 80, 0.2);
+    }
+
+    .trail-card {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.88);
+      border: 3px solid #ffffff;
+      border-radius: 20px;
+      padding: 11px 14px;
+      box-shadow: 0 6px 16px rgba(15, 75, 80, 0.18);
+    }
+
+    .trail-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 800;
+      color: #0f4c5c;
+      margin-bottom: 8px;
+    }
+
+    .stones {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .stone {
+      flex: 1;
+      min-width: 24px;
+      height: 28px;
+      border-radius: 999px;
+      background: #e2e8f0;
+      border: 2px solid #cbd5e1;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 800;
+      color: #475569;
+    }
+
+    .stone.cur {
+      background: #fde047;
+      border-color: #ca8a04;
+      color: #451a03;
+      transform: scale(1.08);
+    }
+
+    .stone.ok {
+      background: #4ade80;
+      border-color: #16a34a;
+      color: #ffffff;
+    }
+
+    .stone.no {
+      background: #fda4af;
+      border-color: #e11d48;
+      color: #881337;
+    }
+
+    .explorer-banner {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      background: linear-gradient(90deg, #e0f2fe, #ffffff, #fef9c3);
+      border: 2px solid #bae6fd;
+      border-radius: 18px;
+      padding: 8px 12px;
+    }
+
+    .explorer-banner svg {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+    }
+
+    .explorer-speech {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 800;
+      color: #1e3a5f;
+    }
+
+    .hearts {
+      font-size: 18px;
+      letter-spacing: 2px;
+    }
+
+    .score-badge {
+      background: #fde047;
+      color: #451a03;
+      border: 2px solid #f59e0b;
+      font-weight: 800;
+      padding: 3px 13px;
+      border-radius: 999px;
+      font-size: 15px;
+    }
+
+    .result-stars {
+      font-size: 42px;
+      text-align: center;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <section id="mapScreen" class="scr on">
+    <div class="map-wrap">
+      <div class="map-top">
+        <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+        <div class="oa-row">
+          <button type="button" class="oa-gh" id="mapPracticeBtn">🛡️ Mode Misi</button>
+          <button type="button" class="oa-gh" id="mapCountBtn">🎯 10 Soal</button>
+          <button type="button" class="oa-gh" id="mapMuteBtn" aria-label="Suara">🔊</button>
+        </div>
+      </div>
+      <h1>🌴 English Island Quest</h1>
+      <p id="mapPlayerInfo" style="margin:0;color:#fffbeb;font-weight:800;text-align:center"></p>
+      <div class="shard-grid" id="shardGrid">
+        <p style="color:#fffbeb;font-weight:800">Memuat paket soal Bahasa Inggris...</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gameScreen" class="scr">
+    <div class="quest-wrap">
+      <div class="quest-bar">
+        <div class="oa-row">
+          <button type="button" class="oa-gh" id="backMapBtn">🗺️ Peta</button>
+          <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+          <strong id="stageTitle" style="color:#0f5132;font-size:15px">English Quest</strong>
+        </div>
+        <div class="oa-row">
+          <span class="hearts" id="heartsHud"></span>
+          <span class="score-badge" id="scoreHud">Skor 0</span>
+          <button type="button" class="oa-gh" id="speedBtn" title="Kecepatan suara">⚡ 1.0x</button>
+          <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+        </div>
+      </div>
+
+      <div class="trail-card">
+        <div class="trail-head">
+          <span id="trailText">Batu Langkah 1</span>
+          <span>💎 Menuju Permata Pulau!</span>
+        </div>
+        <div class="stones" id="stonesBar"></div>
+      </div>
+
+      <div class="oa-qcard">
+        <div class="explorer-banner">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#fde047"/>
+            <circle cx="32" cy="34" r="18" fill="#fed7aa"/>
+            <path d="M12 24h40l-4-10H16z" fill="#b45309"/>
+            <ellipse cx="32" cy="24" rx="22" ry="5" fill="#d97706"/>
+            <circle cx="26" cy="34" r="2.6" fill="#1e293b"/>
+            <circle cx="38" cy="34" r="2.6" fill="#1e293b"/>
+            <path d="M26 42q6 5 12 0" stroke="#9a3412" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+          </svg>
+          <p class="explorer-speech" id="explorerSpeech">
+            Listen carefully and pick the best answer! Dengarkan soal bahasa Inggrisnya ya!
+          </p>
+        </div>
+
+        <div class="oa-qhead">
+          <p class="oa-qtxt" id="qtxt"></p>
+          <div class="oa-qtools">
+            <button type="button" class="oa-tbtn spk" id="spkBtn" aria-label="Listen to question">🔊 EN</button>
+            <button type="button" class="oa-tbtn hint" id="hintBtn">💡 Hint ID</button>
+          </div>
+        </div>
+        <div class="oa-qmedia" id="qmedia"></div>
+        <div class="oa-hint" id="hintBox"></div>
+        <div class="oa-explain" id="explainBox"></div>
+      </div>
+
+      <div class="oa-opts" id="optsBox"></div>
+    </div>
+  </section>
+
+  <dialog id="resultDialog" class="oa-dialog">
+    <h3 id="resTitle">Island Quest Complete!</h3>
+    <div class="result-stars" id="resStars">⭐⭐⭐</div>
+    <p id="resSummary" style="text-align:center;color:#e2dbff;font-weight:700;margin:0 0 18px"></p>
+    <div class="oa-row">
+      <button type="button" class="oa-btn" id="replayBtn">Main Lagi</button>
+      <button type="button" class="oa-alt" id="resMapBtn">Pilih Pulau</button>
+      <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+    </div>
+  </dialog>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

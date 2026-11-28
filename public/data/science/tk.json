@@ -1,0 +1,641 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk",
+  "subject": "science",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Sains TK — Eksplorasi Tubuh & Alam",
+  "subtitle": "Pancaindera, Bentuk Benda, Wujud Benda, Hewan & Tumbuhan (TK)",
+  "questions": [
+    {
+      "id": "sci-ycm-2026-tk-001",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["body-parts", "senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar telinga?",
+        "ttsText": "Manakah gambar telinga?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-ear.webp", "alt": "Gambar telinga" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-leg.webp", "alt": "Gambar kaki" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-mouth.webp", "alt": "Gambar mulut" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Telinga ada di sisi kepala kita untuk mendengar suara.",
+      "explanation": "Bagian telinga ditunjukkan oleh gambar pada pilihan A."
+    },
+    {
+      "id": "sci-ycm-2026-tk-002",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar mulut?",
+        "ttsText": "Manakah gambar mulut?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-ear.webp", "alt": "Gambar telinga" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-leg.webp", "alt": "Gambar kaki" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-mouth.webp", "alt": "Gambar mulut" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Mulut memiliki bibir dan gigi untuk berbicara dan makan.",
+      "explanation": "Bagian mulut ditunjukkan oleh gambar pada pilihan C."
+    },
+    {
+      "id": "sci-ycm-2026-tk-003",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar kaki?",
+        "ttsText": "Manakah gambar kaki?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-ear.webp", "alt": "Gambar telinga" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-leg.webp", "alt": "Gambar kaki" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-body-mouth.webp", "alt": "Gambar mulut" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Kaki kita pakai untuk berjalan dan berlari.",
+      "explanation": "Bagian kaki ditunjukkan oleh gambar pada pilihan B."
+    },
+    {
+      "id": "sci-ycm-2026-tk-004",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gigi berwarna ...",
+        "ttsText": "Gigi berwarna apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Merah", "media": null },
+        { "id": "B", "text": "Hitam", "media": null },
+        { "id": "C", "text": "Putih", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Gigi sehat yang rajin disikat warnanya bersih seperti susu.",
+      "explanation": "Warna dari gigi adalah putih."
+    },
+    {
+      "id": "sci-ycm-2026-tk-005",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah jari pada kedua tangan adalah ...",
+        "ttsText": "Jumlah jari pada kedua tangan adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "5", "media": null },
+        { "id": "B", "text": "10", "media": null },
+        { "id": "C", "text": "15", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Tangan kanan ada 5 jari, tangan kiri ada 5 jari. Ayo dijumlahkan!",
+      "explanation": "Jumlah jari pada kedua tangan adalah 10."
+    },
+    {
+      "id": "sci-ycm-2026-tk-006",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar berikut adalah alat indera ...",
+        "ttsText": "Gambar berikut adalah alat indera apa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-006-hand.webp", "alt": "Gambar telapak tangan atau kulit" }
+      },
+      "options": [
+        { "id": "A", "text": "Pendengaran", "media": null },
+        { "id": "B", "text": "Penglihatan", "media": null },
+        { "id": "C", "text": "Peraba", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Tangan dan kulit kita pakai untuk menyentuh benda halus atau kasar.",
+      "explanation": "Kulit adalah indera peraba."
+    },
+    {
+      "id": "sci-ycm-2026-tk-007",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar berikut adalah alat indera ...",
+        "ttsText": "Gambar berikut adalah alat indera apa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-007-nose.webp", "alt": "Gambar hidung" }
+      },
+      "options": [
+        { "id": "A", "text": "Penciuman", "media": null },
+        { "id": "B", "text": "Perasa", "media": null },
+        { "id": "C", "text": "Peraba", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hidung kita pakai untuk mencium wangi bunga dan makanan.",
+      "explanation": "Hidung adalah indera penciuman."
+    },
+    {
+      "id": "sci-ycm-2026-tk-008",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indera penglihatan digunakan untuk ...",
+        "ttsText": "Indera penglihatan digunakan untuk kegiatan yang mana?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-eat.webp", "alt": "Anak sedang makan" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-listen.webp", "alt": "Anak sedang mendengar musik" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-read.webp", "alt": "Anak sedang membaca buku" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Kita memakai mata (indera penglihatan) saat membaca buku.",
+      "explanation": "Indera penglihatan digunakan untuk kegiatan pada pilihan C (membaca)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-009",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indera perasa digunakan untuk ...",
+        "ttsText": "Indera perasa digunakan untuk kegiatan yang mana?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-eat.webp", "alt": "Anak sedang makan" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-listen.webp", "alt": "Anak sedang mendengar musik" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-read.webp", "alt": "Anak sedang membaca buku" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Lidah mengecap rasa manis dan gurih saat kita makan.",
+      "explanation": "Indera perasa digunakan untuk kegiatan pada pilihan A (makan)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-010",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indera pendengar digunakan untuk ...",
+        "ttsText": "Indera pendengar digunakan untuk kegiatan yang mana?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-eat.webp", "alt": "Anak sedang makan" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-listen.webp", "alt": "Anak sedang mendengar musik" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-act-read.webp", "alt": "Anak sedang membaca buku" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Telinga kita pakai untuk mendengarkan musik pakai headphone.",
+      "explanation": "Indera pendengaran digunakan untuk kegiatan pada pilihan B (mendengar musik)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-011",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["shapes", "objects"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda pada gambar berbentuk ...",
+        "ttsText": "Benda pada gambar berbentuk apa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-011-frame.webp", "alt": "Lukisan bingkai foto keluarga berbentuk segiempat" }
+      },
+      "options": [
+        { "id": "A", "text": "Segitiga", "media": null },
+        { "id": "B", "text": "Segiempat", "media": null },
+        { "id": "C", "text": "Lingkaran", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung jumlah sudut pada bingkai lukisan: ada empat sudut!",
+      "explanation": "Lukisan pada gambar memiliki bentuk segiempat."
+    },
+    {
+      "id": "sci-ycm-2026-tk-012",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["shapes", "objects"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda pada gambar berbentuk ...",
+        "ttsText": "Benda pada gambar berbentuk apa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-012-ruler.webp", "alt": "Penggaris berbentuk segitiga" }
+      },
+      "options": [
+        { "id": "A", "text": "Segitiga", "media": null },
+        { "id": "B", "text": "Segiempat", "media": null },
+        { "id": "C", "text": "Lingkaran", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Penggaris ini memiliki 3 sisi dan 3 sudut.",
+      "explanation": "Penggaris pada gambar memiliki bentuk segitiga."
+    },
+    {
+      "id": "sci-ycm-2026-tk-013",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["shapes", "objects"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda pada gambar berbentuk ...",
+        "ttsText": "Benda pada gambar berbentuk apa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-013-clock.webp", "alt": "Jam dinding bundar" }
+      },
+      "options": [
+        { "id": "A", "text": "Segitiga", "media": null },
+        { "id": "B", "text": "Segiempat", "media": null },
+        { "id": "C", "text": "Lingkaran", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Jam dinding ini bulat melingkar tanpa sudut.",
+      "explanation": "Jam dinding pada gambar memiliki bentuk lingkaran."
+    },
+    {
+      "id": "sci-ycm-2026-tk-014",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["shapes"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar berbentuk segiempat?",
+        "ttsText": "Manakah gambar berbentuk segiempat?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-tri.webp", "alt": "Segitiga biru" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-cir.webp", "alt": "Lingkaran merah" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-sq.webp", "alt": "Segiempat kuning" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Segiempat punya 4 sisi dan 4 sudut seperti kotak kuning.",
+      "explanation": "Segiempat ditunjukkan oleh gambar pada pilihan C."
+    },
+    {
+      "id": "sci-ycm-2026-tk-015",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["shapes"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar berbentuk segitiga?",
+        "ttsText": "Manakah gambar berbentuk segitiga?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-tri.webp", "alt": "Segitiga biru" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-cir.webp", "alt": "Lingkaran merah" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-sq.webp", "alt": "Segiempat kuning" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Segitiga berbentuk runcing dengan 3 sisi.",
+      "explanation": "Segitiga ditunjukkan oleh gambar pada pilihan A."
+    },
+    {
+      "id": "sci-ycm-2026-tk-016",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["shapes"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar berbentuk lingkaran?",
+        "ttsText": "Manakah gambar berbentuk lingkaran?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-tri.webp", "alt": "Segitiga biru" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-cir.webp", "alt": "Lingkaran merah" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-shape-sq.webp", "alt": "Segiempat kuning" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Lingkaran berbentuk bulat sempurna seperti bola.",
+      "explanation": "Lingkaran ditunjukkan oleh gambar pada pilihan B."
+    },
+    {
+      "id": "sci-ycm-2026-tk-017",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["matter"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar berikut adalah contoh benda ...",
+        "ttsText": "Gambar berikut adalah contoh benda padat, cair, atau gas?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-017-milk.webp", "alt": "Susu dituangkan ke dalam gelas" }
+      },
+      "options": [
+        { "id": "A", "text": "Padat", "media": null },
+        { "id": "B", "text": "Cair", "media": null },
+        { "id": "C", "text": "Gas", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Susu bisa mengalir dan dituang ke gelas, artinya benda cair.",
+      "explanation": "Susu pada gambar merupakan benda cair."
+    },
+    {
+      "id": "sci-ycm-2026-tk-018",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["matter"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar berikut adalah contoh benda ...",
+        "ttsText": "Gambar awan berikut adalah contoh benda padat, cair, atau gas?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-018-cloud.webp", "alt": "Gambar awan biru" }
+      },
+      "options": [
+        { "id": "A", "text": "Padat", "media": null },
+        { "id": "B", "text": "Cair", "media": null },
+        { "id": "C", "text": "Gas", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Awan terdiri dari kumpulan titik-titik air yang sangat kecil.",
+      "explanation": "Awan terbentuk dari titik-titik air, sehingga termasuk benda cair."
+    },
+    {
+      "id": "sci-ycm-2026-tk-019",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar berikut adalah contoh benda ...",
+        "ttsText": "Gambar kue berikut adalah contoh benda padat, cair, atau gas?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-019-cake.webp", "alt": "Gambar kue tart" }
+      },
+      "options": [
+        { "id": "A", "text": "Padat", "media": null },
+        { "id": "B", "text": "Cair", "media": null },
+        { "id": "C", "text": "Gas", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Kue memiliki bentuk tetap dan bisa dipegang.",
+      "explanation": "Kue pada gambar merupakan benda padat."
+    },
+    {
+      "id": "sci-ycm-2026-tk-020",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["matter"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ketika es batu mencair, wujudnya berubah menjadi ...",
+        "ttsText": "Ketika es batu mencair, wujudnya berubah menjadi apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Padat", "media": null },
+        { "id": "B", "text": "Cair", "media": null },
+        { "id": "C", "text": "Gas", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Es batu yang meleleh berubah menjadi air.",
+      "explanation": "Es batu saat mencair akan berubah menjadi air (benda cair)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-021",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["living-things"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh makhluk hidup adalah ...",
+        "ttsText": "Manakah gambar contoh makhluk hidup?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-021-horse.webp", "alt": "Kuda" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-021-kettle.webp", "alt": "Ceret teko" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-021-sandals.webp", "alt": "Sandal jepit" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Makhluk hidup bisa bernapas, makan, dan bergerak sendiri seperti kuda.",
+      "explanation": "Pilihan pada gambar yang merupakan makhluk hidup adalah pilihan A (kuda)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-022",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["plants", "living-things"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh tumbuhan adalah ...",
+        "ttsText": "Manakah gambar contoh tumbuhan?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-022-bat.webp", "alt": "Kelelawar" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-022-tree.webp", "alt": "Pohon cemara" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-022-camel.webp", "alt": "Unta" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Tumbuhan memiliki batang dan daun berwarna hijau.",
+      "explanation": "Pilihan pada gambar yang merupakan tumbuhan adalah pilihan B (pohon)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-023",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["animals", "living-things"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh hewan adalah ...",
+        "ttsText": "Manakah gambar contoh hewan?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-023-frog.webp", "alt": "Katak hijau" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-023-palm.webp", "alt": "Pohon kelapa" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-023-flower.webp", "alt": "Bunga kuning" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Katak adalah hewan yang suka melompat.",
+      "explanation": "Pilihan pada gambar yang merupakan hewan adalah pilihan A (katak)."
+    },
+    {
+      "id": "sci-ycm-2026-tk-024",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["animals"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Nama hewan pada gambar adalah ...",
+        "ttsText": "Nama hewan pada gambar adalah apa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-024-sheep.webp", "alt": "Gambar domba berbulu putih keriting" }
+      },
+      "options": [
+        { "id": "A", "text": "Kucing", "media": null },
+        { "id": "B", "text": "Sapi", "media": null },
+        { "id": "C", "text": "Domba", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hewan ini berbulu tebal dan putih seperti kapas.",
+      "explanation": "Hewan pada gambar adalah domba."
+    },
+    {
+      "id": "sci-ycm-2026-tk-025",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["animals"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kaki hewan pada gambar berjumlah ...",
+        "ttsText": "Kaki hewan pada gambar berjumlah berapa?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-025-duck.webp", "alt": "Gambar bebek putih" }
+      },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "4", "media": null },
+        { "id": "C", "text": "6", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung kaki bebek berwarna oranye pada gambar!",
+      "explanation": "Hewan pada gambar adalah bebek yang memiliki 2 kaki."
+    },
+    {
+      "id": "sci-ycm-2026-tk-026",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["plants"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar bunga?",
+        "ttsText": "Manakah gambar bunga?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-flower.webp", "alt": "Bunga merah muda" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-root.webp", "alt": "Akar tumbuhan" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-leaf.webp", "alt": "Daun hijau" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Bunga punya kelopak berwarna-warni yang indah.",
+      "explanation": "Bagian bunga ditunjukkan oleh gambar pada pilihan A."
+    },
+    {
+      "id": "sci-ycm-2026-tk-027",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["plants"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar akar?",
+        "ttsText": "Manakah gambar akar?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-flower.webp", "alt": "Bunga merah muda" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-root.webp", "alt": "Akar tumbuhan" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-leaf.webp", "alt": "Daun hijau" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Akar tumbuh bercabang-cabang di dalam tanah untuk menyerap air.",
+      "explanation": "Bagian akar ditunjukkan oleh gambar pada pilihan B."
+    },
+    {
+      "id": "sci-ycm-2026-tk-028",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["plants"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar daun?",
+        "ttsText": "Manakah gambar daun?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-flower.webp", "alt": "Bunga merah muda" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-root.webp", "alt": "Akar tumbuhan" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/science/ycm-ipa-tk-plant-leaf.webp", "alt": "Daun hijau" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Daun umumnya berwarna hijau dan punya tulang daun.",
+      "explanation": "Bagian daun ditunjukkan oleh gambar pada pilihan C."
+    },
+    {
+      "id": "sci-ycm-2026-tk-029",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["animals"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh serangga adalah ...",
+        "ttsText": "Manakah yang termasuk contoh serangga?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Burung hantu", "media": null },
+        { "id": "B", "text": "Semut", "media": null },
+        { "id": "C", "text": "Beruang", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Serangga berukuran kecil dan berkaki enam.",
+      "explanation": "Salah satu contoh serangga adalah semut."
+    },
+    {
+      "id": "sci-ycm-2026-tk-030",
+      "source": { "competition": "YCM", "year": 2026, "paper": "IPA TK" },
+      "topics": ["animals"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh mamalia adalah ...",
+        "ttsText": "Manakah yang termasuk contoh hewan mamalia?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Burung hantu", "media": null },
+        { "id": "B", "text": "Semut", "media": null },
+        { "id": "C", "text": "Beruang", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Mamalia adalah hewan berambut yang menyusui anaknya.",
+      "explanation": "Salah satu contoh mamalia adalah beruang."
+    }
+  ]
+}

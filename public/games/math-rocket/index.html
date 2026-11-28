@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Misi Roket Matematika — Olympiad Arena</title>
+  <meta name="theme-color" content="#14103a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="icon" type="image/png" href="../../assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon-180.png">
+  <link rel="stylesheet" href="../../core/styles.css">
+  <style>
+    body {
+      background: linear-gradient(180deg, #1a104a 0%, #14103a 100%);
+      min-height: 100dvh;
+    }
+
+    .scr {
+      display: none;
+      min-height: 100dvh;
+      flex-direction: column;
+    }
+
+    .scr.on {
+      display: flex;
+    }
+
+    /* Map Screen */
+    .map-wrap {
+      max-width: 860px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 18px max(4vw, 14px) 36px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .map-top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .map-wrap h1 {
+      margin: 0;
+      font-size: clamp(26px, 5vw, 40px);
+      color: var(--oa-gold);
+      text-align: center;
+      text-shadow: 0 4px 0 #4d2294;
+    }
+
+    .shard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      width: 100%;
+    }
+
+    .shard-tile {
+      background: linear-gradient(150deg, #321d85, #180f45);
+      border: 2px solid rgba(255, 216, 77, 0.38);
+      border-radius: 22px;
+      padding: 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 0 7px 0 rgba(0, 0, 0, 0.42);
+      transition: transform 0.12s ease;
+    }
+
+    .shard-tile:hover {
+      transform: translateY(-2px);
+    }
+
+    .shard-tile strong {
+      font-size: 20px;
+      color: var(--oa-gold);
+    }
+
+    .shard-tile small {
+      font-size: 13px;
+      color: #dcd4ff;
+      font-weight: 700;
+    }
+
+    .shard-tile .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    /* Battle Stage */
+    #stage {
+      position: relative;
+      height: clamp(180px, 30vh, 270px);
+      background:
+        radial-gradient(circle at 20% 25%, rgba(255, 216, 77, 0.25), transparent 28%),
+        radial-gradient(circle at 80% 35%, rgba(56, 242, 255, 0.22), transparent 34%),
+        linear-gradient(180deg, #1b0f52 0%, #3d1f8c 65%, #1c104d 100%);
+      border-bottom: 3px solid rgba(56, 242, 255, 0.35);
+      overflow: hidden;
+      flex: none;
+    }
+
+    .stage-top {
+      position: absolute;
+      top: 9px;
+      left: 10px;
+      right: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      z-index: 6;
+    }
+
+    .pill-dark {
+      background: rgba(16, 10, 44, 0.8);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      border: 2px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .dots {
+      display: flex;
+      gap: 5px;
+      align-items: center;
+      background: rgba(16, 10, 44, 0.78);
+      padding: 6px 10px;
+      border-radius: 999px;
+      flex-wrap: wrap;
+    }
+
+    .dots i {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .dots i.ok {
+      background: var(--oa-gold);
+      box-shadow: 0 0 7px var(--oa-gold);
+    }
+
+    .dots i.no {
+      background: #ff6288;
+    }
+
+    .hp-wrap {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(16, 10, 44, 0.82);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      border: 2px solid rgba(124, 255, 107, 0.4);
+    }
+
+    .hp-bar {
+      width: clamp(75px, 18vw, 150px);
+      height: 13px;
+      border-radius: 8px;
+      background: #361957;
+      overflow: hidden;
+    }
+
+    .hp-bar b {
+      display: block;
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, #3fd94a, var(--oa-lime));
+      transition: width 0.35s ease;
+    }
+
+    .hero {
+      position: absolute;
+      left: 5%;
+      bottom: 8%;
+      width: clamp(72px, 14vw, 118px);
+      z-index: 3;
+      filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.55));
+    }
+
+    .foe {
+      position: absolute;
+      right: 7%;
+      bottom: 10%;
+      width: clamp(84px, 16vw, 138px);
+      z-index: 3;
+      filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.55));
+      animation: flt 2.6s ease-in-out infinite;
+    }
+
+    .hero.hop {
+      animation: hop 0.45s ease;
+    }
+
+    .foe.hit {
+      animation: shake 0.45s ease;
+    }
+
+    .say {
+      position: absolute;
+      right: 6%;
+      top: 52px;
+      max-width: min(50%, 270px);
+      background: #ffffff;
+      color: var(--oa-ink);
+      padding: 6px 12px;
+      border-radius: 15px;
+      font-size: 13px;
+      font-weight: 800;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      z-index: 6;
+      pointer-events: none;
+    }
+
+    .say.on {
+      opacity: 1;
+    }
+
+    .stctrl {
+      position: absolute;
+      bottom: 8px;
+      right: 10px;
+      display: flex;
+      gap: 6px;
+      z-index: 7;
+    }
+
+    .stctrl .oa-gh {
+      font-size: 13px;
+      padding: 6px 10px;
+      background: rgba(16, 10, 44, 0.8);
+    }
+
+    .beam {
+      position: absolute;
+      top: 55%;
+      left: 18%;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffffff, var(--oa-cyan) 55%, #0c89a6);
+      box-shadow: 0 0 18px var(--oa-cyan);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .beam.fire {
+      animation: shoot 0.45s ease-out forwards;
+    }
+
+    @keyframes flt {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    @keyframes hop {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-12px) rotate(-6deg); }
+      75% { transform: translateX(12px) rotate(6deg); }
+    }
+
+    @keyframes shoot {
+      0% { left: 18%; opacity: 1; transform: scale(0.8); }
+      90% { left: 78%; opacity: 1; transform: scale(1.3); }
+      100% { left: 82%; opacity: 0; transform: scale(1.8); }
+    }
+
+    /* Panel */
+    #panel {
+      flex: 1;
+      padding: 12px max(3vw, 12px) 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hud {
+      width: 100%;
+      max-width: 780px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .hearts {
+      font-size: 20px;
+      letter-spacing: 2px;
+    }
+
+    .score-badge {
+      background: var(--oa-gold);
+      color: var(--oa-ink);
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 16px;
+    }
+
+    .result-stars {
+      font-size: 42px;
+      text-align: center;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Shard Picker Map Screen -->
+  <section id="mapScreen" class="scr on">
+    <div class="map-wrap">
+      <div class="map-top">
+        <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+        <div class="oa-row">
+          <button type="button" class="oa-gh" id="mapPracticeBtn">🛡️ Mode Misi</button>
+          <button type="button" class="oa-gh" id="mapCountBtn">🎯 10 Soal</button>
+          <button type="button" class="oa-gh" id="mapMuteBtn" aria-label="Suara">🔊</button>
+        </div>
+      </div>
+      <h1>🚀 Misi Roket Matematika</h1>
+      <p id="mapPlayerInfo" style="margin:0;color:#dcd4ff;font-weight:700;text-align:center"></p>
+      <div class="shard-grid" id="shardGrid">
+        <p>Memuat paket soal Matematika...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Active Mission Screen -->
+  <section id="gameScreen" class="scr">
+    <div id="stage">
+      <div class="stage-top">
+        <span class="pill-dark" id="stageTitle">Misi Matematika</span>
+        <span class="dots" id="dotsBar" aria-label="Progres soal"></span>
+        <span class="hp-wrap">🤖 Boss <span class="hp-bar"><b id="hpFill"></b></span></span>
+      </div>
+      <div class="hero" id="heroSprite" aria-hidden="true">
+        <svg viewBox="0 0 120 130">
+          <circle cx="60" cy="48" r="30" fill="#fff8ec" stroke="#38f2ff" stroke-width="5"/>
+          <ellipse cx="60" cy="48" rx="22" ry="18" fill="#1d1546"/>
+          <circle cx="52" cy="46" r="3.5" fill="#38f2ff"/>
+          <circle cx="68" cy="46" r="3.5" fill="#38f2ff"/>
+          <path d="M53 56q7 6 14 0" stroke="#ffd84d" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <rect x="38" y="76" width="44" height="36" rx="14" fill="#ffd84d"/>
+          <circle cx="60" cy="94" r="8" fill="#ff6fa8"/>
+          <rect x="24" y="80" width="14" height="24" rx="7" fill="#38f2ff"/>
+          <rect x="82" y="80" width="14" height="24" rx="7" fill="#38f2ff"/>
+        </svg>
+      </div>
+      <div class="beam" id="beamFx"></div>
+      <div class="foe" id="foeSprite" aria-hidden="true">
+        <svg viewBox="0 0 140 130">
+          <rect x="30" y="28" width="80" height="66" rx="20" fill="#7cff6b" stroke="#18521a" stroke-width="5"/>
+          <circle cx="56" cy="56" r="10" fill="#ffffff"/>
+          <circle cx="84" cy="56" r="10" fill="#ffffff"/>
+          <circle cx="58" cy="56" r="4.5" fill="#1d1546"/>
+          <circle cx="82" cy="56" r="4.5" fill="#1d1546"/>
+          <rect x="52" y="74" width="36" height="8" rx="4" fill="#1d1546"/>
+          <line x1="70" y1="28" x2="70" y2="10" stroke="#ffd84d" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="70" cy="10" r="8" fill="#ff6fa8"/>
+          <ellipse cx="70" cy="104" rx="46" ry="12" fill="#38f2ff" opacity="0.65"/>
+        </svg>
+      </div>
+      <div class="say" id="foeSay"></div>
+      <div class="stctrl">
+        <button type="button" class="oa-gh" id="speedBtn" title="Kecepatan suara">⚡ 1.0x</button>
+        <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+        <button type="button" class="oa-gh" id="backMapBtn">Peta</button>
+        <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+      </div>
+    </div>
+
+    <div id="panel">
+      <div class="hud">
+        <span class="hearts" id="heartsHud" aria-label="Nyawa"></span>
+        <span id="playerHud" style="font-weight:800;color:#e4dcff"></span>
+        <span class="score-badge" id="scoreHud">Skor 0</span>
+      </div>
+      <div class="oa-qcard">
+        <div class="oa-qhead">
+          <p class="oa-qtxt" id="qtxt"></p>
+          <div class="oa-qtools">
+            <button type="button" class="oa-tbtn spk" id="spkBtn" aria-label="Bacakan soal">🔊</button>
+            <button type="button" class="oa-tbtn hint" id="hintBtn">💡 Petunjuk</button>
+          </div>
+        </div>
+        <div class="oa-qmedia" id="qmedia"></div>
+        <div class="oa-hint" id="hintBox"></div>
+        <div class="oa-explain" id="explainBox"></div>
+      </div>
+      <div class="oa-opts" id="optsBox"></div>
+    </div>
+  </section>
+
+  <!-- Result Dialog -->
+  <dialog id="resultDialog" class="oa-dialog">
+    <h3 id="resTitle">Misi Selesai!</h3>
+    <div class="result-stars" id="resStars">⭐⭐⭐</div>
+    <p id="resSummary" style="text-align:center;color:#e2dbff;font-weight:700;margin:0 0 18px"></p>
+    <div class="oa-row">
+      <button type="button" class="oa-btn" id="replayBtn">Main Lagi</button>
+      <button type="button" class="oa-alt" id="resMapBtn">Pilih Paket</button>
+      <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+    </div>
+  </dialog>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

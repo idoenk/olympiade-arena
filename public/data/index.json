@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0",
+  "contentHash": "d672a4e1ffe4",
+  "totalQuestions": 118,
+  "totalShards": 4,
+  "subjects": {
+    "english": {
+      "questionCount": 30,
+      "shardCount": 1,
+      "gradeBands": [
+        "tk"
+      ],
+      "competitions": [
+        "YCM"
+      ]
+    },
+    "math": {
+      "questionCount": 58,
+      "shardCount": 2,
+      "gradeBands": [
+        "tk",
+        "sd-1"
+      ],
+      "competitions": [
+        "CEO"
+      ]
+    },
+    "science": {
+      "questionCount": 30,
+      "shardCount": 1,
+      "gradeBands": [
+        "tk"
+      ],
+      "competitions": [
+        "YCM"
+      ]
+    }
+  },
+  "shards": [
+    {
+      "id": "english/tk",
+      "shardId": "tk",
+      "subject": "english",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "English Kindergarten Quest",
+      "subtitle": "Alphabet, Numbers, Colors, Animals, Family & Body Parts (TK)",
+      "path": "./data/english/tk.json",
+      "questionCount": 30,
+      "competitions": [
+        "YCM"
+      ],
+      "topics": [
+        "alphabet",
+        "animals",
+        "body-parts",
+        "colors",
+        "counting",
+        "family",
+        "fruits",
+        "numbers",
+        "patterns",
+        "shapes",
+        "spelling",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "math/tk",
+      "shardId": "tk",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "Matematika TK — Hitung, Pola & Logika",
+      "subtitle": "Student Challenge TK A & TK B (Penjumlahan, Pengurangan, Pola, Pengukuran)",
+      "path": "./data/math/tk.json",
+      "questionCount": 30,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "comparison",
+        "counting",
+        "logic",
+        "measurement",
+        "numbers",
+        "observation",
+        "ordering",
+        "patterns",
+        "shapes",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "math/sd-1",
+      "shardId": "sd-1",
+      "subject": "math",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "Matematika SD Kelas 1 — Tantangan Olimpiade",
+      "subtitle": "Student Challenge #7 Kelas 1 SD (Aljabar Gambar, Waktu, Bilangan & Soal Cerita)",
+      "path": "./data/math/sd-1.json",
+      "questionCount": 28,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "multiplication",
+        "numbers",
+        "observation",
+        "patterns",
+        "place-value",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "science/tk",
+      "shardId": "tk",
+      "subject": "science",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "Sains TK — Eksplorasi Tubuh & Alam",
+      "subtitle": "Pancaindera, Bentuk Benda, Wujud Benda, Hewan & Tumbuhan (TK)",
+      "path": "./data/science/tk.json",
+      "questionCount": 30,
+      "competitions": [
+        "YCM"
+      ],
+      "topics": [
+        "animals",
+        "body-parts",
+        "living-things",
+        "matter",
+        "objects",
+        "plants",
+        "senses",
+        "shapes"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

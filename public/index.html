@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Olympiad Arena — Arena Olimpiade Anak</title>
+  <meta name="description" content="Arena game latihan Olimpiade Matematika, Sains, dan Bahasa Inggris offline untuk anak TK dan SD.">
+  <meta name="theme-color" content="#14103a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Olympiad Arena">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon-180.png">
+  <link rel="stylesheet" href="./core/styles.css">
+  <style>
+    body {
+      background:
+        radial-gradient(circle at 18% 8%, rgba(86, 46, 178, 0.72), transparent 44%),
+        radial-gradient(circle at 86% 12%, rgba(28, 128, 168, 0.45), transparent 40%),
+        linear-gradient(180deg, #14103a 0%, #1d1552 55%, #110d30 100%);
+      min-height: 100dvh;
+    }
+
+    .hub-wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 16px max(4vw, 14px) 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .brand img {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(21px, 4vw, 29px);
+      line-height: 1.08;
+      color: var(--oa-gold);
+      text-shadow: 0 3px 0 #4d2294;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 13px;
+      color: #d7ceff;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: rgba(255, 255, 255, 0.08);
+      border: 2px solid rgba(56, 242, 255, 0.25);
+      border-radius: 26px;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-left h2 {
+      margin: 0 0 6px;
+      font-size: clamp(21px, 4vw, 31px);
+      color: #ffffff;
+      text-wrap: balance;
+    }
+
+    .hero-left p {
+      margin: 0;
+      color: #d7ceff;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .stats-strip {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background: rgba(16, 10, 44, 0.72);
+      border: 2px solid rgba(255, 216, 77, 0.35);
+      border-radius: 18px;
+      padding: 9px 14px;
+      min-width: 108px;
+      text-align: center;
+    }
+
+    .stat-pill strong {
+      display: block;
+      font-size: 21px;
+      color: var(--oa-gold);
+      line-height: 1.1;
+    }
+
+    .stat-pill span {
+      font-size: 12px;
+      color: #d7ceff;
+      font-weight: 700;
+    }
+
+    .filters {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .filter-label {
+      font-size: 13px;
+      font-weight: 800;
+      color: #c7bef0;
+      margin-right: 4px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .subj-card {
+      position: relative;
+      border-radius: 26px;
+      padding: 20px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+    }
+
+    .subj-card.math {
+      background: linear-gradient(155deg, #321f80 0%, #1d1252 60%, #130b38 100%);
+      border-color: rgba(255, 216, 77, 0.38);
+    }
+
+    .subj-card.science {
+      background: linear-gradient(155deg, #14496e 0%, #132557 60%, #0d163b 100%);
+      border-color: rgba(56, 242, 255, 0.38);
+    }
+
+    .subj-card.english {
+      background: linear-gradient(155deg, #1b6959 0%, #183a61 60%, #122142 100%);
+      border-color: rgba(124, 255, 107, 0.38);
+    }
+
+    .subj-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .subj-head h3 {
+      margin: 0 0 4px;
+      font-size: 24px;
+      color: var(--oa-gold);
+    }
+
+    .subj-head p {
+      margin: 0;
+      font-size: 14px;
+      color: #e2dbff;
+      font-weight: 700;
+    }
+
+    .subj-icon {
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.4));
+    }
+
+    .shard-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .shard-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 16px;
+      padding: 10px 13px;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .shard-link:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    .shard-link strong {
+      display: block;
+      font-size: 15px;
+      color: #ffffff;
+    }
+
+    .shard-link small {
+      display: block;
+      font-size: 12px;
+      color: #d7ceff;
+      font-weight: 700;
+    }
+
+    .shard-meta {
+      text-align: right;
+      flex-shrink: 0;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--oa-gold);
+    }
+
+    .subj-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    .subj-count {
+      font-size: 13px;
+      font-weight: 800;
+      color: #d7ceff;
+    }
+
+    .profile-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin: 12px 0 18px;
+    }
+
+    .pchip {
+      background: #ffffff;
+      color: var(--oa-ink);
+      border-radius: 18px;
+      padding: 10px 15px;
+      font-weight: 800;
+      box-shadow: 0 5px 0 #9d86d6;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pchip.active {
+      outline: 4px solid var(--oa-gold);
+      background: #fff7cf;
+    }
+
+    .avatar-pick {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 8px 0 12px;
+    }
+
+    .av-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.14);
+      font-size: 22px;
+      display: grid;
+      place-items: center;
+    }
+
+    .av-btn.active {
+      background: var(--oa-gold);
+      box-shadow: 0 3px 0 var(--oa-gold-dark);
+    }
+
+    .new-form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .new-form input {
+      flex: 1;
+      min-width: 170px;
+      border-radius: 999px;
+      border: 3px solid #9d86d6;
+      padding: 9px 15px;
+      background: #ffffff;
+      color: var(--oa-ink);
+      font-weight: 800;
+    }
+
+    .lb-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 12px 0 18px;
+    }
+
+    .lb-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: #ffffff;
+      color: var(--oa-ink);
+      border-radius: 16px;
+      padding: 10px 14px;
+      font-weight: 800;
+    }
+
+    .install-steps {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 13px 15px;
+      margin: 10px 0 16px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .install-steps ol {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+
+    .foot-note {
+      text-align: center;
+      font-size: 13px;
+      color: #bdb3e8;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="hub-wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./assets/icons/icon-192.png" alt="Logo Olympiad Arena" width="46" height="46">
+        <div>
+          <h1>Olympiad Arena</h1>
+          <small>Latihan Olimpiade Anak · 100% Offline PWA</small>
+        </div>
+      </div>
+      <div class="oa-row">
+        <button type="button" class="oa-gh" id="profileBtn">🌟 Juara Cilik</button>
+        <button type="button" class="oa-gh" id="boardBtn">🏆 Papan Skor</button>
+        <button type="button" class="oa-gh" id="installBtn">📲 Pasang App</button>
+        <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+      </div>
+    </header>
+
+    <section class="hero" aria-label="Ringkasan Pemain">
+      <div class="hero-left">
+        <h2 id="heroGreeting">Halo, Juara Cilik! Siap berpetualang?</h2>
+        <p id="heroSub">Pilih bidang Olimpiade atau jenjang soal untuk langsung bermain.</p>
+      </div>
+      <div class="stats-strip">
+        <div class="stat-pill">
+          <strong id="statQuestions">0</strong>
+          <span>Total Soal</span>
+        </div>
+        <div class="stat-pill">
+          <strong id="statStars">0 ⭐</strong>
+          <span>Bintangmu</span>
+        </div>
+        <div class="stat-pill">
+          <strong id="statScore">0</strong>
+          <span>Skor Terbaik</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters" aria-label="Filter Jenjang dan Kompetisi">
+      <div class="filter-group" id="gradeFilters">
+        <span class="filter-label">Jenjang:</span>
+      </div>
+      <div class="filter-group" id="compFilters">
+        <span class="filter-label">Sumber:</span>
+      </div>
+    </section>
+
+    <section class="cards" id="subjectCards" aria-label="Daftar Game Olimpiade">
+      <p>Memuat katalog bank soal...</p>
+    </section>
+
+    <footer class="foot-note" id="footMeta">
+      Progres anak disimpan lokal di perangkat ini. Dapat dipasang lewat "Add to Home Screen".
+    </footer>
+  </main>
+
+  <!-- Player Switcher Dialog -->
+  <dialog id="profileDialog" class="oa-dialog">
+    <h3>Siapa yang Main?</h3>
+    <div class="profile-grid" id="profileList"></div>
+    <p style="margin:0 0 6px;text-align:center;font-size:14px;color:#d7ceff;font-weight:700">
+      Tambah pemain baru:
+    </p>
+    <div class="avatar-pick" id="avatarPicker"></div>
+    <form class="new-form" id="newPlayerForm">
+      <input id="newPlayerName" maxlength="16" placeholder="Nama anak..." autocomplete="off" required>
+      <button type="submit" class="oa-btn" style="padding:9px 20px;font-size:17px">Tambah</button>
+    </form>
+    <div class="oa-row" style="margin-top:16px">
+      <button type="button" class="oa-gh" data-close-dialog>Tutup</button>
+    </div>
+  </dialog>
+
+  <!-- Leaderboard Dialog -->
+  <dialog id="boardDialog" class="oa-dialog">
+    <h3>🏆 Papan Skor Perangkat</h3>
+    <div class="lb-list" id="boardList"></div>
+    <div class="oa-row">
+      <button type="button" class="oa-gh" data-close-dialog>Tutup</button>
+    </div>
+  </dialog>
+
+  <!-- Add to Home Screen Helper Dialog -->
+  <dialog id="installDialog" class="oa-dialog">
+    <h3>📲 Pasang Seperti Aplikasi</h3>
+    <p style="margin:0 0 10px;text-align:center;font-size:15px;color:#e2dbff">
+      Pasang Olympiad Arena ke layar utama agar layar penuh tanpa address bar dan tetap bisa dimainkan saat offline!
+    </p>
+    <div id="nativeInstallWrap" style="display:none;text-align:center;margin-bottom:14px">
+      <button type="button" class="oa-btn" id="nativeInstallBtn">Pasang Sekarang</button>
+    </div>
+    <div class="install-steps">
+      <strong>Di iPad / iPhone (Safari):</strong>
+      <ol>
+        <li>Ketuk tombol <strong>Bagikan (Share)</strong> di bilah atas/bawah Safari.</li>
+        <li>Pilih <strong>Tambah ke Layar Utama (Add to Home Screen)</strong>.</li>
+        <li>Ketuk <strong>Tambah</strong> — ikon Olympiad Arena langsung muncul di Home Screen.</li>
+      </ol>
+    </div>
+    <div class="install-steps">
+      <strong>Di Android / Desktop (Chrome / Edge):</strong>
+      <ol>
+        <li>Buka menu <strong>⋮</strong> lalu pilih <strong>Tambahkan ke layar utama / Install app</strong>.</li>
+      </ol>
+    </div>
+    <div class="oa-row">
+      <button type="button" class="oa-gh" data-close-dialog>Mengerti</button>
+    </div>
+  </dialog>
+
+  <script type="module">
+    import { ProgressStore, AVATARS } from "./core/progress-store.js";
+    import { AudioEngine } from "./core/audio-engine.js";
+    import { loadCatalog } from "./core/data-loader.js";
+    import { escapeHtml } from "./core/quiz-engine.js";
+
+    const store = new ProgressStore();
+    const audio = new AudioEngine(store);
+    let catalog = null;
+    let activeGrade = "all";
+    let activeComp = "all";
+    let selectedAvatar = AVATARS[0];
+    let deferredInstallPrompt = null;
+
+    const SUBJECT_META = {
+      math: {
+        title: "Misi Roket Matematika",
+        desc: "Hitung cepat, pola angka, timbangan & logika luar angkasa",
+        href: "./games/math-rocket/",
+        svg: `<svg class="subj-icon" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#2b1a70"/><path d="M40 12c10 10 14 23 14 35H26c0-12 4-25 14-35z" fill="#ffd84d"/><circle cx="40" cy="35" r="7" fill="#38f2ff"/><path d="M26 42l-9 12h11zM54 42l9 12H52z" fill="#ff6fa8"/><path d="M33 49h14l-7 17z" fill="#ff9a3d"/></svg>`
+      },
+      science: {
+        title: "Misi Lab Sains",
+        desc: "Pancaindera, wujud benda, hewan & tumbuhan di laboratorium",
+        href: "./games/science-lab/",
+        svg: `<svg class="subj-icon" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#0f3459"/><path d="M32 16h16v14l14 24a6 6 0 0 1-5 9H23a6 6 0 0 1-5-9l14-24z" fill="#e8fbff"/><path d="M25 46h30l5 8a3 3 0 0 1-3 5H23a3 3 0 0 1-3-5z" fill="#38f2ff"/><circle cx="36" cy="52" r="3" fill="#7cff9b"/><circle cx="46" cy="49" r="2.5" fill="#ffd84d"/></svg>`
+      },
+      english: {
+        title: "English Island Quest",
+        desc: "Alphabet, numbers, animals, family & audio pronunciation",
+        href: "./games/english-quest/",
+        svg: `<svg class="subj-icon" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#134e4a"/><path d="M12 54c12-10 44-10 56 0v8H12z" fill="#ffd84d"/><path d="M28 50c3-14 6-22 12-26" stroke="#78350f" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M40 24c-11-4-18 2-19 8 8-1 13-1 19-8zm0 0c11-4 18 2 19 8-8-1-13-1-19-8zm0 0c-3-11 6-15 12-14-4 6-6 10-12 14z" fill="#4ade80"/><circle cx="60" cy="22" r="7" fill="#fde047"/></svg>`
+      }
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function wireDialogBackdrop(dialog) {
+      dialog.addEventListener("click", (e) => {
+        if (e.target === dialog) dialog.close();
+      });
+      dialog.querySelectorAll("[data-close-dialog]").forEach((btn) => {
+        btn.addEventListener("click", () => dialog.close());
+      });
+    }
+
+    function gradeLabel(code) {
+      if (code === "tk") return "TK";
+      if (code === "sd-1") return "SD Kelas 1";
+      if (code === "sd-1-2") return "SD Kelas 1–2";
+      return code.toUpperCase();
+    }
+
+    function renderHeaderAndStats() {
+      const player = store.getCurrentPlayer();
+      const summary = store.getPlayerSummary(player);
+      $("profileBtn").textContent = `${player.avatar} ${player.name}`;
+      $("muteBtn").textContent = store.getSettings().mute ? "🔇" : "🔊";
+      $("heroGreeting").textContent = `Halo, ${player.name}! Siap jadi juara?`;
+      $("statStars").textContent = `${summary.totalStars} ⭐`;
+      $("statScore").textContent = String(summary.bestScore);
+      if (catalog) {
+        $("statQuestions").textContent = String(catalog.totalQuestions);
+        $("footMeta").textContent =
+          `Bank soal aktif: ${catalog.totalQuestions} soal (${catalog.totalShards} paket) · Hash ${catalog.contentHash} · Offline PWA siap dipasang.`;
+      }
+    }
+
+    function renderFilters() {
+      if (!catalog) return;
+      const grades = ["all", ...new Set(catalog.shards.map((s) => s.gradeBand))];
+      const comps = ["all", ...new Set(catalog.shards.flatMap((s) => s.competitions))];
+
+      const gWrap = $("gradeFilters");
+      gWrap.innerHTML = `<span class="filter-label">Jenjang:</span>`;
+      grades.forEach((g) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `oa-gh${activeGrade === g ? " active" : ""}`;
+        btn.setAttribute("aria-pressed", String(activeGrade === g));
+        btn.textContent = g === "all" ? "Semua" : gradeLabel(g);
+        btn.onclick = () => {
+          activeGrade = g;
+          renderFilters();
+          renderCards();
+        };
+        gWrap.appendChild(btn);
+      });
+
+      const cWrap = $("compFilters");
+      cWrap.innerHTML = `<span class="filter-label">Sumber:</span>`;
+      comps.forEach((c) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `oa-gh${activeComp === c ? " active" : ""}`;
+        btn.setAttribute("aria-pressed", String(activeComp === c));
+        btn.textContent = c === "all" ? "Semua" : c;
+        btn.onclick = () => {
+          activeComp = c;
+          renderFilters();
+          renderCards();
+        };
+        cWrap.appendChild(btn);
+      });
+    }
+
+    function renderCards() {
+      if (!catalog) return;
+      const wrap = $("subjectCards");
+      wrap.innerHTML = "";
+
+      for (const subj of ["math", "science", "english"]) {
+        const meta = SUBJECT_META[subj];
+        const shards = catalog.shards.filter((s) => {
+          if (s.subject !== subj) return false;
+          if (activeGrade !== "all" && s.gradeBand !== activeGrade) return false;
+          if (activeComp !== "all" && !s.competitions.includes(activeComp)) return false;
+          return true;
+        });
+
+        const totalQ = shards.reduce((acc, s) => acc + s.questionCount, 0);
+        const firstShard = shards[0];
+        const card = document.createElement("article");
+        card.className = `subj-card ${subj}`;
+
+        const shardRows = shards.length
+          ? shards
+              .map((s) => {
+                const prog = store.getShardProgress(s.id);
+                const starTxt = "⭐".repeat(prog.stars) + "☆".repeat(3 - prog.stars);
+                return `
+                  <a class="shard-link" href="${meta.href}?shard=${encodeURIComponent(s.shardId)}">
+                    <div>
+                      <strong>${escapeHtml(s.title)}</strong>
+                      <small>${gradeLabel(s.gradeBand)} · ${s.competitions.join(", ")} · ${s.questionCount} soal</small>
+                    </div>
+                    <div class="shard-meta">
+                      <div>${starTxt}</div>
+                      <small>${prog.bestScore ? `Skor ${prog.bestScore}` : "Mulai ▶"}</small>
+                    </div>
+                  </a>`;
+              })
+              .join("")
+          : `<p style="margin:6px 0;font-size:14px;color:#cfc5f5">Belum ada paket cocok dengan filter ini.</p>`;
+
+        card.innerHTML = `
+          <div class="subj-head">
+            <div>
+              <h3>${meta.title}</h3>
+              <p>${meta.desc}</p>
+            </div>
+            ${meta.svg}
+          </div>
+          <div class="shard-list">${shardRows}</div>
+          <div class="subj-foot">
+            <span class="subj-count">${totalQ} soal tersedia</span>
+            ${
+              firstShard
+                ? `<a class="oa-btn" style="padding:9px 22px;font-size:17px" href="${meta.href}?shard=${encodeURIComponent(firstShard.shardId)}">Main!</a>`
+                : ""
+            }
+          </div>
+        `;
+        wrap.appendChild(card);
+      }
+    }
+
+    function renderProfileDialog() {
+      const cur = store.getCurrentPlayer();
+      const list = $("profileList");
+      list.innerHTML = "";
+      store.getPlayers().forEach((p) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `pchip${p.id === cur.id ? " active" : ""}`;
+        const sum = store.getPlayerSummary(p);
+        btn.innerHTML = `<span>${p.avatar}</span><span>${escapeHtml(p.name)} <small style="color:#5c4e8a">(${sum.totalStars}⭐)</small></span>`;
+        btn.onclick = () => {
+          store.selectPlayer(p.id);
+          audio.playSfx("click");
+          renderHeaderAndStats();
+          renderCards();
+          $("profileDialog").close();
+        };
+        list.appendChild(btn);
+      });
+
+      const picker = $("avatarPicker");
+      picker.innerHTML = "";
+      AVATARS.forEach((av) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = `av-btn${av === selectedAvatar ? " active" : ""}`;
+        b.textContent = av;
+        b.onclick = () => {
+          selectedAvatar = av;
+          renderProfileDialog();
+        };
+        picker.appendChild(b);
+      });
+    }
+
+    function renderBoardDialog() {
+      const rows = store.getLeaderboard();
+      const curId = store.getCurrentPlayer().id;
+      $("boardList").innerHTML = rows
+        .map(
+          (r, i) => `
+          <div class="lb-row" style="${r.player.id === curId ? "outline:3px solid var(--oa-gold)" : ""}">
+            <span>#${i + 1} ${r.player.avatar} ${escapeHtml(r.player.name)}</span>
+            <span>${r.totalStars} ⭐ · ${r.bestScore} pts</span>
+          </div>`
+        )
+        .join("");
+    }
+
+    // Wire dialogs & buttons
+    ["profileDialog", "boardDialog", "installDialog"].forEach((id) => wireDialogBackdrop($(id)));
+
+    $("profileBtn").onclick = () => {
+      renderProfileDialog();
+      $("profileDialog").showModal();
+    };
+    $("boardBtn").onclick = () => {
+      renderBoardDialog();
+      $("boardDialog").showModal();
+    };
+    $("installBtn").onclick = () => {
+      $("nativeInstallWrap").style.display = deferredInstallPrompt ? "block" : "none";
+      $("installDialog").showModal();
+    };
+    $("nativeInstallBtn").onclick = async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice;
+      deferredInstallPrompt = null;
+      $("installDialog").close();
+    };
+    $("muteBtn").onclick = () => {
+      store.toggleMute();
+      renderHeaderAndStats();
+    };
+    $("newPlayerForm").onsubmit = (e) => {
+      e.preventDefault();
+      const input = $("newPlayerName");
+      if (!input.value.trim()) return;
+      store.createPlayer(input.value, selectedAvatar);
+      input.value = "";
+      audio.playSfx("win");
+      renderHeaderAndStats();
+      renderCards();
+      $("profileDialog").close();
+    };
+
+    window.addEventListener("beforeinstallprompt", (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+    });
+
+    // Register Service Worker using strict relative path
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
+    }
+
+    async function boot() {
+      renderHeaderAndStats();
+      try {
+        catalog = await loadCatalog("./");
+        renderHeaderAndStats();
+        renderFilters();
+        renderCards();
+      } catch (err) {
+        $("subjectCards").innerHTML = `<p>Gagal memuat bank soal: ${escapeHtml(err.message)}</p>`;
+      }
+    }
+
+    boot();
+  </script>
+</body>
+</html>

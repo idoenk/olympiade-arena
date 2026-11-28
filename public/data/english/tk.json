@@ -1,0 +1,641 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk",
+  "subject": "english",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "English Kindergarten Quest",
+  "subtitle": "Alphabet, Numbers, Colors, Animals, Family & Body Parts (TK)",
+  "questions": [
+    {
+      "id": "eng-ycm-2026-tk-001",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["alphabet", "patterns"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the missing letter.",
+        "ttsText": "Choose the missing letter.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-001.webp", "alt": "Letter blocks A, B, blank, D" }
+      },
+      "options": [
+        { "id": "A", "text": "D", "media": null },
+        { "id": "B", "text": "C", "media": null },
+        { "id": "C", "text": "A", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Nyanyikan urutan alfabet: A, B, ..., D.",
+      "explanation": "The missing letter is C (A, B, C, D)."
+    },
+    {
+      "id": "eng-ycm-2026-tk-002",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["alphabet", "patterns"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the missing letter.",
+        "ttsText": "Choose the missing letter.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-002.webp", "alt": "Circles showing h, blank, j" }
+      },
+      "options": [
+        { "id": "A", "text": "K", "media": null },
+        { "id": "B", "text": "I", "media": null },
+        { "id": "C", "text": "J", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Huruf apa yang ada di antara H dan J?",
+      "explanation": "The missing letter is I (H, I, J)."
+    },
+    {
+      "id": "eng-ycm-2026-tk-003",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["alphabet", "spelling"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the letter that completes the word.",
+        "ttsText": "Choose the letter that completes the word.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-003.webp", "alt": "School bus picture with blank U S" }
+      },
+      "options": [
+        { "id": "A", "text": "A", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-003-a.webp", "alt": "Letter A" } },
+        { "id": "B", "text": "B", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-003-b.webp", "alt": "Letter B" } },
+        { "id": "C", "text": "C", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-003-c.webp", "alt": "Letter C" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Gambar itu adalah bus sekolah. Bus diawali huruf apa?",
+      "explanation": "The suitable letter to complete the word is B (BUS)."
+    },
+    {
+      "id": "eng-ycm-2026-tk-004",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["alphabet", "spelling"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the letter that completes the word.",
+        "ttsText": "Choose the letter that completes the word.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-004.webp", "alt": "Volcano picture with blank olcano" }
+      },
+      "options": [
+        { "id": "A", "text": "T", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-004-a.webp", "alt": "Letter T" } },
+        { "id": "B", "text": "U", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-004-b.webp", "alt": "Letter U" } },
+        { "id": "C", "text": "V", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-004-c.webp", "alt": "Letter V" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Gunung berapi dalam bahasa Inggris adalah Volcano.",
+      "explanation": "The suitable letter to complete the word is V (VOLCANO)."
+    },
+    {
+      "id": "eng-ycm-2026-tk-005",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["alphabet", "spelling"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the letter that completes the word.",
+        "ttsText": "Choose the letter that completes the word.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-005.webp", "alt": "Whale picture with blank hale" }
+      },
+      "options": [
+        { "id": "A", "text": "W", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-005-a.webp", "alt": "Letter W" } },
+        { "id": "B", "text": "X", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-005-b.webp", "alt": "Letter X" } },
+        { "id": "C", "text": "Y", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-005-c.webp", "alt": "Letter Y" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Ikan paus dalam bahasa Inggris adalah Whale.",
+      "explanation": "The suitable letter to complete the word is W (WHALE)."
+    },
+    {
+      "id": "eng-ycm-2026-tk-006",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["numbers"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows the number eight?",
+        "ttsText": "Which picture shows the number eight?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-006-a.webp", "alt": "Number 8" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-006-b.webp", "alt": "Number 9" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-006-c.webp", "alt": "Number 10" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Eight artinya angka delapan.",
+      "explanation": "The correct number of eight is 8."
+    },
+    {
+      "id": "eng-ycm-2026-tk-007",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["numbers", "patterns"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the next number.",
+        "ttsText": "Choose the next number.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-007.webp", "alt": "Number train with cars 10, 11, and an empty car" }
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-007-a.webp", "alt": "Number 12" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-007-b.webp", "alt": "Number 13" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-007-c.webp", "alt": "Number 14" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung urutan setelah sepuluh dan sebelas: 10, 11, ...",
+      "explanation": "The next number is 12 (10, 11, 12)."
+    },
+    {
+      "id": "eng-ycm-2026-tk-008",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["numbers", "counting"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How many cacti are there?",
+        "ttsText": "How many cacti are there?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-008.webp", "alt": "Row of five potted cacti" }
+      },
+      "options": [
+        { "id": "A", "text": "One", "media": null },
+        { "id": "B", "text": "Four", "media": null },
+        { "id": "C", "text": "Five", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung satu per satu pot kaktus di gambar: one, two, three, four, five!",
+      "explanation": "There are five cacti in the picture."
+    },
+    {
+      "id": "eng-ycm-2026-tk-009",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["numbers", "counting"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How many cars are there?",
+        "ttsText": "How many cars are there?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-009.webp", "alt": "Picture showing seven cars next to the numeral 7" }
+      },
+      "options": [
+        { "id": "A", "text": "Six", "media": null },
+        { "id": "B", "text": "Seven", "media": null },
+        { "id": "C", "text": "Eight", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Tujuh dalam bahasa Inggris adalah Seven.",
+      "explanation": "There are seven cars in the picture."
+    },
+    {
+      "id": "eng-ycm-2026-tk-010",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["numbers"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows the number twenty?",
+        "ttsText": "Which picture shows the number twenty?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-010-a.webp", "alt": "Number 19 badge" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-010-b.webp", "alt": "Number 20 badge" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-010-c.webp", "alt": "Number 21 badge" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Twenty artinya dua puluh (20).",
+      "explanation": "The number of twenty is 20."
+    },
+    {
+      "id": "eng-ycm-2026-tk-011",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["colors"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Grass is ...",
+        "ttsText": "Grass is what color?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-011.webp", "alt": "Illustration of grass" }
+      },
+      "options": [
+        { "id": "A", "text": "Yellow", "media": null },
+        { "id": "B", "text": "Green", "media": null },
+        { "id": "C", "text": "Orange", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Rumput berwarna hijau. Hijau dalam bahasa Inggris adalah Green.",
+      "explanation": "The color of grass is green."
+    },
+    {
+      "id": "eng-ycm-2026-tk-012",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["colors"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a primary color?",
+        "ttsText": "Which one is a primary color?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Orange", "media": null },
+        { "id": "B", "text": "Grey", "media": null },
+        { "id": "C", "text": "Blue", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Tiga warna primer adalah Merah (Red), Kuning (Yellow), dan Biru (Blue).",
+      "explanation": "Blue is one of the primary colors."
+    },
+    {
+      "id": "eng-ycm-2026-tk-013",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["colors"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "It is ... hair.",
+        "ttsText": "It is what color hair?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-013.webp", "alt": "Illustration of dark black hair" }
+      },
+      "options": [
+        { "id": "A", "text": "Yellow", "media": null },
+        { "id": "B", "text": "Black", "media": null },
+        { "id": "C", "text": "Red", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Warna rambut pada gambar adalah hitam (Black).",
+      "explanation": "The color of the hair in the picture is black."
+    },
+    {
+      "id": "eng-ycm-2026-tk-014",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["fruits", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "It is ...",
+        "ttsText": "What fruit is it?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-014.webp", "alt": "Picture of a pineapple" }
+      },
+      "options": [
+        { "id": "A", "text": "A pineapple", "media": null },
+        { "id": "B", "text": "An apple", "media": null },
+        { "id": "C", "text": "A mangosteen", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Buah nanas dalam bahasa Inggris disebut Pineapple.",
+      "explanation": "The fruit in the picture is a pineapple."
+    },
+    {
+      "id": "eng-ycm-2026-tk-015",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["animals", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows a giraffe?",
+        "ttsText": "Which picture shows a giraffe?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-015-a.webp", "alt": "Gorilla" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-015-b.webp", "alt": "Giraffe" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-015-c.webp", "alt": "Lion" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Giraffe adalah jerapah yang lehernya panjang.",
+      "explanation": "The giraffe is shown in option B."
+    },
+    {
+      "id": "eng-ycm-2026-tk-016",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["fruits", "vocabulary"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows a starfruit?",
+        "ttsText": "Which picture shows a starfruit?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-016-a.webp", "alt": "Avocado" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-016-b.webp", "alt": "Jackfruit" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-016-c.webp", "alt": "Starfruit" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Starfruit adalah belimbing yang irisannya berbentuk bintang.",
+      "explanation": "The starfruit is shown in option C."
+    },
+    {
+      "id": "eng-ycm-2026-tk-017",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["animals", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows an elephant?",
+        "ttsText": "Which picture shows an elephant?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-017-a.webp", "alt": "Elephant" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-017-b.webp", "alt": "Eagle" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-017-c.webp", "alt": "Snake" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Elephant adalah gajah yang punya belalai panjang dan telinga lebar.",
+      "explanation": "The elephant is shown in option A."
+    },
+    {
+      "id": "eng-ycm-2026-tk-018",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["fruits", "alphabet"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which fruit starts with the letter \"C\"?",
+        "ttsText": "Which fruit starts with the letter C?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-018-a.webp", "alt": "Eggplant" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-018-b.webp", "alt": "Carrot" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-018-c.webp", "alt": "Cherry" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Cari buah (bukan sayuran) yang diawali huruf C: Cherry!",
+      "explanation": "The fruit that starts with the letter C is the cherry in option C."
+    },
+    {
+      "id": "eng-ycm-2026-tk-019",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["animals", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A ... says \"Moo\".",
+        "ttsText": "Which animal says Moo?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-019.webp", "alt": "Cow saying Moo in a meadow" }
+      },
+      "options": [
+        { "id": "A", "text": "Cat", "media": null },
+        { "id": "B", "text": "Cow", "media": null },
+        { "id": "C", "text": "Sheep", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hewan sapi bersuara Moo. Sapi dalam bahasa Inggris adalah Cow.",
+      "explanation": "A cow says \"Moo\"."
+    },
+    {
+      "id": "eng-ycm-2026-tk-020",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["animals", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "They are ...",
+        "ttsText": "What animals are they?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-020.webp", "alt": "Four birds" }
+      },
+      "options": [
+        { "id": "A", "text": "Ducks", "media": null },
+        { "id": "B", "text": "Bees", "media": null },
+        { "id": "C", "text": "Birds", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Burung dalam bahasa Inggris adalah Birds.",
+      "explanation": "They are a group of birds."
+    },
+    {
+      "id": "eng-ycm-2026-tk-021",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["shapes"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows a triangle?",
+        "ttsText": "Which picture shows a triangle?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-021-a.webp", "alt": "Circle" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-021-b.webp", "alt": "Triangle" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-021-c.webp", "alt": "Square" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Triangle adalah bentuk segitiga yang punya 3 sudut.",
+      "explanation": "The shape of a triangle is in option B."
+    },
+    {
+      "id": "eng-ycm-2026-tk-022",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["shapes"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The shape is ...",
+        "ttsText": "What is the shape of the picture frame?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-022.webp", "alt": "Square picture frame with a family" }
+      },
+      "options": [
+        { "id": "A", "text": "A circle", "media": null },
+        { "id": "B", "text": "A square", "media": null },
+        { "id": "C", "text": "A triangle", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Bingkai foto ini punya 4 sisi sama panjang, disebut Square.",
+      "explanation": "The shape in the picture is a square."
+    },
+    {
+      "id": "eng-ycm-2026-tk-023",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "They are ...",
+        "ttsText": "Who are they?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-023.webp", "alt": "Mother and father holding a baby" }
+      },
+      "options": [
+        { "id": "A", "text": "Brother and sister", "media": null },
+        { "id": "B", "text": "Mom and Dad", "media": null },
+        { "id": "C", "text": "Aunt and uncle", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Ibu dan Ayah dalam bahasa Inggris disebut Mom and Dad.",
+      "explanation": "They are parents: Mom and Dad."
+    },
+    {
+      "id": "eng-ycm-2026-tk-024",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "She is ...",
+        "ttsText": "Who is she?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-024.webp", "alt": "Smiling grandmother wearing glasses" }
+      },
+      "options": [
+        { "id": "A", "text": "Grandfather", "media": null },
+        { "id": "B", "text": "Grandmother", "media": null },
+        { "id": "C", "text": "Grandson", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Nenek dalam bahasa Inggris disebut Grandmother.",
+      "explanation": "The woman in the picture is a grandmother."
+    },
+    {
+      "id": "eng-ycm-2026-tk-025",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows a father?",
+        "ttsText": "Which picture shows a father?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-025-a.webp", "alt": "Father in a suit waving" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-025-b.webp", "alt": "Young boy" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-025-c.webp", "alt": "Young girl" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Father adalah ayah (pria dewasa).",
+      "explanation": "The father is shown in option A."
+    },
+    {
+      "id": "eng-ycm-2026-tk-026",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows a mother?",
+        "ttsText": "Which picture shows a mother?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-026-a.webp", "alt": "Grandparents" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-026-b.webp", "alt": "Mother hugging her child" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-026-c.webp", "alt": "Sleeping baby on a crescent moon" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Mother adalah ibu yang memeluk anaknya.",
+      "explanation": "The mother is shown in option B."
+    },
+    {
+      "id": "eng-ycm-2026-tk-027",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "... is crying.",
+        "ttsText": "Who is crying?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-027.webp", "alt": "A crying baby" }
+      },
+      "options": [
+        { "id": "A", "text": "A baby", "media": null },
+        { "id": "B", "text": "Nephew", "media": null },
+        { "id": "C", "text": "Niece", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Bayi dalam bahasa Inggris disebut A baby.",
+      "explanation": "A baby is crying."
+    },
+    {
+      "id": "eng-ycm-2026-tk-028",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "These are ...",
+        "ttsText": "What body parts are these?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-028.webp", "alt": "Two ears" }
+      },
+      "options": [
+        { "id": "A", "text": "Nose", "media": null },
+        { "id": "B", "text": "Ears", "media": null },
+        { "id": "C", "text": "Eyes", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Telinga untuk mendengar disebut Ears.",
+      "explanation": "The picture shows ears."
+    },
+    {
+      "id": "eng-ycm-2026-tk-029",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows fingers?",
+        "ttsText": "Which picture shows fingers?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-029-a.webp", "alt": "Hand showing five fingers" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-029-b.webp", "alt": "Lips" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-029-c.webp", "alt": "Face" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Fingers artinya jari-jari tangan.",
+      "explanation": "The fingers are shown in option A."
+    },
+    {
+      "id": "eng-ycm-2026-tk-030",
+      "source": { "competition": "YCM", "year": 2026, "paper": "Bahasa Inggris TK" },
+      "topics": ["body-parts"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which picture shows a mouth?",
+        "ttsText": "Which picture shows a mouth?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-030-a.webp", "alt": "Girl" } },
+        { "id": "B", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-030-b.webp", "alt": "Smiling mouth" } },
+        { "id": "C", "text": "", "media": { "type": "image", "src": "./assets/diagrams/english/ycm-eng-tk-030-c.webp", "alt": "Arm" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Mouth artinya mulut.",
+      "explanation": "The mouth is shown in option B."
+    }
+  ]
+}

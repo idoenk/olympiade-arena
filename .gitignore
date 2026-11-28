@@ -1,0 +1,18 @@
+# Local-only raw Olympiad PDFs and intermediate extraction outputs
+raw-pdfs/
+bank-soal-pdfs/
+staging/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+
+.agents/

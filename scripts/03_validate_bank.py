@@ -1,0 +1,376 @@
+#!/usr/bin/env python3
+"""Stage 4: Validate sharded Olympiad JSON question banks and build data/index.json.
+
+Uses only the Python standard library (with pure-Python WebP header dimension
+checking) so it runs cleanly in both local workspaces and GitHub Actions CI
+without requiring third-party pip packages.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import shutil
+import struct
+import sys
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+PUBLIC_DIR = ROOT / "public"
+DATA_DIR = PUBLIC_DIR / "data"
+VALID_SUBJECTS = {"math", "science", "english"}
+VALID_LANGS = {"id-ID", "en-US"}
+MAX_DIAGRAM_WIDTH = 600
+
+
+def read_webp_dimensions(path: Path) -> tuple[int, int]:
+    """Read (width, height) from VP8, VP8L, or VP8X WebP file headers."""
+    data = path.read_bytes()
+    if len(data) < 30 or data[0:4] != b"RIFF" or data[8:12] != b"WEBP":
+        raise ValueError(f"Invalid WebP header: {path}")
+
+    chunk_type = data[12:16]
+    if chunk_type == b"VP8X":
+        width = 1 + int.from_bytes(data[24:27], "little")
+        height = 1 + int.from_bytes(data[27:30], "little")
+        return width, height
+    if chunk_type == b"VP8 ":
+        # Keyframe header starts at byte 20; frame tag 3 bytes + 3-byte start code 9d 01 2a
+        if data[23:26] != b"\x9d\x01\x2a":
+            raise ValueError(f"Unsupported VP8 frame header in {path}")
+        w_raw, h_raw = struct.unpack("<HH", data[26:30])
+        return w_raw & 0x3FFF, h_raw & 0x3FFF
+    if chunk_type == b"VP8L":
+        if data[20] != 0x2F:
+            raise ValueError(f"Unsupported VP8L signature in {path}")
+        bits = int.from_bytes(data[21:25], "little")
+        width = (bits & 0x3FFF) + 1
+        height = ((bits >> 14) & 0x3FFF) + 1
+        return width, height
+    raise ValueError(f"Unknown WebP chunk type {chunk_type!r} in {path}")
+
+
+def validate_media(
+    media: Any,
+    ctx: str,
+    errors: list[str],
+    checked_assets: dict[str, tuple[int, int]],
+) -> None:
+    if media is None:
+        return
+    if not isinstance(media, dict):
+        errors.append(f"{ctx}: media must be an object or null")
+        return
+    if media.get("type") != "image":
+        errors.append(f"{ctx}: media.type must be 'image'")
+    src = media.get("src")
+    if not isinstance(src, str) or not src.startswith("./assets/diagrams/"):
+        errors.append(f"{ctx}: media.src must start with './assets/diagrams/' (got {src!r})")
+        return
+    if not src.endswith(".webp"):
+        errors.append(f"{ctx}: media.src must be a .webp file (got {src!r})")
+    alt = media.get("alt")
+    if not isinstance(alt, str) or not alt.strip():
+        errors.append(f"{ctx}: media.alt must be a non-empty string")
+
+    asset_path = (PUBLIC_DIR / src[2:]).resolve()
+    try:
+        asset_path.relative_to(PUBLIC_DIR.resolve())
+    except ValueError:
+        errors.append(f"{ctx}: media.src escapes public/: {src}")
+        return
+
+    if not asset_path.exists():
+        errors.append(f"{ctx}: missing diagram asset {src}")
+        return
+
+    if src not in checked_assets:
+        try:
+            w, h = read_webp_dimensions(asset_path)
+            checked_assets[src] = (w, h)
+            if w > MAX_DIAGRAM_WIDTH:
+                errors.append(f"{ctx}: diagram {src} width {w}px exceeds max {MAX_DIAGRAM_WIDTH}px")
+        except ValueError as exc:
+            errors.append(f"{ctx}: {exc}")
+
+
+def validate_shard_data(
+    shard: Any,
+    file_label: str,
+    seen_ids: set[str],
+    checked_assets: dict[str, tuple[int, int]],
+    errors: list[str],
+    warnings: list[str],
+) -> None:
+    if not isinstance(shard, dict):
+        errors.append(f"{file_label}: top-level JSON must be an object")
+        return
+
+    if shard.get("schemaVersion") != "1.0":
+        errors.append(f"{file_label}: schemaVersion must be '1.0'")
+    subject = shard.get("subject")
+    if subject not in VALID_SUBJECTS:
+        errors.append(f"{file_label}: invalid subject {subject!r} (expected one of {sorted(VALID_SUBJECTS)})")
+    for req_key in ("shardId", "gradeBand", "title"):
+        val = shard.get(req_key)
+        if not isinstance(val, str) or not val.strip():
+            errors.append(f"{file_label}: missing non-empty '{req_key}'")
+    if not isinstance(shard.get("level"), int) or shard["level"] < 1:
+        errors.append(f"{file_label}: 'level' must be an integer >= 1")
+
+    questions = shard.get("questions")
+    if not isinstance(questions, list) or not questions:
+        errors.append(f"{file_label}: 'questions' must be a non-empty array")
+        return
+
+    for idx, q in enumerate(questions):
+        qctx = f"{file_label}#q[{idx}]"
+        if not isinstance(q, dict):
+            errors.append(f"{qctx}: question must be an object")
+            continue
+
+        qid = q.get("id")
+        if not isinstance(qid, str) or not qid.strip():
+            errors.append(f"{qctx}: missing non-empty 'id'")
+        elif qid in seen_ids:
+            errors.append(f"{qctx}: duplicate question id '{qid}'")
+        else:
+            seen_ids.add(qid)
+            qctx = f"{file_label}({qid})"
+
+        src_meta = q.get("source")
+        if not isinstance(src_meta, dict) or not src_meta.get("competition") or not src_meta.get("paper"):
+            errors.append(f"{qctx}: source must include 'competition' and 'paper'")
+
+        if not isinstance(q.get("topics"), list) or not q["topics"]:
+            errors.append(f"{qctx}: topics must be a non-empty list")
+
+        diff = q.get("difficulty")
+        if not isinstance(diff, int) or diff not in (1, 2, 3):
+            errors.append(f"{qctx}: difficulty must be integer 1, 2, or 3")
+
+        lang = q.get("lang", "id-ID")
+        if lang not in VALID_LANGS:
+            errors.append(f"{qctx}: unsupported lang {lang!r}")
+
+        prompt = q.get("prompt")
+        if not isinstance(prompt, dict):
+            errors.append(f"{qctx}: prompt must be an object")
+        else:
+            ptext = prompt.get("text", "")
+            ptts = prompt.get("ttsText", "")
+            if not isinstance(ptext, str) or not ptext.strip():
+                errors.append(f"{qctx}: prompt.text must be a non-empty string")
+            if not isinstance(ptts, str) or not ptts.strip():
+                errors.append(f"{qctx}: prompt.ttsText must be a non-empty string")
+            validate_media(prompt.get("media"), f"{qctx}.prompt", errors, checked_assets)
+
+        options = q.get("options")
+        opt_ids: set[str] = set()
+        if not isinstance(options, list) or not (2 <= len(options) <= 4):
+            errors.append(f"{qctx}: options must be a list of 2 to 4 items")
+        else:
+            for oidx, opt in enumerate(options):
+                octx = f"{qctx}.options[{oidx}]"
+                if not isinstance(opt, dict):
+                    errors.append(f"{octx}: option must be an object")
+                    continue
+                oid = opt.get("id")
+                if not isinstance(oid, str) or not oid.strip():
+                    errors.append(f"{octx}: missing option id")
+                elif oid in opt_ids:
+                    errors.append(f"{octx}: duplicate option id '{oid}'")
+                else:
+                    opt_ids.add(oid)
+                otext = opt.get("text")
+                omedia = opt.get("media")
+                has_text = isinstance(otext, str) and bool(otext.strip())
+                if not has_text and omedia is None:
+                    errors.append(f"{octx}: option must have non-empty text or media")
+                validate_media(omedia, octx, errors, checked_assets)
+
+        ans_id = q.get("answerId")
+        if ans_id not in opt_ids:
+            errors.append(f"{qctx}: answerId {ans_id!r} not found in option ids {sorted(opt_ids)}")
+
+        ans_meta = q.get("answerMeta")
+        if not isinstance(ans_meta, dict) or not isinstance(ans_meta.get("verified"), bool):
+            errors.append(f"{qctx}: answerMeta must be an object with boolean 'verified'")
+        elif not ans_meta["verified"]:
+            warnings.append(f"{qctx}: answerMeta.verified is false (needs manual audit)")
+
+        for text_field in ("hint", "explanation"):
+            val = q.get(text_field)
+            if not isinstance(val, str) or not val.strip():
+                errors.append(f"{qctx}: '{text_field}' must be a non-empty string")
+
+
+def merge_staging_files(merge_paths: list[Path]) -> None:
+    for src in merge_paths:
+        src = src.resolve()
+        if not src.exists():
+            raise FileNotFoundError(f"Staging file not found: {src}")
+        shard = json.loads(src.read_text(encoding="utf-8"))
+        subject = shard.get("subject")
+        shard_id = shard.get("shardId")
+        if subject not in VALID_SUBJECTS or not isinstance(shard_id, str) or not shard_id.strip():
+            raise ValueError(f"Cannot merge {src}: invalid subject ({subject!r}) or shardId ({shard_id!r})")
+        dest_dir = DATA_DIR / subject
+        dest_dir.mkdir(parents=True, exist_ok=True)
+        dest = dest_dir / f"{shard_id}.json"
+        shutil.copyfile(src, dest)
+        print(f"Merged {src.relative_to(ROOT)} -> {dest.relative_to(ROOT)}")
+
+
+def build_index(shard_records: list[tuple[Path, dict[str, Any]]]) -> dict[str, Any]:
+    hasher = hashlib.sha256()
+    subjects_summary: dict[str, dict[str, Any]] = {
+        s: {"questionCount": 0, "shardCount": 0, "gradeBands": [], "competitions": []}
+        for s in sorted(VALID_SUBJECTS)
+    }
+    shards_list: list[dict[str, Any]] = []
+    total_questions = 0
+
+    # Deterministic sort by subject, level, shardId
+    ordered = sorted(
+        shard_records,
+        key=lambda item: (item[1]["subject"], item[1]["level"], item[1]["shardId"]),
+    )
+
+    for path, data in ordered:
+        rel_path = f"./data/{path.relative_to(DATA_DIR).as_posix()}"
+        hasher.update(rel_path.encode("utf-8"))
+        hasher.update(path.read_bytes())
+
+        questions = data["questions"]
+        q_count = len(questions)
+        total_questions += q_count
+
+        competitions = sorted({q["source"]["competition"] for q in questions})
+        topics = sorted({t for q in questions for t in q["topics"]})
+        difficulties = sorted({q["difficulty"] for q in questions})
+
+        subj = data["subject"]
+        s_sum = subjects_summary[subj]
+        s_sum["questionCount"] += q_count
+        s_sum["shardCount"] += 1
+        if data["gradeBand"] not in s_sum["gradeBands"]:
+            s_sum["gradeBands"].append(data["gradeBand"])
+        for comp in competitions:
+            if comp not in s_sum["competitions"]:
+                s_sum["competitions"].append(comp)
+
+        shards_list.append(
+            {
+                "id": f"{subj}/{data['shardId']}",
+                "shardId": data["shardId"],
+                "subject": subj,
+                "gradeBand": data["gradeBand"],
+                "level": data["level"],
+                "title": data["title"],
+                "subtitle": data.get("subtitle", ""),
+                "path": rel_path,
+                "questionCount": q_count,
+                "competitions": competitions,
+                "topics": topics,
+                "difficulties": difficulties,
+            }
+        )
+
+    for s_sum in subjects_summary.values():
+        s_sum["competitions"].sort()
+
+    return {
+        "schemaVersion": "1.0",
+        "contentHash": hasher.hexdigest()[:12],
+        "totalQuestions": total_questions,
+        "totalShards": len(shards_list),
+        "subjects": subjects_summary,
+        "shards": shards_list,
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Validate Olympiad JSON shards and generate index.json.")
+    parser.add_argument(
+        "--merge",
+        nargs="*",
+        default=[],
+        help="Staging parsed JSON file(s) to copy into public/data/<subject>/<shardId>.json before validation",
+    )
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="Treat warnings (such as unverified answers) as validation failures",
+    )
+    parser.add_argument(
+        "--check-index",
+        action="store_true",
+        help="Do not rewrite public/data/index.json; fail if it is missing or out of date",
+    )
+    args = parser.parse_args()
+
+    if args.merge:
+        merge_staging_files([Path(p) for p in args.merge])
+
+    shard_files = sorted(
+        p for p in DATA_DIR.glob("*/*.json") if p.parent.name in VALID_SUBJECTS
+    )
+    if not shard_files:
+        print("Error: No question shards found under public/data/<subject>/*.json", file=sys.stderr)
+        return 1
+
+    errors: list[str] = []
+    warnings: list[str] = []
+    seen_ids: set[str] = set()
+    checked_assets: dict[str, tuple[int, int]] = {}
+    records: list[tuple[Path, dict[str, Any]]] = []
+
+    for shard_file in shard_files:
+        label = str(shard_file.relative_to(ROOT))
+        try:
+            data = json.loads(shard_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"{label}: invalid JSON ({exc})")
+            continue
+        validate_shard_data(data, label, seen_ids, checked_assets, errors, warnings)
+        records.append((shard_file, data))
+
+    for w in warnings:
+        print(f"WARNING: {w}")
+    for e in errors:
+        print(f"ERROR: {e}", file=sys.stderr)
+
+    if errors or (args.strict and warnings):
+        print(
+            f"Validation FAILED ({len(errors)} error(s), {len(warnings)} warning(s)).",
+            file=sys.stderr,
+        )
+        return 1
+
+    index_obj = build_index(records)
+    index_text = json.dumps(index_obj, indent=2, ensure_ascii=False) + "\n"
+    index_path = DATA_DIR / "index.json"
+
+    if args.check_index:
+        if not index_path.exists() or index_path.read_text(encoding="utf-8") != index_text:
+            print(
+                "ERROR: public/data/index.json is missing or out of date. Run scripts/03_validate_bank.py.",
+                file=sys.stderr,
+            )
+            return 1
+    else:
+        index_path.write_text(index_text, encoding="utf-8")
+
+    print(
+        f"Validation PASSED: {index_obj['totalQuestions']} questions across "
+        f"{index_obj['totalShards']} shard(s), {len(checked_assets)} unique diagram(s), "
+        f"hash={index_obj['contentHash']}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

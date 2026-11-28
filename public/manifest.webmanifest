@@ -1,0 +1,54 @@
+{
+  "id": "./",
+  "name": "Olympiad Arena — Arena Olimpiade Anak",
+  "short_name": "Olympiad Arena",
+  "description": "Game latihan Olimpiade Matematika, Sains, dan Bahasa Inggris berbasis bank soal asli untuk anak TK dan SD.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#14103a",
+  "theme_color": "#14103a",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Misi Roket Matematika",
+      "short_name": "Matematika",
+      "url": "./games/math-rocket/",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Misi Lab Sains",
+      "short_name": "Sains",
+      "url": "./games/science-lab/",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "English Island Quest",
+      "short_name": "English",
+      "url": "./games/english-quest/",
+      "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

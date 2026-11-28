@@ -1,0 +1,102 @@
+/**
+ * Relative-path question bank loader and mission queue builder.
+ * Works identically from public/index.html ("./") and public/games/<slug>/ ("../../").
+ */
+
+const memoryCache = new Map();
+
+export function detectBasePath() {
+  const path = window.location.pathname;
+  return path.includes("/games/") ? "../../" : "./";
+}
+
+function normalizeAssetUrl(src, basePath) {
+  if (!src) return src;
+  if (src.startsWith("./")) {
+    return `${basePath}${src.slice(2)}`;
+  }
+  return src;
+}
+
+function normalizeQuestion(q, basePath) {
+  return {
+    ...q,
+    prompt: {
+      ...q.prompt,
+      media: q.prompt?.media
+        ? { ...q.prompt.media, src: normalizeAssetUrl(q.prompt.media.src, basePath) }
+        : null
+    },
+    options: (q.options || []).map((opt) => ({
+      ...opt,
+      media: opt.media ? { ...opt.media, src: normalizeAssetUrl(opt.media.src, basePath) } : null
+    }))
+  };
+}
+
+export async function loadCatalog(basePath = detectBasePath()) {
+  const url = `${basePath}data/index.json`;
+  if (memoryCache.has(url)) return memoryCache.get(url);
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Gagal memuat katalog soal (${res.status})`);
+  const data = await res.json();
+  memoryCache.set(url, data);
+  return data;
+}
+
+export async function loadShard(subject, shardId, basePath = detectBasePath()) {
+  const url = `${basePath}data/${subject}/${shardId}.json`;
+  if (memoryCache.has(url)) return memoryCache.get(url);
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Gagal memuat paket soal ${subject}/${shardId} (${res.status})`);
+  const raw = await res.json();
+  const normalized = {
+    ...raw,
+    questions: (raw.questions || []).map((q) => normalizeQuestion(q, basePath))
+  };
+  memoryCache.set(url, normalized);
+  return normalized;
+}
+
+function shuffle(arr) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+/**
+ * Build a balanced mission queue prioritizing questions the child has missed
+ * or not yet answered, while keeping variety fresh across replays.
+ */
+export function buildMissionQueue(questions, { count = 10, topic = "all", mastery = {} } = {}) {
+  const filtered =
+    topic && topic !== "all"
+      ? questions.filter((q) => Array.isArray(q.topics) && q.topics.includes(topic))
+      : questions.slice();
+
+  const pool = filtered.length ? filtered : questions.slice();
+  const unseenOrMissed = [];
+  const mastered = [];
+
+  for (const q of pool) {
+    const m = mastery[q.id];
+    if (!m || m.ok === 0 || m.miss > m.ok) unseenOrMissed.push(q);
+    else mastered.push(q);
+  }
+
+  const ordered = [...shuffle(unseenOrMissed), ...shuffle(mastered)];
+  const limit = count > 0 ? Math.min(count, ordered.length) : ordered.length;
+  return ordered.slice(0, limit);
+}
+
+export function getQueryParams() {
+  const params = new URLSearchParams(window.location.search);
+  return {
+    shard: params.get("shard") || "",
+    mode: params.get("mode") || "",
+    topic: params.get("topic") || "all"
+  };
+}

@@ -1,0 +1,627 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1",
+  "subject": "math",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Matematika SD Kelas 1 — Tantangan Olimpiade",
+  "subtitle": "Student Challenge #7 Kelas 1 SD (Aljabar Gambar, Waktu, Bilangan & Soal Cerita)",
+  "questions": [
+    {
+      "id": "math-ceo-sd1-001",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["algebra", "logic"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan persamaan buah berikut! Berapakah hasil penjumlahan tiga buah di sebelah kanan?",
+        "ttsText": "Perhatikan persamaan buah berikut! Berapakah hasil penjumlahan tiga buah di sebelah kanan?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-sd1-p1-001-apples.webp", "alt": "Apel + Apel = 6, Apel + Jeruk = 7, Jeruk + Apel + Jeruk = ?" }
+      },
+      "options": [
+        { "id": "A", "text": "10", "media": null },
+        { "id": "B", "text": "8", "media": null },
+        { "id": "C", "text": "11", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Cari dulu nilai buah pertama dari 3 + 3 = 6, lalu cari nilai buah kedua dari 3 + ? = 7.",
+      "explanation": "Buah pertama bernilai 3 (karena 3 + 3 = 6), buah kedua bernilai 4 (karena 3 + 4 = 7). Maka 4 + 3 + 4 = 11."
+    },
+    {
+      "id": "math-ceo-sd1-002",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["time", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Fani mulai belajar pada pukul 8.00. Jika Fani belajar selama 2 jam, pukul berapa Fani selesai belajar?",
+        "ttsText": "Fani mulai belajar pada pukul delapan. Jika Fani belajar selama dua jam, pukul berapa Fani selesai belajar?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "9.00", "media": null },
+        { "id": "B", "text": "12.00", "media": null },
+        { "id": "C", "text": "10.00", "media": null },
+        { "id": "D", "text": "11.00", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Tambahkan 2 jam setelah pukul 8.00.",
+      "explanation": "8 + 2 = 10, sehingga Fani selesai belajar pukul 10.00."
+    },
+    {
+      "id": "math-ceo-sd1-003",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["counting", "geometry"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa kotak yang diarsir pada gambar berikut?",
+        "ttsText": "Ada berapa kotak yang diarsir pada gambar berikut?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-sd1-p1-003-grid.webp", "alt": "Papan 3 kali 7 kotak dengan 10 kotak diarsir abu-abu" }
+      },
+      "options": [
+        { "id": "A", "text": "11", "media": null },
+        { "id": "B", "text": "9", "media": null },
+        { "id": "C", "text": "10", "media": null },
+        { "id": "D", "text": "8", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung baris per baris: baris atas 3 kotak, baris tengah 3 kotak, baris bawah 4 kotak.",
+      "explanation": "Jumlah kotak diarsir adalah 3 + 3 + 4 = 10 kotak."
+    },
+    {
+      "id": "math-ceo-sd1-004",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["patterns", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan deretan angka berikut: 9, 10, ..., 12, 13. Angka berapa yang harus mengisi titik-titik?",
+        "ttsText": "Perhatikan deretan angka: sembilan, sepuluh, titik-titik, dua belas, tiga belas. Angka berapa yang mengisi titik-titik?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "14", "media": null },
+        { "id": "B", "text": "11", "media": null },
+        { "id": "C", "text": "13", "media": null },
+        { "id": "D", "text": "15", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Angka setelah 10 dan sebelum 12 adalah ...",
+      "explanation": "Urutan bilangan berurutan adalah 9, 10, 11, 12, 13."
+    },
+    {
+      "id": "math-ceo-sd1-005",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["numbers", "place-value"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tulisan yang menunjukkan bilangan seratus lima adalah ...",
+        "ttsText": "Tulisan angka yang menunjukkan bilangan seratus lima adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "105", "media": null },
+        { "id": "B", "text": "150", "media": null },
+        { "id": "C", "text": "155", "media": null },
+        { "id": "D", "text": "100", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Ratusannya 1, puluhannya 0, dan satuannya 5.",
+      "explanation": "Seratus lima ditulis 105."
+    },
+    {
+      "id": "math-ceo-sd1-006",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tujuh belas ditambah tiga sama dengan ...",
+        "ttsText": "Tujuh belas ditambah tiga sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "17", "media": null },
+        { "id": "B", "text": "18", "media": null },
+        { "id": "C", "text": "19", "media": null },
+        { "id": "D", "text": "20", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung maju 3 langkah dari 17: 18, 19, 20.",
+      "explanation": "17 + 3 = 20."
+    },
+    {
+      "id": "math-ceo-sd1-007",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam akuarium terdapat 13 ikan. Jika 4 ikan mati, sisa ikan yang ada di akuarium adalah ... ekor.",
+        "ttsText": "Di dalam akuarium terdapat tiga belas ikan. Jika empat ikan mati, berapa sisa ikan yang ada di akuarium?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-sd1-p1-007-aquarium.webp", "alt": "Gambar akuarium berisi ikan" }
+      },
+      "options": [
+        { "id": "A", "text": "7", "media": null },
+        { "id": "B", "text": "8", "media": null },
+        { "id": "C", "text": "9", "media": null },
+        { "id": "D", "text": "10", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung mundur 4 langkah dari 13: 12, 11, 10, 9.",
+      "explanation": "13 - 4 = 9 ekor ikan."
+    },
+    {
+      "id": "math-ceo-sd1-008",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["comparison", "place-value"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah bilangan yang paling besar?",
+        "ttsText": "Manakah bilangan yang paling besar?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "132", "media": null },
+        { "id": "B", "text": "231", "media": null },
+        { "id": "C", "text": "123", "media": null },
+        { "id": "D", "text": "213", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Bandingkan dulu angka ratusannya (2 lebih besar dari 1), lalu bandingkan puluhannya (3 lebih besar dari 1).",
+      "explanation": "Antara 231 dan 213, angka puluhannya lebih besar pada 231, sehingga 231 paling besar."
+    },
+    {
+      "id": "math-ceo-sd1-009",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["time", "calendar"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika hari ini hari Rabu, maka 1 hari lagi adalah hari ...",
+        "ttsText": "Jika hari ini hari Rabu, maka satu hari lagi adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Senin", "media": null },
+        { "id": "B", "text": "Selasa", "media": null },
+        { "id": "C", "text": "Rabu", "media": null },
+        { "id": "D", "text": "Kamis", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Urutan hari: Senin, Selasa, Rabu, Kamis, Jumat.",
+      "explanation": "Satu hari setelah hari Rabu adalah hari Kamis."
+    },
+    {
+      "id": "math-ceo-sd1-010",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["patterns", "numbers"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "25, 30, 35, ..., 45. Bilangan yang tepat untuk mengisi titik-titik adalah ...",
+        "ttsText": "Dua puluh lima, tiga puluh, tiga puluh lima, titik-titik, empat puluh lima. Bilangan berapa yang mengisi titik-titik?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "20", "media": null },
+        { "id": "B", "text": "37", "media": null },
+        { "id": "C", "text": "40", "media": null },
+        { "id": "D", "text": "42", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Setiap langkah melompat ditambah 5. Berapa 35 ditambah 5?",
+      "explanation": "Polanya selalu bertambah 5: 35 + 5 = 40."
+    },
+    {
+      "id": "math-ceo-sd1-011",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["logic", "word-problem"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mail memiliki 6 buku lebih banyak daripada Susanti. Berapa banyak buku yang harus diberikan Mail kepada Susanti agar jumlah buku keduanya menjadi sama?",
+        "ttsText": "Mail memiliki enam buku lebih banyak daripada Susanti. Berapa banyak buku yang harus diberikan Mail kepada Susanti agar jumlah buku keduanya menjadi sama?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "1", "media": null },
+        { "id": "B", "text": "3", "media": null },
+        { "id": "C", "text": "2", "media": null },
+        { "id": "D", "text": "6", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Bagilah selisih 6 buku itu menjadi dua bagian sama rata!",
+      "explanation": "Agar sama banyak, Mail cukup memberikan setengah dari selisihnya, yaitu 6 ÷ 2 = 3 buku."
+    },
+    {
+      "id": "math-ceo-sd1-012",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Syifa memiliki 12 krayon di kotak pensilnya. Kemudian dia memberikan 7 krayon kepada Ridlo. Banyak krayon Syifa sekarang adalah ...",
+        "ttsText": "Syifa memiliki dua belas krayon. Kemudian dia memberikan tujuh krayon kepada Ridlo. Berapa banyak krayon Syifa sekarang?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "3", "media": null },
+        { "id": "B", "text": "5", "media": null },
+        { "id": "C", "text": "7", "media": null },
+        { "id": "D", "text": "10", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Kurangkan 12 dengan 7.",
+      "explanation": "12 - 7 = 5 krayon."
+    },
+    {
+      "id": "math-ceo-sd1-013",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["time", "calendar"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan ke-7 dalam satu tahun adalah bulan ...",
+        "ttsText": "Bulan ketujuh dalam satu tahun adalah bulan apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Maret", "media": null },
+        { "id": "B", "text": "Mei", "media": null },
+        { "id": "C", "text": "Juli", "media": null },
+        { "id": "D", "text": "September", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung dengan jari: 1 Januari, 2 Februari, 3 Maret, 4 April, 5 Mei, 6 Juni, 7 ...",
+      "explanation": "Bulan ke-7 adalah bulan Juli."
+    },
+    {
+      "id": "math-ceo-sd1-014",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["time", "calendar"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "SD Bina Bangsa masuk sekolah mulai hari Senin sampai Jumat saja setiap pekannya. Berarti sekolah masuk selama ...",
+        "ttsText": "SD Bina Bangsa masuk sekolah mulai hari Senin sampai Jumat saja setiap pekannya. Berarti sekolah masuk selama berapa hari?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "4 hari", "media": null },
+        { "id": "B", "text": "5 hari", "media": null },
+        { "id": "C", "text": "6 hari", "media": null },
+        { "id": "D", "text": "7 hari", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung harinya: Senin, Selasa, Rabu, Kamis, Jumat.",
+      "explanation": "Dari Senin sampai Jumat terdapat 5 hari."
+    },
+    {
+      "id": "math-ceo-sd1-015",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Usia Nasywa sekarang 5 tahun, usia Briliana lebih tua 2 tahun dari usia Nasywa. Usia Briliana sekarang adalah ...",
+        "ttsText": "Usia Nasywa sekarang lima tahun, usia Briliana lebih tua dua tahun dari usia Nasywa. Berapa usia Briliana sekarang?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "5 tahun", "media": null },
+        { "id": "B", "text": "6 tahun", "media": null },
+        { "id": "C", "text": "7 tahun", "media": null },
+        { "id": "D", "text": "8 tahun", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Lebih tua 2 tahun artinya usia Nasywa ditambah 2.",
+      "explanation": "5 + 2 = 7 tahun."
+    },
+    {
+      "id": "math-ceo-sd1-016",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["algebra", "addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "2 + 2 = A, nilai A adalah ...",
+        "ttsText": "Dua ditambah dua sama dengan A. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "5", "media": null },
+        { "id": "C", "text": "3", "media": null },
+        { "id": "D", "text": "2", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung 2 ditambah 2.",
+      "explanation": "2 + 2 = 4, sehingga nilai A adalah 4."
+    },
+    {
+      "id": "math-ceo-sd1-017",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "8 + 6 = ...",
+        "ttsText": "Delapan ditambah enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "10", "media": null },
+        { "id": "B", "text": "12", "media": null },
+        { "id": "C", "text": "13", "media": null },
+        { "id": "D", "text": "14", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "8 + 2 = 10, lalu tambah sisa 4 lagi menjadi 14.",
+      "explanation": "8 + 6 = 14."
+    },
+    {
+      "id": "math-ceo-sd1-018",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["addition"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "5 + 17 = ...",
+        "ttsText": "Lima ditambah tujuh belas sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "22", "media": null },
+        { "id": "B", "text": "21", "media": null },
+        { "id": "C", "text": "19", "media": null },
+        { "id": "D", "text": "20", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Mulai dari 17 lalu hitung maju 5 langkah: 18, 19, 20, 21, 22.",
+      "explanation": "5 + 17 = 22."
+    },
+    {
+      "id": "math-ceo-sd1-019",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["place-value", "subtraction"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selisih nilai angka 7 dan 3 pada bilangan 397 adalah ...",
+        "ttsText": "Selisih nilai angka tujuh dan tiga pada bilangan tiga ratus sembilan puluh tujuh adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "9", "media": null },
+        { "id": "C", "text": "297", "media": null },
+        { "id": "D", "text": "293", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Pada 397, angka 3 berada di tempat ratusan (nilainya 300) dan angka 7 di satuan (nilainya 7).",
+      "explanation": "Nilai angka 3 adalah 300 dan nilai angka 7 adalah 7. Selisihnya adalah 300 - 7 = 293."
+    },
+    {
+      "id": "math-ceo-sd1-020",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "5 + 4 - 0 - 1 = ...",
+        "ttsText": "Lima ditambah empat dikurangi nol dikurangi satu sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "4", "media": null },
+        { "id": "C", "text": "7", "media": null },
+        { "id": "D", "text": "8", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Kerjakan dari kiri ke kanan: 5 + 4 = 9, lalu kurangi 0 tetap 9, lalu kurangi 1.",
+      "explanation": "5 + 4 = 9; 9 - 0 = 9; 9 - 1 = 8."
+    },
+    {
+      "id": "math-ceo-sd1-021",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["algebra", "addition"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "a + b = 8. Pasangan bilangan yang tepat menggantikan a dan b adalah ...",
+        "ttsText": "a ditambah b sama dengan delapan. Pasangan bilangan mana yang jika dijumlahkan hasilnya delapan?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "2 dan 7", "media": null },
+        { "id": "B", "text": "3 dan 5", "media": null },
+        { "id": "C", "text": "4 dan 2", "media": null },
+        { "id": "D", "text": "3 dan 4", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Coba jumlahkan masing-masing pasangan dan cari yang hasilnya 8.",
+      "explanation": "3 + 5 = 8, sedangkan pasangan lainnya tidak menghasilkan 8."
+    },
+    {
+      "id": "math-ceo-sd1-022",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["time", "calendar"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "1 tahun = ... bulan.",
+        "ttsText": "Satu tahun sama dengan berapa bulan?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "10", "media": null },
+        { "id": "B", "text": "12", "media": null },
+        { "id": "C", "text": "24", "media": null },
+        { "id": "D", "text": "18", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung jumlah bulan dari Januari hingga Desember.",
+      "explanation": "Dalam 1 tahun terdapat 12 bulan (Januari sampai Desember)."
+    },
+    {
+      "id": "math-ceo-sd1-023",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan \"Lima Puluh Tujuh\" jika dituliskan dengan angka menjadi ...",
+        "ttsText": "Bilangan lima puluh tujuh jika dituliskan dengan angka menjadi berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "507", "media": null },
+        { "id": "B", "text": "57", "media": null },
+        { "id": "C", "text": "750", "media": null },
+        { "id": "D", "text": "75", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Puluhannya 5 dan satuannya 7.",
+      "explanation": "Lima puluh tujuh ditulis 57."
+    },
+    {
+      "id": "math-ceo-sd1-024",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["counting", "observation"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak buah pisang pada gambar tersebut adalah ...",
+        "ttsText": "Berapa banyak buah pisang pada gambar tersebut?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-sd1-p3-009-fruits.webp", "alt": "Kumpulan buah berisi apel, jeruk, anggur, ceri, dan 4 buah pisang" }
+      },
+      "options": [
+        { "id": "A", "text": "1", "media": null },
+        { "id": "B", "text": "2", "media": null },
+        { "id": "C", "text": "3", "media": null },
+        { "id": "D", "text": "4", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Perhatikan sisir pisang di bagian tengah bawah, hitung satu per satu buah pisangnya!",
+      "explanation": "Terdapat 4 buah pisang yang tersusun dalam satu sisir pada gambar."
+    },
+    {
+      "id": "math-ceo-sd1-025",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["addition", "counting"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar! Banyak cookies keseluruhan adalah ...",
+        "ttsText": "Perhatikan gambar! Berapa banyak kue kukis keseluruhan?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-sd1-p3-010-cookies.webp", "alt": "6 cookies ditambah 2 cookies" }
+      },
+      "options": [
+        { "id": "A", "text": "6", "media": null },
+        { "id": "B", "text": "7", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Kelompok kiri berisi 6 cookies dan kelompok kanan berisi 2 cookies.",
+      "explanation": "6 + 2 = 8 cookies."
+    },
+    {
+      "id": "math-ceo-sd1-026",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["addition", "multiplication"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berikut ini yang hasilnya sama dengan 18 + 7 adalah ...",
+        "ttsText": "Berikut ini manakah yang hasilnya sama dengan delapan belas ditambah tujuh?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "12 + 15", "media": null },
+        { "id": "B", "text": "5 × 5", "media": null },
+        { "id": "C", "text": "32 - 8", "media": null },
+        { "id": "D", "text": "6 × 4", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung dulu 18 + 7 = 25, lalu cari pilihan yang hasilnya juga 25.",
+      "explanation": "18 + 7 = 25, dan 5 × 5 juga sama dengan 25."
+    },
+    {
+      "id": "math-ceo-sd1-027",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["time", "calendar", "word-problem"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan ini adik berusia 6 bulan. Jika sekarang bulan September, adik lahir pada bulan ...",
+        "ttsText": "Bulan ini adik berusia enam bulan. Jika sekarang bulan September, adik lahir pada bulan apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "April", "media": null },
+        { "id": "B", "text": "Februari", "media": null },
+        { "id": "C", "text": "Juni", "media": null },
+        { "id": "D", "text": "Maret", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "September adalah bulan ke-9. Mundur 6 bulan: 9 dikurangi 6 = bulan ke-3.",
+      "explanation": "September (bulan ke-9) dikurangi 6 bulan = bulan ke-3, yaitu Maret."
+    },
+    {
+      "id": "math-ceo-sd1-028",
+      "source": { "competition": "CEO", "year": 2024, "paper": "Student Challenge #7 Kelas 1 SD (Set 2)" },
+      "topics": ["addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 4 + 9 - 11 = ...",
+        "ttsText": "Hitunglah: empat ditambah sembilan dikurangi sebelas sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "1", "media": null },
+        { "id": "B", "text": "2", "media": null },
+        { "id": "C", "text": "3", "media": null },
+        { "id": "D", "text": "4", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Jumlahkan 4 + 9 = 13 terlebih dahulu, lalu kurangi dengan 11.",
+      "explanation": "4 + 9 = 13, kemudian 13 - 11 = 2."
+    }
+  ]
+}
