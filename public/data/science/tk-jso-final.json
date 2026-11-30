@@ -1,0 +1,422 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-jso-final",
+  "subject": "science",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Final Provinsi JSO 2025",
+  "subtitle": "Jenius Science Olympiad Final Provinsi Level A (TK)",
+  "questions": [
+    {
+      "id": "jso-sci-001",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "multi-select",
+      "prompt": {
+        "text": "Pilih SEMUA gambar yang termasuk BENDA PADAT! (Bisa pilih lebih dari 1)",
+        "ttsText": "Pilih semua gambar yang termasuk benda padat! Bisa pilih lebih dari satu.",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Batu", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-01-rock.webp", "alt": "Batu" } },
+        { "id": "B", "text": "Jus", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-02-juice.webp", "alt": "Botol jus" } },
+        { "id": "C", "text": "Buku", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-03-book.webp", "alt": "Buku" } },
+        { "id": "D", "text": "Meja", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-04-table.webp", "alt": "Meja" } },
+        { "id": "E", "text": "Soda", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-05-soda.webp", "alt": "Minuman soda" } },
+        { "id": "F", "text": "Minuman", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-06-drink.webp", "alt": "Minuman dalam gelas" } },
+        { "id": "G", "text": "Kursi", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-07-chair.webp", "alt": "Kursi" } },
+        { "id": "H", "text": "Kayu", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-08-wood.webp", "alt": "Batang kayu" } }
+      ],
+      "answerIds": ["A", "C", "D", "G", "H"],
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Benda padat bentuknya tetap dan bisa dipegang langsung (ada 5 gambar).",
+      "explanation": "Batu, Buku, Meja, Kursi, dan Kayu adalah benda padat karena bentuknya tetap."
+    },
+    {
+      "id": "jso-sci-002",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "multi-select",
+      "prompt": {
+        "text": "Pilih SEMUA gambar yang termasuk BENDA CAIR! (Bisa pilih lebih dari 1)",
+        "ttsText": "Pilih semua gambar yang termasuk benda cair! Bisa pilih lebih dari satu.",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Batu", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-01-rock.webp", "alt": "Batu" } },
+        { "id": "B", "text": "Jus", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-02-juice.webp", "alt": "Botol jus" } },
+        { "id": "C", "text": "Buku", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-03-book.webp", "alt": "Buku" } },
+        { "id": "D", "text": "Meja", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-04-table.webp", "alt": "Meja" } },
+        { "id": "E", "text": "Soda", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-05-soda.webp", "alt": "Minuman soda" } },
+        { "id": "F", "text": "Minuman", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-06-drink.webp", "alt": "Minuman dalam gelas" } },
+        { "id": "G", "text": "Kursi", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-07-chair.webp", "alt": "Kursi" } },
+        { "id": "H", "text": "Kayu", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-08-wood.webp", "alt": "Batang kayu" } }
+      ],
+      "answerIds": ["B", "E", "F"],
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Benda cair bisa dituang dan mengikuti bentuk wadahnya (ada 3 gambar minuman).",
+      "explanation": "Jus, Soda, dan Minuman dalam gelas adalah benda cair."
+    },
+    {
+      "id": "jso-sci-003",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "five-senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa fungsi anggota tubuh pada gambar ini?",
+        "ttsText": "Apa fungsi anggota tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-09-ear.webp", "alt": "Gambar telinga" }
+      },
+      "options": [
+        { "id": "A", "text": "Melihat", "media": null },
+        { "id": "B", "text": "Mendengar", "media": null },
+        { "id": "C", "text": "Mencium bau", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gambar menunjukkan telinga.",
+      "explanation": "Telinga berfungsi untuk mendengar suara."
+    },
+    {
+      "id": "jso-sci-004",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa fungsi anggota tubuh pada gambar ini?",
+        "ttsText": "Apa fungsi anggota tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-10-mouth.webp", "alt": "Gambar mulut" }
+      },
+      "options": [
+        { "id": "A", "text": "Berbicara dan makan", "media": null },
+        { "id": "B", "text": "Mendengar suara", "media": null },
+        { "id": "C", "text": "Berjalan dan berlari", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gambar menunjukkan mulut.",
+      "explanation": "Mulut berfungsi untuk berbicara dan makan."
+    },
+    {
+      "id": "jso-sci-005",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa fungsi anggota tubuh pada gambar ini?",
+        "ttsText": "Apa fungsi anggota tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-11-legs.webp", "alt": "Gambar kaki" }
+      },
+      "options": [
+        { "id": "A", "text": "Memegang benda", "media": null },
+        { "id": "B", "text": "Mencium bau", "media": null },
+        { "id": "C", "text": "Berjalan dan berlari", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gambar menunjukkan sepasang kaki.",
+      "explanation": "Kaki berfungsi untuk berjalan, berlari, dan melompat."
+    },
+    {
+      "id": "jso-sci-006",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "five-senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa fungsi anggota tubuh pada gambar ini?",
+        "ttsText": "Apa fungsi anggota tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-12-eye.webp", "alt": "Gambar mata" }
+      },
+      "options": [
+        { "id": "A", "text": "Melihat", "media": null },
+        { "id": "B", "text": "Mendengar", "media": null },
+        { "id": "C", "text": "Berbicara", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gambar menunjukkan mata.",
+      "explanation": "Mata berfungsi untuk melihat benda dan warna di sekitar kita."
+    },
+    {
+      "id": "jso-sci-007",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "five-senses"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa fungsi anggota tubuh pada gambar ini?",
+        "ttsText": "Apa fungsi anggota tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-13-nose.webp", "alt": "Gambar hidung" }
+      },
+      "options": [
+        { "id": "A", "text": "Melihat", "media": null },
+        { "id": "B", "text": "Mencium bau dan bernapas", "media": null },
+        { "id": "C", "text": "Memegang benda", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gambar menunjukkan hidung.",
+      "explanation": "Hidung berfungsi untuk mencium bau dan bernapas."
+    },
+    {
+      "id": "jso-sci-008",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa fungsi anggota tubuh pada gambar ini?",
+        "ttsText": "Apa fungsi anggota tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p3-14-hand.webp", "alt": "Gambar tangan" }
+      },
+      "options": [
+        { "id": "A", "text": "Berjalan", "media": null },
+        { "id": "B", "text": "Mendengar", "media": null },
+        { "id": "C", "text": "Memegang benda", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gambar menunjukkan tangan.",
+      "explanation": "Tangan berfungsi untuk memegang, menulis, dan mengambil benda."
+    },
+    {
+      "id": "jso-sci-009",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["animals", "habitats"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan apa yang tinggal di laut?",
+        "ttsText": "Hewan apa yang tinggal di laut?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Singa", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-15a-lion.webp", "alt": "Singa" } },
+        { "id": "B", "text": "Monyet", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-15b-monkey.webp", "alt": "Monyet" } },
+        { "id": "C", "text": "Gurita", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-15c-octopus.webp", "alt": "Gurita" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari hewan yang memiliki banyak tentakel dan hidup di air asin.",
+      "explanation": "Gurita tinggal di laut, sedangkan singa dan monyet hidup di darat."
+    },
+    {
+      "id": "jso-sci-010",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["animals", "food"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan apa yang makan rumput?",
+        "ttsText": "Hewan apa yang makan rumput?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Sapi", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-16a-cow.webp", "alt": "Sapi" } },
+        { "id": "B", "text": "Harimau", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-16b-tiger.webp", "alt": "Harimau" } },
+        { "id": "C", "text": "Babi", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-16c-pig.webp", "alt": "Babi" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hewan herbivora yang menghasilkan susu.",
+      "explanation": "Sapi adalah hewan pemakan rumput (herbivora)."
+    },
+    {
+      "id": "jso-sci-011",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["animals", "food"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan apa yang makan pisang?",
+        "ttsText": "Hewan apa yang makan pisang?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Tikus", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-17a-mouse.webp", "alt": "Tikus" } },
+        { "id": "B", "text": "Monyet", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-15b-monkey.webp", "alt": "Monyet" } },
+        { "id": "C", "text": "Ular", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-17c-snake.webp", "alt": "Ular" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hewan yang suka memanjat pohon dan makan buah pisang.",
+      "explanation": "Monyet suka makan buah-buahan seperti pisang."
+    },
+    {
+      "id": "jso-sci-012",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["animals", "habitats"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan apa yang tinggal di air?",
+        "ttsText": "Hewan apa yang tinggal di air?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Burung", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-18a-bird.webp", "alt": "Burung" } },
+        { "id": "B", "text": "Ikan buntal", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-18b-pufferfish.webp", "alt": "Ikan buntal" } },
+        { "id": "C", "text": "Ayam", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-18c-hen.webp", "alt": "Ayam" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hewan yang berenang dan bernapas dengan insang.",
+      "explanation": "Ikan buntal hidup di dalam air."
+    },
+    {
+      "id": "jso-sci-013",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["animals", "habitats"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan apa yang tinggal di hutan?",
+        "ttsText": "Hewan apa yang tinggal di hutan?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Harimau", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-16b-tiger.webp", "alt": "Harimau" } },
+        { "id": "B", "text": "Paus", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-19b-whale.webp", "alt": "Paus" } },
+        { "id": "C", "text": "Ubur-ubur", "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-19c-jellyfish.webp", "alt": "Ubur-ubur" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Paus dan ubur-ubur tinggal di laut, bukan di hutan.",
+      "explanation": "Harimau hidup di hutan, sedangkan paus dan ubur-ubur hidup di laut."
+    },
+    {
+      "id": "jso-sci-014",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "organs"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa nama bagian tubuh pada gambar ini?",
+        "ttsText": "Apa nama bagian tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-20-brain.webp", "alt": "Gambar otak" }
+      },
+      "options": [
+        { "id": "A", "text": "Otak", "media": null },
+        { "id": "B", "text": "Hati", "media": null },
+        { "id": "C", "text": "Lambung", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Organ yang berada di dalam kepala untuk berpikir.",
+      "explanation": "Gambar tersebut adalah otak."
+    },
+    {
+      "id": "jso-sci-015",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "organs"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa nama bagian tubuh pada gambar ini?",
+        "ttsText": "Apa nama bagian tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-21-heart.webp", "alt": "Gambar jantung" }
+      },
+      "options": [
+        { "id": "A", "text": "Tiroid", "media": null },
+        { "id": "B", "text": "Jantung", "media": null },
+        { "id": "C", "text": "Ginjal", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Organ yang berdetak memompa darah ke seluruh tubuh.",
+      "explanation": "Gambar tersebut adalah jantung."
+    },
+    {
+      "id": "jso-sci-016",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa nama bagian tubuh yang ditunjuk panah pada gambar ini?",
+        "ttsText": "Apa nama bagian tubuh yang ditunjuk panah pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-22-knee.webp", "alt": "Gambar lutut" }
+      },
+      "options": [
+        { "id": "A", "text": "Lutut", "media": null },
+        { "id": "B", "text": "Tumit", "media": null },
+        { "id": "C", "text": "Siku", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Sendi di bagian tengah kaki yang bisa ditekuk.",
+      "explanation": "Panah menunjuk bagian lutut."
+    },
+    {
+      "id": "jso-sci-017",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "organs"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa nama bagian tubuh pada gambar ini?",
+        "ttsText": "Apa nama bagian tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-23-intestine.webp", "alt": "Gambar usus" }
+      },
+      "options": [
+        { "id": "A", "text": "Kulit", "media": null },
+        { "id": "B", "text": "Usus", "media": null },
+        { "id": "C", "text": "Otot", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Organ pencernaan yang panjang dan berliku-liku di dalam perut.",
+      "explanation": "Gambar tersebut adalah usus."
+    },
+    {
+      "id": "jso-sci-018",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body", "organs"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa nama bagian tubuh pada gambar ini?",
+        "ttsText": "Apa nama bagian tubuh pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-24-kidney.webp", "alt": "Gambar ginjal" }
+      },
+      "options": [
+        { "id": "A", "text": "Ginjal", "media": null },
+        { "id": "B", "text": "Paru-paru", "media": null },
+        { "id": "C", "text": "Jantung", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Sepasang organ berbentuk seperti kacang merah.",
+      "explanation": "Gambar tersebut adalah ginjal."
+    },
+    {
+      "id": "jso-sci-019",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["human-body"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa nama bagian tubuh yang bertitik merah pada gambar ini?",
+        "ttsText": "Apa nama bagian tubuh yang bertitik merah pada gambar ini?",
+        "media": { "type": "image", "src": "./assets/diagrams/science/jso-sci-p4-25-chin.webp", "alt": "Gambar dagu" }
+      },
+      "options": [
+        { "id": "A", "text": "Bahu", "media": null },
+        { "id": "B", "text": "Dagu", "media": null },
+        { "id": "C", "text": "Dahi", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bagian paling bawah dari wajah, di bawah bibir.",
+      "explanation": "Bagian wajah di bawah mulut tersebut adalah dagu."
+    }
+  ]
+}

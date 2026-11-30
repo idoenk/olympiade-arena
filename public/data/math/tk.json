@@ -4,53 +4,103 @@
   "subject": "math",
   "gradeBand": "tk",
   "level": 1,
-  "title": "Matematika TK — Hitung, Pola & Logika",
+  "title": "TK — Hitung, Pola & Logika",
   "subtitle": "Student Challenge TK A & TK B (Penjumlahan, Pengurangan, Pola, Pengukuran)",
   "questions": [
     {
       "id": "math-ceo-tka-001",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah jumlah buah ceri pada gambar di bawah ini!",
         "ttsText": "Hitunglah jumlah buah ceri pada gambar di bawah ini!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-001-cherries.webp", "alt": "Tiga pasang buah ceri (6 buah ceri)" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-001-cherries.webp",
+          "alt": "Tiga pasang buah ceri (6 buah ceri)"
+        }
       },
       "options": [
-        { "id": "A", "text": "3", "media": null },
-        { "id": "B", "text": "6", "media": null }
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Setiap tangkai punya 2 buah ceri. Hitung semua buah merahnya satu per satu!",
       "explanation": "Ada 3 tangkai dan masing-masing memiliki 2 buah ceri, jadi totalnya 2 + 2 + 2 = 6 buah ceri."
     },
     {
       "id": "math-ceo-tka-002",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["addition", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Berapakah jumlah donat seluruhnya pada gambar?",
         "ttsText": "Berapakah jumlah donat seluruhnya pada gambar?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-002-donuts.webp", "alt": "3 donat ditambah 5 donat" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-002-donuts.webp",
+          "alt": "3 donat ditambah 5 donat"
+        }
       },
       "options": [
-        { "id": "A", "text": "7", "media": null },
-        { "id": "B", "text": "8", "media": null }
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Di sebelah kiri ada 3 donat, di sebelah kanan ada 5 donat. Ayo gabungkan!",
       "explanation": "3 donat + 5 donat = 8 donat."
     },
     {
       "id": "math-ceo-tka-003",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["addition", "logic"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "addition",
+        "logic"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -59,38 +109,77 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "Benar", "media": null },
-        { "id": "B", "text": "Salah", "media": null }
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung maju 3 langkah setelah angka 6: 7, 8, 9.",
       "explanation": "6 ditambah 3 hasilnya memang 9, jadi pernyataan ini Benar."
     },
     {
       "id": "math-ceo-tka-004",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["addition", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah hasil penjumlahan donat pada kedua kotak!",
         "ttsText": "Hitunglah hasil penjumlahan donat pada kedua kotak!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-004-donuts.webp", "alt": "Kotak kiri berisi 5 donat ditambah kotak kanan berisi 6 donat" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-004-donuts.webp",
+          "alt": "Kotak kiri berisi 5 donat ditambah kotak kanan berisi 6 donat"
+        }
       },
       "options": [
-        { "id": "A", "text": "11", "media": null },
-        { "id": "B", "text": "12", "media": null }
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Kotak pertama berisi 5 donat, kotak kedua berisi 6 donat.",
       "explanation": "5 donat + 6 donat = 11 donat."
     },
     {
       "id": "math-ceo-tka-005",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["subtraction"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "subtraction"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -99,98 +188,212 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "1", "media": null },
-        { "id": "B", "text": "0", "media": null }
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "0",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Buka 9 jari, lalu lipat 8 jari. Berapa jari yang masih berdiri?",
       "explanation": "9 dikurangi 8 menyisakan 1."
     },
     {
       "id": "math-ceo-tka-006",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["counting", "comparison"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "counting",
+        "comparison"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Kotak manakah yang memiliki jumlah buah sama dengan jumlah pisang di bawah ini?",
         "ttsText": "Kotak manakah yang memiliki jumlah buah sama dengan jumlah pisang di bawah ini?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-006-bananas.webp", "alt": "Kotak berisi 6 pisang" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-006-bananas.webp",
+          "alt": "Kotak berisi 6 pisang"
+        }
       },
       "options": [
-        { "id": "A", "text": "Kotak Apel", "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-006-opt-a.webp", "alt": "Kotak berisi 6 apel" } },
-        { "id": "B", "text": "Kotak Stroberi", "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-006-opt-b.webp", "alt": "Kotak berisi 10 stroberi" } }
+        {
+          "id": "A",
+          "text": "Kotak Apel",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ceo-tka-006-opt-a.webp",
+            "alt": "Kotak berisi 6 apel"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Kotak Stroberi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ceo-tka-006-opt-b.webp",
+            "alt": "Kotak berisi 10 stroberi"
+          }
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung dulu jumlah pisang (ada 6), lalu cari kotak yang isinya juga 6.",
       "explanation": "Ada 6 pisang dan kotak A berisi 6 apel, sehingga jumlahnya sama."
     },
     {
       "id": "math-ceo-tka-007",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["subtraction", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah hasil pengurangan permen lolipop berikut!",
         "ttsText": "Hitunglah hasil pengurangan permen lolipop berikut!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-007-lollipops.webp", "alt": "6 lolipop dikurangi 3 lolipop" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-007-lollipops.webp",
+          "alt": "6 lolipop dikurangi 3 lolipop"
+        }
       },
       "options": [
-        { "id": "A", "text": "3", "media": null },
-        { "id": "B", "text": "2", "media": null }
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Ada 6 lolipop di sebelah kiri, dikurangi 3 lolipop di sebelah kanan.",
       "explanation": "6 lolipop - 3 lolipop = 3 lolipop."
     },
     {
       "id": "math-ceo-tka-008",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["comparison", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "comparison",
+        "counting"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Berilah tanda perbandingan yang tepat antara kotak kiri dan kotak kanan!",
         "ttsText": "Berilah tanda perbandingan yang tepat antara kotak kiri dan kotak kanan!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-008-compare.webp", "alt": "Kotak kiri berisi 5 donat dibandingkan dengan kotak kanan berisi 6 donat" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-008-compare.webp",
+          "alt": "Kotak kiri berisi 5 donat dibandingkan dengan kotak kanan berisi 6 donat"
+        }
       },
       "options": [
-        { "id": "A", "text": "> (lebih besar)", "media": null },
-        { "id": "B", "text": "< (lebih kecil)", "media": null }
+        {
+          "id": "A",
+          "text": "> (lebih besar)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "< (lebih kecil)",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Kotak kiri ada 5 donat, kotak kanan ada 6 donat. Mulut tanda selalu terbuka ke angka yang lebih besar.",
       "explanation": "5 lebih kecil daripada 6, sehingga tanda yang tepat adalah <."
     },
     {
       "id": "math-ceo-tka-009",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["addition", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Berapakah jumlah titik pada kedua dadu berikut?",
         "ttsText": "Berapakah jumlah titik pada kedua dadu berikut?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-009-dice.webp", "alt": "Dadu 6 titik ditambah dadu 6 titik" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-009-dice.webp",
+          "alt": "Dadu 6 titik ditambah dadu 6 titik"
+        }
       },
       "options": [
-        { "id": "A", "text": "11", "media": null },
-        { "id": "B", "text": "12", "media": null }
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Setiap dadu punya 6 titik. Hitung 6 ditambah 6.",
       "explanation": "6 + 6 = 12 titik."
     },
     {
       "id": "math-ceo-tka-010",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["subtraction", "logic"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "subtraction",
+        "logic"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -199,38 +402,77 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "Benar", "media": null },
-        { "id": "B", "text": "Salah", "media": null }
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung 8 dikurangi 5 dengan jarimu. Apakah hasilnya 2 atau 3?",
       "explanation": "8 - 5 = 3, bukan 2. Jadi pernyataan tersebut Salah."
     },
     {
       "id": "math-ceo-tka-011",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["counting", "observation"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah jumlah gambar kelinci pada kotak di bawah ini!",
         "ttsText": "Hitunglah jumlah gambar kelinci pada kotak di bawah ini!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-011-animals.webp", "alt": "Kumpulan gambar berbagai hewan termasuk kelinci dan ikan" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-011-animals.webp",
+          "alt": "Kumpulan gambar berbagai hewan termasuk kelinci dan ikan"
+        }
       },
       "options": [
-        { "id": "A", "text": "5", "media": null },
-        { "id": "B", "text": "4", "media": null }
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Cari hewan bertelinga panjang berwarna abu-abu putih, hitung dari kiri ke kanan!",
       "explanation": "Terdapat 5 ekor kelinci di dalam gambar."
     },
     {
       "id": "math-ceo-tka-012",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["addition"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "addition"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -239,18 +481,36 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "11", "media": null },
-        { "id": "B", "text": "10", "media": null }
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Mulai dari 8, lalu hitung maju 3 kali: 9, 10, 11.",
       "explanation": "8 + 3 = 11."
     },
     {
       "id": "math-ceo-tka-013",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["patterns", "numbers"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -259,78 +519,161 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "2, 4 dan 7", "media": null },
-        { "id": "B", "text": "3, 4 dan 6", "media": null }
+        {
+          "id": "A",
+          "text": "2, 4 dan 7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3, 4 dan 6",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Sebutkan berurutan dari 1 sampai 7 untuk melihat angka yang hilang.",
       "explanation": "Urutan lengkapnya adalah 1, 2, 3, 4, 5, 6, 7 sehingga angka yang hilang adalah 2, 4, dan 7."
     },
     {
       "id": "math-ceo-tka-014",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["patterns", "shapes"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Bentuk apakah yang melengkapi kotak kosong pada pola di bawah ini?",
         "ttsText": "Bentuk apakah yang melengkapi kotak kosong pada pola di bawah ini?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-014-pattern.webp", "alt": "Pola lingkaran, persegi, hati, kosong, persegi, hati, kosong, persegi, hati" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-014-pattern.webp",
+          "alt": "Pola lingkaran, persegi, hati, kosong, persegi, hati, kosong, persegi, hati"
+        }
       },
       "options": [
-        { "id": "A", "text": "□ (Persegi)", "media": null },
-        { "id": "B", "text": "○ (Lingkaran)", "media": null }
+        {
+          "id": "A",
+          "text": "□ (Persegi)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "○ (Lingkaran)",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Pola selalu berulang 3 bentuk: Lingkaran, Persegi, Hati.",
       "explanation": "Sebelum Persegi dan Hati selalu ada Lingkaran (○)."
     },
     {
       "id": "math-ceo-tka-015",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK A" },
-      "topics": ["counting", "observation"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK A"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah jumlah gambar ikan pada kotak di bawah ini!",
         "ttsText": "Hitunglah jumlah gambar ikan pada kotak di bawah ini!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tka-011-animals.webp", "alt": "Kumpulan gambar berbagai hewan termasuk 5 ikan oranye" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tka-011-animals.webp",
+          "alt": "Kumpulan gambar berbagai hewan termasuk 5 ikan oranye"
+        }
       },
       "options": [
-        { "id": "A", "text": "5", "media": null },
-        { "id": "B", "text": "4", "media": null }
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Cari ikan berwarna oranye bergaris putih, hitung pelan-pelan dari atas ke bawah!",
       "explanation": "Terdapat 5 ekor ikan oranye di dalam gambar."
     },
     {
       "id": "math-ceo-tkb-001",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah jumlah sepatu pada gambar di bawah ini!",
         "ttsText": "Hitunglah jumlah sepatu pada gambar di bawah ini!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-001-shoes.webp", "alt": "Tiga baris berisi masing-masing 4 sepatu merah muda" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-001-shoes.webp",
+          "alt": "Tiga baris berisi masing-masing 4 sepatu merah muda"
+        }
       },
       "options": [
-        { "id": "A", "text": "Dua belas", "media": null },
-        { "id": "B", "text": "Tiga belas", "media": null }
+        {
+          "id": "A",
+          "text": "Dua belas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tiga belas",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Setiap baris ada 4 sepatu, dan ada 3 baris semuanya.",
       "explanation": "4 + 4 + 4 = 12 (Dua belas) sepatu."
     },
     {
       "id": "math-ceo-tkb-002",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["addition", "word-problem"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -339,18 +682,36 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "19", "media": null },
-        { "id": "B", "text": "20", "media": null }
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung maju 4 angka dari 16: 17, 18, 19, 20.",
       "explanation": "16 + 4 = 20."
     },
     {
       "id": "math-ceo-tkb-003",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["algebra", "addition"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
@@ -359,38 +720,85 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "4", "media": null },
-        { "id": "B", "text": "5", "media": null }
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung berapa langkah dari 7 menuju 11: 8, 9, 10, 11.",
       "explanation": "7 + 4 = 11, jadi angka di kotak kosong adalah 4."
     },
     {
       "id": "math-ceo-tkb-004",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["measurement", "logic"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "measurement",
+        "logic"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Jika air dari kedua botol ini digabungkan ke satu botol, manakah hasilnya?",
         "ttsText": "Jika air dari kedua botol ini digabungkan ke satu botol, manakah hasilnya?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-004-bottles.webp", "alt": "Botol berisi sedikit air ditambah botol berisi setengah air" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-004-bottles.webp",
+          "alt": "Botol berisi sedikit air ditambah botol berisi setengah air"
+        }
       },
       "options": [
-        { "id": "A", "text": "Botol A", "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-004-opt-a.webp", "alt": "Botol terisi sekitar tiga perempat" } },
-        { "id": "B", "text": "Botol B", "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-004-opt-b.webp", "alt": "Botol terisi penuh sampai leher" } }
+        {
+          "id": "A",
+          "text": "Botol A",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ceo-tkb-004-opt-a.webp",
+            "alt": "Botol terisi sekitar tiga perempat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Botol B",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ceo-tkb-004-opt-b.webp",
+            "alt": "Botol terisi penuh sampai leher"
+          }
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Botol pertama hanya berisi seperlima bagian dan botol kedua setengah bagian, jadi belum sampai penuh ke leher botol.",
       "explanation": "Gabungan sedikit air dan setengah botol menghasilkan sekitar tiga perempat botol (Botol A)."
     },
     {
       "id": "math-ceo-tkb-005",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["addition"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "addition"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -399,38 +807,76 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "12", "media": null },
-        { "id": "B", "text": "13", "media": null }
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "6 + 6 = 12, lalu tambah 1 lagi menjadi 13!",
       "explanation": "6 + 7 = 13."
     },
     {
       "id": "math-ceo-tkb-006",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["measurement"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "measurement"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Panjang pensil pada penggaris adalah ...",
         "ttsText": "Panjang pensil pada penggaris adalah berapa sentimeter?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-006-pencil.webp", "alt": "Pensil diukur di atas penggaris mulai dari 0 sampai 5 cm" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-006-pencil.webp",
+          "alt": "Pensil diukur di atas penggaris mulai dari 0 sampai 5 cm"
+        }
       },
       "options": [
-        { "id": "A", "text": "4,5 cm", "media": null },
-        { "id": "B", "text": "5 cm", "media": null }
+        {
+          "id": "A",
+          "text": "4,5 cm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5 cm",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Lihat angka penggaris tepat di bawah ujung penghapus pensil sebelah kanan.",
       "explanation": "Pensil dimulai dari 0 dan ujung kanannya tepat di angka 5, jadi panjangnya 5 cm."
     },
     {
       "id": "math-ceo-tkb-007",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["numbers"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "numbers"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -439,58 +885,120 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "28", "media": null },
-        { "id": "B", "text": "27", "media": null }
+        {
+          "id": "A",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "27",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Puluhannya 2 dan satuannya 8.",
       "explanation": "Dua puluh delapan ditulis 28."
     },
     {
       "id": "math-ceo-tkb-008",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["comparison", "measurement"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Berilah tanda yang tepat pada kotak timbangan!",
         "ttsText": "Berilah tanda yang tepat pada kotak timbangan!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-008-scale.webp", "alt": "Timbangan seimbang dengan 2 potong semangka di kiri dan 2 potong semangka di kanan" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-008-scale.webp",
+          "alt": "Timbangan seimbang dengan 2 potong semangka di kiri dan 2 potong semangka di kanan"
+        }
       },
       "options": [
-        { "id": "A", "text": "> (lebih berat)", "media": null },
-        { "id": "B", "text": "= (sama berat)", "media": null }
+        {
+          "id": "A",
+          "text": "> (lebih berat)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "= (sama berat)",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Lihat posisi timbangan: keduanya lurus sejajar dan sama-sama berisi 2 potong semangka.",
       "explanation": "Kedua sisi timbangan sama berat (2 potong semangka), sehingga tandanya adalah =."
     },
     {
       "id": "math-ceo-tkb-009",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["subtraction", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Kalimat pengurangan manakah yang sesuai dengan gambar permen ini?",
         "ttsText": "Kalimat pengurangan manakah yang sesuai dengan gambar permen ini?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-009-candies.webp", "alt": "9 permen dan 4 di antaranya disilang merah" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-009-candies.webp",
+          "alt": "9 permen dan 4 di antaranya disilang merah"
+        }
       },
       "options": [
-        { "id": "A", "text": "10 - 4", "media": null },
-        { "id": "B", "text": "9 - 4", "media": null }
+        {
+          "id": "A",
+          "text": "10 - 4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9 - 4",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung dulu semua permen sebelum disilang, lalu hitung berapa yang disilang merah.",
       "explanation": "Ada 9 permen seluruhnya dan 4 permen disilang, sehingga kalimat pengurangannya adalah 9 - 4."
     },
     {
       "id": "math-ceo-tkb-010",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["subtraction", "logic"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "subtraction",
+        "logic"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
@@ -499,38 +1007,78 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "Benar", "media": null },
-        { "id": "B", "text": "Salah", "media": null }
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Coba cek balik: apakah 7 + 5 sama dengan 12?",
       "explanation": "12 - 5 memang sama dengan 7, jadi pernyataan ini Benar."
     },
     {
       "id": "math-ceo-tkb-011",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["comparison", "measurement"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Pohon A ... daripada pohon B.",
         "ttsText": "Pohon A bagaimana dibandingkan dengan pohon B?",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-011-trees.webp", "alt": "Pohon A terlihat lebih tinggi dari pohon B" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-011-trees.webp",
+          "alt": "Pohon A terlihat lebih tinggi dari pohon B"
+        }
       },
       "options": [
-        { "id": "A", "text": "Sama tinggi", "media": null },
-        { "id": "B", "text": "Lebih tinggi", "media": null }
+        {
+          "id": "A",
+          "text": "Sama tinggi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih tinggi",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Bandingkan puncak pohon A dan puncak pohon B.",
       "explanation": "Puncak pohon A lebih tinggi daripada pohon B."
     },
     {
       "id": "math-ceo-tkb-012",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["algebra", "subtraction"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
@@ -539,18 +1087,35 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "6", "media": null },
-        { "id": "B", "text": "7", "media": null }
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Jumlahkan 4 ditambah 3 untuk menemukan angka awalnya.",
       "explanation": "7 - 3 = 4, sehingga angka yang tepat adalah 7."
     },
     {
       "id": "math-ceo-tkb-013",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["addition"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "addition"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
@@ -559,51 +1124,106 @@
         "media": null
       },
       "options": [
-        { "id": "A", "text": "8 + 9", "media": null },
-        { "id": "B", "text": "9 + 9", "media": null }
+        {
+          "id": "A",
+          "text": "8 + 9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9 + 9",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hitung satu per satu: 8 + 9 = 17, sedangkan 9 + 9 = ...",
       "explanation": "9 + 9 = 18 (Delapan Belas)."
     },
     {
       "id": "math-ceo-tkb-014",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["ordering", "comparison"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "ordering",
+        "comparison"
+      ],
       "difficulty": 2,
       "lang": "id-ID",
       "prompt": {
         "text": "Urutkan hewan berikut dari yang terbesar hingga terkecil!",
         "ttsText": "Urutkan hewan berikut dari yang terbesar hingga terkecil!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-014-animals.webp", "alt": "A tikus, B kucing, C semut" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-014-animals.webp",
+          "alt": "A tikus, B kucing, C semut"
+        }
       },
       "options": [
-        { "id": "A", "text": "C, A, B", "media": null },
-        { "id": "B", "text": "B, A, C", "media": null }
+        {
+          "id": "A",
+          "text": "C, A, B",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "B, A, C",
+          "media": null
+        }
       ],
       "answerId": "B",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "Hewan yang paling besar adalah kucing (B), lalu tikus (A), dan paling kecil semut (C).",
       "explanation": "Urutan dari terbesar ke terkecil adalah Kucing (B), Tikus (A), Semut (C)."
     },
     {
       "id": "math-ceo-tkb-015",
-      "source": { "competition": "CEO", "year": 2024, "paper": "Matematika TK B" },
-      "topics": ["ordering", "counting"],
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Matematika TK B"
+      },
+      "topics": [
+        "ordering",
+        "counting"
+      ],
       "difficulty": 1,
       "lang": "id-ID",
       "prompt": {
         "text": "Urutkan dadu berikut dari yang terkecil hingga terbesar!",
         "ttsText": "Urutkan dadu berikut dari yang terkecil hingga terbesar!",
-        "media": { "type": "image", "src": "./assets/diagrams/math/ceo-tkb-015-dice.webp", "alt": "A 3 titik, B 5 titik, C 1 titik" }
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-tkb-015-dice.webp",
+          "alt": "A 3 titik, B 5 titik, C 1 titik"
+        }
       },
       "options": [
-        { "id": "A", "text": "C, A, B", "media": null },
-        { "id": "B", "text": "B, A, C", "media": null }
+        {
+          "id": "A",
+          "text": "C, A, B",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "B, A, C",
+          "media": null
+        }
       ],
       "answerId": "A",
-      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
       "hint": "C punya 1 titik, A punya 3 titik, dan B punya 5 titik.",
       "explanation": "Urutan dari terkecil ke terbesar adalah 1 (C), 3 (A), 5 (B)."
     }

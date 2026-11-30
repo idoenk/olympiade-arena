@@ -119,7 +119,7 @@ async function startShard(shardMeta) {
         renderTrail(index, total, session.results);
         renderHearts(hearts, 4, practiceMode);
         $("scoreHud").textContent = `Skor ${score}`;
-        $("explorerSpeech").textContent = "Tap 🔊 EN to hear the question again, or 💡 Hint ID for help!";
+        $("explorerSpeech").textContent = "Tap 🔊 to hear the question again, or 💡 for help!";
       },
       onCorrect({ index, total, score }) {
         renderTrail(index, total, session.results);

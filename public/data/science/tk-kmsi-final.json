@@ -1,0 +1,1482 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-kmsi-final",
+  "subject": "science",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Grand Final KMSI 2025",
+  "subtitle": "Grand Final KMSI 2025 Level A (Hewan, Buah, Susun Nama Hewan, Cuaca, Anggota Tubuh & Rasa)",
+  "questions": [
+    {
+      "id": "sci-kmsi-2025-tk-001",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih pasangan jawaban yang tepat untuk melengkapi kalimat pada gambar: ____ memakan ______",
+        "ttsText": "Lihat gambar lalu pilih pasangan jawaban yang tepat untuk melengkapi kalimat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p5-q01-cow.webp",
+          "alt": "Gambar sapi dan rumput dengan kalimat rumpang memakan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sapi - rumput",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ular - tikus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kambing - rumput",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berwarna hitam putih yang menghasilkan susu itu adalah sapi.",
+      "explanation": "Kalimat lengkapnya adalah: Sapi memakan rumput."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-002",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih pasangan jawaban yang tepat untuk melengkapi kalimat pada gambar: ______ memakan ____",
+        "ttsText": "Lihat gambar lalu pilih pasangan jawaban yang tepat untuk melengkapi kalimat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p5-q02-cat.webp",
+          "alt": "Gambar kucing dan ikan dengan kalimat rumpang memakan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Anjing - tulang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kucing - ikan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kelinci - wortel",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat gambar di kiri (kucing) dan gambar di kanan (ikan).",
+      "explanation": "Kalimat lengkapnya adalah: Kucing memakan ikan."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-003",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih pasangan jawaban yang tepat untuk melengkapi kalimat pada gambar: ____ hidup di ___",
+        "ttsText": "Lihat gambar lalu pilih pasangan jawaban yang tepat untuk melengkapi kalimat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p5-q03-fish.webp",
+          "alt": "Gambar ikan dan bawah air dengan kalimat rumpang hidup di"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Burung - udara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Katak - darat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ikan - air",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan bersirip yang berenang di bawah laut itu adalah ikan.",
+      "explanation": "Kalimat lengkapnya adalah: Ikan hidup di air."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-004",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih jawaban yang tepat untuk melengkapi kalimat pada gambar: ____ hewan berbisa",
+        "ttsText": "Lihat gambar hewan pada soal, lalu pilih nama hewan yang tepat untuk melengkapi kalimat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p5-q04-snake.webp",
+          "alt": "Gambar ular kobra dengan kalimat hewan berbisa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ular",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cacing",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kadal",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan melata yang memiliki bisa pada gambar adalah ular.",
+      "explanation": "Kalimat lengkapnya adalah: Ular hewan berbisa."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-005",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih jawaban yang tepat untuk melengkapi kalimat pada gambar: _____ berkaki empat",
+        "ttsText": "Lihat gambar hewan pada soal, lalu pilih nama hewan yang tepat untuk melengkapi kalimat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p5-q05-lion.webp",
+          "alt": "Gambar singa dengan kalimat berkaki empat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Harimau",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Singa",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Beruang",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berambut surai tebal yang dijuluki raja hutan itu adalah singa.",
+      "explanation": "Kalimat lengkapnya adalah: Singa berkaki empat."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-006",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "fruits",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ini adalah buah Apel. Benar atau Salah?",
+        "ttsText": "Ini adalah buah Apel. Menurut gambar, Benar atau Salah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q06-apple.webp",
+          "alt": "Gambar buah apel merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan bentuk dan warna merahnya: cocok dengan buah apel.",
+      "explanation": "Benar, gambar tersebut adalah buah apel."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-007",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "fruits",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ini adalah buah Nanas. Benar atau Salah?",
+        "ttsText": "Ini adalah buah Nanas. Menurut gambar, Benar atau Salah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q07-mangosteen.webp",
+          "alt": "Gambar buah manggis berwarna ungu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berkulit ungu dengan daging putih itu bukan nanas, melainkan manggis.",
+      "explanation": "Salah, gambar tersebut adalah buah manggis, bukan nanas."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-008",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "fruits",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ini adalah buah Jeruk. Benar atau Salah?",
+        "ttsText": "Ini adalah buah Jeruk. Menurut gambar, Benar atau Salah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q08-orange.webp",
+          "alt": "Gambar buah jeruk oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah bulat berwarna oranye dengan irisan berbulir itu adalah jeruk.",
+      "explanation": "Benar, gambar tersebut adalah buah jeruk."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-009",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "fruits",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ini adalah buah Pisang. Benar atau Salah?",
+        "ttsText": "Ini adalah buah Pisang. Menurut gambar, Benar atau Salah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q09-durian.webp",
+          "alt": "Gambar buah durian berduri"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berkulit berduri tajam itu adalah durian, bukan pisang.",
+      "explanation": "Salah, gambar tersebut adalah buah durian, bukan pisang."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-010",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "fruits",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ini adalah buah Semangka. Benar atau Salah?",
+        "ttsText": "Ini adalah buah Semangka. Menurut gambar, Benar atau Salah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q10-pineapple.webp",
+          "alt": "Gambar buah nanas bermahkota daun hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Benar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salah",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah bermahkota daun di atasnya itu adalah nanas, bukan semangka.",
+      "explanation": "Salah, gambar tersebut adalah buah nanas, bukan semangka."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-011",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi huruf yang kosong untuk membentuk nama hewan ini!",
+        "ttsText": "Lihat gambar hewan ini, lalu ketuk huruf yang tepat untuk melengkapi namanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q11-rhino.webp",
+          "alt": "Gambar hewan bercula di hidung"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "B",
+          "A",
+          "D",
+          "A",
+          "K"
+        ],
+        "lockedIndices": [
+          2
+        ],
+        "bank": [
+          "A",
+          "K",
+          "U",
+          "B",
+          "E",
+          "A"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan besar yang memiliki cula di hidungnya, huruf tengahnya D.",
+      "explanation": "Nama hewan pada gambar adalah BADAK."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-012",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi huruf yang kosong untuk membentuk nama hewan ini!",
+        "ttsText": "Lihat gambar hewan ini, lalu ketuk huruf yang tepat untuk melengkapi namanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q12-gorilla.webp",
+          "alt": "Gambar kera besar berbulu gelap"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "G",
+          "O",
+          "R",
+          "I",
+          "L",
+          "A"
+        ],
+        "lockedIndices": [
+          0,
+          2,
+          5
+        ],
+        "bank": [
+          "I",
+          "U",
+          "L",
+          "O",
+          "A"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kera besar berbadan kekar yang namanya diawali G dan diakhiri A.",
+      "explanation": "Nama hewan pada gambar adalah GORILA."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-013",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi huruf yang kosong untuk membentuk nama hewan ini!",
+        "ttsText": "Lihat gambar hewan ini, lalu ketuk huruf yang tepat untuk melengkapi namanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q13-duck.webp",
+          "alt": "Gambar unggas berparuh pipih yang suka berenang"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "B",
+          "E",
+          "B",
+          "E",
+          "K"
+        ],
+        "lockedIndices": [
+          0,
+          2
+        ],
+        "bank": [
+          "K",
+          "E",
+          "A",
+          "E",
+          "I"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Unggas yang bersuara wek-wek dan pandai berenang di air.",
+      "explanation": "Nama hewan pada gambar adalah BEBEK."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-014",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi huruf yang kosong untuk membentuk nama hewan ini!",
+        "ttsText": "Lihat gambar hewan ini, lalu ketuk huruf yang tepat untuk melengkapi namanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q14-goat.webp",
+          "alt": "Gambar hewan ternak putih bertanduk kecil"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "K",
+          "A",
+          "M",
+          "B",
+          "I",
+          "N",
+          "G"
+        ],
+        "lockedIndices": [
+          0,
+          3,
+          6
+        ],
+        "bank": [
+          "N",
+          "A",
+          "E",
+          "I",
+          "U",
+          "M"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan pemakan rumput yang bersuara mbeek, diawali huruf K dan diakhiri G.",
+      "explanation": "Nama hewan pada gambar adalah KAMBING."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-015",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "animals",
+        "spelling"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi huruf yang kosong untuk membentuk nama hewan ini!",
+        "ttsText": "Lihat gambar hewan ini, lalu ketuk huruf yang tepat untuk melengkapi namanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p6-q15-tiger.webp",
+          "alt": "Gambar kucing besar berwarna oranye belang hitam"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "H",
+          "A",
+          "R",
+          "I",
+          "M",
+          "A",
+          "U"
+        ],
+        "lockedIndices": [
+          2,
+          5
+        ],
+        "bank": [
+          "M",
+          "U",
+          "E",
+          "H",
+          "I",
+          "O",
+          "A"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kucing besar berbulu belang oranye dan hitam yang hidup di hutan.",
+      "explanation": "Nama hewan pada gambar adalah HARIMAU."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-016",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Cuaca atau peristiwa alam apakah yang ditunjukkan pada gambar?",
+        "ttsText": "Perhatikan gambar lalu pilih cuaca yang sesuai!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p7-q16-rain.webp",
+          "alt": "Anak-anak memakai payung saat turun hujan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hujan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Panas",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Anak-anak memegang payung karena air turun dari langit.",
+      "explanation": "Gambar menunjukkan cuaca Hujan."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-017",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Cuaca atau peristiwa alam apakah yang ditunjukkan pada gambar?",
+        "ttsText": "Perhatikan gambar lalu pilih cuaca yang sesuai!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p7-q17-sunny.webp",
+          "alt": "Pantai cerah dengan matahari bersinar terik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Banjir",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Panas",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Matahari bersinar cerah di pantai yang hangat.",
+      "explanation": "Gambar menunjukkan cuaca Panas."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-018",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Cuaca atau peristiwa alam apakah yang ditunjukkan pada gambar?",
+        "ttsText": "Perhatikan gambar lalu pilih cuaca yang sesuai!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p7-q18-snow.webp",
+          "alt": "Rumah dan pohon pinus tertutup salju putih"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hujan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salju",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Atap rumah, tanah, dan pohon tertutup es putih yang dingin.",
+      "explanation": "Gambar menunjukkan suasana bersalju (Salju)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-019",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Cuaca atau peristiwa alam apakah yang ditunjukkan pada gambar?",
+        "ttsText": "Perhatikan gambar tanah kering retak ini, lalu pilih cuaca yang sesuai!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p7-q19-drought.webp",
+          "alt": "Tanah kering retak-retak dan pohon gundul"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Panas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Salju",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tanah menjadi kering dan retak saat musim kemarau yang panas.",
+      "explanation": "Tanah kering retak terjadi karena cuaca Panas (kemarau)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-020",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Peristiwa alam apakah yang ditunjukkan pada gambar?",
+        "ttsText": "Perhatikan gambar air menggenangi rumah dan mobil ini, lalu pilih jawaban yang sesuai!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p7-q20-flood.webp",
+          "alt": "Air meluap menggenangi rumah dan mobil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Banjir",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Panas",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Air meluap tinggi hingga merendam jalan, rumah, dan mobil.",
+      "explanation": "Peristiwa air meluap menggenangi pemukiman disebut Banjir."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-021",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih gambar anggota tubuh untuk menulis!",
+        "ttsText": "Anggota tubuh manakah yang digunakan untuk menulis?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-hand.webp",
+            "alt": "Gambar tangan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-foot.webp",
+            "alt": "Gambar kaki"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-eye.webp",
+            "alt": "Gambar mata"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-ear.webp",
+            "alt": "Gambar telinga"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita memegang pensil untuk menulis menggunakan tangan.",
+      "explanation": "Anggota tubuh untuk menulis adalah tangan (pilihan A)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-022",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih gambar anggota tubuh untuk makan!",
+        "ttsText": "Anggota tubuh manakah yang digunakan untuk makan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-eye.webp",
+            "alt": "Gambar mata"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-ear.webp",
+            "alt": "Gambar telinga"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-mouth.webp",
+            "alt": "Gambar mulut"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-nose.webp",
+            "alt": "Gambar hidung"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita mengunyah makanan menggunakan mulut.",
+      "explanation": "Anggota tubuh untuk makan adalah mulut (pilihan C)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-023",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih gambar anggota tubuh untuk melihat!",
+        "ttsText": "Anggota tubuh manakah yang digunakan untuk melihat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-hand.webp",
+            "alt": "Gambar tangan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-mouth.webp",
+            "alt": "Gambar mulut"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-foot.webp",
+            "alt": "Gambar kaki"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-eye.webp",
+            "alt": "Gambar mata"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Indra penglihatan kita adalah mata.",
+      "explanation": "Anggota tubuh untuk melihat adalah mata (pilihan D)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-024",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih gambar anggota tubuh untuk mendengar!",
+        "ttsText": "Anggota tubuh manakah yang digunakan untuk mendengar?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-mouth.webp",
+            "alt": "Gambar mulut"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-ear.webp",
+            "alt": "Gambar telinga"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-eye.webp",
+            "alt": "Gambar mata"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-nose.webp",
+            "alt": "Gambar hidung"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita mendengarkan suara menggunakan telinga.",
+      "explanation": "Anggota tubuh untuk mendengar adalah telinga (pilihan B)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-025",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "body-parts",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih gambar anggota tubuh untuk berlari!",
+        "ttsText": "Anggota tubuh manakah yang digunakan untuk berlari?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-hand.webp",
+            "alt": "Gambar tangan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-mouth.webp",
+            "alt": "Gambar mulut"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-ear.webp",
+            "alt": "Gambar telinga"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/kmsi-sci-p8-foot.webp",
+            "alt": "Gambar kaki"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita melangkah, berjalan, dan berlari menggunakan kaki.",
+      "explanation": "Anggota tubuh untuk berlari adalah kaki (pilihan D)."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-026",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "senses",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Cabe rasanya ...",
+        "ttsText": "Cabe rasanya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p9-q26-chili.webp",
+          "alt": "Gambar cabai merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "MANIS",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "PEDAS",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "PAHIT",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat makan sambal dari cabe, lidah terasa panas atau pedas.",
+      "explanation": "Cabe rasanya PEDAS."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-027",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "senses",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gula rasanya ...",
+        "ttsText": "Gula rasanya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p9-q27-sugar.webp",
+          "alt": "Gambar kemasan gula"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "MANIS",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "ASIN",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "ASAM",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Gula dipakai untuk membuat kue dan permen terasa manis.",
+      "explanation": "Gula rasanya MANIS."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-028",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "senses",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kopi rasanya ...",
+        "ttsText": "Kopi rasanya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p9-q28-coffee.webp",
+          "alt": "Gambar secangkir kopi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "GURIH",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "MANIS",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "PAHIT",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kopi tanpa gula memiliki rasa khas yang pahit.",
+      "explanation": "Kopi rasanya PAHIT."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-029",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "senses",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Garam rasanya ...",
+        "ttsText": "Garam rasanya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p9-q29-salt.webp",
+          "alt": "Gambar botol garam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ASAM",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "ASIN",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "PEDAS",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Garam berasal dari air laut yang rasanya asin.",
+      "explanation": "Garam rasanya ASIN."
+    },
+    {
+      "id": "sci-kmsi-2025-tk-030",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Sains"
+      },
+      "topics": [
+        "senses",
+        "fruits"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lemon rasanya ...",
+        "ttsText": "Lemon rasanya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/kmsi-sci-p9-q30-lemon.webp",
+          "alt": "Gambar buah lemon kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ASAM",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "PAHIT",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "GURIH",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah lemon berwarna kuning rasanya kecut atau asam.",
+      "explanation": "Lemon rasanya ASAM."
+    }
+  ]
+}

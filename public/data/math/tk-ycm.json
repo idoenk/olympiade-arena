@@ -1,0 +1,1386 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-ycm",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — YCM Penyisihan",
+  "subtitle": "Yayasan Cita Mandiri Edukasi 2026 (Angka, Hitung Gambar, Jam, Hari & Aljabar Sederhana)",
+  "questions": [
+    {
+      "id": "math-ycm-2026-tk-001",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah angka yang melambangkan bilangan 'Lima'?",
+        "ttsText": "Pilih angka lima!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lima ditulis dengan angka 5.",
+      "explanation": "Angka lima ditunjukkan oleh pilihan B (5)."
+    },
+    {
+      "id": "math-ycm-2026-tk-002",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah angka yang melambangkan bilangan 'Delapan'?",
+        "ttsText": "Pilih angka delapan!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Delapan berbentuk seperti dua lingkaran bertumpuk.",
+      "explanation": "Angka delapan ditunjukkan oleh pilihan A (8)."
+    },
+    {
+      "id": "math-ycm-2026-tk-003",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah angka yang melambangkan bilangan 'Tiga'?",
+        "ttsText": "Pilih angka tiga!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tiga ditulis dengan angka 3.",
+      "explanation": "Angka tiga ditunjukkan oleh pilihan C (3)."
+    },
+    {
+      "id": "math-ycm-2026-tk-004",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyaknya benda pada gambar adalah ...",
+        "ttsText": "Hitung banyaknya payung pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q04.webp",
+          "alt": "Gambar payung"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Di baris atas ada 3 payung dan di baris bawah ada 4 payung.",
+      "explanation": "Jumlah benda pada gambar adalah 3 + 4 = 7."
+    },
+    {
+      "id": "math-ycm-2026-tk-005",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyaknya benda pada gambar adalah ...",
+        "ttsText": "Hitung banyaknya bola pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q05.webp",
+          "alt": "Gambar bola sepak dalam 3 baris"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 3 baris dan tiap baris berisi 3 bola.",
+      "explanation": "Jumlah benda pada gambar adalah 3 + 3 + 3 = 9."
+    },
+    {
+      "id": "math-ycm-2026-tk-006",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyaknya benda pada gambar adalah ...",
+        "ttsText": "Hitung banyaknya penguin pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q06.webp",
+          "alt": "Gambar penguin"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 2 penguin di atas, 2 di tengah, dan 1 di bawah.",
+      "explanation": "Jumlah benda pada gambar adalah 5."
+    },
+    {
+      "id": "math-ycm-2026-tk-007",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan yang tepat untuk mengisi lingkaran kosong adalah ...",
+        "ttsText": "Bilangan berapakah di antara 9 dan 11?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q07.webp",
+          "alt": "Jeruk bertuliskan 9, kosong, 11"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung urutannya: 9, ..., 11.",
+      "explanation": "Bilangan setelah 9 dan sebelum 11 adalah 10."
+    },
+    {
+      "id": "math-ycm-2026-tk-008",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan yang tepat untuk mengisi lingkaran kosong adalah ...",
+        "ttsText": "Bilangan berapakah di antara 18 dan 20?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q08.webp",
+          "alt": "Jeruk bertuliskan 18, kosong, 20"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung urutannya: 18, ..., 20.",
+      "explanation": "Bilangan setelah 18 dan sebelum 20 adalah 19."
+    },
+    {
+      "id": "math-ycm-2026-tk-009",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Semangka ... nanas.",
+        "ttsText": "Bandingkan banyaknya semangka dengan banyaknya nanas pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q09.webp",
+          "alt": "7 semangka di baris atas dan 7 nanas di baris bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih banyak daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih sedikit daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama dengan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah semangka (7) dan jumlah nanas (7).",
+      "explanation": "Banyak semangka (7) sama dengan banyak nanas (7)."
+    },
+    {
+      "id": "math-ycm-2026-tk-010",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "11, 12, 13, ..., ...",
+        "ttsText": "Lanjutkan urutan bilangan: 11, 12, 13, lalu berapa dan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14 dan 15",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15 dan 16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14 dan 17",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bertambah 1.",
+      "explanation": "Dua bilangan setelah 13 adalah 14 dan 15."
+    },
+    {
+      "id": "math-ycm-2026-tk-011",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jam pada gambar menunjukkan pukul ...",
+        "ttsText": "Jam pada gambar menunjukkan pukul berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q11.webp",
+          "alt": "Jam jarum pendek di 5, jarum panjang di 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "01.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "03.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "05.00",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jarum pendek menunjuk angka 5 dan jarum panjang di angka 12.",
+      "explanation": "Gambar menunjukkan pukul 05.00."
+    },
+    {
+      "id": "math-ycm-2026-tk-012",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jam pada gambar menunjukkan pukul ...",
+        "ttsText": "Jam pada gambar menunjukkan pukul berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q12.webp",
+          "alt": "Jam jarum pendek di 1, jarum panjang di 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "01.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "03.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "05.00",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jarum pendek menunjuk angka 1 dan jarum panjang di angka 12.",
+      "explanation": "Gambar menunjukkan pukul 01.00."
+    },
+    {
+      "id": "math-ycm-2026-tk-013",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah jam yang menunjukkan pukul 09.00?",
+        "ttsText": "Pilih gambar jam yang menunjukkan pukul sembilan tepat!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q13-a.webp",
+            "alt": "Jam pukul 03.00"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q13-b.webp",
+            "alt": "Jam pukul 10.00"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q13-c.webp",
+            "alt": "Jam pukul 09.00"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari jam dengan jarum pendek menunjuk ke kiri (angka 9).",
+      "explanation": "Pukul 09.00 ditunjukkan oleh gambar pada pilihan C."
+    },
+    {
+      "id": "math-ycm-2026-tk-014",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah jam yang menunjukkan pukul 11.00?",
+        "ttsText": "Pilih gambar jam yang menunjukkan pukul sebelas tepat!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q14-a.webp",
+            "alt": "Jam pukul 01.00"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q14-b.webp",
+            "alt": "Jam pukul 11.00"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q14-c.webp",
+            "alt": "Jam pukul 03.00"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari jam dengan jarum pendek menunjuk angka 11 (sedikit di kiri angka 12).",
+      "explanation": "Pukul 11.00 ditunjukkan oleh gambar pada pilihan B."
+    },
+    {
+      "id": "math-ycm-2026-tk-015",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah jam yang menunjukkan pukul 07.00?",
+        "ttsText": "Pilih gambar jam yang menunjukkan pukul tujuh tepat!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q15-a.webp",
+            "alt": "Jam pukul 07.00"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q15-b.webp",
+            "alt": "Jam pukul 08.00"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-tk-q15-c.webp",
+            "alt": "Jam pukul 05.00"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari jam dengan jarum pendek menunjuk angka 7 di bawah kiri.",
+      "explanation": "Pukul 07.00 ditunjukkan oleh gambar pada pilihan A."
+    },
+    {
+      "id": "math-ycm-2026-tk-016",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "calendar"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari setelah Rabu adalah ...",
+        "ttsText": "Hari apakah setelah hari Rabu?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Senin, Selasa, Rabu, ...",
+      "explanation": "Hari setelah Rabu adalah Kamis."
+    },
+    {
+      "id": "math-ycm-2026-tk-017",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "measurement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "1 jam = ... menit",
+        "ttsText": "Satu jam sama dengan berapa menit?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "90",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jarum panjang berputar satu putaran penuh selama 60 menit.",
+      "explanation": "1 jam sama dengan 60 menit."
+    },
+    {
+      "id": "math-ycm-2026-tk-018",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "calendar"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "1 bulan umumnya = ... hari",
+        "ttsText": "Satu bulan umumnya terdiri dari berapa hari?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "90",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Satu bulan di kalender umumnya sekitar 30 hari.",
+      "explanation": "Satu bulan umumnya terdiri atas 30 hari."
+    },
+    {
+      "id": "math-ycm-2026-tk-019",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "calendar"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "1 tahun = ... minggu",
+        "ttsText": "Satu tahun sama dengan berapa minggu?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "48",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "52",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "56",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "365 hari dibagi 7 hari sekitar 52 minggu.",
+      "explanation": "1 tahun sama dengan 52 minggu."
+    },
+    {
+      "id": "math-ycm-2026-tk-020",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "time",
+        "calendar",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sepuluh hari lagi adik akan berulang tahun. Jika hari ini hari Rabu, maka adik akan berulang tahun pada hari ...",
+        "ttsText": "Sepuluh hari lagi adik berulang tahun. Jika hari ini hari Rabu, maka adik berulang tahun pada hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Senin",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "7 hari lagi tetap hari Rabu. Hitung 3 hari setelah Rabu: Kamis, Jumat, ...",
+      "explanation": "10 hari = 7 hari + 3 hari. 3 hari setelah Rabu adalah hari Sabtu."
+    },
+    {
+      "id": "math-ycm-2026-tk-021",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "3 + 6 = ...",
+        "ttsText": "Berapakah 3 ditambah 6?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 6 lalu hitung maju 3 langkah: 7, 8, 9.",
+      "explanation": "3 + 6 = 9."
+    },
+    {
+      "id": "math-ycm-2026-tk-022",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "13 − 8 = ...",
+        "ttsText": "Berapakah 13 dikurangi 8?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "8 + berapa sama dengan 13?",
+      "explanation": "13 − 8 = 5."
+    },
+    {
+      "id": "math-ycm-2026-tk-023",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyaknya lebah adalah ...",
+        "ttsText": "Hitung jumlah seluruh lebah pada penjumlahan gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q23.webp",
+          "alt": "2 lebah ditambah 4 lebah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 2 lebah ditambah 4 lebah.",
+      "explanation": "Banyak lebah: 2 + 4 = 6."
+    },
+    {
+      "id": "math-ycm-2026-tk-024",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyaknya daun yang tersisa adalah ...",
+        "ttsText": "Hitung sisa daun setelah pengurangan pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q24.webp",
+          "alt": "5 daun dikurangi 3 daun"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 5 daun dikurangi 3 daun.",
+      "explanation": "Banyak daun yang tersisa: 5 − 3 = 2."
+    },
+    {
+      "id": "math-ycm-2026-tk-025",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 + a = 20. Berapakah nilai a?",
+        "ttsText": "Dua belas ditambah a sama dengan dua puluh. Berapakah nilai a?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 20 − 12!",
+      "explanation": "a = 20 − 12 = 8."
+    },
+    {
+      "id": "math-ycm-2026-tk-026",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "b − 6 = 8. Berapakah nilai b?",
+        "ttsText": "b dikurangi enam sama dengan delapan. Berapakah nilai b?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tambahkan 8 + 6 untuk menemukan b!",
+      "explanation": "b = 8 + 6 = 14."
+    },
+    {
+      "id": "math-ycm-2026-tk-027",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "18 − c = 13. Berapakah nilai c?",
+        "ttsText": "Delapan belas dikurangi c sama dengan tiga belas. Berapakah nilai c?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 18 − 13!",
+      "explanation": "c = 18 − 13 = 5."
+    },
+    {
+      "id": "math-ycm-2026-tk-028",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan bilangan pada buah apel: a, 3, b, 5. Berapakah nilai a + b?",
+        "ttsText": "Temukan angka a dan b pada urutan apel, lalu hitung a ditambah b!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q28.webp",
+          "alt": "Apel bertuliskan a, 3, b, 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan bilangannya adalah 2, 3, 4, 5, jadi a = 2 dan b = 4.",
+      "explanation": "Sesuai urutan bilangan, a = 2 dan b = 4, sehingga a + b = 2 + 4 = 6."
+    },
+    {
+      "id": "math-ycm-2026-tk-029",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan bilangan pada buah apel: a, 3, b, 5. Berapakah nilai b − a?",
+        "ttsText": "Temukan angka a dan b pada urutan apel, lalu hitung b dikurangi a!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-tk-q28.webp",
+          "alt": "Apel bertuliskan a, 3, b, 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan bilangannya adalah 2, 3, 4, 5, jadi b = 4 dan a = 2.",
+      "explanation": "Nilai a = 2 dan b = 4, sehingga b − a = 4 − 2 = 2."
+    },
+    {
+      "id": "math-ycm-2026-tk-030",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika TK"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bintang memiliki 15 kelereng. Sebanyak 8 kelereng ia berikan ke temannya. Sisa kelereng Bintang sekarang adalah ...",
+        "ttsText": "Bintang memiliki 15 kelereng lalu memberikan 8 kelereng ke temannya. Berapa sisa kelereng Bintang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 15 − 8!",
+      "explanation": "Sisa kelereng Bintang = 15 − 8 = 7."
+    }
+  ]
+}

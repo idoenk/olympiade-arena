@@ -1,0 +1,396 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-jso-final",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Final Provinsi JSO 2025",
+  "subtitle": "Jenius Science Olympiad Final Provinsi Level A (TK)",
+  "questions": [
+    {
+      "id": "jso-math-001",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "9 + 18 + 7 = ?", "ttsText": "Berapa hasil dari 9 ditambah 18 ditambah 7?", "media": null },
+      "options": [
+        { "id": "A", "text": "33", "media": null },
+        { "id": "B", "text": "34", "media": null },
+        { "id": "C", "text": "35", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "9 + 18 = 27, lalu tambahkan 7.",
+      "explanation": "9 + 18 = 27, dan 27 + 7 = 34."
+    },
+    {
+      "id": "jso-math-002",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "11 + 8 + 8 = ?", "ttsText": "Berapa hasil dari 11 ditambah 8 ditambah 8?", "media": null },
+      "options": [
+        { "id": "A", "text": "27", "media": null },
+        { "id": "B", "text": "26", "media": null },
+        { "id": "C", "text": "28", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "8 + 8 = 16, lalu tambahkan 11.",
+      "explanation": "11 + 8 = 19, dan 19 + 8 = 27."
+    },
+    {
+      "id": "jso-math-003",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "9 + 3 + 19 = ?", "ttsText": "Berapa hasil dari 9 ditambah 3 ditambah 19?", "media": null },
+      "options": [
+        { "id": "A", "text": "30", "media": null },
+        { "id": "B", "text": "32", "media": null },
+        { "id": "C", "text": "31", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "9 + 3 = 12, lalu 12 + 19.",
+      "explanation": "9 + 3 = 12, dan 12 + 19 = 31."
+    },
+    {
+      "id": "jso-math-004",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "14 + 7 + 15 = ?", "ttsText": "Berapa hasil dari 14 ditambah 7 ditambah 15?", "media": null },
+      "options": [
+        { "id": "A", "text": "36", "media": null },
+        { "id": "B", "text": "35", "media": null },
+        { "id": "C", "text": "37", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "14 + 7 = 21, lalu tambahkan 15.",
+      "explanation": "14 + 7 = 21, dan 21 + 15 = 36."
+    },
+    {
+      "id": "jso-math-005",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "22 + 9 + 6 = ?", "ttsText": "Berapa hasil dari 22 ditambah 9 ditambah 6?", "media": null },
+      "options": [
+        { "id": "A", "text": "36", "media": null },
+        { "id": "B", "text": "37", "media": null },
+        { "id": "C", "text": "38", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "9 + 6 = 15, lalu 22 + 15.",
+      "explanation": "22 + 9 = 31, dan 31 + 6 = 37."
+    },
+    {
+      "id": "jso-math-006",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "50 - 4 - 6 = ?", "ttsText": "Berapa hasil dari 50 dikurang 4 dikurang 6?", "media": null },
+      "options": [
+        { "id": "A", "text": "42", "media": null },
+        { "id": "B", "text": "38", "media": null },
+        { "id": "C", "text": "40", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "4 + 6 = 10, jadi 50 - 10.",
+      "explanation": "50 - 4 = 46, dan 46 - 6 = 40."
+    },
+    {
+      "id": "jso-math-007",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "32 - 3 - 5 = ?", "ttsText": "Berapa hasil dari 32 dikurang 3 dikurang 5?", "media": null },
+      "options": [
+        { "id": "A", "text": "24", "media": null },
+        { "id": "B", "text": "25", "media": null },
+        { "id": "C", "text": "23", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "32 - 3 = 29, lalu kurangi 5.",
+      "explanation": "32 - 3 = 29, dan 29 - 5 = 24."
+    },
+    {
+      "id": "jso-math-008",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": { "text": "46 - 6 - 14 = ?", "ttsText": "Berapa hasil dari 46 dikurang 6 dikurang 14?", "media": null },
+      "options": [
+        { "id": "A", "text": "24", "media": null },
+        { "id": "B", "text": "26", "media": null },
+        { "id": "C", "text": "28", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "46 - 6 = 40, lalu 40 - 14.",
+      "explanation": "46 - 6 = 40, dan 40 - 14 = 26."
+    },
+    {
+      "id": "jso-math-009",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": { "text": "79 - 17 - 9 = ?", "ttsText": "Berapa hasil dari 79 dikurang 17 dikurang 9?", "media": null },
+      "options": [
+        { "id": "A", "text": "53", "media": null },
+        { "id": "B", "text": "52", "media": null },
+        { "id": "C", "text": "54", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "79 - 9 = 70, lalu 70 - 17.",
+      "explanation": "79 - 17 = 62, dan 62 - 9 = 53."
+    },
+    {
+      "id": "jso-math-010",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "37 - 3 - 7 = ?", "ttsText": "Berapa hasil dari 37 dikurang 3 dikurang 7?", "media": null },
+      "options": [
+        { "id": "A", "text": "28", "media": null },
+        { "id": "B", "text": "26", "media": null },
+        { "id": "C", "text": "27", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "37 - 7 = 30, lalu 30 - 3.",
+      "explanation": "37 - 3 = 34, dan 34 - 7 = 27."
+    },
+    {
+      "id": "jso-math-011",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "Bandingkan bilangan berikut: 50 [ ? ] 25", "ttsText": "Bandingkan 50 dengan 25. Pilih tanda lebih kecil, lebih besar, atau sama dengan.", "media": null },
+      "options": [
+        { "id": "A", "text": "<", "media": null },
+        { "id": "B", "text": ">", "media": null },
+        { "id": "C", "text": "=", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "50 lebih besar daripada 25.",
+      "explanation": "50 lebih besar dari 25, sehingga tandanya '>' (50 > 25)."
+    },
+    {
+      "id": "jso-math-012",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "Bandingkan bilangan berikut: 69 [ ? ] 79", "ttsText": "Bandingkan 69 dengan 79. Pilih tanda yang tepat.", "media": null },
+      "options": [
+        { "id": "A", "text": "<", "media": null },
+        { "id": "B", "text": ">", "media": null },
+        { "id": "C", "text": "=", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "69 lebih kecil daripada 79.",
+      "explanation": "69 lebih kecil dari 79, sehingga tandanya '<' (69 < 79)."
+    },
+    {
+      "id": "jso-math-013",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "Bandingkan bilangan berikut: 81 [ ? ] 91", "ttsText": "Bandingkan 81 dengan 91. Pilih tanda yang tepat.", "media": null },
+      "options": [
+        { "id": "A", "text": "<", "media": null },
+        { "id": "B", "text": ">", "media": null },
+        { "id": "C", "text": "=", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "81 lebih kecil daripada 91.",
+      "explanation": "81 lebih kecil dari 91, sehingga tandanya '<' (81 < 91)."
+    },
+    {
+      "id": "jso-math-014",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "Bandingkan bilangan berikut: 99 [ ? ] 90", "ttsText": "Bandingkan 99 dengan 90. Pilih tanda yang tepat.", "media": null },
+      "options": [
+        { "id": "A", "text": "<", "media": null },
+        { "id": "B", "text": ">", "media": null },
+        { "id": "C", "text": "=", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "99 lebih besar daripada 90.",
+      "explanation": "99 lebih besar dari 90, sehingga tandanya '>' (99 > 90)."
+    },
+    {
+      "id": "jso-math-015",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": { "text": "Bandingkan bilangan berikut: 23 [ ? ] 39", "ttsText": "Bandingkan 23 dengan 39. Pilih tanda yang tepat.", "media": null },
+      "options": [
+        { "id": "A", "text": "<", "media": null },
+        { "id": "B", "text": ">", "media": null },
+        { "id": "C", "text": "=", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "23 lebih kecil daripada 39.",
+      "explanation": "23 lebih kecil dari 39, sehingga tandanya '<' (23 < 39)."
+    },
+    {
+      "id": "jso-math-016",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERKECIL: 20, 32, 25, 39, 43", "ttsText": "Urutkan bilangan berikut dari yang terkecil: 20, 32, 25, 39, 43.", "media": null },
+      "sequence": { "tokens": ["20", "25", "32", "39", "43"], "bank": ["20", "32", "25", "39", "43"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari bilangan puluhan terkecil: 20, lalu 25.",
+      "explanation": "Urutan dari yang terkecil adalah 20, 25, 32, 39, 43."
+    },
+    {
+      "id": "jso-math-017",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERKECIL: 36, 23, 51, 21, 16", "ttsText": "Urutkan bilangan berikut dari yang terkecil: 36, 23, 51, 21, 16.", "media": null },
+      "sequence": { "tokens": ["16", "21", "23", "36", "51"], "bank": ["36", "23", "51", "21", "16"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari bilangan terkecil terlebih dahulu: 16.",
+      "explanation": "Urutan dari yang terkecil adalah 16, 21, 23, 36, 51."
+    },
+    {
+      "id": "jso-math-018",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERKECIL: 12, 52, 47, 17, 21", "ttsText": "Urutkan bilangan berikut dari yang terkecil: 12, 52, 47, 17, 21.", "media": null },
+      "sequence": { "tokens": ["12", "17", "21", "47", "52"], "bank": ["12", "52", "47", "17", "21"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari belasan: 12, lalu 17.",
+      "explanation": "Urutan dari yang terkecil adalah 12, 17, 21, 47, 52."
+    },
+    {
+      "id": "jso-math-019",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERKECIL: 19, 33, 39, 23, 13", "ttsText": "Urutkan bilangan berikut dari yang terkecil: 19, 33, 39, 23, 13.", "media": null },
+      "sequence": { "tokens": ["13", "19", "23", "33", "39"], "bank": ["19", "33", "39", "23", "13"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari 13, lalu 19, kemudian 23.",
+      "explanation": "Urutan dari yang terkecil adalah 13, 19, 23, 33, 39."
+    },
+    {
+      "id": "jso-math-020",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERKECIL: 26, 46, 16, 41, 62", "ttsText": "Urutkan bilangan berikut dari yang terkecil: 26, 46, 16, 41, 62.", "media": null },
+      "sequence": { "tokens": ["16", "26", "41", "46", "62"], "bank": ["26", "46", "16", "41", "62"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari 16 dan akhiri dengan 62.",
+      "explanation": "Urutan dari yang terkecil adalah 16, 26, 41, 46, 62."
+    },
+    {
+      "id": "jso-math-021",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERBESAR: 40, 28, 43, 25, 20", "ttsText": "Urutkan bilangan berikut dari yang terbesar: 40, 28, 43, 25, 20.", "media": null },
+      "sequence": { "tokens": ["43", "40", "28", "25", "20"], "bank": ["40", "28", "43", "25", "20"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari bilangan paling besar lebih dulu: 43, lalu 40.",
+      "explanation": "Urutan dari yang terbesar adalah 43, 40, 28, 25, 20."
+    },
+    {
+      "id": "jso-math-022",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERBESAR: 12, 23, 53, 35, 55", "ttsText": "Urutkan bilangan berikut dari yang terbesar: 12, 23, 53, 35, 55.", "media": null },
+      "sequence": { "tokens": ["55", "53", "35", "23", "12"], "bank": ["12", "23", "53", "35", "55"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari 55, lalu 53.",
+      "explanation": "Urutan dari yang terbesar adalah 55, 53, 35, 23, 12."
+    },
+    {
+      "id": "jso-math-023",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERBESAR: 28, 46, 11, 26, 14", "ttsText": "Urutkan bilangan berikut dari yang terbesar: 28, 46, 11, 26, 14.", "media": null },
+      "sequence": { "tokens": ["46", "28", "26", "14", "11"], "bank": ["28", "46", "11", "26", "14"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari 46, lalu 28 dan 26.",
+      "explanation": "Urutan dari yang terbesar adalah 46, 28, 26, 14, 11."
+    },
+    {
+      "id": "jso-math-024",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERBESAR: 17, 29, 19, 14, 33", "ttsText": "Urutkan bilangan berikut dari yang terbesar: 17, 29, 19, 14, 33.", "media": null },
+      "sequence": { "tokens": ["33", "29", "19", "17", "14"], "bank": ["17", "29", "19", "14", "33"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari 33, lalu 29.",
+      "explanation": "Urutan dari yang terbesar adalah 33, 29, 19, 17, 14."
+    },
+    {
+      "id": "jso-math-025",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["ordering", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "type": "sequence",
+      "prompt": { "text": "Urutkan bilangan berikut dari yang TERBESAR: 16, 61, 36, 15, 46", "ttsText": "Urutkan bilangan berikut dari yang terbesar: 16, 61, 36, 15, 46.", "media": null },
+      "sequence": { "tokens": ["61", "46", "36", "16", "15"], "bank": ["16", "61", "36", "15", "46"], "joiner": " " },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Mulai dari 61, lalu 46 dan 36.",
+      "explanation": "Urutan dari yang terbesar adalah 61, 46, 36, 16, 15."
+    }
+  ]
+}

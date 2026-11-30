@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-ceo-final",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Final Provinsi CEO",
+  "subtitle": "Final Provinsi CEO 2023 & Olimpiade TK (Timbangan Buah, Grafik Tinggi, Urutan & Perbandingan)",
+  "questions": [
+    {
+      "id": "math-ceo-final-001",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selesaikan penjumlahan skuter sesuai jumlah gambar di dalam kotak!",
+        "ttsText": "Hitung jumlah skuter pada kedua kotak lalu jumlahkan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-001-scooters.webp",
+          "alt": "1 skuter ditambah 2 skuter"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri berisi 1 skuter, kotak kanan berisi 2 skuter. Hitung 1 + 2!",
+      "explanation": "1 skuter + 2 skuter = 3 skuter."
+    },
+    {
+      "id": "math-ceo-final-002",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selesaikan penjumlahan bunga sesuai jumlah gambar di dalam kotak!",
+        "ttsText": "Hitung jumlah bunga pada kedua kotak lalu jumlahkan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-002-flowers.webp",
+          "alt": "5 bunga ditambah 3 bunga"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri berisi 5 bunga kuning, kotak kanan berisi 3 bunga kuning.",
+      "explanation": "5 bunga + 3 bunga = 8 bunga."
+    },
+    {
+      "id": "math-ceo-final-003",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selesaikan penjumlahan penghapus sesuai jumlah gambar di dalam kotak!",
+        "ttsText": "Hitung jumlah penghapus pada kedua kotak lalu jumlahkan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-003-erasers.webp",
+          "alt": "3 penghapus ditambah 3 penghapus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri berisi 3 penghapus dan kotak kanan juga berisi 3 penghapus.",
+      "explanation": "3 penghapus + 3 penghapus = 6 penghapus."
+    },
+    {
+      "id": "math-ceo-final-004",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selesaikan pengurangan kelelawar sesuai jumlah gambar di dalam kotak!",
+        "ttsText": "Hitung pengurangan jumlah kelelawar pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-004-bats.webp",
+          "alt": "3 kelelawar dikurangi 1 kelelawar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri berisi 3 kelelawar dikurangi 1 kelelawar di kotak kanan.",
+      "explanation": "3 kelelawar - 1 kelelawar = 2 kelelawar."
+    },
+    {
+      "id": "math-ceo-final-005",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selesaikan pengurangan mobil merah sesuai jumlah gambar di dalam kotak!",
+        "ttsText": "Hitung pengurangan jumlah mobil merah pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-005-cars.webp",
+          "alt": "2 mobil merah dikurangi 2 mobil merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri ada 2 mobil, lalu dikurangi 2 mobil. Berapa sisanya?",
+      "explanation": "2 mobil - 2 mobil = 0 (habis)."
+    },
+    {
+      "id": "math-ceo-final-006",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi urutan bilangan: 12, 13, ..., 15, 16, ..., 18",
+        "ttsText": "Angka berapa yang melengkapi urutan dua belas, tiga belas, titik-titik, lima belas, enam belas, titik-titik, delapan belas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14 dan 17",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14 dan 16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13 dan 17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15 dan 17",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung maju satu per satu: 12, 13, 14, 15, 16, 17, 18.",
+      "explanation": "Bilangan yang hilang adalah 14 (setelah 13) dan 17 (setelah 16)."
+    },
+    {
+      "id": "math-ceo-final-007",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi urutan bilangan: 26, ..., 28, ..., 30",
+        "ttsText": "Angka berapa yang melengkapi urutan dua puluh enam, titik-titik, dua puluh delapan, titik-titik, tiga puluh?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25 dan 29",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "27 dan 29",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27 dan 31",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "26 dan 29",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setelah 26 adalah 27, dan setelah 28 adalah 29.",
+      "explanation": "Urutan lengkapnya adalah 26, 27, 28, 29, 30."
+    },
+    {
+      "id": "math-ceo-final-008",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi urutan bilangan: ..., 45, 46, 47, ..., 49",
+        "ttsText": "Angka berapa yang melengkapi urutan sebelum empat puluh lima dan setelah empat puluh tujuh?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "43 dan 48",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "44 dan 48",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "44 dan 50",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "46 dan 48",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bilangan sebelum 45 adalah 44, dan bilangan di antara 47 dan 49 adalah 48.",
+      "explanation": "Urutan lengkapnya adalah 44, 45, 46, 47, 48, 49."
+    },
+    {
+      "id": "math-ceo-final-009",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi urutan hitung mundur: 65, ..., 63, 62, 61, 60, ..., 58",
+        "ttsText": "Lengkapi urutan hitung mundur dari enam puluh lima sampai lima puluh delapan!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "64 dan 59",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "66 dan 59",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "64 dan 57",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "63 dan 59",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ini hitungan mundur (berkurang 1 setiap langkah): 65, 64, 63, ..., 60, 59, 58.",
+      "explanation": "Bilangan yang hilang dalam hitungan mundur adalah 64 dan 59."
+    },
+    {
+      "id": "math-ceo-final-010",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi urutan hitung mundur: 31, 30, ..., 28, 27, ..., 25",
+        "ttsText": "Lengkapi urutan hitung mundur dari tiga puluh satu sampai dua puluh lima!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "29 dan 26",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "29 dan 24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "32 dan 26",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28 dan 26",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung mundur dari 31: 31, 30, 29, 28, 27, 26, 25.",
+      "explanation": "Bilangan yang hilang adalah 29 (setelah 30 mundur) dan 26 (setelah 27 mundur)."
+    },
+    {
+      "id": "math-ceo-final-011",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 4 + 9 = ...",
+        "ttsText": "Empat ditambah sembilan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mulai dari 9, hitung maju 4 langkah: 10, 11, 12, 13.",
+      "explanation": "4 + 9 = 13."
+    },
+    {
+      "id": "math-ceo-final-012",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 9 + 12 = ...",
+        "ttsText": "Sembilan ditambah dua belas sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "22",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "12 + 8 = 20, lalu tambah 1 lagi menjadi 21.",
+      "explanation": "9 + 12 = 21."
+    },
+    {
+      "id": "math-ceo-final-013",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 8 + 15 = ...",
+        "ttsText": "Delapan ditambah lima belas sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "15 + 5 = 20, lalu tambah 3 lagi menjadi 23.",
+      "explanation": "8 + 15 = 23."
+    },
+    {
+      "id": "math-ceo-final-014",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 13 + 16 = ...",
+        "ttsText": "Tiga belas ditambah enam belas sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan puluhannya (10 + 10 = 20) dan satuannya (3 + 6 = 9).",
+      "explanation": "13 + 16 = 20 + 9 = 29."
+    },
+    {
+      "id": "math-ceo-final-015",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 17 - 10 = ...",
+        "ttsText": "Tujuh belas dikurangi sepuluh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "17 terdiri dari 10 dan 7. Jika 10-nya diambil, tersisa 7.",
+      "explanation": "17 - 10 = 7."
+    },
+    {
+      "id": "math-ceo-final-016",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 11 + 9 + 7 = ...",
+        "ttsText": "Sebelas ditambah sembilan ditambah tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan 11 + 9 dulu hasilnya pas 20, lalu tambah 7!",
+      "explanation": "11 + 9 = 20, kemudian 20 + 7 = 27."
+    },
+    {
+      "id": "math-ceo-final-017",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 13 - 6 + 4 = ...",
+        "ttsText": "Tiga belas dikurangi enam ditambah empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung dari kiri: 13 - 6 = 7, lalu 7 + 4 = ...",
+      "explanation": "13 - 6 = 7, kemudian 7 + 4 = 11."
+    },
+    {
+      "id": "math-ceo-final-018",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 27 - 16 - 7 = ...",
+        "ttsText": "Dua puluh tujuh dikurangi enam belas dikurangi tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 27 - 16 dulu = 11, lalu kurangi 7!",
+      "explanation": "27 - 16 = 11, kemudian 11 - 7 = 4."
+    },
+    {
+      "id": "math-ceo-final-019",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "measurement",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan grafik pengukuran tinggi hewan di kebun binatang! Berapakah tinggi gajah?",
+        "ttsText": "Perhatikan grafik tinggi hewan di kebun binatang! Berapakah tinggi gajah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-019-zoo-chart.webp",
+          "alt": "Grafik tinggi gajah, kelinci, singa, jerapah, dan kuda dalam cm"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "150 cm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "200 cm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "250 cm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "300 cm",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat puncak kepala dan telinga gajah: berada tepat di tengah antara garis 200 cm dan 300 cm!",
+      "explanation": "Puncak tinggi gajah berada di garis 250 cm (tengah-tengah antara 200 dan 300)."
+    },
+    {
+      "id": "math-ceo-final-020",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "measurement",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berdasarkan grafik tinggi hewan (kuda = 150 cm dan kelinci = 80 cm), berapakah total tinggi kuda dan kelinci?",
+        "ttsText": "Berdasarkan grafik, tinggi kuda seratus lima puluh sentimeter dan kelinci delapan puluh sentimeter. Berapa total tinggi keduanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-019-zoo-chart.webp",
+          "alt": "Grafik tinggi hewan kebun binatang dalam cm"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "180 cm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "210 cm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "230 cm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "260 cm",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan tinggi kuda (150 cm) dengan tinggi kelinci (80 cm): 150 + 80.",
+      "explanation": "Tinggi kuda (150 cm) + tinggi kelinci (80 cm) = 230 cm."
+    },
+    {
+      "id": "math-ceo-final-021",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "measurement",
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berdasarkan grafik tinggi hewan (jerapah = 470 cm dan singa = 130 cm), berapakah selisih tinggi jerapah dan singa?",
+        "ttsText": "Berdasarkan grafik, tinggi jerapah empat ratus tujuh puluh sentimeter dan singa seratus tiga puluh sentimeter. Berapa selisih tinggi keduanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-final-019-zoo-chart.webp",
+          "alt": "Grafik tinggi hewan kebun binatang dalam cm"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "240 cm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "300 cm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "340 cm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "400 cm",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Selisih artinya tinggi yang lebih besar dikurangi yang lebih kecil: 470 - 130.",
+      "explanation": "Selisih tinggi jerapah (470 cm) dan singa (130 cm) adalah 470 - 130 = 340 cm."
+    },
+    {
+      "id": "math-ceo-final-022",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "word-problem",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sakha memiliki 24 kelereng. Ia memberikan 6 kelereng kepada Arman, lalu hilang 3 kelereng saat bermain. Di jalan pulang Sakha membeli lagi 8 kelereng. Berapa kelereng Sakha sekarang?",
+        "ttsText": "Sakha punya dua puluh empat kelereng. Ia memberikan enam ke Arman, lalu hilang tiga, lalu membeli lagi delapan. Berapa kelereng Sakha sekarang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung berurutan: 24 - 6 = 18, lalu 18 - 3 = 15, lalu 15 + 8 = ...",
+      "explanation": "24 - 6 = 18; 18 - 3 = 15; 15 + 8 = 23 kelereng."
+    },
+    {
+      "id": "math-ceo-final-023",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Matematika TK"
+      },
+      "topics": [
+        "word-problem",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Nafa, Nala, dan Naya bermain petak umpet bersama teman-teman lainnya. Saat ini Nala berjaga dan sudah menemukan Nafa. Jika masih ada 8 anak yang bersembunyi, berapa jumlah semua anak yang bermain?",
+        "ttsText": "Nala sedang berjaga petak umpet dan sudah menemukan Nafa. Jika masih ada delapan anak yang bersembunyi, berapa jumlah semua anak yang bermain?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hati-hati! Naya belum ditemukan sehingga sudah termasuk di dalam 8 anak yang bersembunyi. Hitung: Nala (1) + Nafa (1) + 8 anak bersembunyi.",
+      "explanation": "Jumlah semua anak = 1 (Nala berjaga) + 1 (Nafa ditemukan) + 8 (yang masih bersembunyi, termasuk Naya) = 10 anak."
+    },
+    {
+      "id": "math-ceo-final-024",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah berat buah pada timbangan ini (Stroberi + Anggur)?",
+        "ttsText": "Stroberi bernilai tiga dan anggur bernilai lima. Berapa berat total buah pada timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-01-scale.webp",
+          "alt": "Timbangan berisi 1 stroberi dan 1 anggur"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tambahkan nilai Stroberi (3) dan Anggur (5).",
+      "explanation": "Stroberi (3) + Anggur (5) = 8."
+    },
+    {
+      "id": "math-ceo-final-025",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah berat buah pada timbangan ini (Semangka + Jeruk)?",
+        "ttsText": "Semangka bernilai enam dan jeruk bernilai empat. Berapa berat total buah pada timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-02-scale.webp",
+          "alt": "Timbangan berisi 1 semangka dan 1 jeruk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tambahkan nilai Semangka (6) dan Jeruk (4).",
+      "explanation": "Semangka (6) + Jeruk (4) = 10."
+    },
+    {
+      "id": "math-ceo-final-026",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah berat buah pada timbangan ini (Stroberi + Jeruk)?",
+        "ttsText": "Stroberi bernilai tiga dan jeruk bernilai empat. Berapa berat total buah pada timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-03-scale.webp",
+          "alt": "Timbangan berisi 1 stroberi dan 1 jeruk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tambahkan nilai Stroberi (3) dan Jeruk (4).",
+      "explanation": "Stroberi (3) + Jeruk (4) = 7."
+    },
+    {
+      "id": "math-ceo-final-027",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah berat buah pada timbangan ini (Anggur + Semangka)?",
+        "ttsText": "Anggur bernilai lima dan semangka bernilai enam. Berapa berat total buah pada timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-04-scale.webp",
+          "alt": "Timbangan berisi 1 anggur dan 1 semangka"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tambahkan nilai Anggur (5) dan Semangka (6).",
+      "explanation": "Anggur (5) + Semangka (6) = 11."
+    },
+    {
+      "id": "math-ceo-final-028",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah berat buah pada timbangan ini (Semangka + Stroberi)?",
+        "ttsText": "Semangka bernilai enam dan stroberi bernilai tiga. Berapa berat total buah pada timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-05-scale.webp",
+          "alt": "Timbangan berisi 1 semangka dan 1 stroberi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tambahkan nilai Semangka (6) dan Stroberi (3).",
+      "explanation": "Semangka (6) + Stroberi (3) = 9."
+    },
+    {
+      "id": "math-ceo-final-029",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah berat buah pada timbangan ini (Stroberi + Stroberi)?",
+        "ttsText": "Stroberi bernilai tiga. Berapa berat dua stroberi pada timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-06-scale.webp",
+          "alt": "Timbangan berisi 2 stroberi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ada 2 buah stroberi, masing-masing bernilai 3: hitung 3 + 3!",
+      "explanation": "Stroberi (3) + Stroberi (3) = 6."
+    },
+    {
+      "id": "math-ceo-final-030",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah hasil dari Anggur + Jeruk?",
+        "ttsText": "Anggur bernilai lima dan jeruk bernilai empat. Berapa hasil anggur ditambah jeruk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-07-eq.webp",
+          "alt": "Anggur ditambah jeruk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 5 + 4!",
+      "explanation": "Anggur (5) + Jeruk (4) = 9."
+    },
+    {
+      "id": "math-ceo-final-031",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah hasil dari Anggur - Jeruk?",
+        "ttsText": "Anggur bernilai lima dan jeruk bernilai empat. Berapa hasil anggur dikurangi jeruk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-08-eq.webp",
+          "alt": "Anggur dikurangi jeruk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 5 - 4!",
+      "explanation": "Anggur (5) - Jeruk (4) = 1."
+    },
+    {
+      "id": "math-ceo-final-032",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah hasil dari Semangka + Semangka?",
+        "ttsText": "Semangka bernilai enam. Berapa hasil semangka ditambah semangka?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-09-eq.webp",
+          "alt": "Semangka ditambah semangka"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 6 + 6!",
+      "explanation": "Semangka (6) + Semangka (6) = 12."
+    },
+    {
+      "id": "math-ceo-final-033",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui nilai buah: Stroberi = 3, Jeruk = 4, Anggur = 5, dan Semangka = 6.\n\nBerapakah hasil dari Semangka - Stroberi?",
+        "ttsText": "Semangka bernilai enam dan stroberi bernilai tiga. Berapa hasil semangka dikurangi stroberi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-10-eq.webp",
+          "alt": "Semangka dikurangi stroberi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 6 - 3!",
+      "explanation": "Semangka (6) - Stroberi (3) = 3."
+    },
+    {
+      "id": "math-ceo-final-034",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 2 + 5 = ...",
+        "ttsText": "Dua ditambah lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mulai dari 5, tambah 2 langkah: 6, 7.",
+      "explanation": "2 + 5 = 7."
+    },
+    {
+      "id": "math-ceo-final-035",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 3 - 2 = ...",
+        "ttsText": "Tiga dikurangi dua sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buka 3 jari lalu lipat 2 jari. Tersisa berapa?",
+      "explanation": "3 - 2 = 1."
+    },
+    {
+      "id": "math-ceo-final-036",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 4 + 0 = ...",
+        "ttsText": "Empat ditambah nol sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Angka berapa pun jika ditambah 0 hasilnya tetap sama.",
+      "explanation": "4 + 0 = 4."
+    },
+    {
+      "id": "math-ceo-final-037",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 8 + 6 = ...",
+        "ttsText": "Delapan ditambah enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "8 + 2 = 10, lalu tambah sisa 4 menjadi 14.",
+      "explanation": "8 + 6 = 14."
+    },
+    {
+      "id": "math-ceo-final-038",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 7 - 7 = ...",
+        "ttsText": "Tujuh dikurangi tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jika sebuah bilangan dikurangi dirinya sendiri, sisanya selalu 0.",
+      "explanation": "7 - 7 = 0."
+    },
+    {
+      "id": "math-ceo-final-039",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 9 + 3 = ...",
+        "ttsText": "Sembilan ditambah tiga sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung maju 3 langkah setelah 9: 10, 11, 12.",
+      "explanation": "9 + 3 = 12."
+    },
+    {
+      "id": "math-ceo-final-040",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan porsi pizza sebelah kiri dengan sebelah kanan! Tanda apakah yang tepat?",
+        "ttsText": "Bandingkan pizza di kiri dan kanan! Apakah kiri lebih besar, sama dengan, atau lebih kecil dari kanan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-17-pizza.webp",
+          "alt": "Perbandingan dua porsi pizza pada timbangan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "> (Lebih besar)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "= (Sama banyak)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "< (Lebih kecil)",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pizza di sebelah kiri hanya berkurang 1 potong, sedangkan di kanan berkurang 2 potong.",
+      "explanation": "Sisa pizza di kiri lebih banyak daripada di kanan, jadi tandanya > (lebih besar)."
+    },
+    {
+      "id": "math-ceo-final-041",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan volume air di gelas ukur kiri dan kanan! Tanda apakah yang tepat?",
+        "ttsText": "Bandingkan banyak air di gelas ukur kiri dan kanan! Tanda apakah yang tepat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-18-beaker.webp",
+          "alt": "Perbandingan volume air pada dua gelas ukur"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "> (Lebih besar)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "= (Sama banyak)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "< (Lebih kecil)",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Air di gelas kiri sekitar 250 ml, sedangkan di gelas kanan mencapai 500 ml.",
+      "explanation": "Volume air di kiri lebih sedikit daripada di kanan, jadi tandanya < (lebih kecil)."
+    },
+    {
+      "id": "math-ceo-final-042",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan banyak potongan cokelat di kiri dan kanan! Tanda apakah yang tepat?",
+        "ttsText": "Bandingkan banyak potongan cokelat di sebelah kiri dan kanan! Tanda apakah yang tepat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-19-choco.webp",
+          "alt": "Perbandingan dua batang cokelat yang sama banyak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "> (Lebih besar)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "= (Sama banyak)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "< (Lebih kecil)",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan dengan teliti! Kedua batang cokelat hanya terbalik arah (cermin), jumlah kotak cokelatnya persis sama!",
+      "explanation": "Kedua batang cokelat memiliki ukuran dan jumlah potongan yang sama persis, jadi tandanya = (sama banyak)."
+    },
+    {
+      "id": "math-ceo-final-043",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan isi air di botol kiri dan botol kanan! Tanda apakah yang tepat?",
+        "ttsText": "Bandingkan banyak air di botol kiri dan botol kanan! Tanda apakah yang tepat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ceo-math-olymp-20-bottle.webp",
+          "alt": "Perbandingan tinggi air pada dua botol"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "> (Lebih besar)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "= (Sama banyak)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "< (Lebih kecil)",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Permukaan air di botol sebelah kiri lebih tinggi daripada botol sebelah kanan.",
+      "explanation": "Air di botol kiri lebih banyak daripada di botol kanan, jadi tandanya > (lebih besar)."
+    }
+  ]
+}

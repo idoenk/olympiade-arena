@@ -1,0 +1,983 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-2-koala",
+  "subject": "math",
+  "gradeBand": "sd-1-2",
+  "level": 3,
+  "title": "SD Kelas 1–2 — Koala Math Olympiad (KMO A)",
+  "subtitle": "Koala Mathematics Olympiad Preliminary & Mock Test (KG – Grade 2)",
+  "questions": [
+    {
+      "id": "math-koala-m-001",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "5 + 4 = ?", "ttsText": "What is 5 plus 4?", "media": null },
+      "options": [
+        { "id": "A", "text": "8", "media": null },
+        { "id": "B", "text": "9", "media": null },
+        { "id": "C", "text": "10", "media": null },
+        { "id": "D", "text": "7", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung maju 4 langkah setelah 5: 6, 7, 8, 9.",
+      "explanation": "5 + 4 = 9."
+    },
+    {
+      "id": "math-koala-m-002",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which number is the smallest?", "ttsText": "Which number is the smallest? 12, 8, 21, or 10?", "media": null },
+      "options": [
+        { "id": "A", "text": "12", "media": null },
+        { "id": "B", "text": "8", "media": null },
+        { "id": "C", "text": "21", "media": null },
+        { "id": "D", "text": "10", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'Smallest' artinya paling kecil. Cari bilangan satu angka!",
+      "explanation": "8 is smaller than 10, 12, and 21."
+    },
+    {
+      "id": "math-koala-m-003",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["subtraction"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "15 − 5 = ?", "ttsText": "What is 15 minus 5?", "media": null },
+      "options": [
+        { "id": "A", "text": "5", "media": null },
+        { "id": "B", "text": "15", "media": null },
+        { "id": "C", "text": "10", "media": null },
+        { "id": "D", "text": "20", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "15 adalah 10 + 5. Jika dikurangi 5, tersisa 10!",
+      "explanation": "15 − 5 = 10."
+    },
+    {
+      "id": "math-koala-m-004",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["shapes", "geometry"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How many sides does a triangle have?",
+        "ttsText": "How many sides does a triangle have?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q04-triangle.webp", "alt": "A triangle shape" }
+      },
+      "options": [
+        { "id": "A", "text": "3", "media": null },
+        { "id": "B", "text": "4", "media": null },
+        { "id": "C", "text": "5", "media": null },
+        { "id": "D", "text": "2", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'Triangle' adalah segitiga, 'sides' artinya sisi.",
+      "explanation": "A triangle has 3 sides."
+    },
+    {
+      "id": "math-koala-m-005",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["patterns", "numbers"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Find the missing number: 2, 4, 6, ( ? ), 10", "ttsText": "Find the missing number: 2, 4, 6, blank, 10.", "media": null },
+      "options": [
+        { "id": "A", "text": "7", "media": null },
+        { "id": "B", "text": "8", "media": null },
+        { "id": "C", "text": "9", "media": null },
+        { "id": "D", "text": "5", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Loncat 2 setiap langkah: 2, 4, 6, ...",
+      "explanation": "6 + 2 = 8."
+    },
+    {
+      "id": "math-koala-m-006",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["shapes", "geometry"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which shape is round and has no corners?", "ttsText": "Which shape is round and has no corners?", "media": null },
+      "options": [
+        { "id": "A", "text": "Square", "media": null },
+        { "id": "B", "text": "Triangle", "media": null },
+        { "id": "C", "text": "Circle", "media": null },
+        { "id": "D", "text": "Rectangle", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'Round' artinya bulat, 'no corners' artinya tidak punya sudut.",
+      "explanation": "A Circle is round and has no corners."
+    },
+    {
+      "id": "math-koala-m-007",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Tom has 3 apples. Mom gives him 2 more. How many apples does Tom have now?", "ttsText": "Tom has 3 apples. Mom gives him 2 more. How many apples does Tom have now?", "media": null },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "5", "media": null },
+        { "id": "C", "text": "6", "media": null },
+        { "id": "D", "text": "1", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung 3 + 2!",
+      "explanation": "3 + 2 = 5 apples."
+    },
+    {
+      "id": "math-koala-m-008",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["numbers"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which number is an Odd Number?", "ttsText": "Which number is an odd number? 2, 4, 6, or 7?", "media": null },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "4", "media": null },
+        { "id": "C", "text": "6", "media": null },
+        { "id": "D", "text": "7", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'Odd Number' artinya bilangan ganjil (tidak habis dibagi 2).",
+      "explanation": "7 is an odd number (2, 4, and 6 are even numbers)."
+    },
+    {
+      "id": "math-koala-m-009",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["counting", "patterns"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Count backwards: 10, 9, 8, 7, ( ? )", "ttsText": "Count backwards: 10, 9, 8, 7, what comes next?", "media": null },
+      "options": [
+        { "id": "A", "text": "5", "media": null },
+        { "id": "B", "text": "6", "media": null },
+        { "id": "C", "text": "11", "media": null },
+        { "id": "D", "text": "4", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung mundur 1 langkah dari 7!",
+      "explanation": "Counting backwards from 7 gives 6."
+    },
+    {
+      "id": "math-koala-m-010",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "10 + 10 + 10 = ?", "ttsText": "What is 10 plus 10 plus 10?", "media": null },
+      "options": [
+        { "id": "A", "text": "20", "media": null },
+        { "id": "B", "text": "40", "media": null },
+        { "id": "C", "text": "30", "media": null },
+        { "id": "D", "text": "100", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "3 puluhan sama dengan 30.",
+      "explanation": "10 + 10 + 10 = 30."
+    },
+    {
+      "id": "math-koala-m-011",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["patterns", "shapes"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Look at the pattern: ■ ● ■ ● ■ ... What comes next?", "ttsText": "Look at the pattern: Square, Circle, Square, Circle, Square. What comes next?", "media": null },
+      "options": [
+        { "id": "A", "text": "■ (Square)", "media": null },
+        { "id": "B", "text": "● (Circle)", "media": null },
+        { "id": "C", "text": "▲ (Triangle)", "media": null },
+        { "id": "D", "text": "★ (Star)", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Polanya bergantian Persegi lalu Lingkaran.",
+      "explanation": "After Square (■) comes Circle (●)."
+    },
+    {
+      "id": "math-koala-m-012",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["calendar", "time"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Today is Monday. What day is it 2 days later?", "ttsText": "Today is Monday. What day is it 2 days later?", "media": null },
+      "options": [
+        { "id": "A", "text": "Tuesday", "media": null },
+        { "id": "B", "text": "Wednesday", "media": null },
+        { "id": "C", "text": "Thursday", "media": null },
+        { "id": "D", "text": "Sunday", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Monday = Senin. 1 hari lagi Tuesday (Selasa), 2 hari lagi ...",
+      "explanation": "Monday + 2 days = Wednesday."
+    },
+    {
+      "id": "math-koala-m-013",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["ordering", "subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "There are 5 children in a line. Jack is 2nd. How many children are behind Jack?", "ttsText": "There are 5 children in a line. Jack is second. How many children are behind Jack?", "media": null },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "3", "media": null },
+        { "id": "C", "text": "4", "media": null },
+        { "id": "D", "text": "5", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Ada 5 anak, Jack di urutan ke-2. Hitung 5 − 2!",
+      "explanation": "Children at 3rd, 4th, and 5th positions are behind Jack: 5 − 2 = 3."
+    },
+    {
+      "id": "math-koala-m-014",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["logic", "comparison"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "If A is bigger than B, and B is bigger than C. Which one is the biggest?", "ttsText": "If A is bigger than B, and B is bigger than C, which one is the biggest?", "media": null },
+      "options": [
+        { "id": "A", "text": "A", "media": null },
+        { "id": "B", "text": "B", "media": null },
+        { "id": "C", "text": "C", "media": null },
+        { "id": "D", "text": "They are the same", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Urutan dari paling besar: A > B > C.",
+      "explanation": "Since A > B > C, A is the biggest."
+    },
+    {
+      "id": "math-koala-m-015",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["geometry"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A cube (like a dice) has how many corners?",
+        "ttsText": "A cube, like a dice, has how many corners?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q15-dice.webp", "alt": "A cube shaped like a dice" }
+      },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "6", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "10", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung 4 titik sudut di bagian atas dan 4 titik sudut di bagian bawah.",
+      "explanation": "A cube has 8 corners (vertices)."
+    },
+    {
+      "id": "math-koala-m-016",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["comparison", "measurement"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which object is usually the heaviest?", "ttsText": "Which object is usually the heaviest? A pencil, a feather, a bus, or an apple?", "media": null },
+      "options": [
+        { "id": "A", "text": "A pencil", "media": null },
+        { "id": "B", "text": "A feather", "media": null },
+        { "id": "C", "text": "A bus", "media": null },
+        { "id": "D", "text": "An apple", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'Heaviest' artinya paling berat.",
+      "explanation": "A bus is much heavier than a pencil, feather, or apple."
+    },
+    {
+      "id": "math-koala-m-017",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Mary is 6 years old. Her brother is 2 years older than her. How old is her brother?", "ttsText": "Mary is 6 years old. Her brother is 2 years older than her. How old is her brother?", "media": null },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "6", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "10", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'2 years older' artinya 2 tahun lebih tua, jadi 6 + 2.",
+      "explanation": "6 + 2 = 8 years old."
+    },
+    {
+      "id": "math-koala-m-018",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["time"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "The short hand points to 3. The long hand points to 12. What time is it?", "ttsText": "The short hand points to 3. The long hand points to 12. What time is it?", "media": null },
+      "options": [
+        { "id": "A", "text": "12:00", "media": null },
+        { "id": "B", "text": "3:00", "media": null },
+        { "id": "C", "text": "3:30", "media": null },
+        { "id": "D", "text": "12:30", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Jarum pendek (jam) menunjuk ke 3 dan jarum panjang (menit) di 12.",
+      "explanation": "Short hand on 3 and long hand on 12 means 3:00."
+    },
+    {
+      "id": "math-koala-m-019",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["algebra", "addition"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "I am a number. If you add 2 to me, I become 10. Who am I?", "ttsText": "I am a number. If you add 2 to me, I become 10. Who am I?", "media": null },
+      "options": [
+        { "id": "A", "text": "7", "media": null },
+        { "id": "B", "text": "8", "media": null },
+        { "id": "C", "text": "9", "media": null },
+        { "id": "D", "text": "12", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Angka berapa ditambah 2 hasilnya 10? Hitung 10 − 2!",
+      "explanation": "10 − 2 = 8 (8 + 2 = 10)."
+    },
+    {
+      "id": "math-koala-m-020",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["geometry", "observation"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "Which letter looks the same on the left and right (Symmetrical)?", "ttsText": "Which letter looks the same on the left and right? F, G, A, or P?", "media": null },
+      "options": [
+        { "id": "A", "text": "F", "media": null },
+        { "id": "B", "text": "G", "media": null },
+        { "id": "C", "text": "A", "media": null },
+        { "id": "D", "text": "P", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Jika huruf dilipat di tengah secara vertikal, sisi kiri dan kanannya sama persis.",
+      "explanation": "The letter A has vertical symmetry."
+    },
+    {
+      "id": "math-koala-m-021",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["subtraction", "time", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Koalas love to sleep! There are 24 hours in a day. If a koala sleeps for 20 hours, how many hours is it awake?",
+        "ttsText": "There are 24 hours in a day. If a koala sleeps for 20 hours, how many hours is it awake?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q21-koala.webp", "alt": "Koala sleeping on a tree branch" }
+      },
+      "options": [
+        { "id": "A", "text": "2 hours", "media": null },
+        { "id": "B", "text": "3 hours", "media": null },
+        { "id": "C", "text": "4 hours", "media": null },
+        { "id": "D", "text": "5 hours", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung 24 − 20!",
+      "explanation": "24 − 20 = 4 hours awake."
+    },
+    {
+      "id": "math-koala-m-022",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["multiplication", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A baby kangaroo (Joey) jumps 2 meters each time. If it jumps 3 times, how far does it go in total?",
+        "ttsText": "A baby kangaroo jumps 2 meters each time. If it jumps 3 times, how far does it go in total?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q22-kangaroo.webp", "alt": "A kangaroo jumping" }
+      },
+      "options": [
+        { "id": "A", "text": "4 meters", "media": null },
+        { "id": "B", "text": "5 meters", "media": null },
+        { "id": "C", "text": "6 meters", "media": null },
+        { "id": "D", "text": "8 meters", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung 2 + 2 + 2 atau 2 × 3!",
+      "explanation": "2 × 3 = 6 meters."
+    },
+    {
+      "id": "math-koala-m-023",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Koala Koko ate 10 leaves for breakfast, 5 leaves for lunch, and 10 leaves for dinner. How many leaves did Koko eat in total?",
+        "ttsText": "Koala Koko ate 10 leaves for breakfast, 5 leaves for lunch, and 10 leaves for dinner. How many leaves did Koko eat in total?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q23-koala.webp", "alt": "Koala among eucalyptus leaves" }
+      },
+      "options": [
+        { "id": "A", "text": "20", "media": null },
+        { "id": "B", "text": "25", "media": null },
+        { "id": "C", "text": "30", "media": null },
+        { "id": "D", "text": "15", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Jumlahkan 10 + 5 + 10!",
+      "explanation": "10 + 5 + 10 = 25 leaves."
+    },
+    {
+      "id": "math-koala-m-024",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The roof of the Sydney Opera House looks like white sails. If you count 3 big sails and 2 small sails, how many sails are there altogether?",
+        "ttsText": "If you count 3 big sails and 2 small sails on the Sydney Opera House, how many sails are there altogether?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q24-opera.webp", "alt": "Sydney Opera House" }
+      },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "5", "media": null },
+        { "id": "C", "text": "6", "media": null },
+        { "id": "D", "text": "7", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "Hitung 3 + 2!",
+      "explanation": "3 + 2 = 5 sails altogether."
+    },
+    {
+      "id": "math-koala-m-025",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Mock Test" },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "You buy a jar of Vegemite for $4 AUD. You pay with a $10 AUD note. How much change should you get back?",
+        "ttsText": "You buy a jar of Vegemite for 4 Australian dollars and pay with a 10 dollar note. How much change should you get back?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-m-q25-aud.webp", "alt": "Australian dollar banknotes" }
+      },
+      "options": [
+        { "id": "A", "text": "$4 AUD", "media": null },
+        { "id": "B", "text": "$5 AUD", "media": null },
+        { "id": "C", "text": "$6 AUD", "media": null },
+        { "id": "D", "text": "$7 AUD", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "pdf-key" },
+      "hint": "'Change' artinya uang kembalian. Hitung 10 − 4!",
+      "explanation": "10 − 4 = $6 AUD change."
+    },
+    {
+      "id": "math-koala-p-001",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "There are 4 koalas in a tree. 3 more koalas climb up. How many koalas are there in total?",
+        "ttsText": "There are 4 koalas in a tree. 3 more koalas climb up. How many koalas are there in total?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q01-koalas.webp", "alt": "Four koalas on a tree" }
+      },
+      "options": [
+        { "id": "A", "text": "6", "media": null },
+        { "id": "B", "text": "7", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung 4 + 3!",
+      "explanation": "4 + 3 = 7 koalas in total."
+    },
+    {
+      "id": "math-koala-p-002",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which number is the largest?", "ttsText": "Which number is the largest? 12, 21, 9, or 19?", "media": null },
+      "options": [
+        { "id": "A", "text": "12", "media": null },
+        { "id": "B", "text": "21", "media": null },
+        { "id": "C", "text": "9", "media": null },
+        { "id": "D", "text": "19", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "'Largest' artinya paling besar. Cari yang puluhannya 20-an!",
+      "explanation": "21 is larger than 19, 12, and 9."
+    },
+    {
+      "id": "math-koala-p-003",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["multiplication", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A baby kangaroo (Joey) jumps 2 meters each time. If it jumps 3 times, how far does it go in total?",
+        "ttsText": "A baby kangaroo jumps 2 meters each time. If it jumps 3 times, how far does it go in total?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q03-joey.webp", "alt": "A baby kangaroo" }
+      },
+      "options": [
+        { "id": "A", "text": "4 meters", "media": null },
+        { "id": "B", "text": "5 meters", "media": null },
+        { "id": "C", "text": "6 meters", "media": null },
+        { "id": "D", "text": "8 meters", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "2 + 2 + 2 = ?",
+      "explanation": "3 jumps × 2 meters = 6 meters."
+    },
+    {
+      "id": "math-koala-p-004",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["shapes", "geometry"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the Australian road sign below. What shape is it?",
+        "ttsText": "Look at the Australian road sign. What shape is it?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q04-sign.webp", "alt": "Yellow triangular kangaroo road sign" }
+      },
+      "options": [
+        { "id": "A", "text": "Square", "media": null },
+        { "id": "B", "text": "Circle", "media": null },
+        { "id": "C", "text": "Triangle", "media": null },
+        { "id": "D", "text": "Rectangle", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Rambu tersebut memiliki 3 sisi dan 3 sudut.",
+      "explanation": "The road sign has 3 sides, so it is a Triangle."
+    },
+    {
+      "id": "math-koala-p-005",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["subtraction"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "15 − 6 = ?", "ttsText": "What is 15 minus 6?", "media": null },
+      "options": [
+        { "id": "A", "text": "8", "media": null },
+        { "id": "B", "text": "9", "media": null },
+        { "id": "C", "text": "10", "media": null },
+        { "id": "D", "text": "11", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "6 + berapa sama dengan 15?",
+      "explanation": "15 − 6 = 9."
+    },
+    {
+      "id": "math-koala-p-006",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "Which Australian coin has the highest value?", "ttsText": "Which Australian coin has the highest value? 5 cents, 20 cents, 1 Dollar, or 2 Dollars?", "media": null },
+      "options": [
+        { "id": "A", "text": "5 cents", "media": null },
+        { "id": "B", "text": "20 cents", "media": null },
+        { "id": "C", "text": "1 Dollar", "media": null },
+        { "id": "D", "text": "2 Dollars", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "1 Dollar = 100 cents. Jadi 2 Dollars lebih besar dari 1 Dollar dan koin sen!",
+      "explanation": "2 Dollars (= 200 cents) has the highest value."
+    },
+    {
+      "id": "math-koala-p-007",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["numbers", "counting"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "What is the number that comes right after 29?", "ttsText": "What is the number that comes right after 29?", "media": null },
+      "options": [
+        { "id": "A", "text": "28", "media": null },
+        { "id": "B", "text": "30", "media": null },
+        { "id": "C", "text": "31", "media": null },
+        { "id": "D", "text": "39", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung 29 + 1!",
+      "explanation": "The number right after 29 is 30."
+    },
+    {
+      "id": "math-koala-p-008",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A jar of Vegemite costs $4. You give the shopkeeper $10. How much change do you get back?",
+        "ttsText": "A jar of Vegemite costs 4 dollars. You give the shopkeeper 10 dollars. How much change do you get back?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q08-vegemite.webp", "alt": "A jar of Vegemite" }
+      },
+      "options": [
+        { "id": "A", "text": "$4", "media": null },
+        { "id": "B", "text": "$5", "media": null },
+        { "id": "C", "text": "$6", "media": null },
+        { "id": "D", "text": "$7", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung 10 − 4!",
+      "explanation": "$10 − $4 = $6 change."
+    },
+    {
+      "id": "math-koala-p-009",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["addition", "multiplication", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How many legs do 2 Emus and 1 Wombat have in total? (Hint: Emu has 2 legs, Wombat has 4 legs.)",
+        "ttsText": "How many legs do 2 Emus and 1 Wombat have in total? An emu has 2 legs and a wombat has 4 legs.",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q09-emus.webp", "alt": "Two emus and one wombat" }
+      },
+      "options": [
+        { "id": "A", "text": "6", "media": null },
+        { "id": "B", "text": "7", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "10", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "2 Emu = 2 + 2 = 4 kaki, ditambah 1 Wombat = 4 kaki!",
+      "explanation": "(2 × 2) + 4 = 4 + 4 = 8 legs in total."
+    },
+    {
+      "id": "math-koala-p-010",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["time"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which clock shows 3:00?", "ttsText": "Which clock description shows 3 o'clock?", "media": null },
+      "options": [
+        { "id": "A", "text": "Hour hand on 12, Minute hand on 3", "media": null },
+        { "id": "B", "text": "Hour hand on 3, Minute hand on 12", "media": null },
+        { "id": "C", "text": "Hour hand on 3, Minute hand on 6", "media": null },
+        { "id": "D", "text": "Hour hand on 6, Minute hand on 3", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "'Hour hand' = jarum jam (pendek), 'Minute hand' = jarum menit (panjang).",
+      "explanation": "At 3:00, the hour hand points to 3 and the minute hand points to 12."
+    },
+    {
+      "id": "math-koala-p-011",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["patterns", "numbers"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Find the pattern: 2, 4, 6, 8, __?", "ttsText": "Find the pattern: 2, 4, 6, 8, what comes next?", "media": null },
+      "options": [
+        { "id": "A", "text": "9", "media": null },
+        { "id": "B", "text": "10", "media": null },
+        { "id": "C", "text": "11", "media": null },
+        { "id": "D", "text": "12", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Setiap langkah bertambah 2: 8 + 2 = ?",
+      "explanation": "2, 4, 6, 8, 10 (adding 2 each time)."
+    },
+    {
+      "id": "math-koala-p-012",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["patterns", "shapes"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Look at the pattern of shapes: ○ △ □ ○ △ □ ○ __? What shape comes next?", "ttsText": "Look at the pattern: Circle, Triangle, Square, Circle, Triangle, Square, Circle. What shape comes next?", "media": null },
+      "options": [
+        { "id": "A", "text": "○ (Circle)", "media": null },
+        { "id": "B", "text": "△ (Triangle)", "media": null },
+        { "id": "C", "text": "□ (Square)", "media": null },
+        { "id": "D", "text": "☆ (Star)", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Polanya berulang tiap 3 bentuk: Lingkaran, Segitiga, Persegi.",
+      "explanation": "After Circle (○) comes Triangle (△)."
+    },
+    {
+      "id": "math-koala-p-013",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["ordering", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Five children are lining up to buy ice cream at Bondi Beach. Tom is the second person. Sarah is behind Tom. What position is Sarah in?", "ttsText": "Five children are lining up. Tom is the second person and Sarah is right behind Tom. What position is Sarah in?", "media": null },
+      "options": [
+        { "id": "A", "text": "1st", "media": null },
+        { "id": "B", "text": "2nd", "media": null },
+        { "id": "C", "text": "3rd", "media": null },
+        { "id": "D", "text": "4th", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Tom di posisi ke-2 (2nd), Sarah tepat di belakangnya (posisi ke-3).",
+      "explanation": "Behind the 2nd person is the 3rd position."
+    },
+    {
+      "id": "math-koala-p-014",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["calendar", "time"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "If today is Friday, what day will it be in 2 days?", "ttsText": "If today is Friday, what day will it be in 2 days?", "media": null },
+      "options": [
+        { "id": "A", "text": "Saturday", "media": null },
+        { "id": "B", "text": "Sunday", "media": null },
+        { "id": "C", "text": "Monday", "media": null },
+        { "id": "D", "text": "Tuesday", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Friday = Jumat. 1 hari lagi Saturday (Sabtu), 2 hari lagi ...",
+      "explanation": "Friday + 2 days = Sunday."
+    },
+    {
+      "id": "math-koala-p-015",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["comparison", "measurement"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Which object is the heaviest?", "ttsText": "Which object is the heaviest? A Koala, an Apple, a Car, or a Pencil?", "media": null },
+      "options": [
+        { "id": "A", "text": "A Koala", "media": null },
+        { "id": "B", "text": "An Apple", "media": null },
+        { "id": "C", "text": "A Car", "media": null },
+        { "id": "D", "text": "A Pencil", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "'Heaviest' artinya paling berat.",
+      "explanation": "A Car is heavier than a Koala, an Apple, or a Pencil."
+    },
+    {
+      "id": "math-koala-p-016",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["logic", "observation"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The Kookaburra is in the middle square. If it flies one square UP and one square RIGHT, where is it now?",
+        "ttsText": "The Kookaburra is in the middle square. If it flies one square up and one square right, where is it now?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q16-grid.webp", "alt": "3x3 grid with Kookaburra in the center" }
+      },
+      "options": [
+        { "id": "A", "text": "Top Left", "media": null },
+        { "id": "B", "text": "Top Right", "media": null },
+        { "id": "C", "text": "Bottom Left", "media": null },
+        { "id": "D", "text": "Bottom Right", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Dari tengah: naik 1 ke atas (Top), lalu geser 1 ke kanan (Right).",
+      "explanation": "One square UP and one square RIGHT reaches the Top Right square."
+    },
+    {
+      "id": "math-koala-p-017",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["shapes", "logic"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "Identify the odd one out.", "ttsText": "Identify the odd one out: Triangle, Square, Rectangle, or Ball?", "media": null },
+      "options": [
+        { "id": "A", "text": "Triangle", "media": null },
+        { "id": "B", "text": "Square", "media": null },
+        { "id": "C", "text": "Rectangle", "media": null },
+        { "id": "D", "text": "Ball", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Triangle, Square, dan Rectangle adalah bangun datar bersisi lurus.",
+      "explanation": "Ball is a 3D round object (sphere), whereas Triangle, Square, and Rectangle are 2D flat polygons."
+    },
+    {
+      "id": "math-koala-p-018",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["geometry", "observation"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "There are some blocks stacked up. If you look from the top, what shape do you see?", "ttsText": "There are some cubic blocks stacked up. If you look from the top, what shape do you see?", "media": null },
+      "options": [
+        { "id": "A", "text": "A line", "media": null },
+        { "id": "B", "text": "A square", "media": null },
+        { "id": "C", "text": "A triangle", "media": null },
+        { "id": "D", "text": "A circle", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Bagian atas balok/kubus mainan yang ditumpuk berbentuk persegi.",
+      "explanation": "Looking from the top of stacked cube blocks shows a square."
+    },
+    {
+      "id": "math-koala-p-019",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["logic", "comparison"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": { "text": "Jack has more Tim Tam biscuits than Jill. Jill has more Tim Tams than Mark. Who has the least Tim Tams?", "ttsText": "Jack has more biscuits than Jill. Jill has more than Mark. Who has the least?", "media": null },
+      "options": [
+        { "id": "A", "text": "Jack", "media": null },
+        { "id": "B", "text": "Jill", "media": null },
+        { "id": "C", "text": "Mark", "media": null },
+        { "id": "D", "text": "Cannot be determined", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "'Least' artinya paling sedikit. Urutannya: Jack > Jill > Mark.",
+      "explanation": "Since Jack > Jill > Mark, Mark has the least Tim Tams."
+    },
+    {
+      "id": "math-koala-p-020",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["geometry", "counting", "subtraction"],
+      "difficulty": 3,
+      "lang": "en-US",
+      "prompt": { "text": "How many cubes are in a 2×2×2 cube with one corner missing?", "ttsText": "How many small cubes are in a 2 by 2 by 2 cube with one corner missing?", "media": null },
+      "options": [
+        { "id": "A", "text": "6", "media": null },
+        { "id": "B", "text": "7", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Kubus 2×2×2 penuh berisi 4 di bawah + 4 di atas = 8 kubus. Jika hilang 1 pojok, sisa berapa?",
+      "explanation": "A full 2×2×2 cube has 8 small cubes. Removing 1 corner leaves 8 − 1 = 7 cubes."
+    },
+    {
+      "id": "math-koala-p-021",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the roof of the Sydney Opera House. The sails look like triangles. If you can see 3 big sails and 2 small sails, how many sails are there in total?",
+        "ttsText": "If you can see 3 big sails and 2 small sails on the Sydney Opera House, how many sails are there in total?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q21-opera.webp", "alt": "Sydney Opera House aerial view" }
+      },
+      "options": [
+        { "id": "A", "text": "4", "media": null },
+        { "id": "B", "text": "5", "media": null },
+        { "id": "C", "text": "6", "media": null },
+        { "id": "D", "text": "7", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung 3 + 2!",
+      "explanation": "3 + 2 = 5 sails in total."
+    },
+    {
+      "id": "math-koala-p-022",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["subtraction", "time", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Koalas love to sleep! A baby koala sleeps for 20 hours a day. How many hours is it AWAKE in one day? (Hint: 1 day = 24 hours.)",
+        "ttsText": "A baby koala sleeps for 20 hours a day. How many hours is it awake in one day?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q22-koala.webp", "alt": "Sleeping baby koala" }
+      },
+      "options": [
+        { "id": "A", "text": "2 hours", "media": null },
+        { "id": "B", "text": "3 hours", "media": null },
+        { "id": "C", "text": "4 hours", "media": null },
+        { "id": "D", "text": "5 hours", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Hitung 24 − 20!",
+      "explanation": "24 − 20 = 4 hours awake."
+    },
+    {
+      "id": "math-koala-p-023",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "In a wildlife park, there are 10 animals. 4 are Kangaroos, 3 are Wombats, and the rest are Koalas. How many Koalas are there?",
+        "ttsText": "In a wildlife park, there are 10 animals. 4 are Kangaroos, 3 are Wombats, and the rest are Koalas. How many Koalas are there?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q23-animals.webp", "alt": "Animals in Australia chart" }
+      },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "3", "media": null },
+        { "id": "C", "text": "4", "media": null },
+        { "id": "D", "text": "5", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "Kanguru + Wombat = 4 + 3 = 7. Sisanya dari 10 adalah Koala!",
+      "explanation": "10 − 4 − 3 = 3 Koalas."
+    },
+    {
+      "id": "math-koala-p-024",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["multiplication", "word-problem"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Nemo the clownfish swims past 3 corals. Dory swims past double the amount of corals that Nemo did. How many corals did Dory swim past?",
+        "ttsText": "Nemo swims past 3 corals. Dory swims past double the amount of corals that Nemo did. How many corals did Dory swim past?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q24-nemo.webp", "alt": "Clownfish near coral" }
+      },
+      "options": [
+        { "id": "A", "text": "3", "media": null },
+        { "id": "B", "text": "5", "media": null },
+        { "id": "C", "text": "6", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "'Double' artinya dua kali lipat: 3 × 2 = ?",
+      "explanation": "Double of 3 is 3 + 3 = 6 corals."
+    },
+    {
+      "id": "math-koala-p-025",
+      "source": { "competition": "KOALA", "year": 2026, "paper": "KMO A Preliminary Heat Round" },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "To help the forest after a fire, students are planting gumtrees. Class A plants 10 trees. Class B plants 5 more trees than Class A. How many trees did Class B plant?",
+        "ttsText": "Class A plants 10 trees. Class B plants 5 more trees than Class A. How many trees did Class B plant?",
+        "media": { "type": "image", "src": "./assets/diagrams/math/koala-math-p-q25-forest.webp", "alt": "Forest fire recovery" }
+      },
+      "options": [
+        { "id": "A", "text": "5", "media": null },
+        { "id": "B", "text": "10", "media": null },
+        { "id": "C", "text": "15", "media": null },
+        { "id": "D", "text": "20", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "ai-verified" },
+      "hint": "'5 more trees than Class A' artinya 10 + 5.",
+      "explanation": "10 + 5 = 15 trees."
+    }
+  ]
+}

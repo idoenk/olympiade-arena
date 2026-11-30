@@ -1,0 +1,2202 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-seamo",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — SEAMO Paper K (2023–2025)",
+  "subtitle": "Olimpiade Internasional SEAMO Paper K (Pola, Geometri, Aljabar Gambar & Logika)",
+  "questions": [
+    {
+      "id": "math-seamo-k23-001",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun kubus biru terdiri dari 4 kubus kecil. Berapa banyak kubus kecil pada bangun merah?",
+        "ttsText": "Bangun biru terdiri dari empat kubus kecil. Berapa banyak kubus kecil pada bangun merah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q01.webp",
+          "alt": "Susunan 4 kubus biru dan susunan kubus merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung lapisan bawah dulu (jangan lupa kubus yang tertutup di bawah kubus paling atas!), lalu tambah 1 kubus di atas.",
+      "explanation": "Lapisan bawah memiliki 5 kubus kecil (4 membentuk alas 2×2 ditambah 1 menonjol di depan kiri), dan lapisan atas ada 1 kubus, jadi totalnya 5 + 1 = 6 kubus."
+    },
+    {
+      "id": "math-seamo-k23-002",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lanjutkan pola bilangan berikut: 1, 1, 2, 3, 5, (...)",
+        "ttsText": "Lanjutkan pola bilangan satu, satu, dua, tiga, lima, lalu angka berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap bilangan adalah jumlah dua bilangan di depannya: 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5.",
+      "explanation": "Ini adalah pola Fibonacci: setiap angka didapat dari menjumlahkan dua angka sebelumnya, jadi 3 + 5 = 8."
+    },
+    {
+      "id": "math-seamo-k23-003",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "1 potongan menghasilkan 2 bagian pizza, 2 potongan menghasilkan 4 bagian. Berapa banyak bagian pizza pada gambar ketiga?",
+        "ttsText": "Hitung jumlah potongan pizza yang terbentuk oleh tiga garis potong pada gambar ketiga!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q03.webp",
+          "alt": "Tiga pizza dipotong 1 garis, 2 garis, dan 3 garis"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan baik-baik! Garis miring ketiga tidak melewati titik tengah, sehingga memotong 3 daerah saja (termasuk potongan segitiga kecil di dekat tengah).",
+      "explanation": "Hitung setiap daerah pada pizza ketiga: ada 1 daerah di kiri atas, lalu 3 daerah lainnya masing-masing terbelah 2 (2 + 2 + 2), sehingga totalnya 1 + 6 = 7 bagian."
+    },
+    {
+      "id": "math-seamo-k23-004",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan persamaan kotak warna pada gambar! Berapakah hasil penjumlahan kotak merah muda ditambah kotak biru?",
+        "ttsText": "Cari nilai kotak merah muda dan kotak biru, lalu jumlahkan keduanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q04.webp",
+          "alt": "Persamaan penjumlahan dengan kotak merah muda dan kotak biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Baris 1: 2 + 5 = 7, agar jadi 12 kotak merah muda = 5. Baris 2: 4 + 3 = 7, agar jadi 9 kotak biru = 2.",
+      "explanation": "Kotak merah muda = 12 - 7 = 5, dan kotak biru = 9 - 7 = 2. Jadi 5 + 2 = 7."
+    },
+    {
+      "id": "math-seamo-k23-005",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar bunga dan daun! Berapakah nilai 1 bunga + 1 daun?",
+        "ttsText": "Perhatikan persamaan bunga dan daun pada gambar! Berapa nilai satu bunga ditambah satu daun?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q05.webp",
+          "alt": "Persamaan aljabar gambar bunga merah dan daun hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Coba gabungkan kedua baris: (2 bunga + 1 daun) + (1 bunga + 2 daun) = 3 bunga + 3 daun = 18 + 15 = 33!",
+      "explanation": "Jika kedua persamaan dijumlahkan, 3 bunga + 3 daun = 33, sehingga 1 bunga + 1 daun = 33 ÷ 3 = 11 (Bunga = 7, Daun = 4)."
+    },
+    {
+      "id": "math-seamo-k23-006",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "observation",
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Potongan lingkaran manakah yang tepat untuk menutup lubang putih pada papan warna di atas?",
+        "ttsText": "Pilih potongan lingkaran yang cocok untuk menutup lubang putih pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q06-main.webp",
+          "alt": "Papan pola bata warna-warni berlubang lingkaran"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k23-q06-a.webp",
+            "alt": "Potongan lingkaran pilihan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k23-q06-b.webp",
+            "alt": "Potongan lingkaran pilihan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k23-q06-c.webp",
+            "alt": "Potongan lingkaran pilihan C"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cocokkan warna di tepi lubang: bagian kanan atas menyentuh hijau zaitun, kiri tengah merah muda lalu biru dan merah.",
+      "explanation": "Hanya potongan A yang semua garis dan warnanya menyambung persis dengan tepi lubang (ungu di kiri atas, hijau zaitun di kanan atas, biru-merah di tengah)."
+    },
+    {
+      "id": "math-seamo-k23-007",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Angka pada lingkaran bertambah tetap mengikuti pola (4, 8, 12, ...). Angka berapakah yang tepat untuk tanda '?'?",
+        "ttsText": "Ikuti pola angka pada lingkaran empat, delapan, dua belas, sampai tanda tanya! Angka berapakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q07.webp",
+          "alt": "Deretan lingkaran berwarna berisi kelipatan 4 hingga tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "44",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "46",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "48",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap langkah bertambah 4! Lanjutkan setelah 32: 36, 40, lalu ...",
+      "explanation": "Pola kelipatan 4: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44. Jadi tanda '?' adalah 44."
+    },
+    {
+      "id": "math-seamo-k23-008",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "algebra",
+        "multiplication"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Carilah bilangan pengganti tanda '?':  ? × 2 + 4 − 1 = 27",
+        "ttsText": "Tanda tanya dikali dua ditambah empat dikurangi satu sama dengan dua puluh tujuh. Berapa nilai tanda tanya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung mundur dari 27: tambah 1 jadi 28, kurangi 4 jadi 24, lalu bagi 2!",
+      "explanation": "? × 2 + 3 = 27, maka ? × 2 = 24, sehingga ? = 24 ÷ 2 = 12."
+    },
+    {
+      "id": "math-seamo-k23-009",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola perubahan posisi titik hitam, titik putih, dan kotak pada 3 gambar di atas! Gambar manakah yang tepat untuk menggantikan tanda '?'?",
+        "ttsText": "Amati perubahan arah titik hitam dan titik putih! Gambar manakah yang melanjutkan pola?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q09-main.webp",
+          "alt": "Tiga gambar berpola dengan titik hitam, titik putih, dan kotak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k23-q09-a.webp",
+            "alt": "Pola pilihan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k23-q09-b.webp",
+            "alt": "Pola pilihan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k23-q09-c.webp",
+            "alt": "Pola pilihan C"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Titik hitam berputar searah jarum jam: atas -> kanan -> bawah -> kiri! Sementara titik putih bergantian kanan-atas dan kiri-atas.",
+      "explanation": "Pada langkah ke-4, titik hitam berpindah ke kiri dan titik putih berada di kiri atas, sesuai dengan gambar C."
+    },
+    {
+      "id": "math-seamo-k23-010",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Huruf A sampai G disusun berulang dari kiri ke kanan, baris demi baris. Huruf apakah yang menempati kotak bertanda '?'?",
+        "ttsText": "Huruf A sampai G diulang dari kiri ke kanan tiap baris. Huruf apakah pada kotak bertanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q10.webp",
+          "alt": "Susunan kotak huruf A sampai G berpola dengan satu tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "C",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "D",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "F",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Baris 1: A B C D E. Baris 2: F G A B C. Lanjutkan ke baris 3: D, E, F, G, A, lalu baris 4!",
+      "explanation": "Baris 3 adalah D, E, F, G, A. Maka baris 4 dimulai dari B lalu C, sehingga kotak '?' berisi huruf C."
+    },
+    {
+      "id": "math-seamo-k23-011",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "multiplication"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Temukan aturan angka pada dua segitiga pertama! Berapakah angka yang menggantikan tanda '?'?",
+        "ttsText": "Perhatikan pola angka pada segitiga hijau dan merah! Berapa angka pada segitiga kuning?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q11.webp",
+          "alt": "Tiga segitiga berisi angka: 4-5-18, 3-4-14, dan 7-6-?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan angka atas dan kiri bawah, lalu kalikan 2: (4 + 5) × 2 = 18 dan (3 + 4) × 2 = 14.",
+      "explanation": "Polanya adalah (atas + kiri bawah) × 2 = kanan bawah. Maka (7 + 6) × 2 = 13 × 2 = 26."
+    },
+    {
+      "id": "math-seamo-k23-012",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "logic",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setiap titik di tiap kolom memiliki nilai berbeda. Perhatikan ketiga contoh (2, 4, dan 10), lalu hitung nilai gambar bertanda '?'!",
+        "ttsText": "Setiap kolom pada tangga memiliki nilai titik berbeda. Hitung total nilai pada gambar bertanda tanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q12.webp",
+          "alt": "Empat tangga kotak bertitik bernilai 2, 4, 10, dan ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat gambar ke-1 (2 titik kolom kiri = 2) dan gambar ke-3 (1 titik kolom tengah + 1 titik kolom kanan = 10). Gambar '?' adalah gabungan keduanya!",
+      "explanation": "Kolom 1 bernilai 1 per titik (2×1 = 2), kolom 2 bernilai 3 (1 + 3 = 4), dan kolom 3 bernilai 7 (3 + 7 = 10). Maka gambar '?' = (2 × 1) + 3 + 7 = 12."
+    },
+    {
+      "id": "math-seamo-k23-013",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "multiplication"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan angka di jendela dan roda dua mobil pertama! Berapakah angka yang tepat untuk tanda '?' pada mobil ketiga?",
+        "ttsText": "Temukan pola angka pada jendela dan roda mobil! Berapa angka pengganti tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q13.webp",
+          "alt": "Tiga mobil merah berisi angka pada jendela dan rodanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "22",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan angka jendela depan dan kedua roda, lalu kalikan 2: (1 + 2 + 3) × 2 = 12!",
+      "explanation": "Polanya: (jendela depan + roda depan + roda belakang) × 2 = jendela belakang. Cek mobil 2: (2+3+4)×2 = 18. Mobil 3: (3+5+2)×2 = 20."
+    },
+    {
+      "id": "math-seamo-k23-014",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "logic",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setiap gambar mewakili satu angka. Berdasarkan dua baris pertama (354 dan 543), bilangan apakah yang diwakili baris ketiga?",
+        "ttsText": "Setiap bentuk mewakili satu angka. Tentukan bilangan tiga digit pada baris ketiga!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q14.webp",
+          "alt": "Tabel tiga simbol yang membentuk kode bilangan 354, 543, dan ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "345",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "354",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "435",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "534",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Dari baris 1: tanda silang = 3, lingkaran kuning = 5, segitiga hijau = 4.",
+      "explanation": "Urutan baris ke-3 adalah silang (3), segitiga hijau (4), lingkaran kuning (5), sehingga membentuk 345."
+    },
+    {
+      "id": "math-seamo-k23-015",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2023,
+        "paper": "SEAMO 2023 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ikuti contoh cara menghitung semua persegi panjang (termasuk persegi) pada 3 gambar pertama! Berapa total persegi panjang pada gambar bentuk tanda tambah di bawah?",
+        "ttsText": "Hitung seluruh persegi panjang yang dapat dibentuk dari bangun berbentuk tanda tambah di bagian bawah!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k23-q15.webp",
+          "alt": "Contoh menghitung persegi panjang dan bangun tanda tambah 5 kotak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung satuan (5), gabungan 2 kotak mendatar (2) dan 3 kotak mendatar (1), lalu gabungan 2 kotak tegak (2) dan 3 kotak tegak (1).",
+      "explanation": "Ada 5 persegi satuan + 2 gabungan (1×2) mendatar + 1 gabungan (1×3) mendatar + 2 gabungan (2×1) tegak + 1 gabungan (3×1) tegak = 11 persegi panjang."
+    },
+    {
+      "id": "math-seamo-k25-001",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada setiap baris, gambar kolom 1 dan kolom 2 digabung menjadi gambar kolom 3. Gambar manakah yang menggantikan tanda '?'?",
+        "ttsText": "Gabungkan gambar kolom pertama dan kedua pada baris ketiga! Pilihan manakah yang tepat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q01-main.webp",
+          "alt": "Matriks penggabungan bentuk geometri 3 baris"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q01-a.webp",
+            "alt": "Dua persegi bersarang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q01-b.webp",
+            "alt": "Segitiga dengan tiga garis bertemu di tengah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q01-c.webp",
+            "alt": "Lingkaran dengan tanda silang"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kolom 1 baris 3 adalah segitiga, kolom 2 adalah 3 garis yang berpotongan di tengah. Jika ditumpuk jadi satu, berbentuk apa?",
+      "explanation": "Menggabungkan segitiga dengan tiga garis berpotongan di tengah menghasilkan gambar B."
+    },
+    {
+      "id": "math-seamo-k25-002",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "multiplication"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Temukan pola bilangan pada lingkaran besar di tengah! Berapakah angka pengganti tanda '?'?",
+        "ttsText": "Amati pola angka di lingkaran tengah pada dua gambar pertama, lalu cari angka pengganti tanda tanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q02.webp",
+          "alt": "Tiga diagram lingkaran angka: tengah 9, 25, dan ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan angka atas dan kiri bawah, lalu kalikan dengan angka kanan bawah: (2 + 1) × 3 = 9!",
+      "explanation": "Polanya: (atas + kiri bawah) × kanan bawah = tengah. Cek gambar 2: (2 + 3) × 5 = 25. Gambar 3: (6 + 4) × 3 = 30."
+    },
+    {
+      "id": "math-seamo-k25-003",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "counting",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung dengan teliti! Ada berapa banyak bentuk lingkaran (○) di dalam kotak?",
+        "ttsText": "Ada berapa banyak bentuk lingkaran di dalam kotak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q03.webp",
+          "alt": "Kotak berisi campuran bentuk persegi, segitiga, dan lingkaran"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung hanya bentuk lingkaran saja dari atas ke bawah, abaikan persegi dan segitiga!",
+      "explanation": "Di bagian atas-tengah ada 4 lingkaran dan di barisan bawah ada 3 lingkaran, jadi totalnya 4 + 3 = 7 lingkaran."
+    },
+    {
+      "id": "math-seamo-k25-004",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "logic",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua lingkaran yang saling bersentuhan tidak boleh berwarna sama (hanya menggunakan warna yang ada pada gambar: Biru, Merah Muda, Hijau). Warna apakah lingkaran bertanda '?'?",
+        "ttsText": "Lingkaran yang bersentuhan tidak boleh berwarna sama. Warna apakah lingkaran bertanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q04.webp",
+          "alt": "Sekelompok lingkaran warna bersentuhan dengan satu lingkaran bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Biru",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Merah Muda",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kuning",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lingkaran '?' bersentuhan dengan lingkaran Hijau dan lingkaran Biru. Warna apa yang tersisa di gambar itu?",
+      "explanation": "Pada gambar hanya ada 3 warna (Biru, Hijau, Merah Muda). Karena lingkaran '?' menyentuh Hijau dan Biru, warnanya harus Merah Muda."
+    },
+    {
+      "id": "math-seamo-k25-005",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola angka pada setiap baris tabel! Bilangan berapakah yang menggantikan tanda '?'?",
+        "ttsText": "Perhatikan pola tiap baris: dua, empat, tujuh; lima, tujuh, sepuluh; sebelas, tiga belas, lalu berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q05.webp",
+          "alt": "Tabel angka 3 baris: 2-4-7, 5-7-10, 11-13-?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pada setiap baris, dari kolom 1 ke 2 ditambah 2, lalu dari kolom 2 ke 3 ditambah 3!",
+      "explanation": "2 (+2) -> 4 (+3) -> 7; 5 (+2) -> 7 (+3) -> 10; maka 11 (+2) -> 13 (+3) -> 16."
+    },
+    {
+      "id": "math-seamo-k25-006",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "addition",
+        "patterns"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil penjumlahan berikut: 3 + 5 + 7 + 9 + 11 + 13 = ?",
+        "ttsText": "Hitung tiga ditambah lima ditambah tujuh ditambah sembilan ditambah sebelas ditambah tiga belas!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "44",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "48",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pasangkan angka depan dan belakang: (3 + 13) = 16, (5 + 11) = 16, (7 + 9) = 16!",
+      "explanation": "Ada 3 pasang bilangan yang masing-masing berjumlah 16: 16 + 16 + 16 = 48."
+    },
+    {
+      "id": "math-seamo-k25-007",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "algebra"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika 5 ⊕ 6 = 9, 4 ⊕ 5 = 7, dan 8 ⊕ 7 = 13, berapakah hasil dari 9 ⊕ 6 = ?",
+        "ttsText": "Perhatikan aturan simbol khusus: lima operasi enam sama dengan sembilan, empat operasi lima sama dengan tujuh, delapan operasi tujuh sama dengan tiga belas. Berapa sembilan operasi enam?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Coba jumlahkan kedua angka lalu kurangi 2: 5 + 6 − 2 = 9, 4 + 5 − 2 = 7!",
+      "explanation": "Aturan simbol ⊕ adalah (angka pertama + angka kedua) − 2. Jadi 9 ⊕ 6 = 9 + 6 − 2 = 13."
+    },
+    {
+      "id": "math-seamo-k25-008",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Potongan oval manakah yang tepat untuk melengkapi lubang putih pada gambar serangga di atas?",
+        "ttsText": "Pilih potongan oval yang paling cocok untuk menutup lubang putih pada gambar serangga!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q08-main.webp",
+          "alt": "Gambar serangga dengan lubang berbentuk oval putih di tengah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q08-a.webp",
+            "alt": "Potongan oval pilihan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q08-b.webp",
+            "alt": "Potongan oval pilihan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q08-c.webp",
+            "alt": "Potongan oval pilihan C"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cocokkan posisi ujung sayap kupu-kupu di kiri atas, ekor merah capung di atas, dan dua antena kumbang hitam di bawah.",
+      "explanation": "Hanya potongan C yang sudut sayap kupu-kupu, ekor capung, dan posisi sepasang antena kumbang hitamnya tepat menyambung."
+    },
+    {
+      "id": "math-seamo-k25-010",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa banyak seluruh persegi yang ada pada papan kotak 3 × 3 ini?",
+        "ttsText": "Berapa banyak seluruh persegi pada papan kotak tiga kali tiga ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q10.webp",
+          "alt": "Papan grid persegi ukuran 3 kali 3"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jangan lupa menghitung persegi ukuran 1×1, ukuran 2×2, dan 1 persegi paling besar 3×3!",
+      "explanation": "Persegi 1×1 ada 9, persegi 2×2 ada 4, dan persegi 3×3 ada 1. Total = 9 + 4 + 1 = 14 persegi."
+    },
+    {
+      "id": "math-seamo-k25-011",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seorang anak berjalan ke rumah: 1 menit menempuh 40 meter, 2 menit menempuh 80 meter, 3 menit menempuh 120 meter. Berapa meter jarak yang ditempuh dalam 12 menit?",
+        "ttsText": "Satu menit menempuh empat puluh meter, dua menit delapan puluh meter. Berapa meter dalam dua belas menit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q11.webp",
+          "alt": "Ilustrasi anak berjalan menuju rumah dengan tabel jarak per menit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "240",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "360",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "480",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap 1 menit bertambah 40 meter, jadi hitung 12 × 40 (atau 3 menit = 120 meter dikali 4!).",
+      "explanation": "12 menit = 12 × 40 meter = 480 meter."
+    },
+    {
+      "id": "math-seamo-k25-012",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan 5 gambar secara berurutan (baris atas kiri ke kanan, lalu baris bawah kiri ke kanan). Gambar manakah yang melanjutkan pola di tempat '?'?",
+        "ttsText": "Amati pola urutan lima gambar secara berurutan! Gambar manakah yang tepat menggantikan tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q12-main.webp",
+          "alt": "Urutan 5 gambar berpola dengan satu tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q12-a.webp",
+            "alt": "Gambar pilihan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q12-b.webp",
+            "alt": "Gambar pilihan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k25-q12-c.webp",
+            "alt": "Gambar pilihan C"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat arah tangkai bulatannya berayun seperti bandul: Kiri -> Atas -> Kanan -> Atas -> Kiri -> selanjutnya ke mana?",
+      "explanation": "Pola ayunannya adalah Kiri (●), Atas (○), Kanan (●), Atas (○), Kiri (●), maka gambar ke-6 kembali ke Atas (○) sesuai pilihan A."
+    },
+    {
+      "id": "math-seamo-k25-013",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "algebra",
+        "multiplication"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan timbangan hewan! 1 beruang sama berat dengan 2 harimau, dan 1 harimau sama berat dengan 3 rusa. Berapa ekor rusa yang sama berat dengan 1 beruang?",
+        "ttsText": "Satu beruang sama berat dengan dua harimau, satu harimau sama berat dengan tiga rusa. Satu beruang sama berat dengan berapa rusa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q13.webp",
+          "alt": "Tiga timbangan seimbang berisi beruang, harimau, dan rusa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ganti masing-masing dari 2 harimau itu dengan 3 ekor rusa: 3 + 3!",
+      "explanation": "1 beruang = 2 harimau = 2 × 3 rusa = 6 ekor rusa."
+    },
+    {
+      "id": "math-seamo-k25-014",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "logic",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa banyak jalur berbeda dari titik A ke titik B (tanpa berbalik arah)?",
+        "ttsText": "Ada berapa banyak jalur berbeda dari titik A ke titik B tanpa berbalik arah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q14.webp",
+          "alt": "Peta jalur oval dari titik A ke titik B"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ada 2 jalur lengkung luar (atas dan bawah), ditambah jalur lewat oval tengah yang punya jembatan vertikal di tengahnya!",
+      "explanation": "Jalur luar ada 2 (atas & bawah). Lewat oval tengah ada 4 jalur: atas-atas, atas-turun-bawah, bawah-bawah, bawah-naik-atas. Total = 2 + 4 = 6 jalur."
+    },
+    {
+      "id": "math-seamo-k25-015",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2025,
+        "paper": "SEAMO 2025 Paper K"
+      },
+      "topics": [
+        "time",
+        "patterns"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan waktu pada 4 jam pertama (09.00, 09.35, 10.10, 10.45)! Pukul berapakah yang ditunjukkan pada jam kelima bertanda '?'?",
+        "ttsText": "Amati pola waktu pada keempat jam! Pukul berapakah pada jam kelima?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k25-q15.webp",
+          "alt": "Lima gambar jam analog berpola dengan jam kelima bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11.20 pagi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12.15 malam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1.00 siang",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung selisih antar jam: dari 09.00 ke 09.35 bertambah 35 menit! Tambahkan 35 menit dari 10.45.",
+      "explanation": "Setiap jam bertambah 35 menit: 09.00 -> 09.35 -> 10.10 -> 10.45 -> 11.20 pagi (11.20 A.M.)."
+    },
+    {
+      "id": "math-seamo-k24-001",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan jumlah angka pada setiap baris tabel 3 × 3 ini! Angka berapakah yang menggantikan tanda '?'?",
+        "ttsText": "Perhatikan jumlah angka tiap baris pada kotak tiga kali tiga! Angka berapa yang tepat untuk tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q01.webp",
+          "alt": "Tabel 3x3 berisi 5-2-2, 6-1-2, dan 7-2-?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan tiap baris: 5 + 2 + 2 = 9, lalu 6 + 1 + 2 = 9. Agar baris ke-3 juga 9, 7 + 2 + ? = 9!",
+      "explanation": "Setiap baris berjumlah 9. Karena 7 + 2 = 9, maka angka yang hilang adalah 0."
+    },
+    {
+      "id": "math-seamo-k24-002",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manik-manik disusun berulang dengan pola warna: Kuning (1), Hijau (2), Biru (3), Cokelat (4). Warna apakah manik-manik ke-22?",
+        "ttsText": "Manik-manik disusun berulang Kuning, Hijau, Biru, Cokelat. Warna apakah manik-manik kedua puluh dua?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q02.webp",
+          "alt": "Untaian manik-manik berpola kuning, hijau, biru, cokelat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kuning",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hijau",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Biru",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Polanya berulang setiap 4 manik-manik (4, 8, 12, 16, 20 semuanya Cokelat). Hitung maju 2 langkah setelah 20!",
+      "explanation": "22 ÷ 4 = 5 sisa 2. Manik-manik ke-20 berwarna Cokelat, ke-21 Kuning, dan ke-22 Hijau."
+    },
+    {
+      "id": "math-seamo-k24-003",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam pada gambar (sore hari)?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q03.webp",
+          "alt": "Jam analog menunjukkan pukul 2 lewat 20 menit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2.20 siang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2.15 siang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4.10 sore",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jarum pendek di antara 2 dan 3 (pukul 2 lewat), jarum panjang menunjuk tepat ke angka 4 (4 × 5 = 20 menit).",
+      "explanation": "Jarum pendek melewati angka 2 dan jarum panjang di angka 4 (20 menit), jadi pukul 2.20 siang (2.20 pm)."
+    },
+    {
+      "id": "math-seamo-k24-004",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan persamaan kotak merah muda dan lingkaran biru! Berapakah hasil penjumlahan kotak + lingkaran?",
+        "ttsText": "Cari nilai kotak merah muda dan lingkaran biru pada gambar, lalu jumlahkan keduanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q04.webp",
+          "alt": "Persamaan aljabar kotak merah muda dan lingkaran biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Baris 1: 5 + 3 = 8, agar jadi 13 kotak = 5. Baris 2: 4 + 2 = 6, agar jadi 9 lingkaran = 3.",
+      "explanation": "Kotak merah muda = 13 − 8 = 5, lingkaran biru = 9 − 6 = 3. Jadi 5 + 3 = 8."
+    },
+    {
+      "id": "math-seamo-k24-005",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Temukan aturan angka di tengah segitiga! Bilangan berapakah yang hilang pada segitiga ketiga?",
+        "ttsText": "Temukan pola angka di tengah segitiga! Berapakah angka pengganti tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q05.webp",
+          "alt": "Tiga segitiga berpola: tengah 9, 17, dan ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Coba jumlahkan ketiga angka di sudut segitiga: 1 + 5 + 3 = 9 dan 3 + 10 + 4 = 17!",
+      "explanation": "Angka di tengah adalah jumlah ketiga sudutnya: 5 + 9 + 6 = 20."
+    },
+    {
+      "id": "math-seamo-k24-006",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "logic",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setiap titik di tiap kolom tangga memiliki nilai tetap. Berdasarkan ketiga contoh (4, 10, dan 18), berapakah nilai gambar bertanda '?'?",
+        "ttsText": "Setiap kolom pada tangga memiliki nilai titik tetap. Hitung nilai total pada gambar bertanda tanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q06.webp",
+          "alt": "Empat tangga kotak bertitik bernilai 4, 10, 18, dan ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kolom 1 punya 2 titik bernilai 4 (berarti 1 titik = 2). Cari nilai titik kolom 2 dan 3, lalu perhatikan ada 3 titik di kolom 1 pada gambar '?'!",
+      "explanation": "Kolom 1 = 2 per titik (2×2 = 4), kolom 2 = 8 (2 + 8 = 10), kolom 3 = 10 (8 + 10 = 18). Pada gambar '?' ada 3 titik di kolom 1, 1 di kolom 2, dan 1 di kolom 3: (3 × 2) + 8 + 10 = 24."
+    },
+    {
+      "id": "math-seamo-k24-007",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "addition",
+        "patterns"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil penjumlahan bilangan genap berikut: 2 + 4 + 6 + 8 + 10 + 12 = ?",
+        "ttsText": "Hitung dua ditambah empat ditambah enam ditambah delapan ditambah sepuluh ditambah dua belas!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "38",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "42",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pasangkan ujung dengan ujung: (2 + 12) = 14, (4 + 10) = 14, (6 + 8) = 14!",
+      "explanation": "Ada 3 pasang bilangan yang masing-masing berjumlah 14: 14 + 14 + 14 = 42."
+    },
+    {
+      "id": "math-seamo-k24-008",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "patterns"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua lingkaran di kiri digabung menjadi gambar di kanan. Lingkaran manakah yang tepat untuk mengisi tanda '?'?",
+        "ttsText": "Gambar di kanan adalah gabungan dua lingkaran di kiri. Pilih lingkaran yang tepat untuk menggantikan tanda tanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q08-main.webp",
+          "alt": "Tiga baris penjumlahan gambar lingkaran dengan garis dan titik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q08-a.webp",
+            "alt": "Lingkaran pilihan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q08-b.webp",
+            "alt": "Lingkaran pilihan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q08-c.webp",
+            "alt": "Lingkaran pilihan C"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bandingkan gambar pertama dan hasil akhirnya: yang belum ada adalah garis miring kiri-atas ke kanan-bawah (\\) dan satu titik kuning di bagian kiri!",
+      "explanation": "Untuk melengkapi gambar hasil akhir pada baris ke-3, kita hanya perlu menambahkan garis diagonal \\ dan satu titik kuning di sebelah kiri (pilihan B)."
+    },
+    {
+      "id": "math-seamo-k24-009",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pasangan panah putih dan panah kuning pada tabel! Panah kuning manakah yang tepat untuk mengisi tanda '?'?",
+        "ttsText": "Perhatikan arah panah putih dan kuning pada tabel! Panah kuning manakah yang mengisi tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q09-main.webp",
+          "alt": "Tabel 2x3 berisi panah putih dan panah kuning dengan satu tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q09-a.webp",
+            "alt": "Panah kuning menunjuk ke kiri"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q09-b.webp",
+            "alt": "Panah kuning menunjuk ke atas"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q09-c.webp",
+            "alt": "Panah kuning menunjuk ke kanan"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Di baris atas, panah putih ke kanan berpasangan dengan panah kuning ke kanan. Di baris bawah ada panah putih ke kiri!",
+      "explanation": "Di baris bawah, panah putih menunjuk ke kiri sehingga pasangannya adalah panah kuning menunjuk ke kiri (pilihan A)."
+    },
+    {
+      "id": "math-seamo-k24-010",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar rumah di atas digambar bertahap dari kiri ke kanan dengan menambah garis. Gambar manakah yang tepat untuk tahap ketiga ('?')?",
+        "ttsText": "Perhatikan urutan menggambar rumah dari kiri ke kanan! Gambar manakah yang tepat untuk tahap ketiga?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q10-main.webp",
+          "alt": "Urutan 4 tahap menggambar bentuk rumah dengan tahap ketiga kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q10-a.webp",
+            "alt": "Tahap gambar pilihan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q10-b.webp",
+            "alt": "Tahap gambar pilihan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/seamo-k24-q10-c.webp",
+            "alt": "Tahap gambar pilihan C"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tahap ke-3 harus masih memiliki SEMUA garis dari tahap ke-2 (termasuk garis mendatar bawah atap dan dinding kiri) ditambah 1 garis baru!",
+      "explanation": "Pilihan B mempertahankan seluruh 6 garis dari tahap ke-2 dan menambahkan garis diagonal kedua (/), tinggal kurang dinding kanan untuk menjadi tahap ke-4."
+    },
+    {
+      "id": "math-seamo-k24-011",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan hubungan pasangan segitiga di baris atas (kiri dan kanan) lalu terapkan pada baris bawah! Angka berapakah pengganti '?'?",
+        "ttsText": "Bandingkan segitiga kiri dan kanan pada baris atas, lalu cari angka yang hilang di baris bawah!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q11.webp",
+          "alt": "Empat segitiga berisi angka di setiap sudutnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jumlahkan sudut yang seletak di baris atas: atas 6 + 1 = 7, kiri 5 + 2 = 7, kanan 4 + 3 = 7! Cek baris bawah: 1 + 2 = 3, 2 + 1 = 3!",
+      "explanation": "Pada baris atas, jumlah sudut yang bersesuaian selalu 7. Pada baris bawah, jumlahnya selalu 3 (1+2=3 dan 2+1=3), maka 1 + ? = 3 -> ? = 2."
+    },
+    {
+      "id": "math-seamo-k24-012",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lanjutkan pola bilangan dalam lingkaran: 2, 5, 10, ?",
+        "ttsText": "Temukan bilangan berikutnya pada pola dua, lima, sepuluh, lalu berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q12.webp",
+          "alt": "Empat lingkaran berisi angka 2, 5, 10, dan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat selisihnya: 2 ke 5 (+3), 5 ke 10 (+5). Berarti langkah berikutnya ditambah 7!",
+      "explanation": "Selisih antar bilangan bertambah 2 setiap langkah (+3, +5, +7), sehingga 10 + 7 = 17."
+    },
+    {
+      "id": "math-seamo-k24-013",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "addition",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah seluruh angka di dalam setiap lingkaran besar adalah sama. Angka berapakah yang menggantikan tanda '?'?",
+        "ttsText": "Setiap lingkaran besar memiliki jumlah angka yang sama. Berapakah angka pengganti tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q13.webp",
+          "alt": "Diagram Venn tiga lingkaran berisi angka 6, 3, 1, 5, 4, 2, dan ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung dulu jumlah angka di lingkaran paling atas: 6 + 3 + 1 + 5 = 15! Maka dua lingkaran bawah juga harus berjumlah 15.",
+      "explanation": "Lingkaran atas = 6 + 3 + 1 + 5 = 15. Lingkaran kiri bawah = 4 + 3 + 1 + ? = 15, jadi ? = 7 (cek kanan bawah: 2 + 5 + 1 + 7 = 15)."
+    },
+    {
+      "id": "math-seamo-k24-014",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "multiplication",
+        "measurement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seekor anjing menarik gerobak kecil: 1 menit sejauh 12 cm, 2 menit sejauh 24 cm. Berapa cm jarak yang ditempuh dalam 5 menit?",
+        "ttsText": "Satu menit menempuh dua belas sentimeter, dua menit dua puluh empat sentimeter. Berapa sentimeter dalam lima menit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q14.webp",
+          "alt": "Anjing menarik gerobak dengan tabel jarak 12 cm per menit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "48",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "50",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "72",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap 1 menit bertambah 12 cm: 12, 24, 36, 48, ...",
+      "explanation": "Dalam 5 menit, jaraknya adalah 5 × 12 cm = 60 cm."
+    },
+    {
+      "id": "math-seamo-k24-015",
+      "source": {
+        "competition": "SEAMO",
+        "year": 2024,
+        "paper": "SEAMO 2024 Paper K"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung dengan cermat! Berapa banyak seluruh segitiga yang terdapat pada gambar ini?",
+        "ttsText": "Berapa banyak seluruh segitiga yang terdapat pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/seamo-k24-q15.webp",
+          "alt": "Segitiga besar terbagi oleh garis mendatar dan dua garis silang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung segitiga kecil (5), segitiga gabungan 2 ruang di trapesium bawah (4), segitiga miring dari puncak atas (2), dan 1 segitiga paling besar!",
+      "explanation": "Ada 1 segitiga atas + 4 segitiga kecil di bagian bawah + 4 segitiga gabungan 2 ruang di bawah + 2 segitiga miring dari puncak atas + 1 segitiga besar utuh = 12 segitiga."
+    }
+  ]
+}

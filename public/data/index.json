@@ -1,37 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "d672a4e1ffe4",
-  "totalQuestions": 118,
-  "totalShards": 4,
+  "contentHash": "a5a1e799223c",
+  "totalQuestions": 1009,
+  "totalShards": 24,
   "subjects": {
     "english": {
-      "questionCount": 30,
-      "shardCount": 1,
+      "questionCount": 261,
+      "shardCount": 6,
       "gradeBands": [
-        "tk"
+        "tk",
+        "sd-1",
+        "sd-1-2"
       ],
       "competitions": [
+        "CEO",
+        "JSO",
+        "KMSI",
+        "KOALA",
         "YCM"
       ]
     },
     "math": {
-      "questionCount": 58,
-      "shardCount": 2,
+      "questionCount": 497,
+      "shardCount": 12,
       "gradeBands": [
         "tk",
-        "sd-1"
+        "sd-1",
+        "sd-1-2"
       ],
       "competitions": [
-        "CEO"
+        "CEO",
+        "JSO",
+        "KMSI",
+        "KOALA",
+        "SEAMO",
+        "WMI",
+        "YCM"
       ]
     },
     "science": {
-      "questionCount": 30,
-      "shardCount": 1,
+      "questionCount": 251,
+      "shardCount": 6,
       "gradeBands": [
-        "tk"
+        "tk",
+        "sd-1",
+        "sd-1-2"
       ],
       "competitions": [
+        "CEO",
+        "JSO",
+        "KMSI",
+        "KOALA",
         "YCM"
       ]
     }
@@ -43,7 +62,7 @@
       "subject": "english",
       "gradeBand": "tk",
       "level": 1,
-      "title": "English Kindergarten Quest",
+      "title": "TK — Kindergarten Quest",
       "subtitle": "Alphabet, Numbers, Colors, Animals, Family & Body Parts (TK)",
       "path": "./data/english/tk.json",
       "questionCount": 30,
@@ -70,12 +89,196 @@
       ]
     },
     {
+      "id": "english/tk-ceo",
+      "shardId": "tk-ceo",
+      "subject": "english",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — CEO Olympiad Adventure",
+      "subtitle": "Student Challenge TK A/B & Final Provinsi CEO (Animals, Fruits, Jobs, Weather & Vehicles)",
+      "path": "./data/english/tk-ceo.json",
+      "questionCount": 89,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "adjectives",
+        "alphabet",
+        "animals",
+        "body-parts",
+        "clothing",
+        "colors",
+        "comparison",
+        "counting",
+        "daily-life",
+        "feelings",
+        "food",
+        "fruits",
+        "home",
+        "nature",
+        "numbers",
+        "objects",
+        "ordering",
+        "places",
+        "professions",
+        "senses",
+        "spelling",
+        "taste",
+        "vehicles",
+        "verbs",
+        "vocabulary",
+        "weather"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "english/tk-jso-final",
+      "shardId": "tk-jso-final",
+      "subject": "english",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Final Provinsi JSO 2025",
+      "subtitle": "Jenius Science Olympiad Final Provinsi Level A (TK)",
+      "path": "./data/english/tk-jso-final.json",
+      "questionCount": 25,
+      "competitions": [
+        "JSO"
+      ],
+      "topics": [
+        "body-parts",
+        "family",
+        "house-rooms",
+        "spelling",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "english/tk-kmsi-final",
+      "shardId": "tk-kmsi-final",
+      "subject": "english",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Grand Final KMSI 2025",
+      "subtitle": "Grand Final KMSI 2025 Level A (Daily Actions, Body Parts Spelling, Animals, Fruits & Family)",
+      "path": "./data/english/tk-kmsi-final.json",
+      "questionCount": 30,
+      "competitions": [
+        "KMSI"
+      ],
+      "topics": [
+        "animals",
+        "body-parts",
+        "daily-life",
+        "family",
+        "fruits",
+        "hobbies",
+        "objects",
+        "spelling",
+        "vocabulary",
+        "weather"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "english/sd-1",
+      "shardId": "sd-1",
+      "subject": "english",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "Grade 1 — Olympiad Challenge",
+      "subtitle": "Student Challenge #7 Kelas 1 SD (Reading, Prepositions, Calendar, Spelling & Vocabulary)",
+      "path": "./data/english/sd-1.json",
+      "questionCount": 37,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "adjectives",
+        "alphabet",
+        "animals",
+        "body-parts",
+        "calendar",
+        "colors",
+        "conversation",
+        "culture",
+        "days",
+        "fruits",
+        "grammar",
+        "greetings",
+        "hobbies",
+        "home",
+        "logic",
+        "months",
+        "nature",
+        "numbers",
+        "ordering",
+        "patterns",
+        "places",
+        "prepositions",
+        "professions",
+        "pronouns",
+        "reading",
+        "senses",
+        "spelling",
+        "subtraction",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "english/sd-1-2-koala",
+      "shardId": "sd-1-2-koala",
+      "subject": "english",
+      "gradeBand": "sd-1-2",
+      "level": 3,
+      "title": "SD Kelas 1–2 — Koala English Olympiad (KEO A)",
+      "subtitle": "Koala English Olympiad Preliminary & Trial Paper (Grade 1–2)",
+      "path": "./data/english/sd-1-2-koala.json",
+      "questionCount": 50,
+      "competitions": [
+        "KOALA"
+      ],
+      "topics": [
+        "anagram",
+        "cloze-story",
+        "conjunctions",
+        "grammar",
+        "inference",
+        "phonics",
+        "reading-comprehension",
+        "rhyme",
+        "sight-words",
+        "spelling",
+        "verbs",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
       "id": "math/tk",
       "shardId": "tk",
       "subject": "math",
       "gradeBand": "tk",
       "level": 1,
-      "title": "Matematika TK — Hitung, Pola & Logika",
+      "title": "TK — Hitung, Pola & Logika",
       "subtitle": "Student Challenge TK A & TK B (Penjumlahan, Pengurangan, Pola, Pengukuran)",
       "path": "./data/math/tk.json",
       "questionCount": 30,
@@ -103,12 +306,231 @@
       ]
     },
     {
+      "id": "math/tk-ceo-final",
+      "shardId": "tk-ceo-final",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Final Provinsi CEO",
+      "subtitle": "Final Provinsi CEO 2023 & Olimpiade TK (Timbangan Buah, Grafik Tinggi, Urutan & Perbandingan)",
+      "path": "./data/math/tk-ceo-final.json",
+      "questionCount": 43,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "comparison",
+        "counting",
+        "logic",
+        "measurement",
+        "numbers",
+        "observation",
+        "patterns",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/tk-jso-final",
+      "shardId": "tk-jso-final",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Final Provinsi JSO 2025",
+      "subtitle": "Jenius Science Olympiad Final Provinsi Level A (TK)",
+      "path": "./data/math/tk-jso-final.json",
+      "questionCount": 25,
+      "competitions": [
+        "JSO"
+      ],
+      "topics": [
+        "addition",
+        "comparison",
+        "numbers",
+        "ordering",
+        "subtraction"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "math/tk-kmsi-final",
+      "shardId": "tk-kmsi-final",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Grand Final KMSI 2025",
+      "subtitle": "Grand Final KMSI 2025 Level A (Hitung Hewan, Perbandingan < > =, Operasi Hitung, Buah & Pola Bentuk)",
+      "path": "./data/math/tk-kmsi-final.json",
+      "questionCount": 40,
+      "competitions": [
+        "KMSI"
+      ],
+      "topics": [
+        "addition",
+        "comparison",
+        "counting",
+        "logic",
+        "numbers",
+        "observation",
+        "patterns",
+        "shapes",
+        "subtraction"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "math/tk-seamo",
+      "shardId": "tk-seamo",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — SEAMO Paper K (2023–2025)",
+      "subtitle": "Olimpiade Internasional SEAMO Paper K (Pola, Geometri, Aljabar Gambar & Logika)",
+      "path": "./data/math/tk-seamo.json",
+      "questionCount": 44,
+      "competitions": [
+        "SEAMO"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "colors",
+        "counting",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "patterns",
+        "shapes",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/tk-wmi-final",
+      "shardId": "tk-wmi-final",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — WMI 2024–2025 Final",
+      "subtitle": "World Mathematics Invitational Final Round Grade K (2025 Booklet A & B, 2024 Booklet A & B)",
+      "path": "./data/math/tk-wmi-final.json",
+      "questionCount": 37,
+      "competitions": [
+        "WMI"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "measurement",
+        "numbers",
+        "observation",
+        "patterns",
+        "shapes",
+        "subtraction"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/tk-wmi-prelim",
+      "shardId": "tk-wmi-prelim",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — WMI 2025 Preliminary",
+      "subtitle": "World Mathematics Invitational 2025 Grade K Preliminary (Paper A & Paper B)",
+      "path": "./data/math/tk-wmi-prelim.json",
+      "questionCount": 25,
+      "competitions": [
+        "WMI"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "measurement",
+        "numbers",
+        "observation",
+        "patterns",
+        "shapes",
+        "subtraction"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/tk-ycm",
+      "shardId": "tk-ycm",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — YCM Penyisihan",
+      "subtitle": "Yayasan Cita Mandiri Edukasi 2026 (Angka, Hitung Gambar, Jam, Hari & Aljabar Sederhana)",
+      "path": "./data/math/tk-ycm.json",
+      "questionCount": 30,
+      "competitions": [
+        "YCM"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "measurement",
+        "numbers",
+        "observation",
+        "patterns",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
       "id": "math/sd-1",
       "shardId": "sd-1",
       "subject": "math",
       "gradeBand": "sd-1",
       "level": 2,
-      "title": "Matematika SD Kelas 1 — Tantangan Olimpiade",
+      "title": "SD Kelas 1 — Tantangan Olimpiade",
       "subtitle": "Student Challenge #7 Kelas 1 SD (Aljabar Gambar, Waktu, Bilangan & Soal Cerita)",
       "path": "./data/math/sd-1.json",
       "questionCount": 28,
@@ -139,12 +561,129 @@
       ]
     },
     {
+      "id": "math/sd-1-2-koala",
+      "shardId": "sd-1-2-koala",
+      "subject": "math",
+      "gradeBand": "sd-1-2",
+      "level": 3,
+      "title": "SD Kelas 1–2 — Koala Math Olympiad (KMO A)",
+      "subtitle": "Koala Mathematics Olympiad Preliminary & Mock Test (KG – Grade 2)",
+      "path": "./data/math/sd-1-2-koala.json",
+      "questionCount": 50,
+      "competitions": [
+        "KOALA"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "ordering",
+        "patterns",
+        "shapes",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/sd-1-2-seamo",
+      "shardId": "sd-1-2-seamo",
+      "subject": "math",
+      "gradeBand": "sd-1-2",
+      "level": 3,
+      "title": "SD Kelas 1–2 — SEAMO Paper A (2023–2025)",
+      "subtitle": "Olimpiade Internasional SEAMO Paper A (Aljabar, Kombinatorika, Kalender, Logika & Geometri)",
+      "path": "./data/math/sd-1-2-seamo.json",
+      "questionCount": 75,
+      "competitions": [
+        "SEAMO"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "counting",
+        "division",
+        "fractions",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "patterns",
+        "place-value",
+        "shapes",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/sd-1-2-ycm",
+      "shardId": "sd-1-2-ycm",
+      "subject": "math",
+      "gradeBand": "sd-1-2",
+      "level": 3,
+      "title": "SD Kelas 1–2 — YCM Penyisihan",
+      "subtitle": "Yayasan Cita Mandiri Edukasi 2026 Level 1 (Bilangan, Pecahan, Uang, Pengukuran, Waktu & Geometri)",
+      "path": "./data/math/sd-1-2-ycm.json",
+      "questionCount": 70,
+      "competitions": [
+        "YCM"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "division",
+        "fractions",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "patterns",
+        "place-value",
+        "shapes",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
       "id": "science/tk",
       "shardId": "tk",
       "subject": "science",
       "gradeBand": "tk",
       "level": 1,
-      "title": "Sains TK — Eksplorasi Tubuh & Alam",
+      "title": "TK — Eksplorasi Tubuh & Alam",
       "subtitle": "Pancaindera, Bentuk Benda, Wujud Benda, Hewan & Tumbuhan (TK)",
       "path": "./data/science/tk.json",
       "questionCount": 30,
@@ -165,6 +704,211 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "id": "science/tk-ceo",
+      "shardId": "tk-ceo",
+      "subject": "science",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — CEO Olympiad Sains",
+      "subtitle": "Student Challenge TK A/B & Final CEO (Hewan, Buah, Profesi, Anggota Tubuh & Warna)",
+      "path": "./data/science/tk-ceo.json",
+      "questionCount": 86,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "animals",
+        "astronomy",
+        "body-parts",
+        "colors",
+        "comparison",
+        "food",
+        "fruits",
+        "health",
+        "movement",
+        "nature",
+        "objects",
+        "observation",
+        "plants",
+        "professions",
+        "reproduction",
+        "senses",
+        "vehicles"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "science/tk-jso-final",
+      "shardId": "tk-jso-final",
+      "subject": "science",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Final Provinsi JSO 2025",
+      "subtitle": "Jenius Science Olympiad Final Provinsi Level A (TK)",
+      "path": "./data/science/tk-jso-final.json",
+      "questionCount": 19,
+      "competitions": [
+        "JSO"
+      ],
+      "topics": [
+        "animals",
+        "five-senses",
+        "food",
+        "habitats",
+        "human-body",
+        "matter",
+        "organs",
+        "states-of-matter"
+      ],
+      "difficulties": [
+        1
+      ]
+    },
+    {
+      "id": "science/tk-kmsi-final",
+      "shardId": "tk-kmsi-final",
+      "subject": "science",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — Grand Final KMSI 2025",
+      "subtitle": "Grand Final KMSI 2025 Level A (Hewan, Buah, Susun Nama Hewan, Cuaca, Anggota Tubuh & Rasa)",
+      "path": "./data/science/tk-kmsi-final.json",
+      "questionCount": 30,
+      "competitions": [
+        "KMSI"
+      ],
+      "topics": [
+        "animals",
+        "body-parts",
+        "food",
+        "fruits",
+        "habitat",
+        "movement",
+        "nature",
+        "observation",
+        "senses",
+        "spelling",
+        "weather"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "science/sd-1",
+      "shardId": "sd-1",
+      "subject": "science",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "SD Kelas 1 — Eksperimen & Alam",
+      "subtitle": "Student Challenge #7 Kelas 1 SD (Wujud Benda, Tumbuhan, Hewan, Cuaca & Cahaya)",
+      "path": "./data/science/sd-1.json",
+      "questionCount": 36,
+      "competitions": [
+        "CEO"
+      ],
+      "topics": [
+        "animals",
+        "astronomy",
+        "body-parts",
+        "colors",
+        "daily-life",
+        "habitat",
+        "health",
+        "light",
+        "living-things",
+        "matter",
+        "movement",
+        "nature",
+        "objects",
+        "plants",
+        "professions",
+        "reproduction",
+        "senses",
+        "vehicles",
+        "weather"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "science/sd-1-2-koala",
+      "shardId": "sd-1-2-koala",
+      "subject": "science",
+      "gradeBand": "sd-1-2",
+      "level": 3,
+      "title": "SD Kelas 1–2 — Koala Science Olympiad (KSO A)",
+      "subtitle": "Koala Science Olympiad Preliminary & Mock Test (Grade 1–2)",
+      "path": "./data/science/sd-1-2-koala.json",
+      "questionCount": 50,
+      "competitions": [
+        "KOALA"
+      ],
+      "topics": [
+        "animals",
+        "biology",
+        "birds",
+        "classification",
+        "colors",
+        "daily-life",
+        "data-reading",
+        "earth-and-sky",
+        "ecology",
+        "electricity",
+        "energy",
+        "environment",
+        "fair-test",
+        "five-senses",
+        "floating-sinking",
+        "food-chain",
+        "forces",
+        "friction",
+        "gravity",
+        "habitats",
+        "heat",
+        "human-body",
+        "life-cycle",
+        "light",
+        "living-things",
+        "magnetism",
+        "mammals",
+        "marsupials",
+        "materials",
+        "matter",
+        "measurement",
+        "mixtures",
+        "plants",
+        "properties",
+        "push-pull",
+        "recycling",
+        "scientific-inquiry",
+        "seasons",
+        "shadows",
+        "sound",
+        "sources-of-light",
+        "space",
+        "states-of-matter",
+        "time",
+        "tools",
+        "water-cycle",
+        "waterproof",
+        "weather"
+      ],
+      "difficulties": [
+        1,
+        2
       ]
     }
   ]

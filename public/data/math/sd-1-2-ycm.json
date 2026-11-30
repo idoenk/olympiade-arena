@@ -1,0 +1,3549 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-2-ycm",
+  "subject": "math",
+  "gradeBand": "sd-1-2",
+  "level": 3,
+  "title": "SD Kelas 1–2 — YCM Penyisihan",
+  "subtitle": "Yayasan Cita Mandiri Edukasi 2026 Level 1 (Bilangan, Pecahan, Uang, Pengukuran, Waktu & Geometri)",
+  "questions": [
+    {
+      "id": "math-ycm-2026-sd12-001",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak meja pada gambar adalah ...",
+        "ttsText": "Hitung banyaknya meja pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q01.webp",
+          "alt": "Gambar 7 meja belajar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 3 meja di atas dan 4 meja di bawah.",
+      "explanation": "Banyak meja pada gambar adalah 3 + 4 = 7."
+    },
+    {
+      "id": "math-ycm-2026-sd12-002",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "numbers",
+        "place-value"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lambang bilangan enam puluh empat adalah ...",
+        "ttsText": "Manakah lambang bilangan dari enam puluh empat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "46",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "54",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "64",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "66",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "6 puluhan dan 4 satuan ditulis 64.",
+      "explanation": "Lambang bilangan enam puluh empat adalah 64."
+    },
+    {
+      "id": "math-ycm-2026-sd12-003",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "comparison",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah mobil ... jumlah boneka.",
+        "ttsText": "Bandingkan jumlah mobil dengan jumlah boneka pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q03.webp",
+          "alt": "5 mobil oranye dan 8 boneka beruang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih banyak daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih sedikit daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama banyak dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak dapat ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 5 mobil dan 8 boneka beruang.",
+      "explanation": "Jumlah mobil (5) lebih sedikit daripada jumlah boneka (8)."
+    },
+    {
+      "id": "math-ycm-2026-sd12-004",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan yang tepat untuk mengisi titik-titik pada gambar adalah ...",
+        "ttsText": "Amati urutan angka dari 44 sampai 50 pada kotak! Angka berapakah yang mengisi titik-titik?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q04.webp",
+          "alt": "Urutan kotak 44, 45, 46, titik-titik, 48, 49, 50"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "47",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "48",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "49",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "50",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan angka berjalan: 44, 45, 46, ..., 48, 49, 50.",
+      "explanation": "Angka yang berada di antara 46 dan 48 adalah 47."
+    },
+    {
+      "id": "math-ycm-2026-sd12-005",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "place-value",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "38 = ... puluhan + 8 satuan",
+        "ttsText": "Tiga puluh delapan sama dengan berapa puluhan ditambah delapan satuan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "38 = 30 + 8.",
+      "explanation": "38 = 30 + 8 = 3 puluhan + 8 satuan."
+    },
+    {
+      "id": "math-ycm-2026-sd12-006",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Operasi hitung yang sesuai dengan garis bilangan pada gambar adalah ...",
+        "ttsText": "Perhatikan garis bilangan! Operasi hitung manakah yang sesuai?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q06.webp",
+          "alt": "Garis bilangan melangkah dari 0 ke 2 lalu maju 3 langkah ke 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 + 3 = 5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2 + 5 = 3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5 − 2 = 3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5 − 3 = 2",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Panah biru dari 0 ke 2, dilanjutkan panah hijau maju 3 langkah ke 5.",
+      "explanation": "Sesuai garis bilangan: 2 + 3 = 5."
+    },
+    {
+      "id": "math-ycm-2026-sd12-007",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk pecahan dari bagian yang diarsir kuning adalah ...",
+        "ttsText": "Berapakah bentuk pecahan dari bagian lingkaran yang diarsir kuning?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q07.webp",
+          "alt": "Lingkaran dibagi 4 bagian dengan 3 bagian diarsir kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3/4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 3 bagian kuning dari total 4 bagian sama besar.",
+      "explanation": "Besar bagian yang diarsir kuning adalah 3/4."
+    },
+    {
+      "id": "math-ycm-2026-sd12-008",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "fractions",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian yang diarsir kuning ... dari bagian yang diarsir hijau.",
+        "ttsText": "Bandingkan pecahan yang diarsir kuning dengan pecahan yang diarsir hijau!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q08.webp",
+          "alt": "Lingkaran hijau diarsir 2/4 dan lingkaran kuning diarsir 2/3"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih besar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih kecil",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak bisa ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Arsir kuning = 2/3, sedangkan arsir hijau = 2/4 = 1/2.",
+      "explanation": "2/3 lebih besar daripada 2/4 (karena pembilang sama, penyebut lebih kecil menghasilkan pecahan lebih besar)."
+    },
+    {
+      "id": "math-ycm-2026-sd12-009",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak uang pada gambar adalah ...",
+        "ttsText": "Hitung jumlah seluruh uang kertas pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q09.webp",
+          "alt": "3 lembar seribu rupiah dan 1 lembar dua ribu rupiah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp4.000,-",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rp5.000,-",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rp6.000,-",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Rp7.000,-",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 1 lembar Rp2.000,- dan 3 lembar Rp1.000,-.",
+      "explanation": "2.000 + (3 × 1.000) = 2.000 + 3.000 = Rp5.000,-."
+    },
+    {
+      "id": "math-ycm-2026-sd12-010",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Intan membeli buku seharga Rp4.000,-. Intan membayar dengan selembar uang sepuluh ribu. Uang kembalian yang diterima Intan adalah ...",
+        "ttsText": "Intan membeli buku Rp4.000 dengan uang Rp10.000. Berapa uang kembaliannya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rp4.000,-",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rp6.000,-",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rp8.000,-",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Rp10.000,-",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 10.000 − 4.000!",
+      "explanation": "Uang kembalian = 10.000 − 4.000 = Rp6.000,-."
+    },
+    {
+      "id": "math-ycm-2026-sd12-011",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "algebra",
+        "division"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui: ⊞ + ⊞ + ⊞ = 6. Nilai dari ⊞ adalah ...",
+        "ttsText": "Tiga kotak dijumlahkan sama dengan enam. Berapakah nilai satu kotak?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 6 ÷ 3!",
+      "explanation": "3 × ⊞ = 6 → ⊞ = 6 ÷ 3 = 2."
+    },
+    {
+      "id": "math-ycm-2026-sd12-012",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "place-value",
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selisih nilai tempat angka 1 pada bilangan 15.109 adalah ...",
+        "ttsText": "Berapakah selisih nilai tempat kedua angka 1 pada bilangan 15.109?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9.900",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9.000",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "990",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "900",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Angka 1 pertama bernilai 10.000 (puluh ribuan) dan angka 1 kedua bernilai 100 (ratusan).",
+      "explanation": "Selisih = 10.000 − 100 = 9.900."
+    },
+    {
+      "id": "math-ycm-2026-sd12-013",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "fractions",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Urutan bentuk pecahan dari bagian yang diarsir mulai dari yang terbesar adalah ...",
+        "ttsText": "Urutkan pecahan A, B, dan C pada gambar dari yang paling besar ke paling kecil!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q13.webp",
+          "alt": "Pecahan A (2/3), B (2/4), C (2/5)"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ABC",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "BCA",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "BAC",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "CBA",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "A = 2/3, B = 2/4, C = 2/5.",
+      "explanation": "Pembilangnya sama (2), semakin kecil penyebut semakin besar pecahannya: A (2/3) > B (2/4) > C (2/5), jadi urutannya ABC."
+    },
+    {
+      "id": "math-ycm-2026-sd12-014",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "19 + 23 ... 34 + 8",
+        "ttsText": "Bandingkan 19 ditambah 23 dengan 34 ditambah 8!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "<",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": ">",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "=",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "≥",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung kedua sisi: 19 + 23 = 42, dan 34 + 8 = 42.",
+      "explanation": "Karena 42 = 42, tanda yang tepat adalah =."
+    },
+    {
+      "id": "math-ycm-2026-sd12-015",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lina membeli dua buah bolpoin. Harga tiap bolpoin adalah Rp7.000,-. Pecahan uang berikut yang senilai dengan uang yang harus dibayar Lina adalah ...",
+        "ttsText": "Lina membeli dua bolpoin seharga Rp7.000 per buah. Pilih pecahan uang yang totalnya tepat!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q15-a.webp",
+            "alt": "Dua lembar Rp5.000 dan dua lembar Rp2.000 (Rp14.000)"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q15-b.webp",
+            "alt": "Satu lembar Rp10.000 dan satu lembar Rp5.000 (Rp15.000)"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q15-c.webp",
+            "alt": "Satu lembar Rp10.000, Rp5.000, dan Rp2.000 (Rp17.000)"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q15-d.webp",
+            "alt": "Satu lembar Rp5.000, Rp2.000, dan Rp1.000 (Rp8.000)"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Total harga = 2 × 7.000 = Rp14.000,-.",
+      "explanation": "Rp14.000,- ditunjukkan oleh pilihan A (2 × Rp5.000 + 2 × Rp2.000 = Rp14.000,-)."
+    },
+    {
+      "id": "math-ycm-2026-sd12-016",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah bola pada gambar adalah ...",
+        "ttsText": "Hitung jumlah seluruh bola hijau pada penjumlahan gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q16.webp",
+          "alt": "5 bola hijau ditambah 4 bola hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "5 bola di kiri ditambah 4 bola di kanan.",
+      "explanation": "5 + 4 = 9 bola."
+    },
+    {
+      "id": "math-ycm-2026-sd12-017",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak wortel yang tidak dicoret adalah ...",
+        "ttsText": "Hitung banyaknya wortel yang tidak dicoret pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q17.webp",
+          "alt": "16 wortel dengan 8 wortel dicoret"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 16 wortel seluruhnya dan 8 wortel dicoret.",
+      "explanation": "16 − 8 = 8 wortel yang tidak dicoret."
+    },
+    {
+      "id": "math-ycm-2026-sd12-018",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "2 × 3 = ...",
+        "ttsText": "Berapakah 2 dikali 3?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "3 + 3 = ?",
+      "explanation": "2 × 3 = 6."
+    },
+    {
+      "id": "math-ycm-2026-sd12-019",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "division"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "10 ÷ 2 = ...",
+        "ttsText": "Berapakah 10 dibagi 2?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "2 × berapa = 10?",
+      "explanation": "10 ÷ 2 = 5."
+    },
+    {
+      "id": "math-ycm-2026-sd12-020",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu membeli 3 keranjang buah apel. Tiap keranjang berisi 5 buah apel. Total buah apel yang dibeli ibu adalah ...",
+        "ttsText": "Ibu membeli 3 keranjang apel, tiap keranjang isi 5 apel. Berapa total apel ibu?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 3 × 5 = 5 + 5 + 5!",
+      "explanation": "Total apel = 3 × 5 = 15."
+    },
+    {
+      "id": "math-ycm-2026-sd12-021",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "25 + ... = 39. Bilangan yang tepat untuk mengisi titik-titik adalah ...",
+        "ttsText": "Dua puluh lima ditambah berapa sama dengan tiga puluh sembilan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 39 − 25!",
+      "explanation": "39 − 25 = 14."
+    },
+    {
+      "id": "math-ycm-2026-sd12-022",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "46 − ... = 15. Bilangan yang tepat untuk mengisi titik-titik adalah ...",
+        "ttsText": "Empat puluh enam dikurangi berapa sama dengan lima belas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "34",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 46 − 15!",
+      "explanation": "46 − 15 = 31."
+    },
+    {
+      "id": "math-ycm-2026-sd12-023",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "algebra"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "5 × ... = 20. Bilangan yang tepat untuk mengisi titik-titik adalah ...",
+        "ttsText": "Lima dikali berapa sama dengan dua puluh?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 20 ÷ 5!",
+      "explanation": "20 ÷ 5 = 4."
+    },
+    {
+      "id": "math-ycm-2026-sd12-024",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "division",
+        "algebra"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "32 ÷ ... = 8. Bilangan yang tepat untuk mengisi titik-titik adalah ...",
+        "ttsText": "Tiga puluh dua dibagi berapa sama dengan delapan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 32 ÷ 8!",
+      "explanation": "32 ÷ 8 = 4."
+    },
+    {
+      "id": "math-ycm-2026-sd12-025",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ashley membeli 3 kotak cokelat. Setiap kotak berisi 6 cokelat. Banyak cokelat yang didapatkan Ashley adalah ...",
+        "ttsText": "Ashley membeli 3 kotak cokelat, tiap kotak isi 6 cokelat. Berapa total cokelat Ashley?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 3 × 6!",
+      "explanation": "Banyak cokelat = 3 × 6 = 18."
+    },
+    {
+      "id": "math-ycm-2026-sd12-026",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hasil penjumlahan terbesar dari dua angka pada gambar adalah ...",
+        "ttsText": "Pilih dua angka yang menghasilkan penjumlahan paling besar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q26.webp",
+          "alt": "Angka acak 8, 9, 4, 2, 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pilih dua angka yang paling besar: 9 dan 8!",
+      "explanation": "9 + 8 = 17."
+    },
+    {
+      "id": "math-ycm-2026-sd12-027",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hasil perkalian terkecil dari dua angka pada gambar adalah ...",
+        "ttsText": "Pilih dua angka yang menghasilkan perkalian paling kecil!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q26.webp",
+          "alt": "Angka acak 8, 9, 4, 2, 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pilih dua angka yang paling kecil: 2 dan 4!",
+      "explanation": "2 × 4 = 8."
+    },
+    {
+      "id": "math-ycm-2026-sd12-028",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "addition",
+        "measurement",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Darly lebih tinggi 17 cm dari tinggi Karey. Tinggi badan Karey adalah 138 cm. Tinggi badan Darly adalah ...",
+        "ttsText": "Tinggi Karey 138 sentimeter dan Darly lebih tinggi 17 sentimeter. Berapa tinggi Darly?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "145 cm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "155 cm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "165 cm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "175 cm",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 138 + 17!",
+      "explanation": "Tinggi Darly = 138 + 17 = 155 cm."
+    },
+    {
+      "id": "math-ycm-2026-sd12-029",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "logic",
+        "algebra",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bunga menjumlahkan nomor 3 halaman berurutan pada buku yang ia baca. Hasil penjumlahannya adalah 258. Halaman paling akhir yang Bunga baca adalah ...",
+        "ttsText": "Jumlah tiga nomor halaman berurutan adalah 258. Berapakah nomor halaman paling akhir?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "86",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "87",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "88",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "89",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Halaman tengah adalah 258 ÷ 3 = 86. Jadi ketiga halaman adalah 85, 86, 87!",
+      "explanation": "(n − 1) + n + (n + 1) = 258 → 3n = 258 → n = 86. Halaman terakhir = 86 + 1 = 87."
+    },
+    {
+      "id": "math-ycm-2026-sd12-030",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "algebra",
+        "place-value"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "3B adalah bilangan dua angka (puluhannya 3, satuannya B). Jika 3B + 42 = 80, nilai B adalah ...",
+        "ttsText": "Bilangan dua angka 3B ditambah 42 sama dengan 80. Berapakah angka satuan B?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 80 − 42 untuk mendapatkan bilangan 3B!",
+      "explanation": "3B = 80 − 42 = 38, sehingga B = 8."
+    },
+    {
+      "id": "math-ycm-2026-sd12-031",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pohon A ... pohon B.",
+        "ttsText": "Bandingkan tinggi pohon A di kiri dengan pohon B di kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q31.webp",
+          "alt": "Pohon A besar di kiri dan pohon B kecil di kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih tinggi daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih pendek daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama tinggi dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak bisa ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pohon A di sebelah kiri tampak lebih besar dan tinggi.",
+      "explanation": "Sesuai gambar, pohon A lebih tinggi daripada pohon B."
+    },
+    {
+      "id": "math-ycm-2026-sd12-032",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Rumah ... gedung.",
+        "ttsText": "Bandingkan tinggi rumah dengan tinggi gedung pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q32.webp",
+          "alt": "Gedung bertingkat dan rumah kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih tinggi daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih pendek daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama tinggi dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak bisa ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Rumah lebih rendah dibandingkan gedung bertingkat.",
+      "explanation": "Sesuai gambar, rumah lebih pendek daripada gedung."
+    },
+    {
+      "id": "math-ycm-2026-sd12-033",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apel ... kotak pensil.",
+        "ttsText": "Amati timbangan pada gambar! Apel lebih berat atau lebih ringan daripada kotak pensil?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q33.webp",
+          "alt": "Timbangan kotak pensil turun di kiri dan apel naik di kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih berat daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih ringan daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama berat dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak bisa ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Benda yang berada di posisi lebih tinggi pada timbangan berarti lebih ringan.",
+      "explanation": "Sesuai gambar, apel lebih ringan daripada kotak pensil."
+    },
+    {
+      "id": "math-ycm-2026-sd12-034",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "comparison",
+        "measurement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lampu ... teko.",
+        "ttsText": "Amati timbangan pada gambar! Bagaimana berat lampu dibandingkan teko?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q34.webp",
+          "alt": "Timbangan seimbang antara teko dan lampu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih berat daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih ringan daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama berat dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak bisa ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kedua sisi timbangan sejajar rata.",
+      "explanation": "Sesuai gambar, lampu sama berat dengan teko."
+    },
+    {
+      "id": "math-ycm-2026-sd12-035",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "time",
+        "comparison"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mandi membutuhkan waktu ... menyisir rambut.",
+        "ttsText": "Apakah mandi membutuhkan waktu lebih lama atau lebih singkat daripada menyisir rambut?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih lama daripada",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih singkat daripada",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama lama dengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak bisa ditentukan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Menyisir rambut hanya sebentar, sedangkan mandi butuh beberapa menit.",
+      "explanation": "Mandi membutuhkan waktu lebih lama daripada menyisir rambut."
+    },
+    {
+      "id": "math-ycm-2026-sd12-036",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Waktu pada gambar menunjukkan pukul ...",
+        "ttsText": "Jam pada gambar menunjukkan pukul berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q36.webp",
+          "alt": "Jam jarum pendek di 1, jarum panjang di 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "01.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "02.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12.00",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jarum pendek menunjuk angka 1 dan jarum panjang menunjuk angka 12.",
+      "explanation": "Sesuai gambar, waktu yang ditunjuk adalah 01.00."
+    },
+    {
+      "id": "math-ycm-2026-sd12-037",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Waktu yang menunjukkan pukul setengah sebelas adalah ...",
+        "ttsText": "Pilih gambar jam yang menunjukkan pukul setengah sebelas atau 10.30!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q37-a.webp",
+            "alt": "Jam pukul 04.00"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q37-b.webp",
+            "alt": "Jam pukul 10.30"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q37-c.webp",
+            "alt": "Jam pukul 06.15"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/ycm-math-sd12-q37-d.webp",
+            "alt": "Jam pukul 11.00"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setengah sebelas = pukul 10.30 (jarum panjang di angka 6, jarum pendek di antara 10 dan 11).",
+      "explanation": "Pukul setengah sebelas (10.30) ditunjukkan oleh pilihan B."
+    },
+    {
+      "id": "math-ycm-2026-sd12-038",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Panjang pensil sama dengan ... penjepit kertas.",
+        "ttsText": "Hitung berapa penjepit kertas yang sejajar dengan panjang pensil!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q38.webp",
+          "alt": "Pensil diukur dengan 7 penjepit kertas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung penjepit kertas di bawah pensil dari kiri ke kanan!",
+      "explanation": "Panjang pensil sama dengan 7 penjepit kertas."
+    },
+    {
+      "id": "math-ycm-2026-sd12-039",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tinggi jerapah sama dengan ... kotak.",
+        "ttsText": "Hitung ada berapa kotak satuan yang menyamai tinggi jerapah!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q39.webp",
+          "alt": "Jerapah diukur dengan tumpukan 9 kotak merah muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung tumpukan kotak merah muda di sebelah kanan jerapah.",
+      "explanation": "Tinggi jerapah sama dengan tinggi 9 kotak."
+    },
+    {
+      "id": "math-ycm-2026-sd12-040",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berat sebuah kelapa sama dengan ... buah pisang.",
+        "ttsText": "Berapa buah pisang yang seimbang dengan satu buah kelapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q40.webp",
+          "alt": "Timbangan seimbang: 1 kelapa di kiri, 3 pisang di kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah pisang di piring kanan timbangan.",
+      "explanation": "Berat sebuah kelapa sama dengan berat 3 buah pisang."
+    },
+    {
+      "id": "math-ycm-2026-sd12-041",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berat bayi adalah ... kg.",
+        "ttsText": "Hitung total beban 1 kilogram di timbangan untuk mengetahui berat bayi!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q41.webp",
+          "alt": "Timbangan seimbang: 6 beban 1 kg di kiri dan bayi di kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 3 + 2 + 1 = 6 buah anak timbangan 1 kg.",
+      "explanation": "Sesuai gambar, berat bayi sama dengan 6 kg."
+    },
+    {
+      "id": "math-ycm-2026-sd12-042",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berat labu adalah ... kg.",
+        "ttsText": "Hitung total beban 1 kilogram di timbangan untuk mengetahui berat labu!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q42.webp",
+          "alt": "Timbangan seimbang: 5 beban 1 kg di kiri dan labu di kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 3 beban di baris bawah dan 2 beban di atasnya.",
+      "explanation": "Sesuai gambar, berat labu sama dengan 5 kg."
+    },
+    {
+      "id": "math-ycm-2026-sd12-043",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Panjang wortel adalah ... cm.",
+        "ttsText": "Baca angka penggaris tepat di ujung kanan wortel!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q43.webp",
+          "alt": "Wortel diukur dari 0 sampai 12 cm pada penggaris"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ujung kiri wortel di angka 0 dan ujung kanannya tepat di angka 12.",
+      "explanation": "Sesuai gambar, panjang wortel sama dengan 12 cm."
+    },
+    {
+      "id": "math-ycm-2026-sd12-044",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "calendar",
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan keempat pada setiap tahun adalah ...",
+        "ttsText": "Bulan keempat dalam satu tahun adalah bulan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maret",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "April",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mei",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Juni",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "1. Januari, 2. Februari, 3. Maret, 4. ...",
+      "explanation": "Bulan keempat dalam setahun adalah April."
+    },
+    {
+      "id": "math-ycm-2026-sd12-045",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "time",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada hari Jumat, Josh bangun pukul 11.00 pagi, yaitu tiga setengah jam lebih siang daripada biasanya. Josh biasa bangun pukul ...",
+        "ttsText": "Josh bangun pukul 11.00 pagi, yaitu tiga setengah jam lebih siang dari biasanya. Jam berapa Josh biasa bangun?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "06.30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "07.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "07.30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "08.00",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung mundur 3 jam 30 menit dari pukul 11.00!",
+      "explanation": "11.00 − 03.30 = 07.30."
+    },
+    {
+      "id": "math-ycm-2026-sd12-046",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun datar pada gambar adalah ...",
+        "ttsText": "Apakah nama bangun datar pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q46.webp",
+          "alt": "Bangun datar persegi merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Persegi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Persegi panjang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lingkaran",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Keempat sisinya sama panjang.",
+      "explanation": "Bangun datar pada gambar adalah persegi."
+    },
+    {
+      "id": "math-ycm-2026-sd12-047",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun datar pada gambar adalah ...",
+        "ttsText": "Apakah nama bangun datar pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q47.webp",
+          "alt": "Bangun datar segitiga hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Persegi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Persegi panjang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Segitiga",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Memiliki 3 sisi dan 3 sudut.",
+      "explanation": "Bangun datar pada gambar adalah segitiga."
+    },
+    {
+      "id": "math-ycm-2026-sd12-048",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun datar pada gambar adalah ...",
+        "ttsText": "Apakah nama bangun datar pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q48.webp",
+          "alt": "Bangun datar persegi panjang oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Persegi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Persegi panjang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lingkaran",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Memiliki 2 pasang sisi berhadapan yang sama panjang.",
+      "explanation": "Bangun datar pada gambar adalah persegi panjang."
+    },
+    {
+      "id": "math-ycm-2026-sd12-049",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun ruang pada gambar adalah ...",
+        "ttsText": "Apakah nama bangun ruang pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q49.webp",
+          "alt": "Bangun ruang balok ungu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kubus",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Balok",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Limas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tabung",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sisi tegaknya berbentuk persegi panjang yang tinggi.",
+      "explanation": "Bangun ruang pada gambar adalah balok."
+    },
+    {
+      "id": "math-ycm-2026-sd12-050",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun ruang pada gambar adalah ...",
+        "ttsText": "Apakah nama bangun ruang pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q50.webp",
+          "alt": "Bangun ruang kubus warna-warni"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kubus",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Balok",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Limas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tabung",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Semua sisinya berbentuk persegi yang sama besar seperti dadu.",
+      "explanation": "Bangun ruang pada gambar adalah kubus."
+    },
+    {
+      "id": "math-ycm-2026-sd12-051",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Persegi memiliki sisi sebanyak ...",
+        "ttsText": "Persegi memiliki berapa sisi?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Atas, bawah, kiri, kanan.",
+      "explanation": "Banyak sisi persegi adalah 4."
+    },
+    {
+      "id": "math-ycm-2026-sd12-052",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Persegi panjang memiliki sudut sebanyak ...",
+        "ttsText": "Persegi panjang memiliki berapa sudut?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Persegi panjang memiliki 4 pojok siku-siku.",
+      "explanation": "Banyak sudut persegi panjang adalah 4."
+    },
+    {
+      "id": "math-ycm-2026-sd12-053",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berikut yang merupakan sifat kubus adalah ...",
+        "ttsText": "Manakah yang merupakan sifat bangun ruang kubus?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Memiliki 6 buah sisi sama luas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Memiliki 8 rusuk",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Memiliki 12 titik sudut",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Memiliki 3 pasang sisi sama luas",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kubus punya 6 sisi persegi sama luas, 12 rusuk, dan 8 titik sudut.",
+      "explanation": "Sifat kubus yang tepat adalah memiliki 6 buah sisi yang sama luas."
+    },
+    {
+      "id": "math-ycm-2026-sd12-054",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berikut ini adalah sifat balok, kecuali ...",
+        "ttsText": "Manakah yang BUKAN merupakan sifat balok?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Memiliki 6 sisi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Memiliki 8 titik sudut",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Memiliki 12 rusuk",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Semua sisinya sama luas",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pada balok, yang sama luas adalah 3 pasang sisi yang berhadapan, bukan semuanya!",
+      "explanation": "Sisi yang sama pada balok ada 3 pasang, bukan semua (itu sifat kubus)."
+    },
+    {
+      "id": "math-ycm-2026-sd12-055",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "counting",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak persegi pada gambar adalah ...",
+        "ttsText": "Hitung ada berapa banyak bangun persegi pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q55.webp",
+          "alt": "Kumpulan berbagai bangun datar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bedakan persegi (4 sisi sama panjang dan tegak lurus) dengan belah ketupat atau persegi panjang!",
+      "explanation": "Banyak persegi pada gambar adalah 3."
+    },
+    {
+      "id": "math-ycm-2026-sd12-056",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "multiplication"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Luas persegi bersisi 4 cm pada gambar adalah ...",
+        "ttsText": "Berapakah luas persegi dengan panjang sisi 4 sentimeter?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q56.webp",
+          "alt": "Persegi dengan sisi 4 cm"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm²",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16 cm²",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "20 cm²",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24 cm²",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Luas persegi = sisi × sisi = 4 × 4!",
+      "explanation": "Luas persegi = 4 × 4 = 16 cm²."
+    },
+    {
+      "id": "math-ycm-2026-sd12-057",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lebar persegi panjang pada gambar adalah 6 cm dan panjangnya p = 2 × l. Keliling persegi panjang tersebut adalah ...",
+        "ttsText": "Lebar persegi panjang 6 sentimeter dan panjangnya dua kali lebar. Berapa kelilingnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q57.webp",
+          "alt": "Persegi panjang oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12 cm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18 cm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24 cm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "36 cm",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "p = 2 × 6 = 12 cm. Keliling = 2 × (p + l)!",
+      "explanation": "p = 12 cm, maka Keliling = 2 × (12 + 6) = 2 × 18 = 36 cm."
+    },
+    {
+      "id": "math-ycm-2026-sd12-058",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "multiplication"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dengan lebar 6 cm dan panjang p = 2 × l, luas persegi panjang pada gambar adalah ...",
+        "ttsText": "Lebar persegi panjang 6 sentimeter dan panjangnya 12 sentimeter. Berapa luasnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q57.webp",
+          "alt": "Persegi panjang oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "48 cm²",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "66 cm²",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "70 cm²",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "72 cm²",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Luas = p × l = 12 × 6!",
+      "explanation": "Luas = 12 × 6 = 72 cm²."
+    },
+    {
+      "id": "math-ycm-2026-sd12-059",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "division",
+        "multiplication"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah taplak berbentuk persegi dengan keliling 60 cm memiliki luas ...",
+        "ttsText": "Taplak persegi kelilingnya 60 sentimeter. Berapakah luasnya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "225 cm²",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "900 cm²",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2.500 cm²",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3.600 cm²",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari panjang sisinya dulu: s = 60 ÷ 4 = 15 cm, lalu hitung 15 × 15!",
+      "explanation": "s = 60 ÷ 4 = 15 cm, sehingga Luas = 15 × 15 = 225 cm²."
+    },
+    {
+      "id": "math-ycm-2026-sd12-060",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bapak Erik memiliki pagar sepanjang 12 m yang ingin ia jadikan kurungan berbentuk persegi di kebunnya. Luas kurungan tersebut adalah ...",
+        "ttsText": "Pagar 12 meter dijadikan kurungan berbentuk persegi. Berapa luas kurungan tersebut?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9 m²",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16 m²",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25 m²",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "36 m²",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Panjang sisi s = 12 ÷ 4 = 3 m.",
+      "explanation": "s = 12 ÷ 4 = 3 m, sehingga Luas = 3 × 3 = 9 m²."
+    },
+    {
+      "id": "math-ycm-2026-sd12-061",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "numbers",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan garis bilangan pada gambar. Nilai A + B adalah ...",
+        "ttsText": "Temukan angka A dan B pada garis bilangan, lalu hitung A ditambah B!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q61.webp",
+          "alt": "Garis bilangan 0, 1, 2, A, 4, 5, 6, B, 8, 9"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "A = 3 dan B = 7.",
+      "explanation": "A = 3 dan B = 7, maka A + B = 3 + 7 = 10."
+    },
+    {
+      "id": "math-ycm-2026-sd12-062",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "algebra",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Diketahui ⊞ + ⊠ = 7, dan ⊞ + ⊞ + ⊠ + ⊠ + ⊠ = 16. Nilai dari ⊠ adalah ...",
+        "ttsText": "Jika satu kotak tambah satu silang sama dengan 7, dan dua kotak tambah tiga silang sama dengan 16, berapakah nilai silang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "2 pasang (⊞ + ⊠) = 2 × 7 = 14. Sisanya satu ⊠ = 16 − 14!",
+      "explanation": "2(⊞ + ⊠) + ⊠ = 16 → 14 + ⊠ = 16 → ⊠ = 2 (dan ⊞ = 5)."
+    },
+    {
+      "id": "math-ycm-2026-sd12-063",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "division",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Harga sebuah buku Rp7.500,-. Bibi membeli selusin buku tersebut dan membayarnya dengan pecahan uang Rp5.000,-. Banyak uang yang dibayarkan adalah ... lembar.",
+        "ttsText": "Harga satu buku Rp7.500. Bibi membeli selusin (12 buku) dan membayar dengan uang lima ribuan. Berapa lembar uang yang dibayarkan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Selusin = 12 buku. Total harga = 12 × 7.500 = 90.000, lalu bagi dengan 5.000!",
+      "explanation": "7.500 × 12 ÷ 5.000 = 90.000 ÷ 5.000 = 18 lembar."
+    },
+    {
+      "id": "math-ycm-2026-sd12-064",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "54 = ...",
+        "ttsText": "Manakah operasi hitung yang hasilnya 54?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9 + 9 + 9 + 9 + 9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7 + 7 + 7 + 7 + 7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6 × 8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6 × 9",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "9 × 5 = 45, 7 × 5 = 35, 6 × 8 = 48.",
+      "explanation": "6 × 9 = 54."
+    },
+    {
+      "id": "math-ycm-2026-sd12-065",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "multiplication",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada sebuah area terparkir 3 becak, 5 motor, dan 4 mobil. Total roda yang ada di area parkir tersebut adalah ...",
+        "ttsText": "Terparkir 3 becak, 5 motor, dan 4 mobil. Berapakah total seluruh roda di area parkir?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25 roda",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30 roda",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "35 roda",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40 roda",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Becak punya 3 roda, motor 2 roda, mobil 4 roda.",
+      "explanation": "Total roda = (3 × 3) + (5 × 2) + (4 × 4) = 9 + 10 + 16 = 35 roda."
+    },
+    {
+      "id": "math-ycm-2026-sd12-066",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "calendar",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini adalah Senin, 2 Februari 2026. Jika 3 minggu lalu adik berulang tahun, maka tanggal lahir adik adalah ...",
+        "ttsText": "Hari ini 2 Februari 2026. Jika 3 minggu lalu adik berulang tahun, tanggal berapakah itu?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12 Januari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13 Januari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14 Januari",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15 Januari",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "3 minggu = 21 hari. Bulan Januari memiliki 31 hari.",
+      "explanation": "2 Februari mundur 2 hari menjadi 31 Januari, lalu mundur 19 hari lagi: 31 − 19 = 12 Januari."
+    },
+    {
+      "id": "math-ycm-2026-sd12-067",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "division"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berat sebuah jeruk adalah ...",
+        "ttsText": "Timbangan menunjukkan berat 2 jeruk sama dengan 700 gram. Berapa berat 1 jeruk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q67.webp",
+          "alt": "2 jeruk di timbangan menunjukkan 700 g"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1.400 gram",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1.050 gram",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "700 gram",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "350 gram",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Di atas timbangan ada 2 jeruk dengan total 700 gram. Bagi 2!",
+      "explanation": "Berat 1 jeruk = 700 ÷ 2 = 350 gram."
+    },
+    {
+      "id": "math-ycm-2026-sd12-068",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "measurement",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Panjang rautan 7 cm, penghapus 1 dm, penggaris 150 mm, dan buku 0,2 m. Benda paling pendek adalah ...",
+        "ttsText": "Panjang rautan 7 sentimeter, penghapus 1 desimeter, penggaris 150 milimeter, dan buku 0,2 meter. Mana benda paling pendek?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q68.webp",
+          "alt": "Gambar rautan, penghapus, penggaris, dan buku"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rautan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Penghapus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Penggaris",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Buku",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ubah semua ke cm: 1 dm = 10 cm, 150 mm = 15 cm, 0,2 m = 20 cm.",
+      "explanation": "Rautan = 7 cm, Penghapus = 10 cm, Penggaris = 15 cm, Buku = 20 cm. Jadi yang paling pendek adalah Rautan."
+    },
+    {
+      "id": "math-ycm-2026-sd12-069",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "division",
+        "multiplication"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah persegi dengan keliling 36 cm memiliki luas ...",
+        "ttsText": "Keliling sebuah persegi adalah 36 sentimeter. Berapakah luasnya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24 cm²",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "32 cm²",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "49 cm²",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "81 cm²",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Panjang sisi = 36 ÷ 4 = 9 cm.",
+      "explanation": "s = 36 ÷ 4 = 9 cm, sehingga Luas = 9 × 9 = 81 cm²."
+    },
+    {
+      "id": "math-ycm-2026-sd12-070",
+      "source": {
+        "competition": "YCM",
+        "year": 2026,
+        "paper": "YCM Matematika Level 1 (Kelas 1-2)"
+      },
+      "topics": [
+        "geometry",
+        "division",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Luas persegi panjang pada gambar adalah 18 cm² dengan panjang 6 cm. Keliling persegi panjang tersebut adalah ... cm.",
+        "ttsText": "Luas persegi panjang 18 sentimeter persegi dan panjangnya 6 sentimeter. Berapa sentimeter kelilingnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/ycm-math-sd12-q70.webp",
+          "alt": "Persegi panjang dengan panjang 6 cm"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "36",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari lebarnya dulu: 18 ÷ 6 = 3 cm, lalu hitung keliling 2 × (6 + 3)!",
+      "explanation": "Lebar = 18 ÷ 6 = 3 cm. Keliling = 2 × (6 + 3) = 18 cm."
+    }
+  ]
+}

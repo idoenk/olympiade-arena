@@ -1,0 +1,1825 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1",
+  "subject": "english",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Grade 1 — Olympiad Challenge",
+  "subtitle": "Student Challenge #7 Kelas 1 SD (Reading, Prepositions, Calendar, Spelling & Vocabulary)",
+  "questions": [
+    {
+      "id": "eng-ceo-sd1-001",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The first letter of the alphabet is ...",
+        "ttsText": "The first letter of the alphabet is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "X",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "J",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Z",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ingat urutan alfabet dari awal: A, B, C, sampai Z.",
+      "explanation": "The English alphabet begins with the letter A."
+    },
+    {
+      "id": "eng-ceo-sd1-002",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "body-parts",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "He kicks the ball with his ...",
+        "ttsText": "He kicks the ball with his what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Foot",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Eyes",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hand",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Finger",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kicks artinya menendang. Bagian tubuh mana yang dipakai menendang bola?",
+      "explanation": "We kick a ball using our foot."
+    },
+    {
+      "id": "eng-ceo-sd1-003",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "We can smell with our ...",
+        "ttsText": "We can smell with our what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eye",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Nose",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hand",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Foot",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Smell artinya mencium bau. Indra penciuman kita adalah hidung.",
+      "explanation": "We use our nose to smell things."
+    },
+    {
+      "id": "eng-ceo-sd1-004",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this fruit?",
+        "ttsText": "What is the name of this fruit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-004-orange.webp",
+          "alt": "An orange fruit with a sliced half"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Melon",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Grape",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Guava",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berwarna oranye ini kaya vitamin C.",
+      "explanation": "The picture shows an orange."
+    },
+    {
+      "id": "eng-ceo-sd1-005",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this fruit?",
+        "ttsText": "What is the name of this fruit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-005-grape.webp",
+          "alt": "A bunch of purple grapes"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mangosteen",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pineapple",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lemon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Grape",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah bulat kecil bergerombol berwarna ungu ini adalah anggur.",
+      "explanation": "The picture shows a bunch of grapes."
+    },
+    {
+      "id": "eng-ceo-sd1-006",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "greetings",
+        "conversation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Dini: \"Hello Sita, good morning!\" — Sita: \"..., Dini!\"",
+        "ttsText": "Dini says: Hello Sita, good morning! How should Sita reply?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Good bye",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Good morning",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "See you",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Good night",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jika teman menyapa selamat pagi (good morning), balas dengan sapaan yang sama.",
+      "explanation": "When someone says 'Good morning', we reply with 'Good morning'."
+    },
+    {
+      "id": "eng-ceo-sd1-007",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "colors",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The sky is ...",
+        "ttsText": "The sky is what color?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Black",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Green",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sky artinya langit. Pada siang hari yang cerah, langit berwarna biru.",
+      "explanation": "A clear daytime sky is blue."
+    },
+    {
+      "id": "eng-ceo-sd1-008",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "numbers",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Seventeen minus five is ...",
+        "ttsText": "Seventeen minus five is what number?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Seventeen = 17, minus = dikurangi, five = 5. Hitung 17 - 5.",
+      "explanation": "Seventeen (17) minus five (5) equals twelve (12)."
+    },
+    {
+      "id": "eng-ceo-sd1-009",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "grammar",
+        "pronouns"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Mother has an umbrella. That is ... umbrella.",
+        "ttsText": "Mother has an umbrella. That is whose umbrella?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Your",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "My",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "His",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Her",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mother adalah perempuan (she). Kata kepemilikan untuk perempuan adalah 'her'.",
+      "explanation": "Because Mother is female (she), the possessive adjective is 'her'."
+    },
+    {
+      "id": "eng-ceo-sd1-010",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal has two legs and cannot fly high?",
+        "ttsText": "Which animal has two legs and cannot fly high?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Butterfly",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bird",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bee",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Chicken",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kupu-kupu dan lebah punya 6 kaki dan terbang, burung bisa terbang tinggi. Ayam berkaki 2.",
+      "explanation": "A chicken has two legs and cannot fly high like a bird, butterfly, or bee."
+    },
+    {
+      "id": "eng-ceo-sd1-011",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "reading",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\"\n\nHow old is Scott?",
+        "ttsText": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\" How old is Scott?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7 years old",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9 years old",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3 years old",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5 years old",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari kalimat 'I am ... years old' di dalam bacaan.",
+      "explanation": "The text says: 'I am seven years old', so Scott is 7 years old."
+    },
+    {
+      "id": "eng-ceo-sd1-012",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "reading",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\"\n\nHow many pencils does Scott have?",
+        "ttsText": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\" How many pencils does Scott have?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 pencils",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3 pencils",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4 pencils",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5 pencils",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan jumlah pensil (pencils), bukan pulpen (pens).",
+      "explanation": "The text says Scott has 'three pencils' (3 pencils)."
+    },
+    {
+      "id": "eng-ceo-sd1-013",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "reading",
+        "grammar"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\"\n\nDoes Scott have two rulers?",
+        "ttsText": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\" Does Scott have two rulers?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, he does.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "No, he does not.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "No, I don't know.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Who knows.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cek kata 'ruler' (penggaris) di teks: berapa penggaris yang dimiliki Scott?",
+      "explanation": "Scott only has 'one ruler', not two, so the answer is 'No, he does not.'"
+    },
+    {
+      "id": "eng-ceo-sd1-014",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "reading",
+        "places"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\"\n\nWhere is Scott?",
+        "ttsText": "Read the text: \"My name is Scott. I am seven years old. I have two pens, three pencils, and one ruler. I am sitting on my chair in my classroom with my teacher in front. There is a book on my desk.\" Where is Scott?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In the classroom",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "In the library",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "At the cinema",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "At the park",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat kalimat tempat duduk Scott bersama gurunya.",
+      "explanation": "The text states: 'I am sitting on my chair in my classroom.'"
+    },
+    {
+      "id": "eng-ceo-sd1-015",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD"
+      },
+      "topics": [
+        "alphabet",
+        "spelling"
+      ],
+      "difficulty": 3,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The English letter spelling of \"avocado\" is ...",
+        "ttsText": "How do we spell the word avocado letter by letter in English?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ei – vi – ou – si – ai – di – ou",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ei – vi – ou – si – ei – di – ou",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ei – vi – o – ca – ei – di – o",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Ei – vi – ou – si – ei – d – ou",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Eja A-V-O-C-A-D-O: A=ei, V=vi, O=ou, C=si, A=ei, D=di, O=ou.",
+      "explanation": "A (ei) - V (vi) - O (ou) - C (si) - A (ei) - D (di) - O (ou)."
+    },
+    {
+      "id": "eng-ceo-sd1-016",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this fruit?",
+        "ttsText": "What is the name of this fruit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-016-pineapple.webp",
+          "alt": "A pineapple with leafy crown"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mangosteen",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pineapple",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lemon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Apple",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berkulit sisik dengan mahkota daun di atasnya ini adalah nanas.",
+      "explanation": "The picture shows a pineapple."
+    },
+    {
+      "id": "eng-ceo-sd1-017",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "culture",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The famous ... from West Java is Jaipong.",
+        "ttsText": "The famous what from West Java is Jaipong?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dance",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Joke",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sing",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Game",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jaipong adalah seni tari tradisional dari Jawa Barat. Tari dalam bahasa Inggris adalah dance.",
+      "explanation": "Jaipong is a traditional dance from West Java."
+    },
+    {
+      "id": "eng-ceo-sd1-018",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "spelling",
+        "greetings"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters into a correct word: n – g – m – i – n – r – o",
+        "ttsText": "Arrange the letters n, g, m, i, n, r, o into a correct English word.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Evening",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Morning",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Night",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Afternoon",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Susun hurufnya diawali huruf M: M-O-R-N-I-N-G.",
+      "explanation": "The letters n-g-m-i-n-r-o form the word 'Morning'."
+    },
+    {
+      "id": "eng-ceo-sd1-019",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "spelling",
+        "greetings"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters into a correct word: l – h – l – e – o",
+        "ttsText": "Arrange the letters l, h, l, e, o into a correct English word.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hai",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hello",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hallo",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ada huruf H, E, L, L, dan O. Kata sapaan apakah itu?",
+      "explanation": "The letters l-h-l-e-o spell the greeting 'Hello'."
+    },
+    {
+      "id": "eng-ceo-sd1-020",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "spelling",
+        "greetings"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters into a correct word: n – e – i – g – v – e – n",
+        "ttsText": "Arrange the letters n, e, i, g, v, e, n into a correct English word.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Evening",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Veninge",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Eningve",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Nivenge",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kata bahasa Inggris untuk sore/malam diawali huruf E.",
+      "explanation": "The letters n-e-i-g-v-e-n form the word 'Evening'."
+    },
+    {
+      "id": "eng-ceo-sd1-021",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "numbers",
+        "ordering"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The number after twenty-five is ...",
+        "ttsText": "The number after twenty-five is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Twenty-four",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Twenty-six",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Twenty-seven",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Twenty-three",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Twenty-five artinya 25. Angka setelah 25 adalah 26 (twenty-six).",
+      "explanation": "The number that comes right after 25 (twenty-five) is 26 (twenty-six)."
+    },
+    {
+      "id": "eng-ceo-sd1-022",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "numbers",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Six, five, ..., three, two.",
+        "ttsText": "Complete the countdown: six, five, blank, three, two.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Seven",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Six",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Four",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Eight",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ini hitungan mundur: 6, 5, ..., 3, 2. Angka 4 dalam bahasa Inggris adalah four.",
+      "explanation": "Counting backward from 6: six, five, four, three, two."
+    },
+    {
+      "id": "eng-ceo-sd1-023",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My father is a ...",
+        "ttsText": "Look at the picture. My father is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-023-driver.webp",
+          "alt": "A man driving a car"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mechanic",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Farmer",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Doctor",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Driver",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Orang pada gambar sedang mengemudikan mobil. Pengemudi adalah driver.",
+      "explanation": "The man is driving a vehicle, so he is a driver."
+    },
+    {
+      "id": "eng-ceo-sd1-024",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "She is my sister. She is a ...",
+        "ttsText": "Look at the picture. She is my sister. She is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-024-dancer.webp",
+          "alt": "A traditional Balinese dancer"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teacher",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Doctor",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Nurse",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Dancer",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Orang pada gambar memakai kostum tari tradisional. Penari adalah dancer.",
+      "explanation": "The woman is performing a traditional dance, so she is a dancer."
+    },
+    {
+      "id": "eng-ceo-sd1-025",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "There is a dog ... the table.",
+        "ttsText": "Look at the picture. There is a dog where, relative to the table?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-025-dog-under.webp",
+          "alt": "A white dog sitting under a table"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Under",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Beside",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Behind",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "On",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Anjing putih itu berada di bawah meja. Di bawah = under.",
+      "explanation": "The dog is sitting underneath the table, so the preposition is 'Under'."
+    },
+    {
+      "id": "eng-ceo-sd1-026",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The bag is ... the doll.",
+        "ttsText": "Look at the picture. The bag is where, relative to the doll?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-026-bag-beside.webp",
+          "alt": "A backpack next to a plush dog doll"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Under",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Beside",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Above",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "On",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tas ransel diletakkan tepat di sebelah boneka. Di samping/sebelah = beside.",
+      "explanation": "The bag is right next to the doll, so the preposition is 'Beside'."
+    },
+    {
+      "id": "eng-ceo-sd1-027",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "home",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "There is a ... in the bedroom.",
+        "ttsText": "Look at the picture. There is a what in the bedroom?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-027-pillow.webp",
+          "alt": "Two striped pillows"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Spoon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pillow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Toothpaste",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Stove",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Gambar menunjukkan bantal di kamar tidur. Bantal = pillow.",
+      "explanation": "The picture shows striped pillows, which belong in a bedroom."
+    },
+    {
+      "id": "eng-ceo-sd1-028",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I ... seven years old.",
+        "ttsText": "I blank seven years old. Choose the correct word.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Am",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Her",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Are",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "His",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Subjek 'I' selalu berpasangan dengan kata kerja bantu 'am'.",
+      "explanation": "With the pronoun 'I', we use 'am': 'I am seven years old.'"
+    },
+    {
+      "id": "eng-ceo-sd1-029",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "hobbies",
+        "conversation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is your favourite hobby?",
+        "ttsText": "Look at the picture. What is your favourite hobby?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-029-swim.webp",
+          "alt": "A boy wearing goggles swimming in blue water"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "I am Spanish",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "I am a farmer",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "I love to swim",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "I go to school",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Anak di gambar sedang berenang (swim).",
+      "explanation": "The boy in the picture is swimming, so the matching hobby is 'I love to swim'."
+    },
+    {
+      "id": "eng-ceo-sd1-030",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "calendar",
+        "days"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The day before Wednesday is ...",
+        "ttsText": "The day before Wednesday is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Thursday",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wednesday",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tuesday",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Saturday",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Urutan hari: Monday, Tuesday, Wednesday. Sebelum Rabu (Wednesday) adalah Selasa (Tuesday).",
+      "explanation": "Tuesday comes right before Wednesday."
+    },
+    {
+      "id": "eng-ceo-sd1-031",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "calendar",
+        "months"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The month before May is ...",
+        "ttsText": "The month before May is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "March",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "August",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "April",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "December",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Urutan bulan: January, February, March, April, May. Sebelum Mei adalah April.",
+      "explanation": "April is the month immediately before May."
+    },
+    {
+      "id": "eng-ceo-sd1-032",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "calendar",
+        "months"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The month after August is ...",
+        "ttsText": "The month after August is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "October",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "September",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "November",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "July",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setelah bulan Agustus (August) adalah bulan September.",
+      "explanation": "September is the month immediately after August."
+    },
+    {
+      "id": "eng-ceo-sd1-033",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "reading",
+        "pronouns"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\"\n\nWhat is his name?",
+        "ttsText": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\" What is his name?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-sd1-033-john.webp",
+          "alt": "Illustration of a smiling boy named John"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "His name is John",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "My name is John",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Her name is John",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Her sister is Lily",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pertanyaannya menanyakan 'his name' (namanya untuk laki-laki), jadi jawab dengan 'His name is ...'.",
+      "explanation": "The text introduces him as John, so 'His name is John' is correct."
+    },
+    {
+      "id": "eng-ceo-sd1-034",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "reading",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\"\n\nHow old is he?",
+        "ttsText": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\" How old is he?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "He is 8 years old",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "He is 9 years old",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "I am 8 years old",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "I am 9 years old",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Eight = 8. Pertanyaan memakai subjek 'he', jadi jawab dengan 'He is ...'.",
+      "explanation": "The text says 'He is eight years old', which is 8 years old."
+    },
+    {
+      "id": "eng-ceo-sd1-035",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "reading",
+        "colors"
+      ],
+      "difficulty": 3,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\"\n\nWhat color is his hair?",
+        "ttsText": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\" What color is his hair?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Brown",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Blue",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hati-hati! 'Brown' adalah warna matanya (brown eyes). Rambutnya 'blonde' (pirang/kuning).",
+      "explanation": "The text says John has blonde hair (yellowish hair) and brown eyes."
+    },
+    {
+      "id": "eng-ceo-sd1-036",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "reading",
+        "adjectives"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\"\n\nWhat does he look like?",
+        "ttsText": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\" What does he look like?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "He is small",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "He is thin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "He is fat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "He is brown",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari deskripsi tubuh John: 'He is tall and fat.'",
+      "explanation": "The passage describes John as 'tall and fat', so 'He is fat' matches the text."
+    },
+    {
+      "id": "eng-ceo-sd1-037",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Bahasa Inggris Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "reading",
+        "adjectives"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\"\n\nHe is fat and ...",
+        "ttsText": "Read the text: \"This is John. He is eight years old. He is tall and fat. He has got blonde hair and big brown eyes. He can ride a bike and swim, but cannot dance. His favorite toy is a yoyo and he has got three yoyos.\" He is fat and what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Small",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Short",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Thin",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tall",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Baca lagi kalimat kedua: 'He is tall and fat.'",
+      "explanation": "The text states that John is 'tall and fat'."
+    }
+  ]
+}

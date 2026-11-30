@@ -1,6 +1,6 @@
 # Local-only raw Olympiad PDFs and intermediate extraction outputs
 raw-pdfs/
-bank-soal-pdfs/
+bank-soal/
 staging/
 
 # Python artifacts

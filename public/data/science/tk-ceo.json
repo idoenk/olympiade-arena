@@ -1,0 +1,4063 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-ceo",
+  "subject": "science",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — CEO Olympiad Sains",
+  "subtitle": "Student Challenge TK A/B & Final CEO (Hewan, Buah, Profesi, Anggota Tubuh & Warna)",
+  "questions": [
+    {
+      "id": "sci-ceo-tk-001",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "fruits",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang memiliki warna kulit ungu adalah ...",
+        "ttsText": "Buah yang memiliki warna kulit ungu adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-001-dragonfruit.webp",
+            "alt": "Sketsa buah naga"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-001-mangosteen.webp",
+            "alt": "Sketsa buah manggis"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah manggis berkulit ungu tua dengan daging putih, sedangkan buah naga merah muda.",
+      "explanation": "Buah manggis (pilihan B) memiliki kulit berwarna ungu gelap."
+    },
+    {
+      "id": "sci-ceo-tk-002",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "animals",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang bergerak dengan cara melompat adalah ...",
+        "ttsText": "Hewan yang bergerak dengan cara melompat adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-002-frog.webp",
+            "alt": "Seekor katak hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-002-ladybug.webp",
+            "alt": "Seekor kepik merah"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Katak bergerak dengan melompat, sedangkan kepik merayap dan terbang.",
+      "explanation": "Katak (pilihan A) bergerak dengan cara melompat."
+    },
+    {
+      "id": "sci-ceo-tk-003",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini, yang merupakan kendaraan darat adalah ...",
+        "ttsText": "Di bawah ini, yang merupakan kendaraan darat adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-003-becak.webp",
+            "alt": "Sebuah becak"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-003-raft.webp",
+            "alt": "Sebuah rakit kayu di air"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan darat berjalan di atas jalanan, bukan di air.",
+      "explanation": "Becak (pilihan A) berjalan di darat, sedangkan rakit berjalan di air."
+    },
+    {
+      "id": "sci-ceo-tk-004",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki dua kaki adalah ...",
+        "ttsText": "Hewan yang memiliki dua kaki adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-004-bird.webp",
+            "alt": "Seekor burung terbang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-004-rabbit.webp",
+            "alt": "Seekor kelinci"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung punya 2 kaki dan 2 sayap, sedangkan kelinci punya 4 kaki.",
+      "explanation": "Burung (pilihan A) memiliki dua kaki, sedangkan kelinci memiliki empat kaki."
+    },
+    {
+      "id": "sci-ceo-tk-005",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "animals",
+        "comparison"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki ukuran kecil adalah ...",
+        "ttsText": "Hewan yang memiliki ukuran kecil adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-005-elephant.webp",
+            "alt": "Seekor gajah abu-abu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-005-ant.webp",
+            "alt": "Seekor semut merah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bandingkan gajah dan semut. Mana yang tubuhnya mungil?",
+      "explanation": "Semut (pilihan B) berukuran sangat kecil dibandingkan gajah."
+    },
+    {
+      "id": "sci-ceo-tk-006",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "body-parts",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar di atas digunakan untuk melindungi anggota tubuh, yaitu ...",
+        "ttsText": "Gambar kacamata ini digunakan untuk melindungi anggota tubuh apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-tk-006-glasses.webp",
+          "alt": "Sebuah kacamata"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mulut",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mata",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kacamata dipakai di depan mata kita untuk melindungi mata.",
+      "explanation": "Kacamata berfungsi melindungi mata dari debu dan cahaya silau."
+    },
+    {
+      "id": "sci-ceo-tk-007",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sapi adalah hewan yang dapat menghasilkan ...",
+        "ttsText": "Sapi adalah hewan yang dapat menghasilkan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-007-milk.webp",
+            "alt": "Satu teko dan gelas susu putih"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-007-eggs.webp",
+            "alt": "Sekeranjang telur"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sapi adalah hewan ternak penghasil susu yang bergizi.",
+      "explanation": "Sapi menghasilkan susu (pilihan A), sedangkan telur dihasilkan oleh ayam atau bebek."
+    },
+    {
+      "id": "sci-ceo-tk-008",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "plants",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini yang memiliki rasa asam adalah ...",
+        "ttsText": "Di bawah ini yang memiliki rasa asam adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-008-pare.webp",
+            "alt": "Buah pare hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-008-lime.webp",
+            "alt": "Jeruk nipis hijau"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pare rasanya pahit, sedangkan jeruk nipis rasanya asam segar.",
+      "explanation": "Jeruk nipis (pilihan B) memiliki rasa asam, sedangkan pare terasa pahit."
+    },
+    {
+      "id": "sci-ceo-tk-009",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit yang terlihat di malam hari adalah ...",
+        "ttsText": "Benda langit yang terlihat di malam hari adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-009-stars.webp",
+            "alt": "Bintang-bintang kuning"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-009-sun.webp",
+            "alt": "Matahari kuning bersinar"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Matahari bersinar siang hari, sedangkan bintang berkelap-kelip di malam hari.",
+      "explanation": "Bintang (pilihan A) terlihat di langit pada malam hari."
+    },
+    {
+      "id": "sci-ceo-tk-010",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Alat transportasi yang bergerak menggunakan mesin adalah ...",
+        "ttsText": "Alat transportasi yang bergerak menggunakan mesin adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-010-bicycle.webp",
+            "alt": "Sebuah sepeda kayuh"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-010-scooter.webp",
+            "alt": "Sebuah sepeda motor skuter merah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sepeda bergerak dengan dikayuh kaki, sedangkan sepeda motor memakai mesin.",
+      "explanation": "Sepeda motor (pilihan B) bergerak menggunakan mesin."
+    },
+    {
+      "id": "sci-ceo-tk-011",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Anggota tubuh kita yang berjumlah lebih dari satu adalah ...",
+        "ttsText": "Anggota tubuh kita yang berjumlah lebih dari satu adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-011-nose.webp",
+            "alt": "Hidung"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-011-hand.webp",
+            "alt": "Tangan"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hidung kita hanya ada 1, sedangkan tangan kita ada 2 (kanan dan kiri).",
+      "explanation": "Manusia memiliki dua tangan (lebih dari satu) dan satu hidung."
+    },
+    {
+      "id": "sci-ceo-tk-012",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki duri pada tubuhnya adalah ...",
+        "ttsText": "Hewan yang memiliki duri pada tubuhnya adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-012-hedgehog.webp",
+            "alt": "Seekor landak berduri"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-012-turtle.webp",
+            "alt": "Seekor kura-kura bercangkang"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Landak memiliki bulu berduri untuk melindungi diri, sedangkan kura-kura punya cangkang.",
+      "explanation": "Landak (pilihan A) memiliki duri di punggungnya untuk melindungi diri dari musuh."
+    },
+    {
+      "id": "sci-ceo-tk-013",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini, yang bekerja di laut adalah ...",
+        "ttsText": "Di bawah ini, yang bekerja di laut adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-013-fisherman.webp",
+            "alt": "Nelayan di atas perahu memegang ikan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-013-farmer.webp",
+            "alt": "Petani mendorong gerobak sayur"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Nelayan berlayar naik perahu untuk menangkap ikan di laut.",
+      "explanation": "Nelayan (pilihan A) bekerja menangkap ikan di laut, sedangkan petani bekerja di darat."
+    },
+    {
+      "id": "sci-ceo-tk-014",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "plants",
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang memiliki banyak biji adalah ...",
+        "ttsText": "Buah yang memiliki banyak biji adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-014-melon.webp",
+            "alt": "Buah melon terbelah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-014-mango.webp",
+            "alt": "Buah mangga kuning"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Di tengah buah melon ada banyak biji kecil, sedangkan mangga hanya punya satu biji besar.",
+      "explanation": "Melon (pilihan A) memiliki banyak biji, sedangkan mangga hanya berbiji satu."
+    },
+    {
+      "id": "sci-ceo-tk-015",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A (Type B)"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kendaraan yang tidak bergerak karena tenaga manusia adalah ...",
+        "ttsText": "Kendaraan yang tidak bergerak karena tenaga manusia adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-015-bajaj.webp",
+            "alt": "Sebuah bajaj bermesin"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-015-becak-driver.webp",
+            "alt": "Sebuah becak yang dikayuh pengemudi"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Becak dikayuh dengan tenaga kaki manusia, sedangkan bajaj memakai mesin bahan bakar.",
+      "explanation": "Bajaj (pilihan A) digerakkan oleh mesin, bukan tenaga manusia."
+    },
+    {
+      "id": "sci-ceo-tk-016",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "fruits",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang memiliki warna kuning adalah ...",
+        "ttsText": "Buah yang memiliki warna kuning adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-016-strawberry.webp",
+            "alt": "Sketsa buah stroberi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-016-lemon.webp",
+            "alt": "Sketsa buah lemon"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Stroberi berwarna merah, sedangkan lemon berwarna kuning cerah.",
+      "explanation": "Buah lemon (pilihan B) berwarna kuning, sedangkan stroberi berwarna merah."
+    },
+    {
+      "id": "sci-ceo-tk-017",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pisang adalah makanan kesukaan hewan ...",
+        "ttsText": "Pisang adalah makanan kesukaan hewan yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-017-monkey.webp",
+            "alt": "Seekor monyet cokelat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-017-rabbit.webp",
+            "alt": "Seekor kelinci putih"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kelinci suka wortel, sedangkan monyet sangat suka pisang!",
+      "explanation": "Monyet (pilihan A) menyukai buah pisang."
+    },
+    {
+      "id": "sci-ceo-tk-018",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini, manakah seorang pilot?",
+        "ttsText": "Di bawah ini, manakah seorang pilot?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-018-pilot.webp",
+            "alt": "Pilot berseragam putih memegang pesawat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-018-police.webp",
+            "alt": "Polisi berseragam cokelat"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pilot adalah orang yang menerbangkan pesawat terbang.",
+      "explanation": "Pilihan A menunjukkan seorang pilot dengan pesawat terbang."
+    },
+    {
+      "id": "sci-ceo-tk-019",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "animals",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang bisa terbang adalah ...",
+        "ttsText": "Hewan yang bisa terbang adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-019-giraffe.webp",
+            "alt": "Seekor jerapah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-019-bee.webp",
+            "alt": "Seekor lebah bersayap"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari hewan yang mempunyai sayap untuk terbang.",
+      "explanation": "Lebah (pilihan B) memiliki sayap sehingga bisa terbang."
+    },
+    {
+      "id": "sci-ceo-tk-020",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "animals",
+        "comparison"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki ukuran besar adalah ...",
+        "ttsText": "Hewan yang memiliki ukuran besar adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-005-elephant.webp",
+            "alt": "Seekor gajah abu-abu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-005-ant.webp",
+            "alt": "Seekor semut merah"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Gajah adalah hewan darat terbesar di dunia.",
+      "explanation": "Gajah (pilihan A) memiliki ukuran tubuh yang sangat besar."
+    },
+    {
+      "id": "sci-ceo-tk-021",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "body-parts",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar topi di atas digunakan untuk melindungi anggota tubuh, yaitu ...",
+        "ttsText": "Gambar topi di atas digunakan untuk melindungi anggota tubuh apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-tk-021-hat.webp",
+          "alt": "Sebuah topi koboi cokelat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepala",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wajah",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Topi dipakai di bagian paling atas tubuh kita untuk melindungi dari panas matahari.",
+      "explanation": "Topi digunakan untuk melindungi kepala."
+    },
+    {
+      "id": "sci-ceo-tk-022",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lebah adalah hewan yang dapat menghasilkan ...",
+        "ttsText": "Lebah adalah hewan yang dapat menghasilkan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-022-honey.webp",
+            "alt": "Stoples berisi madu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-007-eggs.webp",
+            "alt": "Sekeranjang telur"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lebah menghisap nektar bunga dan menghasilkan cairan manis berwarna keemasan.",
+      "explanation": "Lebah menghasilkan madu (pilihan A)."
+    },
+    {
+      "id": "sci-ceo-tk-023",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "plants",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini yang memiliki rasa pahit adalah ...",
+        "ttsText": "Di bawah ini yang memiliki rasa pahit adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-008-pare.webp",
+            "alt": "Sayur pare hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-023-chili.webp",
+            "alt": "Cabai merah"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cabai rasanya pedas, sedangkan sayuran hijau berkerut ini (pare) rasanya pahit.",
+      "explanation": "Pare (pilihan A) terkenal memiliki rasa pahit, sedangkan cabai rasanya pedas."
+    },
+    {
+      "id": "sci-ceo-tk-024",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit yang terlihat di pagi hari adalah ...",
+        "ttsText": "Benda langit yang terlihat di pagi hari adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-009-stars.webp",
+            "alt": "Bintang-bintang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-009-sun.webp",
+            "alt": "Matahari kuning bersinar"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Matahari terbit di pagi hari membuat langit menjadi terang.",
+      "explanation": "Matahari (pilihan B) terbit dan terlihat pada pagi hari."
+    },
+    {
+      "id": "sci-ceo-tk-025",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Anggota tubuh kita yang berjumlah lebih dari satu adalah ...",
+        "ttsText": "Anggota tubuh kita yang berjumlah lebih dari satu adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-025-tongue.webp",
+            "alt": "Lidah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-025-eye.webp",
+            "alt": "Mata"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lidah kita cuma 1, sedangkan mata kita ada 2 (kanan dan kiri).",
+      "explanation": "Kita memiliki dua mata (lebih dari satu) dan satu lidah."
+    },
+    {
+      "id": "sci-ceo-tk-026",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang dilindungi oleh cangkang keras adalah ...",
+        "ttsText": "Hewan yang dilindungi oleh cangkang keras adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-026-croc.webp",
+            "alt": "Seekor buaya hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-012-turtle.webp",
+            "alt": "Seekor kura-kura bercangkang"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kura-kura bisa memasukkan kepala dan kakinya ke dalam tempurung/cangkang keras.",
+      "explanation": "Kura-kura (pilihan B) memiliki cangkang keras untuk melindungi tubuhnya."
+    },
+    {
+      "id": "sci-ceo-tk-027",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini, yang bekerja di rumah sakit adalah ...",
+        "ttsText": "Di bawah ini, yang bekerja di rumah sakit adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-027-teacher.webp",
+            "alt": "Guru membawa buku"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-027-nurse.webp",
+            "alt": "Perawat memakai topi putih membawa suntikan"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perawat membantu dokter merawat orang sakit di rumah sakit.",
+      "explanation": "Perawat (pilihan B) bekerja di rumah sakit, sedangkan guru bekerja di sekolah."
+    },
+    {
+      "id": "sci-ceo-tk-028",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK A"
+      },
+      "topics": [
+        "plants",
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang memiliki satu biji besar adalah ...",
+        "ttsText": "Buah yang memiliki satu biji besar adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-014-melon.webp",
+            "alt": "Buah melon terbelah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-014-mango.webp",
+            "alt": "Buah mangga kuning"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Melon bijinya banyak, sedangkan mangga hanya punya satu biji pipih besar di tengahnya.",
+      "explanation": "Mangga (pilihan B) hanya memiliki satu biji besar di bagian tengah buah."
+    },
+    {
+      "id": "sci-ceo-tk-029",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang mengandung sangat banyak air adalah ...",
+        "ttsText": "Buah yang mengandung sangat banyak air adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-029-watermelon.webp",
+            "alt": "Buah semangka merah segar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-029-dates.webp",
+            "alt": "Buah kurma kering"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Semangka sangat segar dimakan saat panas karena sebagian besar isinya adalah air.",
+      "explanation": "Semangka (pilihan A) mengandung sangat banyak air dibandingkan kurma."
+    },
+    {
+      "id": "sci-ceo-tk-030",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "animals",
+        "reproduction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang berkembang biak dengan cara bertelur adalah ...",
+        "ttsText": "Hewan yang berkembang biak dengan cara bertelur adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-026-croc.webp",
+            "alt": "Seekor buaya hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-030-dolphin.webp",
+            "alt": "Seekor lumba-lumba biru"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lumba-lumba adalah mamalia laut yang melahirkan, sedangkan buaya adalah reptil yang bertelur.",
+      "explanation": "Buaya (pilihan A) berkembang biak dengan bertelur, sedangkan lumba-lumba melahirkan."
+    },
+    {
+      "id": "sci-ceo-tk-031",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "animals",
+        "reproduction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang berkembang biak dengan cara melahirkan adalah ...",
+        "ttsText": "Hewan yang berkembang biak dengan cara melahirkan adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-026-croc.webp",
+            "alt": "Seekor buaya hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-030-dolphin.webp",
+            "alt": "Seekor lumba-lumba biru"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Walau hidup di laut, lumba-lumba adalah mamalia yang melahirkan dan menyusui anaknya.",
+      "explanation": "Lumba-lumba (pilihan B) adalah mamalia air yang melahirkan."
+    },
+    {
+      "id": "sci-ceo-tk-032",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini, manakah yang bekerja mengajar di sekolah?",
+        "ttsText": "Di bawah ini, manakah yang bekerja mengajar di sekolah?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-032-doctor.webp",
+            "alt": "Dokter memakai jas putih dan stetoskop"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-032-teacher-f.webp",
+            "alt": "Ibu guru memegang buku dan penunjuk papan"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Guru mengajar murid-murid di sekolah dengan buku dan papan tulis.",
+      "explanation": "Pilihan B menunjukkan seorang ibu guru yang mengajar di sekolah."
+    },
+    {
+      "id": "sci-ceo-tk-033",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini, manakah yang bekerja di bidang kesehatan?",
+        "ttsText": "Di bawah ini, manakah yang bekerja di bidang kesehatan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-032-doctor.webp",
+            "alt": "Dokter memakai stetoskop"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-033-teacher-batik.webp",
+            "alt": "Guru berbaju batik"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Dokter memakai stetoskop untuk memeriksa kesehatan pasien.",
+      "explanation": "Dokter (pilihan A) bekerja di bidang kesehatan."
+    },
+    {
+      "id": "sci-ceo-tk-034",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang dapat menghasilkan telur adalah ...",
+        "ttsText": "Hewan yang dapat menghasilkan telur adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-034-cow.webp",
+            "alt": "Seekor sapi belang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-034-chicken.webp",
+            "alt": "Seekor ayam betina"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sapi menghasilkan susu, sedangkan ayam bertelur.",
+      "explanation": "Ayam (pilihan B) berkembang biak dengan bertelur dan menghasilkan telur."
+    },
+    {
+      "id": "sci-ceo-tk-035",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang dapat menghasilkan madu adalah ...",
+        "ttsText": "Hewan yang dapat menghasilkan madu adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-019-bee.webp",
+            "alt": "Seekor lebah kuning hitam"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-035-fly.webp",
+            "alt": "Seekor lalat"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lebah bergaris kuning hitam membuat sarang berisi madu manis.",
+      "explanation": "Lebah (pilihan A) menghasilkan madu, sedangkan lalat tidak."
+    },
+    {
+      "id": "sci-ceo-tk-036",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "fruits",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang berkulit kasar dan bersisik adalah ...",
+        "ttsText": "Buah yang berkulit kasar dan bersisik adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-036-salak.webp",
+            "alt": "Buah salak berkulit sisik cokelat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-036-papaya.webp",
+            "alt": "Buah pepaya berkulit halus"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Salak punya kulit bersisik kasar seperti sisik ular, sedangkan pepaya kulitnya licin halus.",
+      "explanation": "Salak (pilihan A) memiliki kulit yang kasar dan bersisik."
+    },
+    {
+      "id": "sci-ceo-tk-037",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perahu pada gambar bergerak dengan cara ...",
+        "ttsText": "Perahu pada gambar bergerak dengan cara apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-tk-037-boat.webp",
+          "alt": "Orang mendayung perahu kayu di atas air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikayuh",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Didayung",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan alat kayu yang dipegang orang di perahu untuk menggerakkan air.",
+      "explanation": "Perahu sampan digerakkan di air dengan cara didayung."
+    },
+    {
+      "id": "sci-ceo-tk-038",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Becak pada gambar bergerak dengan cara ...",
+        "ttsText": "Becak pada gambar bergerak dengan cara apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-tk-015-becak-driver.webp",
+          "alt": "Pengemudi mengayuh becak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dikayuh",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Didayung",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pengemudi becak menginjak pedal roda menggunakan kaki.",
+      "explanation": "Becak bergerak di jalan dengan cara dikayuh."
+    },
+    {
+      "id": "sci-ceo-tk-039",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "animals",
+        "health"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang sering hinggap di tempat kotor dan membawa kuman yang mencemari makanan adalah ...",
+        "ttsText": "Hewan yang sering membawa bakteri dan virus yang mencemari makanan dan minuman adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-035-fly.webp",
+            "alt": "Seekor lalat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-039-mosquito.webp",
+            "alt": "Seekor nyamuk"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan ini sering mengerubungi sampah lalu hinggap di makanan yang tidak ditutup.",
+      "explanation": "Lalat (pilihan A) membawa kuman dari tempat kotor ke makanan, sehingga makanan harus selalu ditutup."
+    },
+    {
+      "id": "sci-ceo-tk-040",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "animals",
+        "health"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang dapat menularkan penyakit demam berdarah adalah ...",
+        "ttsText": "Hewan yang dapat menyebabkan penyakit demam berdarah adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-040-dragonfly.webp",
+            "alt": "Seekor capung"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-039-mosquito.webp",
+            "alt": "Seekor nyamuk belang"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Penyakit demam berdarah ditularkan lewat gigitan nyamuk Aedes aegypti yang tubuhnya belang.",
+      "explanation": "Nyamuk Aedes aegypti (pilihan B) adalah pembawa virus demam berdarah."
+    },
+    {
+      "id": "sci-ceo-tk-041",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "food",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di bawah ini yang memiliki rasa pahit adalah ...",
+        "ttsText": "Di bawah ini yang memiliki rasa pahit adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-041-lollipop.webp",
+            "alt": "Permen lolipop warna-warni"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-041-coffee.webp",
+            "alt": "Biji kopi cokelat"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Permen lolipop rasanya manis, sedangkan kopi asli tanpa gula rasanya pahit.",
+      "explanation": "Biji kopi (pilihan B) memiliki rasa pahit alami."
+    },
+    {
+      "id": "sci-ceo-tk-042",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit yang jumlahnya sangat banyak terlihat pada malam hari adalah ...",
+        "ttsText": "Benda langit yang jumlahnya sangat banyak terlihat pada malam hari adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-042-star.webp",
+            "alt": "Bintang kuning"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-042-moon.webp",
+            "alt": "Bulan sabit kuning"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bulan di langit Bumi hanya ada satu, sedangkan bintang jumlahnya jutaan!",
+      "explanation": "Bintang (pilihan A) berjumlah sangat banyak di langit malam."
+    },
+    {
+      "id": "sci-ceo-tk-043",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Warna merah dicampur warna hijau akan menghasilkan warna ...",
+        "ttsText": "Warna merah dicampur hijau akan menghasilkan warna apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ungu",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-043-purple.webp",
+            "alt": "Percikan cat ungu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Cokelat",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-043-brown.webp",
+            "alt": "Percikan cat cokelat"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Merah + biru jadi ungu; sedangkan merah + hijau (dua warna berlawanan) jadi cokelat.",
+      "explanation": "Campuran cat warna merah dan hijau menghasilkan warna cokelat (pilihan B)."
+    },
+    {
+      "id": "sci-ceo-tk-044",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Warna merah dicampur warna biru akan menghasilkan warna ...",
+        "ttsText": "Warna merah dicampur biru akan menghasilkan warna apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ungu",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-043-purple.webp",
+            "alt": "Percikan cat ungu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Cokelat",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-043-brown.webp",
+            "alt": "Percikan cat cokelat"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jika cat merah dicampur dengan cat biru, hasilnya menjadi warna ungu!",
+      "explanation": "Campuran warna merah dan biru menghasilkan warna ungu (pilihan A)."
+    },
+    {
+      "id": "sci-ceo-tk-045",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Anggota tubuh kita yang berfungsi untuk mengunyah makanan adalah ...",
+        "ttsText": "Anggota tubuh kita yang berfungsi untuk mengunyah makanan adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-045-mouth.webp",
+            "alt": "Mulut dan gigi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-011-nose.webp",
+            "alt": "Hidung"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita mengunyah makanan menggunakan gigi di dalam mulut.",
+      "explanation": "Mulut beserta gigi (pilihan A) berfungsi untuk mengunyah makanan."
+    },
+    {
+      "id": "sci-ceo-tk-046",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Anggota tubuh kita yang berfungsi utama untuk bernapas menghirup udara adalah ...",
+        "ttsText": "Anggota tubuh kita yang berfungsi untuk bernapas adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-045-mouth.webp",
+            "alt": "Mulut"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-011-nose.webp",
+            "alt": "Hidung"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hidung memiliki rambut halus untuk menyaring debu saat kita menghirup udara.",
+      "explanation": "Hidung (pilihan B) adalah alat pernapasan utama untuk menghirup dan menyaring udara."
+    },
+    {
+      "id": "sci-ceo-tk-047",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki kantong di perutnya untuk menggendong anaknya adalah ...",
+        "ttsText": "Hewan yang memiliki kantong di perutnya adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-047-kangaroo.webp",
+            "alt": "Seekor kanguru dengan anak di kantong"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-047-deer.webp",
+            "alt": "Seekor rusa bertanduk"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berkaki belakang kuat dari Australia ini menggendong bayinya di kantong perut.",
+      "explanation": "Kanguru (pilihan A) memiliki kantong di perutnya untuk membawa anaknya."
+    },
+    {
+      "id": "sci-ceo-tk-048",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki gigi taring tajam adalah ...",
+        "ttsText": "Hewan yang memiliki taring adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-048-cat.webp",
+            "alt": "Seekor kucing"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-048-rabbit.webp",
+            "alt": "Seekor kelinci putih"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kucing adalah pemakan daging (karnivora) yang punya gigi taring, sedangkan kelinci pemakan tumbuhan.",
+      "explanation": "Kucing (pilihan A) memiliki gigi taring, sedangkan kelinci hanya memiliki gigi seri untuk mengerat sayuran."
+    },
+    {
+      "id": "sci-ceo-tk-049",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Siapakah yang bertugas memeriksa pasien dan memberikan resep obat?",
+        "ttsText": "Siapakah yang bertugas memeriksa pasien dan memberikan resep obat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-049-pharmacist.webp",
+            "alt": "Apoteker di apotek menyerahkan botol obat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-049-doctor-exam.webp",
+            "alt": "Dokter memeriksa pasien anak dengan stetoskop"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Dokter memeriksa pasien dan menuliskan resep obat, lalu apoteker menyiapkan obatnya di apotek.",
+      "explanation": "Dokter (pilihan B) bertugas memeriksa pasien dan memberikan resep obat."
+    },
+    {
+      "id": "sci-ceo-tk-050",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B (Type B)"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah yang memiliki aroma sangat kuat dan khas, serta kulit tebal berduri adalah ...",
+        "ttsText": "Buah yang memiliki aroma sangat kuat dan khas serta kulit tebal berduri adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-050-durian.webp",
+            "alt": "Buah durian berduri tajam"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-014-mango.webp",
+            "alt": "Buah mangga kuning"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah ini dijuluki raja buah karena kulitnya penuh duri tajam dan baunya harum menyengat.",
+      "explanation": "Durian (pilihan A) memiliki kulit berduri tajam dan aroma yang sangat khas."
+    },
+    {
+      "id": "sci-ceo-tk-051",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Sains TK B"
+      },
+      "topics": [
+        "vehicles",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kendaraan yang tidak menimbulkan polusi asap udara adalah ...",
+        "ttsText": "Kendaraan yang tidak menimbulkan polusi udara adalah yang mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-015-bajaj.webp",
+            "alt": "Sebuah bajaj bermesin"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-tk-015-becak-driver.webp",
+            "alt": "Sebuah becak kayuh"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan yang dikayuh tenaga manusia tidak membakar bensin dan tidak mengeluarkan asap knalpot.",
+      "explanation": "Becak kayuh (pilihan B) ramah lingkungan dan tidak mengeluarkan asap polusi."
+    },
+    {
+      "id": "sci-ceo-tk-052",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama buah merah berbiji banyak pada gambar ini?",
+        "ttsText": "Apakah nama buah pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-01-delima.webp",
+          "alt": "Buah delima merah terbelah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Delima",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Markisa",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kurma",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Duku",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kulitnya merah bulat dan di dalamnya penuh butiran biji merah manis.",
+      "explanation": "Gambar menunjukkan buah delima."
+    },
+    {
+      "id": "sci-ceo-tk-053",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama pekerjaan orang yang memperbaiki mobil pada gambar ini?",
+        "ttsText": "Apakah nama pekerjaan orang pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-02-montir.webp",
+          "alt": "Montir sedang memperbaiki mobil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kusir",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Montir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Nahkoda",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hakim",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mereka memperbaiki mesin dan ban mobil di bengkel.",
+      "explanation": "Orang yang bertugas memperbaiki kendaraan di bengkel disebut montir."
+    },
+    {
+      "id": "sci-ceo-tk-054",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan langka bermata besar dari Sulawesi pada gambar ini bernama ...",
+        "ttsText": "Hewan bermata besar pada gambar ini bernama apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-03-tarsius.webp",
+          "alt": "Seekor tarsius berpegangan di ranting"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bekantan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tarsius",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Musang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kanguru",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan mungil ini aktif di malam hari dan matanya bulat sangat besar.",
+      "explanation": "Gambar menunjukkan Tarsius, primata kecil endemik Indonesia dari Sulawesi."
+    },
+    {
+      "id": "sci-ceo-tk-055",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama buah berwarna cokelat manis pada gambar ini?",
+        "ttsText": "Apakah nama buah pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-04-kurma.webp",
+          "alt": "Beberapa buah kurma cokelat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Delima",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Markisa",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kurma",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Salak",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah ini banyak tumbuh di gurun dan sering dimakan saat bulan puasa.",
+      "explanation": "Gambar menunjukkan buah kurma."
+    },
+    {
+      "id": "sci-ceo-tk-056",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan berhidung panjang dari Kalimantan pada gambar ini bernama ...",
+        "ttsText": "Hewan berhidung panjang pada gambar ini bernama apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-05-bekantan.webp",
+          "alt": "Seekor bekantan duduk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tarsius",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bekantan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Musang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Monyet ekor panjang",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan ini adalah maskot Kalimantan Selatan yang ciri khasnya hidung panjang besar.",
+      "explanation": "Gambar menunjukkan Bekantan, primata khas Kalimantan."
+    },
+    {
+      "id": "sci-ceo-tk-057",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "professions",
+        "vehicles"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Orang yang mengemudikan kereta kuda (delman) pada gambar disebut ...",
+        "ttsText": "Orang yang mengemudikan delman pada gambar disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-06-kusir.webp",
+          "alt": "Kusir mengemudikan delman kuda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Montir",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kusir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Masinis",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Pilot",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pengemudi delman atau andong disebut kusir.",
+      "explanation": "Kusir adalah orang yang mengendalikan delman yang ditarik kuda."
+    },
+    {
+      "id": "sci-ceo-tk-058",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama buah berkulit ungu dengan biji kuning di dalamnya ini?",
+        "ttsText": "Apakah nama buah pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-07-markisa.webp",
+          "alt": "Buah markisa ungu terbelah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Delima",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kurma",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Markisa",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Manggis",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah ini rasanya asam manis segar dan sering dibuat sirup.",
+      "explanation": "Gambar menunjukkan buah markisa."
+    },
+    {
+      "id": "sci-ceo-tk-059",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama buah pada gambar: D _ _ U",
+        "ttsText": "Apa nama buah bulat berwarna cokelat muda pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-08-duku.webp",
+          "alt": "Buah duku bulat cokelat muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Duku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Durian",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Delima",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Salak",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah bulat kecil berkulit cokelat muda dengan daging putih bening berulas ini adalah duku.",
+      "explanation": "Kata yang tepat untuk melengkapi D _ _ U adalah Duku."
+    },
+    {
+      "id": "sci-ceo-tk-060",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama burung berbulu indah pada gambar: _ E _ A _",
+        "ttsText": "Apa nama burung berbulu ekor warna-warni pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-09-merak.webp",
+          "alt": "Burung merak mengembangkan ekornya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merak",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Elang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bebek",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gagak",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung ini terkenal bisa mengembangkan ekor hijaunya yang indah.",
+      "explanation": "Kata yang melengkapi _ E _ A _ adalah Merak."
+    },
+    {
+      "id": "sci-ceo-tk-061",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama hewan pada gambar: M _ S _ N _",
+        "ttsText": "Apa nama hewan berekor belang pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-10-musang.webp",
+          "alt": "Seekor musang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Musang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Monyet",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Macan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Marmut",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan ini aktif malam hari dan dikenal suka makan buah kopi.",
+      "explanation": "Kata yang tepat untuk melengkapi M _ S _ N _ adalah Musang."
+    },
+    {
+      "id": "sci-ceo-tk-062",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama profesi pada gambar: H _ K _ M",
+        "ttsText": "Apa nama profesi yang memegang palu sidang pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-11-hakim.webp",
+          "alt": "Seorang hakim memegang palu dan buku hukum"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hakim",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dokter",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Polisi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Guru",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Beliau bertugas memimpin sidang di pengadilan dengan palu kayu.",
+      "explanation": "Kata yang tepat untuk melengkapi H _ K _ M adalah Hakim."
+    },
+    {
+      "id": "sci-ceo-tk-063",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "plants",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama buah/sayur berwarna oranye ini: L _ _ U",
+        "ttsText": "Apa nama buah bulat oranye pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-12-labu.webp",
+          "alt": "Sebuah labu berwarna oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Labu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Leci",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lemon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lobak",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah bulat besar berwarna oranye ini sering diolah menjadi kolak atau sup.",
+      "explanation": "Kata yang tepat untuk melengkapi L _ _ U adalah Labu."
+    },
+    {
+      "id": "sci-ceo-tk-064",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama profesi pada gambar: P _ T _ N _",
+        "ttsText": "Apa nama profesi yang membawa cangkul di sawah pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-13-petani.webp",
+          "alt": "Seorang petani memakai caping dan membawa cangkul"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Petani",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pelaut",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Polisi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Penari",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia memakai caping dan membawa cangkul untuk menanam padi di sawah.",
+      "explanation": "Kata yang tepat untuk melengkapi P _ T _ N _ adalah Petani."
+    },
+    {
+      "id": "sci-ceo-tk-065",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama profesi yang sedang meliput berita pada gambar ini?",
+        "ttsText": "Apakah nama profesi pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-14-wartawan.webp",
+          "alt": "Wartawan dengan mikrofon berita TV"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Penyanyi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wartawan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Fotografer",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan banyak mikrofon berita bertuliskan LIVE dan TV.",
+      "explanation": "Orang yang bertugas mencari dan menyampaikan berita disebut wartawan."
+    },
+    {
+      "id": "sci-ceo-tk-066",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "professions",
+        "vehicles"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar seorang Nahkoda?",
+        "ttsText": "Manakah gambar seorang nahkoda?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-f23-15-nahkoda.webp",
+            "alt": "Nahkoda mengemudikan kapal di laut"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-f23-15-masinis.webp",
+            "alt": "Masinis di dalam kereta api"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/ceo-sci-f23-15-pilot.webp",
+            "alt": "Pilot di depan pesawat terbang"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Nahkoda adalah pemimpin atau pengemudi kapal laut.",
+      "explanation": "Pilihan A adalah nahkoda kapal, pilihan B masinis kereta, dan pilihan C pilot pesawat."
+    },
+    {
+      "id": "sci-ceo-tk-067",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama buah hijau berdaging putih lembut pada gambar ini?",
+        "ttsText": "Apakah nama buah pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-16-sukun.webp",
+          "alt": "Buah sukun hijau teriris menunjukkan daging putih"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Durian",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Nangka",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sukun",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah ini tidak berbiji, dagingnya putih padat, dan enak digoreng seperti kentang.",
+      "explanation": "Gambar menunjukkan buah sukun."
+    },
+    {
+      "id": "sci-ceo-tk-068",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama bagian wajah di atas alis yang ditunjukkan gambar?",
+        "ttsText": "Apakah nama anggota tubuh pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-17-dahi.webp",
+          "alt": "Gambar dahi di bawah rambut"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dahi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bahu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jari",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian ini berada di bagian atas wajah, tepat di bawah rambut.",
+      "explanation": "Bagian atas wajah di bawah rambut disebut dahi."
+    },
+    {
+      "id": "sci-ceo-tk-069",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama anggota tubuh yang ditunjukkan gambar ini?",
+        "ttsText": "Apakah nama anggota tubuh pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-18-jari.webp",
+          "alt": "Gambar telapak dan lima jari tangan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lengan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bahu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Dahi",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita punya lima jari pada setiap tangan untuk memegang benda.",
+      "explanation": "Gambar menunjukkan lima jari tangan."
+    },
+    {
+      "id": "sci-ceo-tk-070",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama anggota tubuh yang ditekuk pada siku ini?",
+        "ttsText": "Apakah nama anggota tubuh pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-19-lengan.webp",
+          "alt": "Gambar lengan menekuk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dahi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Telinga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lengan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bahu",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian ini menghubungkan bahu hingga pergelangan tangan.",
+      "explanation": "Gambar menunjukkan lengan."
+    },
+    {
+      "id": "sci-ceo-tk-071",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama bagian tubuh di kiri dan kanan leher ini?",
+        "ttsText": "Apakah nama anggota tubuh pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-20-bahu.webp",
+          "alt": "Gambar leher dan kedua bahu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dahi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bahu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jari",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mata",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tali tas ransel biasanya kita sandangkan di bagian tubuh ini (pundak/bahu).",
+      "explanation": "Gambar menunjukkan bagian bahu."
+    },
+    {
+      "id": "sci-ceo-tk-072",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "body-parts",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Aksesori jam tangan dipakai pada anggota tubuh ...",
+        "ttsText": "Jam tangan dipakai pada anggota tubuh yang mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-21-watch.webp",
+          "alt": "Sebuah jam tangan kuning dan oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepala",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mata",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tangan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sesuai namanya, jam tangan melingkar di pergelangan tangan.",
+      "explanation": "Jam tangan dipakai di pergelangan tangan."
+    },
+    {
+      "id": "sci-ceo-tk-073",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final CEO 2023 Sains TK"
+      },
+      "topics": [
+        "body-parts",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Aksesori topi kupluk merah ini dipakai pada anggota tubuh ...",
+        "ttsText": "Topi kupluk merah ini dipakai pada anggota tubuh yang mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-f23-22-beanie.webp",
+          "alt": "Topi kupluk rajut warna merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kepala",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mata",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tangan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kupluk menghangatkan bagian paling atas tubuh kita saat dingin.",
+      "explanation": "Topi kupluk dipakai di kepala."
+    },
+    {
+      "id": "sci-ceo-tk-074",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "animals",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilihlah kalimat yang sesuai dengan gambar!",
+        "ttsText": "Pilihlah kalimat yang sesuai dengan gambar.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-01-cow.webp",
+          "alt": "Seekor sapi belang makan rumput"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sapi makan rumput",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kuda makan rumput",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Domba makan rumput",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan hewan belang hitam putih pada gambar!",
+      "explanation": "Gambar menunjukkan seekor sapi yang sedang makan rumput."
+    },
+    {
+      "id": "sci-ceo-tk-075",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "animals",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilihlah kalimat yang sesuai dengan gambar!",
+        "ttsText": "Pilihlah kalimat yang sesuai dengan gambar.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-02-fish.webp",
+          "alt": "Seekor ikan berwarna jingga di dalam akuarium"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikan warna biru",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ikan warna ungu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ikan warna jingga",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat warna ikan di dalam akuarium, bukan warna airnya! Jingga = oranye.",
+      "explanation": "Ikan mas di dalam akuarium berwarna jingga (oranye)."
+    },
+    {
+      "id": "sci-ceo-tk-076",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "animals",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilihlah kalimat yang sesuai dengan gambar!",
+        "ttsText": "Pilihlah kalimat yang sesuai dengan gambar.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-03-bird.webp",
+          "alt": "Burung ungu di dalam sangkar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Burung di atas pohon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Burung dalam sangkar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Burung terbang tinggi",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung ungu itu sedang bertengger di dalam kandang/sangkar.",
+      "explanation": "Gambar menunjukkan seekor burung berada di dalam sangkar."
+    },
+    {
+      "id": "sci-ceo-tk-077",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "animals",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilihlah kalimat yang sesuai dengan gambar!",
+        "ttsText": "Pilihlah kalimat yang sesuai dengan gambar.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-04-giraffe.webp",
+          "alt": "Seekor jerapah berleher panjang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Leher jerapah panjang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Leher jerapah pendek",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Leher jerapah kecil",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ciri khas utama jerapah adalah lehernya yang sangat panjang untuk makan daun tinggi.",
+      "explanation": "Jerapah memiliki leher yang panjang."
+    },
+    {
+      "id": "sci-ceo-tk-078",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "animals",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilihlah kalimat yang sesuai dengan gambar!",
+        "ttsText": "Pilihlah kalimat yang sesuai dengan gambar.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-05-rooster.webp",
+          "alt": "Seekor ayam jantan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ini ayam betina",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ini anak ayam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ini ayam jantan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ayam ini punya jengger merah besar dan bulu ekor panjang melengkung.",
+      "explanation": "Gambar menunjukkan seekor ayam jantan."
+    },
+    {
+      "id": "sci-ceo-tk-079",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "animals",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilihlah kalimat yang sesuai dengan gambar!",
+        "ttsText": "Pilihlah kalimat yang sesuai dengan gambar.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-06-monkey.webp",
+          "alt": "Seekor monyet sedang makan pisang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Monyet makan wortel",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Monyet makan pisang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Monyet makan terong",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat buah kuning yang sedang dikupas dan dimakan monyet itu.",
+      "explanation": "Gambar menunjukkan monyet sedang makan pisang."
+    },
+    {
+      "id": "sci-ceo-tk-080",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama anggota tubuh yang dilingkari merah di bawah mulut ini?",
+        "ttsText": "Apakah nama anggota tubuh yang dilingkari merah pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-08-dagu.webp",
+          "alt": "Wajah tampak samping dengan dagu dilingkari merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dagu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dahi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pipi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Telinga",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian paling bawah wajah di bawah bibir disebut dagu.",
+      "explanation": "Bagian wajah yang dilingkari merah di bawah mulut adalah dagu."
+    },
+    {
+      "id": "sci-ceo-tk-081",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah nama anggota tubuh pada gambar ini?",
+        "ttsText": "Apakah nama anggota tubuh pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-10-bibir.webp",
+          "alt": "Gambar bibir berwarna merah muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lidah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bibir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gigi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hidung",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian berwarna merah muda yang membingkai mulut adalah bibir.",
+      "explanation": "Gambar menunjukkan bibir."
+    },
+    {
+      "id": "sci-ceo-tk-082",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Percampuran warna Merah + Kuning menghasilkan warna ...",
+        "ttsText": "Percampuran warna merah ditambah kuning menghasilkan warna apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-13-red-yellow.webp",
+          "alt": "Percikan cat merah ditambah cat kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cokelat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ungu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jingga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hijau",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Merah dicampur kuning menjadi warna seperti buah jeruk (jingga/oranye).",
+      "explanation": "Campuran warna merah dan kuning menghasilkan warna jingga (oranye)."
+    },
+    {
+      "id": "sci-ceo-tk-083",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Percampuran warna Kuning + Biru menghasilkan warna ...",
+        "ttsText": "Percampuran warna kuning ditambah biru menghasilkan warna apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-15-yellow-blue.webp",
+          "alt": "Percikan cat kuning ditambah cat biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cokelat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ungu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jingga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hijau",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kuning dicampur biru menghasilkan warna seperti daun segar.",
+      "explanation": "Campuran warna kuning dan biru menghasilkan warna hijau."
+    },
+    {
+      "id": "sci-ceo-tk-084",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama profesi pada gambar: _ E _ T _ R _",
+        "ttsText": "Apakah nama profesi yang mengendarai tank pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-17-tentara.webp",
+          "alt": "Tentara mengendarai tank"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tentara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Polisi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Dokter",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Pilot",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia memakai seragam loreng hijau untuk menjaga keamanan negara.",
+      "explanation": "Profesi yang sesuai dengan huruf _ E _ T _ R _ adalah Tentara."
+    },
+    {
+      "id": "sci-ceo-tk-085",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama profesi olahragawan pada gambar: A _ L E _",
+        "ttsText": "Apakah nama profesi olahragawan pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-18-atlet.webp",
+          "alt": "Tiga anak atlet membawa raket, bola sepak, dan bola basket"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Atlet",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Aktor",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pilot",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Guru",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Orang yang tekun berlatih olahraga seperti tenis, sepak bola, dan basket disebut atlet.",
+      "explanation": "Kata yang tepat untuk melengkapi A _ L E _ adalah Atlet."
+    },
+    {
+      "id": "sci-ceo-tk-086",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Sains TK"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi nama profesi perancang bangunan pada gambar: A _ S I _ E _",
+        "ttsText": "Apakah nama profesi perancang bangunan pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-olymp-20-arsitek.webp",
+          "alt": "Dua arsitek memakai helm pengaman memegang gambar bangunan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Arsitek",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Apoteker",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Astronot",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Montir",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mereka memakai helm proyek dan membaca denah gambar bangunan.",
+      "explanation": "Kata yang tepat untuk melengkapi A _ S I _ E _ adalah Arsitek."
+    }
+  ]
+}

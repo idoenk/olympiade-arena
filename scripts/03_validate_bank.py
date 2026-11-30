@@ -14,6 +14,7 @@ import json
 import shutil
 import struct
 import sys
+from collections import Counter
 from pathlib import Path
 from typing import Any
 
@@ -22,6 +23,8 @@ PUBLIC_DIR = ROOT / "public"
 DATA_DIR = PUBLIC_DIR / "data"
 VALID_SUBJECTS = {"math", "science", "english"}
 VALID_LANGS = {"id-ID", "en-US"}
+VALID_TYPES = {"mcq", "sequence", "multi-select"}
+VALID_JOINERS = {"", " "}
 MAX_DIAGRAM_WIDTH = 600
 
 
@@ -165,35 +168,124 @@ def validate_shard_data(
                 errors.append(f"{qctx}: prompt.text must be a non-empty string")
             if not isinstance(ptts, str) or not ptts.strip():
                 errors.append(f"{qctx}: prompt.ttsText must be a non-empty string")
+            passage = prompt.get("passage")
+            if passage is not None:
+                if not isinstance(passage, dict):
+                    errors.append(f"{qctx}.prompt.passage: must be an object or null")
+                else:
+                    pg_text = passage.get("text")
+                    if not isinstance(pg_text, str) or not pg_text.strip():
+                        errors.append(f"{qctx}.prompt.passage.text: must be a non-empty string")
+                    for opt_str in ("title", "ttsText"):
+                        if opt_str in passage and passage[opt_str] is not None:
+                            if not isinstance(passage[opt_str], str) or not passage[opt_str].strip():
+                                errors.append(f"{qctx}.prompt.passage.{opt_str}: must be a non-empty string")
             validate_media(prompt.get("media"), f"{qctx}.prompt", errors, checked_assets)
 
-        options = q.get("options")
-        opt_ids: set[str] = set()
-        if not isinstance(options, list) or not (2 <= len(options) <= 4):
-            errors.append(f"{qctx}: options must be a list of 2 to 4 items")
-        else:
-            for oidx, opt in enumerate(options):
-                octx = f"{qctx}.options[{oidx}]"
-                if not isinstance(opt, dict):
-                    errors.append(f"{octx}: option must be an object")
-                    continue
-                oid = opt.get("id")
-                if not isinstance(oid, str) or not oid.strip():
-                    errors.append(f"{octx}: missing option id")
-                elif oid in opt_ids:
-                    errors.append(f"{octx}: duplicate option id '{oid}'")
-                else:
-                    opt_ids.add(oid)
-                otext = opt.get("text")
-                omedia = opt.get("media")
-                has_text = isinstance(otext, str) and bool(otext.strip())
-                if not has_text and omedia is None:
-                    errors.append(f"{octx}: option must have non-empty text or media")
-                validate_media(omedia, octx, errors, checked_assets)
+        qtype = q.get("type", "mcq")
+        if qtype not in VALID_TYPES:
+            errors.append(f"{qctx}: unsupported question type {qtype!r} (expected one of {sorted(VALID_TYPES)})")
 
-        ans_id = q.get("answerId")
-        if ans_id not in opt_ids:
-            errors.append(f"{qctx}: answerId {ans_id!r} not found in option ids {sorted(opt_ids)}")
+        if qtype in ("mcq", "multi-select"):
+            max_opts = 8 if qtype == "multi-select" else 4
+            options = q.get("options")
+            opt_ids: set[str] = set()
+            if not isinstance(options, list) or not (2 <= len(options) <= max_opts):
+                errors.append(f"{qctx}: options must be a list of 2 to {max_opts} items")
+            else:
+                for oidx, opt in enumerate(options):
+                    octx = f"{qctx}.options[{oidx}]"
+                    if not isinstance(opt, dict):
+                        errors.append(f"{octx}: option must be an object")
+                        continue
+                    oid = opt.get("id")
+                    if not isinstance(oid, str) or not oid.strip():
+                        errors.append(f"{octx}: missing option id")
+                    elif oid in opt_ids:
+                        errors.append(f"{octx}: duplicate option id '{oid}'")
+                    else:
+                        opt_ids.add(oid)
+                    otext = opt.get("text")
+                    omedia = opt.get("media")
+                    has_text = isinstance(otext, str) and bool(otext.strip())
+                    if not has_text and omedia is None:
+                        errors.append(f"{octx}: option must have non-empty text or media")
+                    validate_media(omedia, octx, errors, checked_assets)
+
+            if qtype == "mcq":
+                ans_id = q.get("answerId")
+                if ans_id not in opt_ids:
+                    errors.append(f"{qctx}: answerId {ans_id!r} not found in option ids {sorted(opt_ids)}")
+            else:
+                ans_ids = q.get("answerIds")
+                if not isinstance(ans_ids, list) or not ans_ids:
+                    errors.append(f"{qctx}: multi-select question must define a non-empty 'answerIds' list")
+                else:
+                    seen_ans: set[str] = set()
+                    for aid in ans_ids:
+                        if not isinstance(aid, str) or aid not in opt_ids:
+                            errors.append(f"{qctx}: answerIds entry {aid!r} not found in option ids {sorted(opt_ids)}")
+                        elif aid in seen_ans:
+                            errors.append(f"{qctx}: duplicate answerIds entry {aid!r}")
+                        else:
+                            seen_ans.add(aid)
+                    if isinstance(options, list) and len(seen_ans) >= len(options):
+                        errors.append(f"{qctx}: answerIds must be a proper subset of options")
+        elif qtype == "sequence":
+            seq = q.get("sequence")
+            if not isinstance(seq, dict):
+                errors.append(f"{qctx}: sequence question must define a 'sequence' object")
+            else:
+                tokens = seq.get("tokens")
+                bank = seq.get("bank")
+                locked = seq.get("lockedIndices", [])
+                joiner = seq.get("joiner", "")
+
+                valid_tokens = (
+                    isinstance(tokens, list)
+                    and bool(tokens)
+                    and all(isinstance(t, str) and bool(t.strip()) for t in tokens)
+                )
+                if not valid_tokens:
+                    errors.append(f"{qctx}.sequence.tokens: must be a non-empty list of non-empty strings")
+
+                valid_bank = (
+                    isinstance(bank, list)
+                    and bool(bank)
+                    and all(isinstance(t, str) and bool(t.strip()) for t in bank)
+                )
+                if not valid_bank:
+                    errors.append(f"{qctx}.sequence.bank: must be a non-empty list of non-empty strings")
+
+                if joiner not in VALID_JOINERS:
+                    errors.append(f"{qctx}.sequence.joiner: must be '' or ' ' (got {joiner!r})")
+
+                locked_set: set[int] = set()
+                if not isinstance(locked, list):
+                    errors.append(f"{qctx}.sequence.lockedIndices: must be a list of integers")
+                elif valid_tokens:
+                    for li in locked:
+                        if isinstance(li, bool) or not isinstance(li, int) or not (0 <= li < len(tokens)):
+                            errors.append(f"{qctx}.sequence.lockedIndices: invalid index {li!r} for {len(tokens)} tokens")
+                        elif li in locked_set:
+                            errors.append(f"{qctx}.sequence.lockedIndices: duplicate index {li}")
+                        else:
+                            locked_set.add(li)
+                    if len(locked_set) >= len(tokens):
+                        errors.append(f"{qctx}.sequence.lockedIndices: at least one slot must remain editable")
+
+                if valid_tokens and valid_bank and len(locked_set) < len(tokens):
+                    required = Counter(
+                        tokens[i].strip().upper()
+                        for i in range(len(tokens))
+                        if i not in locked_set
+                    )
+                    available = Counter(t.strip().upper() for t in bank)
+                    missing = required - available
+                    if missing:
+                        errors.append(
+                            f"{qctx}.sequence.bank: missing required token(s) {dict(missing)}"
+                        )
 
         ans_meta = q.get("answerMeta")
         if not isinstance(ans_meta, dict) or not isinstance(ans_meta.get("verified"), bool):

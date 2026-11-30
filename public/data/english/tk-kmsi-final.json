@@ -1,0 +1,1469 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-kmsi-final",
+  "subject": "english",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Grand Final KMSI 2025",
+  "subtitle": "Grand Final KMSI 2025 Level A (Daily Actions, Body Parts Spelling, Animals, Fruits & Family)",
+  "questions": [
+    {
+      "id": "eng-kmsi-2025-tk-001",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "daily-life",
+        "objects",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I brush my teeth with a ...",
+        "ttsText": "I brush my teeth with a ...",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p10-q01-brush.webp",
+          "alt": "Boy brushing his teeth"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q01-a-toothbrush.webp",
+            "alt": "Toothbrush"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q01-b-water.webp",
+            "alt": "Glass of water"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q01-c-toothpaste.webp",
+            "alt": "Toothpaste"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Brush my teeth' artinya menyikat gigi. Alat untuk menyikat gigi adalah sikat gigi (toothbrush).",
+      "explanation": "We brush our teeth with a toothbrush (pilihan A)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-002",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "daily-life",
+        "weather",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When it rains, I use an ...",
+        "ttsText": "When it rains, I use an ...",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p10-q02-rain.webp",
+          "alt": "Girl holding an umbrella in the rain"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q02-a-umbrella.webp",
+            "alt": "Umbrella"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q02-b-bag.webp",
+            "alt": "Plastic bag"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q02-c-jacket.webp",
+            "alt": "Jacket"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat hujan ('when it rains'), kita memakai payung (an umbrella).",
+      "explanation": "When it rains, I use an umbrella (pilihan A)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-003",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "daily-life",
+        "objects",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I write my homework with a ...",
+        "ttsText": "I write my homework with a ...",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p10-q03-write.webp",
+          "alt": "Boy writing homework at a desk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q03-a-book.webp",
+            "alt": "Open book"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q03-b-pencil.webp",
+            "alt": "Pencil"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q03-c-glasses.webp",
+            "alt": "Glasses"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Write' artinya menulis. Benda untuk menulis PR adalah pensil (pencil).",
+      "explanation": "I write my homework with a pencil (pilihan B)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-004",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "daily-life",
+        "objects",
+        "hobbies"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "We play football with a ...",
+        "ttsText": "We play football with a ...",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p10-q04-football.webp",
+          "alt": "Two boys playing football"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q04-a-tennis.webp",
+            "alt": "Tennis ball"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q04-b-soccer.webp",
+            "alt": "Football"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q04-c-basketball.webp",
+            "alt": "Basketball"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Football' adalah sepak bola, dimainkan dengan bola hitam putih.",
+      "explanation": "We play football with a football / soccer ball (pilihan B)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-005",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "daily-life",
+        "objects",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I wash my hands using ...",
+        "ttsText": "I wash my hands using ...",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p10-q05-wash.webp",
+          "alt": "Girl washing her hands"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q05-a-soap.webp",
+            "alt": "Bar of soap"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q05-b-sink.webp",
+            "alt": "Sink"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p10-q05-c-faucet.webp",
+            "alt": "Water tap"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Wash my hands' artinya mencuci tangan. Kita memakai sabun (soap) agar bersih!",
+      "explanation": "I wash my hands using soap (pilihan A)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-006",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q06-eye.webp",
+          "alt": "Body part used for seeing"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "E",
+          "Y",
+          "E"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "Y",
+          "E",
+          "E"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'mata' diawali dan diakhiri huruf E.",
+      "explanation": "The correct word is EYE (mata)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-007",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q07-nose.webp",
+          "alt": "Body part used for smelling"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "N",
+          "O",
+          "S",
+          "E"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "O",
+          "E",
+          "N",
+          "S"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'hidung' diawali huruf N.",
+      "explanation": "The correct word is NOSE (hidung)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-008",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q08-teeth.webp",
+          "alt": "White teeth inside a smile"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "T",
+          "E",
+          "E",
+          "T",
+          "H"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "E",
+          "E",
+          "T",
+          "T",
+          "H"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'gigi' diawali huruf T dengan dua huruf E di tengah.",
+      "explanation": "The correct word is TEETH (gigi)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-009",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q09-foot.webp",
+          "alt": "Body part used for walking"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "F",
+          "O",
+          "O",
+          "T"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "T",
+          "O",
+          "O",
+          "F"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'telapak kaki' diawali huruf F.",
+      "explanation": "The correct word is FOOT (kaki)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-010",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q10-hand.webp",
+          "alt": "Body part with five fingers"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "H",
+          "A",
+          "N",
+          "D"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "D",
+          "A",
+          "N",
+          "H"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'tangan' diawali huruf H dan diakhiri D.",
+      "explanation": "The correct word is HAND (tangan)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-011",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q11-mouth.webp",
+          "alt": "Body part used for eating and speaking"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "M",
+          "O",
+          "U",
+          "T",
+          "H"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "O",
+          "U",
+          "T",
+          "H",
+          "M"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'mulut' diawali huruf M.",
+      "explanation": "The correct word is MOUTH (mulut)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-012",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q12-face.webp",
+          "alt": "Smiling boy face"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "F",
+          "A",
+          "C",
+          "E"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "E",
+          "F",
+          "C",
+          "A"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'wajah' diawali huruf F dan diakhiri E.",
+      "explanation": "The correct word is FACE (wajah)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-013",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q13-ear.webp",
+          "alt": "Body part used for hearing"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "E",
+          "A",
+          "R"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "E",
+          "R",
+          "A"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'telinga' terdiri dari 3 huruf diawali E.",
+      "explanation": "The correct word is EAR (telinga)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-014",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q14-arm.webp",
+          "alt": "Human arm from shoulder to hand"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "A",
+          "R",
+          "M"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "M",
+          "R",
+          "A"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'lengan' diawali huruf A dan diakhiri M.",
+      "explanation": "The correct word is ARM (lengan)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-015",
+      "type": "sequence",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "body-parts",
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Arrange the letters to form the right word!",
+        "ttsText": "Look at the picture and arrange the letters to spell this body part.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p11-q15-hair.webp",
+          "alt": "Brown wavy hair"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "H",
+          "A",
+          "I",
+          "R"
+        ],
+        "lockedIndices": [],
+        "bank": [
+          "I",
+          "R",
+          "A",
+          "H"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bahasa Inggris dari 'rambut' diawali huruf H dan diakhiri R.",
+      "explanation": "The correct word is HAIR (rambut)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-016",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is in the picture?",
+        "ttsText": "What animal is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q16-duck.webp",
+          "alt": "Yellow duck"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "CHICKEN",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "DUCK",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "FISH",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berwarna kuning itu adalah bebek. Bahasa Inggris bebek adalah DUCK.",
+      "explanation": "The picture shows a DUCK (bebek)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-017",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is in the picture?",
+        "ttsText": "What animal is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q17-ant.webp",
+          "alt": "Red cartoon ant"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "COW",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "CAT",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "ANT",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Serangga kecil berwarna merah itu adalah semut (ANT).",
+      "explanation": "The picture shows an ANT (semut)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-018",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is in the picture?",
+        "ttsText": "What animal is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q18-rabbit.webp",
+          "alt": "Brown rabbit with long ears"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "SHEEP",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "RABBIT",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "SNAKE",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan bertelinga panjang yang suka melompat itu adalah kelinci (RABBIT).",
+      "explanation": "The picture shows a RABBIT (kelinci)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-019",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is in the picture?",
+        "ttsText": "What animal is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q19-snake.webp",
+          "alt": "Green snake"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "FISH",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "SNAKE",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "COW",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan panjang tanpa kaki berwarna hijau itu adalah ular (SNAKE).",
+      "explanation": "The picture shows a SNAKE (ular)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-020",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is in the picture?",
+        "ttsText": "What animal is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q20-camel.webp",
+          "alt": "Desert camel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "BIRD",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "TIGER",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "CAMEL",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berpunuk yang hidup di padang pasir adalah unta (CAMEL).",
+      "explanation": "The picture shows a CAMEL (unta)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-021",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What fruit is in the picture?",
+        "ttsText": "What fruit is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q21-watermelon.webp",
+          "alt": "Slice of red watermelon"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "WATERMELON",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "ORANGE",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "MELON",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berkulit hijau dan berdaging merah berbiji hitam itu adalah semangka (WATERMELON).",
+      "explanation": "The picture shows a WATERMELON (semangka)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-022",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What fruit is in the picture?",
+        "ttsText": "What fruit is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q22-cherry.webp",
+          "alt": "Pair of red cherries"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "STRAWBERRY",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "CHERRY",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "APPLE",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah merah kecil bertangkai sepasang itu adalah ceri (CHERRY).",
+      "explanation": "The picture shows a CHERRY (ceri)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-023",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What fruit is in the picture?",
+        "ttsText": "What fruit is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q23-mango.webp",
+          "alt": "Ripe yellow mango"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "PINEAPPLE",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "MANGO",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "ORANGE",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berdaging kuning manis itu adalah mangga (MANGO).",
+      "explanation": "The picture shows a MANGO (mangga)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-024",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What fruit is in the picture?",
+        "ttsText": "What fruit is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q24-strawberry.webp",
+          "alt": "Fresh red strawberry"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "STRAWBERRY",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "BLUEBERRY",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "MANGO",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah merah berbintik kecil dengan daun hijau di atasnya adalah stroberi (STRAWBERRY).",
+      "explanation": "The picture shows a STRAWBERRY (stroberi)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-025",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What fruit is in the picture?",
+        "ttsText": "What fruit is in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/kmsi-eng-p12-q25-grapes.webp",
+          "alt": "Bunch of purple grapes"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "APPLE",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "GRAPES",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "CHERRY",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah ungu kecil bergerombol itu adalah anggur (GRAPES).",
+      "explanation": "The picture shows GRAPES (anggur)."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-026",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "family",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is my Mother. Choose the right picture!",
+        "ttsText": "This is my Mother. Choose the right picture.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-grandmother.webp",
+            "alt": "Grandmother with white hair and glasses"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-mother.webp",
+            "alt": "Mother with brown curly hair"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Mother' artinya Ibu. Pilihan A berambut putih berkacamata adalah Nenek (Grandmother).",
+      "explanation": "Mother (Ibu) is shown in picture B."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-027",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "family",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is my Grandfather. Choose the right picture!",
+        "ttsText": "This is my Grandfather. Choose the right picture.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-grandfather.webp",
+            "alt": "Grandfather with white hair and glasses"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-father.webp",
+            "alt": "Father with brown hair and mustache"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Grandfather' artinya Kakek, biasanya digambarkan berambut putih dan berkacamata.",
+      "explanation": "Grandfather (Kakek) is shown in picture A."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-028",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "family",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is my Sister. Choose the right picture!",
+        "ttsText": "This is my Sister. Choose the right picture.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-sister.webp",
+            "alt": "Young girl with hair bun"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-grandmother.webp",
+            "alt": "Grandmother with white hair and glasses"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Sister' artinya saudara perempuan (kakak/adik perempuan).",
+      "explanation": "Sister (saudara perempuan) is shown in picture A."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-029",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "family",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is my Father. Choose the right picture!",
+        "ttsText": "This is my Father. Choose the right picture.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-brother.webp",
+            "alt": "Young boy"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-father.webp",
+            "alt": "Father with mustache"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Father' artinya Ayah, digambarkan sebagai pria dewasa berkumis.",
+      "explanation": "Father (Ayah) is shown in picture B."
+    },
+    {
+      "id": "eng-kmsi-2025-tk-030",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Bahasa Inggris"
+      },
+      "topics": [
+        "family",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is my Grandmother. Choose the right picture!",
+        "ttsText": "This is my Grandmother. Choose the right picture.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-grandmother.webp",
+            "alt": "Grandmother with white hair and glasses"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/kmsi-eng-p13-sister.webp",
+            "alt": "Young girl with hair bun"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Grandmother' artinya Nenek, berambut putih dan berkacamata.",
+      "explanation": "Grandmother (Nenek) is shown in picture A."
+    }
+  ]
+}

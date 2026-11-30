@@ -1,6 +1,7 @@
 /**
- * Reusable Olympiad MCQ quiz session engine with dynamic 2-4 option rendering,
- * image/text support, TTS playback, hints, explanations, hearts, and timer cleanup.
+ * Reusable Olympiad quiz session engine supporting MCQ (2-4 options) and
+ * tap-to-order sequence (cloze letters, letter scrambles, word ordering),
+ * with image/text support, TTS playback, hints, explanations, hearts, and timer cleanup.
  */
 
 export class TimerPool {
@@ -71,10 +72,12 @@ export class QuizSession {
     this.locked = false;
     this.hintShown = false;
     this.results = [];
+    this._seqKeyHandler = null;
   }
 
   start() {
     this.timers.clear();
+    this._unbindSeqKeyboard();
     this.index = 0;
     this.score = 0;
     this.streak = 0;
@@ -87,7 +90,15 @@ export class QuizSession {
 
   destroy() {
     this.timers.clear();
+    this._unbindSeqKeyboard();
     this.audio?.stopSpeech();
+  }
+
+  _unbindSeqKeyboard() {
+    if (this._seqKeyHandler) {
+      document.removeEventListener("keydown", this._seqKeyHandler);
+      this._seqKeyHandler = null;
+    }
   }
 
   _bindControls() {
@@ -129,10 +140,13 @@ export class QuizSession {
 
     this.locked = false;
     this.hintShown = false;
+    this._unbindSeqKeyboard();
 
     if (this.dom.qText) {
       this.dom.qText.textContent = `${this.index + 1}. ${q.prompt.text}`;
     }
+
+    this._renderPassage(q);
 
     if (this.dom.qMedia) {
       if (q.prompt.media?.src) {
@@ -156,29 +170,13 @@ export class QuizSession {
     }
 
     if (this.dom.optsBox) {
-      const count = q.options.length;
-      this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}`;
-      this.dom.optsBox.innerHTML = "";
-
-      q.options.forEach((opt) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "oa-opt";
-        btn.dataset.optId = opt.id;
-
-        const parts = [`<span class="opt-badge">${escapeHtml(opt.id)}</span>`];
-        if (opt.media?.src) {
-          parts.push(
-            `<img src="${escapeHtml(opt.media.src)}" alt="${escapeHtml(opt.media.alt)}" decoding="async">`
-          );
-        }
-        if (opt.text) {
-          parts.push(`<span class="opt-label">${escapeHtml(opt.text)}</span>`);
-        }
-        btn.innerHTML = parts.join("");
-        btn.addEventListener("click", () => this._handleAnswer(opt.id, btn));
-        this.dom.optsBox.appendChild(btn);
-      });
+      if (q.type === "sequence" && q.sequence) {
+        this._renderSequence(q);
+      } else if (q.type === "multi-select" && Array.isArray(q.options)) {
+        this._renderMultiSelect(q);
+      } else {
+        this._renderMcq(q);
+      }
     }
 
     this.callbacks.onQuestionLoad?.({
@@ -192,6 +190,456 @@ export class QuizSession {
 
     // Auto-read prompt shortly after question appears
     this.timers.set(() => this.speakCurrent(), 260);
+  }
+
+  _renderPassage(q) {
+    const card = this.dom.qText?.closest(".oa-qcard");
+    if (!card) return;
+    let box = card.querySelector(".oa-passage");
+    const passage = q.prompt?.passage;
+
+    if (!passage || !passage.text) {
+      if (box) {
+        box.innerHTML = "";
+        box.classList.remove("on");
+      }
+      return;
+    }
+
+    if (!box) {
+      box = document.createElement("div");
+      box.className = "oa-passage";
+      const anchor = this.dom.qMedia || this.dom.qText.parentElement?.nextSibling || null;
+      card.insertBefore(box, anchor);
+    }
+
+    const isEnglish = q.lang === "en-US";
+    const titleHtml = passage.title
+      ? `<span class="oa-passage-title">📖 ${escapeHtml(passage.title)}</span>`
+      : `<span class="oa-passage-title">📖 ${isEnglish ? "Story" : "Cerita"}</span>`;
+
+    const formattedBody = escapeHtml(passage.text).replace(
+      /\[\[(\d+)\]\]/g,
+      (_, num) => `<mark class="oa-blank-pill">(${num}) ____</mark>`
+    );
+
+    box.innerHTML = `
+      <div class="oa-passage-head">
+        ${titleHtml}
+        <button type="button" class="oa-passage-spk" aria-label="${isEnglish ? "Read story aloud" : "Bacakan cerita"}">
+          🔊 ${isEnglish ? "Story" : "Cerita"}
+        </button>
+      </div>
+      <p class="oa-passage-body">${formattedBody}</p>
+    `;
+    box.classList.add("on");
+
+    const spkBtn = box.querySelector(".oa-passage-spk");
+    if (spkBtn) {
+      spkBtn.addEventListener("click", () => {
+        this.audio?.speak(passage.ttsText || passage.text, { lang: q.lang || "en-US" });
+      });
+    }
+  }
+
+  _renderMcq(q) {
+    const count = q.options.length;
+    this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}`;
+    this.dom.optsBox.innerHTML = "";
+
+    q.options.forEach((opt) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "oa-opt";
+      btn.dataset.optId = opt.id;
+
+      const parts = [`<span class="opt-badge">${escapeHtml(opt.id)}</span>`];
+      if (opt.media?.src) {
+        parts.push(
+          `<img src="${escapeHtml(opt.media.src)}" alt="${escapeHtml(opt.media.alt)}" decoding="async">`
+        );
+      }
+      if (opt.text) {
+        parts.push(`<span class="opt-label">${escapeHtml(opt.text)}</span>`);
+      }
+      btn.innerHTML = parts.join("");
+      btn.addEventListener("click", () => this._handleAnswer(opt.id, btn));
+      this.dom.optsBox.appendChild(btn);
+    });
+  }
+
+  _renderMultiSelect(q) {
+    const isEnglish = q.lang === "en-US";
+    const count = q.options.length;
+    const cols = count <= 2 ? 2 : count === 3 ? 3 : 4;
+    const selected = new Set();
+
+    const wrap = this.dom.optsBox;
+    wrap.className = "oa-multi-wrap";
+    wrap.innerHTML = "";
+
+    const grid = document.createElement("div");
+    grid.className = `oa-opts cols-${cols}`;
+    grid.setAttribute("role", "group");
+    grid.setAttribute(
+      "aria-label",
+      isEnglish ? "Select all matching answers" : "Pilih semua jawaban yang benar"
+    );
+
+    const optBtns = q.options.map((opt) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "oa-opt";
+      btn.dataset.optId = opt.id;
+      btn.setAttribute("aria-pressed", "false");
+
+      const parts = [`<span class="opt-badge">${escapeHtml(opt.id)}</span>`];
+      if (opt.media?.src) {
+        parts.push(
+          `<img src="${escapeHtml(opt.media.src)}" alt="${escapeHtml(opt.media.alt)}" decoding="async">`
+        );
+      }
+      if (opt.text) {
+        parts.push(`<span class="opt-label">${escapeHtml(opt.text)}</span>`);
+      }
+      btn.innerHTML = parts.join("");
+      btn.addEventListener("click", () => {
+        if (this.locked) return;
+        if (selected.has(opt.id)) {
+          selected.delete(opt.id);
+        } else {
+          selected.add(opt.id);
+        }
+        this.audio?.playSfx("click");
+        syncView();
+      });
+      grid.appendChild(btn);
+      return btn;
+    });
+
+    const actionsRow = document.createElement("div");
+    actionsRow.className = "oa-seq-actions";
+
+    const resetBtn = document.createElement("button");
+    resetBtn.type = "button";
+    resetBtn.className = "oa-alt oa-seq-reset";
+    resetBtn.textContent = isEnglish ? "↺ Reset" : "↺ Ulangi";
+    resetBtn.addEventListener("click", () => {
+      if (this.locked || selected.size === 0) return;
+      selected.clear();
+      this.audio?.playSfx("click");
+      syncView();
+    });
+
+    const checkBtn = document.createElement("button");
+    checkBtn.type = "button";
+    checkBtn.className = "oa-btn oa-seq-check";
+    checkBtn.textContent = isEnglish ? "✓ Check Answer" : "✓ Cek Jawaban";
+    checkBtn.setAttribute("aria-disabled", "true");
+    checkBtn.addEventListener("click", () => {
+      if (this.locked || selected.size === 0) return;
+      submitMulti();
+    });
+
+    actionsRow.appendChild(resetBtn);
+    actionsRow.appendChild(checkBtn);
+    wrap.appendChild(grid);
+    wrap.appendChild(actionsRow);
+
+    const syncView = () => {
+      optBtns.forEach((btn) => {
+        const isOn = selected.has(btn.dataset.optId);
+        btn.classList.toggle("selected", isOn);
+        btn.setAttribute("aria-pressed", String(isOn));
+      });
+      const ready = selected.size > 0;
+      checkBtn.setAttribute("aria-disabled", String(!ready));
+      checkBtn.classList.toggle("ready", ready);
+    };
+
+    const submitMulti = () => {
+      this.locked = true;
+      const expected = new Set(q.answerIds || []);
+      const isCorrect =
+        selected.size === expected.size &&
+        [...expected].every((id) => selected.has(id));
+
+      optBtns.forEach((btn) => {
+        const oid = btn.dataset.optId;
+        const wasPicked = selected.has(oid);
+        const shouldPick = expected.has(oid);
+        btn.disabled = true;
+        btn.classList.remove("selected");
+        if (shouldPick) {
+          btn.classList.add("ok");
+          if (!wasPicked) btn.classList.add("missed");
+        } else if (wasPicked) {
+          btn.classList.add("no");
+        } else {
+          btn.classList.add("dim");
+        }
+      });
+      resetBtn.disabled = true;
+      checkBtn.disabled = true;
+
+      this._recordOutcome(q, isCorrect);
+    };
+  }
+
+  _renderSequence(q) {
+    const { tokens = [], lockedIndices = [], bank = [], joiner = "" } = q.sequence;
+    const lockedSet = new Set(lockedIndices);
+    const isWordMode =
+      joiner === " " ||
+      tokens.some((t) => t.length > 1) ||
+      bank.some((t) => t.length > 1);
+    const isEnglish = q.lang === "en-US";
+
+    const slots = tokens.map((tok, i) =>
+      lockedSet.has(i)
+        ? { token: tok, locked: true, bankIdx: -1 }
+        : { token: "", locked: false, bankIdx: -1 }
+    );
+
+    const wrap = this.dom.optsBox;
+    wrap.className = `oa-seq-wrap${isWordMode ? " word-mode" : ""}`;
+    wrap.innerHTML = "";
+
+    const slotsRow = document.createElement("div");
+    slotsRow.className = "oa-seq-slots";
+    slotsRow.setAttribute("role", "group");
+    slotsRow.setAttribute("aria-label", isEnglish ? "Answer slots" : "Kotak susunan jawaban");
+
+    const bankRow = document.createElement("div");
+    bankRow.className = "oa-seq-bank";
+    bankRow.setAttribute("role", "group");
+    bankRow.setAttribute(
+      "aria-label",
+      isWordMode
+        ? (isEnglish ? "Word tiles" : "Pilihan kata")
+        : (isEnglish ? "Letter tiles" : "Pilihan huruf")
+    );
+
+    const actionsRow = document.createElement("div");
+    actionsRow.className = "oa-seq-actions";
+
+    const liveRegion = document.createElement("span");
+    liveRegion.className = "visually-hidden";
+    liveRegion.setAttribute("aria-live", "polite");
+
+    const slotEls = slots.map((slot, idx) => {
+      if (slot.locked) {
+        const span = document.createElement("span");
+        span.className = "oa-seq-slot locked";
+        span.textContent = slot.token;
+        span.setAttribute(
+          "aria-label",
+          isEnglish ? `Fixed ${slot.token}` : `Huruf tetap ${slot.token}`
+        );
+        slotsRow.appendChild(span);
+        return span;
+      }
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "oa-seq-slot empty";
+      btn.dataset.slotIdx = String(idx);
+      btn.addEventListener("click", () => {
+        if (this.locked || !slots[idx].token) return;
+        const removed = slots[idx].token;
+        slots[idx].token = "";
+        slots[idx].bankIdx = -1;
+        this.audio?.playSfx("click");
+        syncView();
+        liveRegion.textContent = isEnglish
+          ? `Removed ${removed} from slot ${idx + 1}`
+          : `${removed} dihapus dari kotak ${idx + 1}`;
+      });
+      slotsRow.appendChild(btn);
+      return btn;
+    });
+
+    const tileEls = bank.map((tok, bankIdx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "oa-seq-tile";
+      btn.dataset.bankIdx = String(bankIdx);
+      btn.textContent = tok;
+      btn.setAttribute(
+        "aria-label",
+        isEnglish ? `${tok} tile ${bankIdx + 1}` : `${tok} pilihan ${bankIdx + 1}`
+      );
+      btn.addEventListener("click", () => {
+        if (this.locked) return;
+        placeTile(bankIdx);
+      });
+      bankRow.appendChild(btn);
+      return btn;
+    });
+
+    const resetBtn = document.createElement("button");
+    resetBtn.type = "button";
+    resetBtn.className = "oa-alt oa-seq-reset";
+    resetBtn.textContent = isEnglish ? "↺ Reset" : "↺ Ulangi";
+    resetBtn.addEventListener("click", () => {
+      if (this.locked) return;
+      let changed = false;
+      slots.forEach((s) => {
+        if (!s.locked && s.token) {
+          s.token = "";
+          s.bankIdx = -1;
+          changed = true;
+        }
+      });
+      if (changed) {
+        this.audio?.playSfx("click");
+        syncView();
+        liveRegion.textContent = isEnglish ? "Cleared all slots" : "Semua kotak dikosongkan";
+      }
+    });
+
+    const checkBtn = document.createElement("button");
+    checkBtn.type = "button";
+    checkBtn.className = "oa-btn oa-seq-check";
+    checkBtn.textContent = isEnglish ? "✓ Check Answer" : "✓ Cek Jawaban";
+    checkBtn.setAttribute("aria-disabled", "true");
+    checkBtn.addEventListener("click", () => {
+      if (this.locked) return;
+      if (!isComplete()) {
+        liveRegion.textContent = isEnglish
+          ? "Fill all slots first"
+          : "Isi semua kotak kosong dulu ya";
+        return;
+      }
+      submitSequence();
+    });
+
+    actionsRow.appendChild(resetBtn);
+    actionsRow.appendChild(checkBtn);
+
+    wrap.appendChild(slotsRow);
+    wrap.appendChild(bankRow);
+    wrap.appendChild(actionsRow);
+    wrap.appendChild(liveRegion);
+
+    const isComplete = () => slots.every((s) => Boolean(s.token));
+
+    const placeTile = (bankIdx) => {
+      if (slots.some((s) => s.bankIdx === bankIdx)) return;
+      const targetIdx = slots.findIndex((s) => !s.locked && !s.token);
+      if (targetIdx === -1) return;
+      slots[targetIdx].token = bank[bankIdx];
+      slots[targetIdx].bankIdx = bankIdx;
+      this.audio?.playSfx("click");
+      syncView();
+      liveRegion.textContent = isEnglish
+        ? `Placed ${bank[bankIdx]} in slot ${targetIdx + 1}`
+        : `${bank[bankIdx]} masuk ke kotak ${targetIdx + 1}`;
+    };
+
+    const syncView = () => {
+      const nextEmpty = slots.findIndex((s) => !s.locked && !s.token);
+      const usedSet = new Set(slots.filter((s) => s.bankIdx >= 0).map((s) => s.bankIdx));
+
+      slots.forEach((slot, idx) => {
+        if (slot.locked) return;
+        const el = slotEls[idx];
+        el.textContent = slot.token || "";
+        el.className = "oa-seq-slot";
+        if (slot.token) {
+          el.classList.add("filled");
+          el.setAttribute(
+            "aria-label",
+            isEnglish
+              ? `${slot.token}, slot ${idx + 1}, tap to remove`
+              : `${slot.token}, kotak ${idx + 1}, ketuk untuk hapus`
+          );
+        } else {
+          el.classList.add("empty");
+          if (idx === nextEmpty) el.classList.add("next");
+          el.setAttribute(
+            "aria-label",
+            isEnglish ? `Slot ${idx + 1} empty` : `Kotak ${idx + 1} kosong`
+          );
+        }
+      });
+
+      tileEls.forEach((el, bankIdx) => {
+        const used = usedSet.has(bankIdx);
+        el.disabled = used;
+        el.classList.toggle("used", used);
+      });
+
+      const ready = isComplete();
+      checkBtn.setAttribute("aria-disabled", String(!ready));
+      checkBtn.classList.toggle("ready", ready);
+    };
+
+    const submitSequence = () => {
+      if (this.locked || !isComplete()) return;
+      this.locked = true;
+      this._unbindSeqKeyboard();
+
+      const assembled = slots.map((s) => s.token.trim()).join(joiner);
+      const expected = tokens.map((t) => t.trim()).join(joiner);
+      const isCorrect = assembled.toUpperCase() === expected.toUpperCase();
+
+      slots.forEach((slot, idx) => {
+        const el = slotEls[idx];
+        const match = slot.token.trim().toUpperCase() === tokens[idx].trim().toUpperCase();
+        el.classList.remove("next");
+        el.classList.add(isCorrect || match ? "ok" : "no");
+        if (!slot.locked) el.disabled = true;
+      });
+      tileEls.forEach((el) => {
+        el.disabled = true;
+      });
+      resetBtn.disabled = true;
+      checkBtn.disabled = true;
+
+      this._recordOutcome(q, isCorrect);
+    };
+
+    this._seqKeyHandler = (e) => {
+      if (this.locked || e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = e.target?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+      if (e.key === "Backspace") {
+        for (let i = slots.length - 1; i >= 0; i--) {
+          if (!slots[i].locked && slots[i].token) {
+            e.preventDefault();
+            slots[i].token = "";
+            slots[i].bankIdx = -1;
+            this.audio?.playSfx("click");
+            syncView();
+            return;
+          }
+        }
+        return;
+      }
+
+      if (e.key === "Enter" && isComplete()) {
+        if (document.activeElement?.tagName === "BUTTON") return;
+        e.preventDefault();
+        submitSequence();
+        return;
+      }
+
+      if (!isWordMode && e.key.length === 1) {
+        const keyUpper = e.key.toUpperCase();
+        const usedSet = new Set(slots.filter((s) => s.bankIdx >= 0).map((s) => s.bankIdx));
+        const matchIdx = bank.findIndex(
+          (tok, idx) => !usedSet.has(idx) && tok.trim().toUpperCase() === keyUpper
+        );
+        if (matchIdx !== -1) {
+          e.preventDefault();
+          placeTile(matchIdx);
+        }
+      }
+    };
+    document.addEventListener("keydown", this._seqKeyHandler);
+
+    syncView();
   }
 
   _handleAnswer(optionId, clickedBtn) {
@@ -211,6 +659,10 @@ export class QuizSession {
       else btn.classList.add("dim");
     });
 
+    this._recordOutcome(q, isCorrect);
+  }
+
+  _recordOutcome(q, isCorrect) {
     this.results.push({ id: q.id, correct: isCorrect });
 
     if (isCorrect) {

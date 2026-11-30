@@ -1,0 +1,487 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-jso-final",
+  "subject": "english",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Final Provinsi JSO 2025",
+  "subtitle": "Jenius Science Olympiad Final Provinsi Level A (TK)",
+  "questions": [
+    {
+      "id": "jso-eng-001",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-01-hand.webp", "alt": "Picture of a hand" }
+      },
+      "options": [
+        { "id": "A", "text": "HEAD", "media": null },
+        { "id": "B", "text": "HAND", "media": null },
+        { "id": "C", "text": "FOOT", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya tangan.",
+      "explanation": "The picture shows a hand."
+    },
+    {
+      "id": "jso-eng-002",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-02-eyebrow.webp", "alt": "Picture of an eyebrow" }
+      },
+      "options": [
+        { "id": "A", "text": "EYEBROW", "media": null },
+        { "id": "B", "text": "EYE", "media": null },
+        { "id": "C", "text": "EAR", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya alis mata.",
+      "explanation": "The picture shows an eyebrow."
+    },
+    {
+      "id": "jso-eng-003",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-03-tongue.webp", "alt": "Picture of a tongue" }
+      },
+      "options": [
+        { "id": "A", "text": "TONGUE", "media": null },
+        { "id": "B", "text": "TOOTH", "media": null },
+        { "id": "C", "text": "NOSE", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya lidah.",
+      "explanation": "The picture shows a tongue."
+    },
+    {
+      "id": "jso-eng-004",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-04-lip.webp", "alt": "Picture of lips" }
+      },
+      "options": [
+        { "id": "A", "text": "TOOTH", "media": null },
+        { "id": "B", "text": "LIP", "media": null },
+        { "id": "C", "text": "CHIN", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya bibir.",
+      "explanation": "The picture shows a lip."
+    },
+    {
+      "id": "jso-eng-005",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-05-arm.webp", "alt": "Picture of an arm" }
+      },
+      "options": [
+        { "id": "A", "text": "ARM", "media": null },
+        { "id": "B", "text": "LEG", "media": null },
+        { "id": "C", "text": "HEAD", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya lengan.",
+      "explanation": "The picture shows an arm."
+    },
+    {
+      "id": "jso-eng-006",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-06-foot.webp", "alt": "Picture of feet" }
+      },
+      "options": [
+        { "id": "A", "text": "HAND", "media": null },
+        { "id": "B", "text": "FOOT", "media": null },
+        { "id": "C", "text": "ARM", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya kaki.",
+      "explanation": "The picture shows a foot."
+    },
+    {
+      "id": "jso-eng-007",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-07-ear.webp", "alt": "Picture of an ear" }
+      },
+      "options": [
+        { "id": "A", "text": "EAR", "media": null },
+        { "id": "B", "text": "EYE", "media": null },
+        { "id": "C", "text": "NOSE", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya telinga.",
+      "explanation": "The picture shows an ear."
+    },
+    {
+      "id": "jso-eng-008",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["body-parts", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What body part is shown in the picture?",
+        "ttsText": "What body part is shown in the picture?",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-08-nose.webp", "alt": "Picture of a nose" }
+      },
+      "options": [
+        { "id": "A", "text": "NOSE", "media": null },
+        { "id": "B", "text": "MOUTH", "media": null },
+        { "id": "C", "text": "EAR", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya hidung.",
+      "explanation": "The picture shows a nose."
+    },
+    {
+      "id": "jso-eng-009",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["spelling", "family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "type": "sequence",
+      "prompt": {
+        "text": "Unscramble the letters to spell the family member: h-a-f-t-e-r",
+        "ttsText": "Unscramble the letters to spell the family member shown in the picture.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-09-father.webp", "alt": "Picture of a father" }
+      },
+      "sequence": { "tokens": ["f", "a", "t", "h", "e", "r"], "bank": ["h", "a", "f", "t", "e", "r"], "joiner": "" },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya ayah.",
+      "explanation": "The scrambled letters 'hafter' spell 'father'."
+    },
+    {
+      "id": "jso-eng-010",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["spelling", "family"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "type": "sequence",
+      "prompt": {
+        "text": "Unscramble the letters to spell the family member: g-e-t-h-r-a-n-m-d-o-r",
+        "ttsText": "Unscramble the letters to spell the family member shown in the picture.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-10-grandmother.webp", "alt": "Picture of a grandmother" }
+      },
+      "sequence": {
+        "tokens": ["g", "r", "a", "n", "d", "m", "o", "t", "h", "e", "r"],
+        "bank": ["g", "e", "t", "h", "r", "a", "n", "m", "d", "o", "r"],
+        "joiner": ""
+      },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya nenek.",
+      "explanation": "The scrambled letters 'gethranmdor' spell 'grandmother'."
+    },
+    {
+      "id": "jso-eng-011",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["spelling", "family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "type": "sequence",
+      "prompt": {
+        "text": "Unscramble the letters to spell the family member: b-b-a-y",
+        "ttsText": "Unscramble the letters to spell the family member shown in the picture.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-11-baby.webp", "alt": "Picture of a baby" }
+      },
+      "sequence": { "tokens": ["b", "a", "b", "y"], "bank": ["b", "b", "a", "y"], "joiner": "" },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya bayi.",
+      "explanation": "The scrambled letters 'bbay' spell 'baby'."
+    },
+    {
+      "id": "jso-eng-012",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["spelling", "family"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "type": "sequence",
+      "prompt": {
+        "text": "Unscramble the letters to spell the family member: g-r-a-t-h-n-e-d-f-a-r",
+        "ttsText": "Unscramble the letters to spell the family member shown in the picture.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-12-grandfather.webp", "alt": "Picture of a grandfather" }
+      },
+      "sequence": {
+        "tokens": ["g", "r", "a", "n", "d", "f", "a", "t", "h", "e", "r"],
+        "bank": ["g", "r", "a", "t", "h", "n", "e", "d", "f", "a", "r"],
+        "joiner": ""
+      },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya kakek.",
+      "explanation": "The scrambled letters 'grathnedfar' spell 'grandfather'."
+    },
+    {
+      "id": "jso-eng-013",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["spelling", "family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "type": "sequence",
+      "prompt": {
+        "text": "Unscramble the letters to spell the family member: t-i-s-s-e-r",
+        "ttsText": "Unscramble the letters to spell the family member shown in the picture.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-13-sister.webp", "alt": "Picture of a sister" }
+      },
+      "sequence": { "tokens": ["s", "i", "s", "t", "e", "r"], "bank": ["t", "i", "s", "s", "e", "r"], "joiner": "" },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya saudara perempuan.",
+      "explanation": "The scrambled letters 'tisser' spell 'sister'."
+    },
+    {
+      "id": "jso-eng-014",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["spelling", "family"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "type": "sequence",
+      "prompt": {
+        "text": "Unscramble the letters to spell the family member: t-h-o-r-e-m",
+        "ttsText": "Unscramble the letters to spell the family member shown in the picture.",
+        "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p5-14-mother.webp", "alt": "Picture of a mother" }
+      },
+      "sequence": { "tokens": ["m", "o", "t", "h", "e", "r"], "bank": ["t", "h", "o", "r", "e", "m"], "joiner": "" },
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bahasa Inggrisnya ibu.",
+      "explanation": "The scrambled letters 'thorem' spell 'mother'."
+    },
+    {
+      "id": "jso-eng-015",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Television?", "ttsText": "Where do you usually find a Television?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Keluarga berkumpul menonton TV di ruang tamu (living room).",
+      "explanation": "A television belongs in the living room."
+    },
+    {
+      "id": "jso-eng-016",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Sofa?", "ttsText": "Where do you usually find a Sofa?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Sofa ada di ruang tamu (living room).",
+      "explanation": "A sofa is placed in the living room."
+    },
+    {
+      "id": "jso-eng-017",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Mattress?", "ttsText": "Where do you usually find a Mattress?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "'Mattress' artinya kasur, ada di kamar tidur (bedroom).",
+      "explanation": "A mattress is on the bed in the bedroom."
+    },
+    {
+      "id": "jso-eng-018",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Pillow?", "ttsText": "Where do you usually find a Pillow?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "'Pillow' artinya bantal, dipakai tidur di kamar tidur (bedroom).",
+      "explanation": "A pillow belongs in the bedroom."
+    },
+    {
+      "id": "jso-eng-019",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Blanket?", "ttsText": "Where do you usually find a Blanket?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "'Blanket' artinya selimut, ada di kamar tidur (bedroom).",
+      "explanation": "A blanket is used on the bed in the bedroom."
+    },
+    {
+      "id": "jso-eng-020",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find Soap?", "ttsText": "Where do you usually find Soap?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "'Soap' artinya sabun, dipakai mandi di kamar mandi (bathroom).",
+      "explanation": "Soap is kept in the bathroom."
+    },
+    {
+      "id": "jso-eng-021",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Microwave?", "ttsText": "Where do you usually find a Microwave?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Microwave untuk memanaskan makanan ada di dapur (kitchen).",
+      "explanation": "A microwave is an appliance in the kitchen."
+    },
+    {
+      "id": "jso-eng-022",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Spoon?", "ttsText": "Where do you usually find a Spoon?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "'Spoon' artinya sendok, disimpan di dapur (kitchen).",
+      "explanation": "A spoon is kept in the kitchen."
+    },
+    {
+      "id": "jso-eng-023",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find Shampoo?", "ttsText": "Where do you usually find Shampoo?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Sampo untuk keramas ada di kamar mandi (bathroom).",
+      "explanation": "Shampoo belongs in the bathroom."
+    },
+    {
+      "id": "jso-eng-024",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find a Plate?", "ttsText": "Where do you usually find a Plate?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "'Plate' artinya piring, disimpan di dapur (kitchen).",
+      "explanation": "A plate belongs in the kitchen."
+    },
+    {
+      "id": "jso-eng-025",
+      "source": { "competition": "JSO", "year": 2025, "paper": "Final Provinsi Level A (TK)" },
+      "topics": ["house-rooms", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": { "text": "Where do you usually find an Oven?", "ttsText": "Where do you usually find an Oven?", "media": null },
+      "options": [
+        { "id": "A", "text": "Living Room", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-living-room.webp", "alt": "Living room" } },
+        { "id": "B", "text": "Kitchen", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-kitchen.webp", "alt": "Kitchen" } },
+        { "id": "C", "text": "Bedroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bedroom.webp", "alt": "Bedroom" } },
+        { "id": "D", "text": "Bathroom", "media": { "type": "image", "src": "./assets/diagrams/english/jso-eng-p6-bathroom.webp", "alt": "Bathroom" } }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Oven untuk memanggang kue ada di dapur (kitchen).",
+      "explanation": "An oven belongs in the kitchen."
+    }
+  ]
+}

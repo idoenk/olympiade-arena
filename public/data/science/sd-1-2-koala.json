@@ -1,0 +1,2542 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-2-koala",
+  "subject": "science",
+  "gradeBand": "sd-1-2",
+  "level": 3,
+  "title": "SD Kelas 1–2 — Koala Science Olympiad (KSO A)",
+  "subtitle": "Koala Science Olympiad Preliminary & Mock Test (Grade 1–2)",
+  "questions": [
+    {
+      "id": "science-koala-m-001",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "plants",
+        "biology"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture of a plant. Which part of the plant grows underground and drinks water from the soil?",
+        "ttsText": "Look at the picture of a plant. Which part of the plant grows underground and drinks water from the soil?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q01-roots.webp",
+          "alt": "Illustration for science-koala-m-001: roots"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Flower",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Leaf",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The Roots",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The Stem",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian tumbuhan yang berada di dalam tanah dan menyerap air.",
+      "explanation": "The roots grow underground and absorb water and nutrients from the soil."
+    },
+    {
+      "id": "science-koala-m-002",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "animals",
+        "habitats"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these animals lives in the water and uses gills to breathe?",
+        "ttsText": "Which of these animals lives in the water and uses gills to breathe?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q02-water.webp",
+          "alt": "Illustration for science-koala-m-002: water"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A Dog",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A Fish",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A Cat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A Bird",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan ini berenang di air dan bernapas dengan insang (gills).",
+      "explanation": "A fish lives in water and uses gills to breathe."
+    },
+    {
+      "id": "science-koala-m-003",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "matter",
+        "states-of-matter"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If you leave a cube of ice in the hot sun, what will happen to it?",
+        "ttsText": "If you leave a cube of ice in the hot sun, what will happen to it?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It will turn into a rock.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "It will melt into water.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "It will grow bigger.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "It will change color to red.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Es yang terkena panas matahari akan mencair.",
+      "explanation": "Heat from the sun melts solid ice into liquid water."
+    },
+    {
+      "id": "science-koala-m-004",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "materials",
+        "properties"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these objects is soft to touch?",
+        "ttsText": "Which of these objects is soft to touch?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A metal spoon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A wooden block",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A fluffy teddy bear",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A glass cup",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari benda yang empuk dan lembut saat disentuh.",
+      "explanation": "A fluffy teddy bear is soft, while metal, wood, and glass are hard."
+    },
+    {
+      "id": "science-koala-m-005",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "human-body",
+        "five-senses"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "We use our five senses to observe the world. Which sense do you use to tell if a lemon is sour?",
+        "ttsText": "We use our five senses to observe the world. Which sense do you use to tell if a lemon is sour?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q05-girl.webp",
+          "alt": "Illustration for science-koala-m-005: girl"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sight (Eyes)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hearing (Ears)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Taste (Tongue)",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Touch (Skin)",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Rasa asam (sour) dikenali oleh indra pengecap.",
+      "explanation": "We use our sense of taste (tongue) to tell if food is sour."
+    },
+    {
+      "id": "science-koala-m-006",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "space",
+        "earth-and-sky"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the sky during the day. What gives us light and heat?",
+        "ttsText": "Look at the sky during the day. What gives us light and heat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q06-sky.webp",
+          "alt": "Illustration for science-koala-m-006: sky"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Moon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Sun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The Stars",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Clouds",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Benda langit yang bersinar terang di siang hari dan memberi panas.",
+      "explanation": "The Sun gives Earth light and heat during the day."
+    },
+    {
+      "id": "science-koala-m-007",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "living-things"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these things is NOT alive (non-living)?",
+        "ttsText": "Which of these things is NOT alive, or non-living?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A tree",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A puppy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A plastic toy car",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A butterfly",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Benda tak hidup tidak tumbuh, tidak bernapas, dan tidak butuh makan.",
+      "explanation": "A plastic toy car is non-living; trees, puppies, and butterflies are living things."
+    },
+    {
+      "id": "science-koala-m-008",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "weather",
+        "water-cycle"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When it rains, where does the water come from?",
+        "ttsText": "When it rains, where does the water come from?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q08-cloud.webp",
+          "alt": "Illustration for science-koala-m-008: cloud"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Sun",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Clouds",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The Moon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The Ground",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Air hujan turun dari kumpulan uap air di langit.",
+      "explanation": "Rain falls from clouds when water droplets become heavy."
+    },
+    {
+      "id": "science-koala-m-009",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "animals",
+        "classification"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal has wings and can fly?",
+        "ttsText": "Which animal has wings and can fly?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Elephant",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Snake",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Eagle",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lion",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari nama burung (eagle = elang).",
+      "explanation": "An eagle is a bird with wings that can fly."
+    },
+    {
+      "id": "science-koala-m-010",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "seasons",
+        "plants"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What happens to a tree in Autumn (Fall)?",
+        "ttsText": "What happens to a tree in Autumn or Fall?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q10-autumn.webp",
+          "alt": "Illustration for science-koala-m-010: autumn"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It grows new flowers immediately.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Its leaves change color and fall off.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "It turns into a bush.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "It moves to a warmer place.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "'Fall' atau musim gugur dinamakan begitu karena daun-daun berguguran.",
+      "explanation": "In Autumn (Fall), leaves change color to orange, yellow, or red and fall off the tree."
+    },
+    {
+      "id": "science-koala-m-011",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "matter",
+        "floating-sinking"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Sarah wants to see if a rock floats. She puts a rock in a bowl of water. What will happen?",
+        "ttsText": "Sarah wants to see if a rock floats. She puts a rock in a bowl of water. What will happen?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q11-sink.webp",
+          "alt": "Illustration for science-koala-m-011: sink"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The rock will float on top.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The rock will sink to the bottom.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The rock will dissolve.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The water will turn purple.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Batu lebih berat/padat daripada air sehingga akan tenggelam.",
+      "explanation": "A rock is denser than water, so it sinks to the bottom."
+    },
+    {
+      "id": "science-koala-m-012",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "plants",
+        "scientific-inquiry"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Tom wants to grow a bean plant. He puts one pot in a sunny window and one pot in a dark closet. He waters both. Which plant will grow better?",
+        "ttsText": "Tom wants to grow a bean plant. He puts one pot in a sunny window and one pot in a dark closet. He waters both. Which plant will grow better?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q12-plant.webp",
+          "alt": "Illustration for science-koala-m-012: plant"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The one in the dark closet.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The one in the sunny window.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Both will grow exactly the same.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Neither will grow.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tumbuhan membutuhkan cahaya matahari untuk tumbuh sehat.",
+      "explanation": "Plants need sunlight to make food, so the one in the sunny window grows better."
+    },
+    {
+      "id": "science-koala-m-013",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "forces",
+        "magnetism"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "You have a magnet. Which object will stick to the magnet?",
+        "ttsText": "You have a magnet. Which object will stick to the magnet?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q13-magnet.webp",
+          "alt": "Illustration for science-koala-m-013: magnet"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A paper napkin",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A plastic straw",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "An iron nail",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A wooden pencil",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Magnet menarik benda yang terbuat dari besi (iron).",
+      "explanation": "Magnets attract magnetic metals like iron. Paper, plastic, and wood are non-magnetic."
+    },
+    {
+      "id": "science-koala-m-014",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "measurement",
+        "tools"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Mary has three balls: a tennis ball, a basketball, and a marble. She wants to see which one is the heaviest. What should she use?",
+        "ttsText": "Mary has three balls: a tennis ball, a basketball, and a marble. She wants to see which one is the heaviest. What should she use?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q14-balls.webp",
+          "alt": "Illustration for science-koala-m-014: balls"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A ruler",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A thermometer",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A weighing scale",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A clock",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari tahu mana yang paling berat, kita memakai timbangan.",
+      "explanation": "A weighing scale measures mass/weight, whereas a ruler measures length, a thermometer measures temperature, and a clock measures time."
+    },
+    {
+      "id": "science-koala-m-015",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "light",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If you mix blue paint and yellow paint together, what new color do you make?",
+        "ttsText": "If you mix blue paint and yellow paint together, what new color do you make?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q15-colors.webp",
+          "alt": "Illustration for science-koala-m-015: colors"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Purple",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Black",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Biru + kuning menghasilkan warna daun!",
+      "explanation": "Mixing blue and yellow paint makes green."
+    },
+    {
+      "id": "science-koala-m-016",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "heat",
+        "materials"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "John wants to keep his hot chocolate warm. Which cup should he use?",
+        "ttsText": "John wants to keep his hot chocolate warm. Which cup should he use?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q16-cocoa.webp",
+          "alt": "Illustration for science-koala-m-016: cocoa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A cup made of thin paper.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A thick ceramic mug with a lid.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A metal cup with holes in it.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A flat plate.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cangkir tebal dengan tutup menahan panas agar tidak cepat keluar.",
+      "explanation": "A thick ceramic mug insulates heat and a lid traps warm air inside."
+    },
+    {
+      "id": "science-koala-m-017",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "light",
+        "shadows"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A shadow is formed when an object blocks light. If you stand closer to a lamp, your shadow will usually:",
+        "ttsText": "A shadow is formed when an object blocks light. If you stand closer to a lamp, your shadow will usually:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Disappear",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Get smaller",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Get bigger",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Turn green",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Semakin dekat ke sumber cahaya, semakin banyak cahaya yang terhalang.",
+      "explanation": "Standing closer to a light source blocks more light rays, making the shadow bigger."
+    },
+    {
+      "id": "science-koala-m-018",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "forces",
+        "friction"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which surface is slippery and dangerous to run on?",
+        "ttsText": "Which surface is slippery and dangerous to run on?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dry grass",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wet tile floor",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Carpet",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sand",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lantai keramik yang basah memiliki gaya gesek kecil sehingga licin.",
+      "explanation": "A wet tile floor has very little friction, making it slippery."
+    },
+    {
+      "id": "science-koala-m-019",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "weather",
+        "data-reading"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the weather chart (Monday: Sunny, Tuesday: Rainy, Wednesday: Sunny, Thursday: Sunny). How many days were Sunny?",
+        "ttsText": "Look at the weather chart. Monday was Sunny, Tuesday was Rainy, Wednesday was Sunny, and Thursday was Sunny. How many days were Sunny?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q19-weather.webp",
+          "alt": "Illustration for science-koala-m-019: weather"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung hari dengan ikon matahari: Monday, Wednesday, dan Thursday.",
+      "explanation": "Monday, Wednesday, and Thursday were sunny (note: Tuesday is shown on the chart as Rainy), making 3 sunny days."
+    },
+    {
+      "id": "science-koala-m-020",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "animals",
+        "life-cycle"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A frog lays eggs. The eggs turn into tadpoles. The tadpoles turn into frogs. This is called:",
+        "ttsText": "A frog lays eggs. The eggs turn into tadpoles. The tadpoles turn into frogs. This is called:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q20-frog.webp",
+          "alt": "Illustration for science-koala-m-020: frog"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A Life Cycle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A Food Chain",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A Weather Pattern",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A Solar System",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan pertumbuhan makhluk hidup dari telur hingga dewasa disebut daur hidup.",
+      "explanation": "The stages an animal goes through from egg to adult form its life cycle."
+    },
+    {
+      "id": "science-koala-m-021",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "classification",
+        "properties"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Sam sorts his toys. He puts the red car, the red ball, and the red block in one box. He puts the blue truck and blue bear in another box. How is Sam sorting his toys?",
+        "ttsText": "Sam sorts his toys. He puts the red car, the red ball, and the red block in one box. He puts the blue truck and blue bear in another box. How is Sam sorting his toys?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "By size",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "By shape",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "By color",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "By weight",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Semua benda merah dikumpulkan bersama, dan semua benda biru dikumpulkan bersama.",
+      "explanation": "Sam grouped the red items together and the blue items together, so he sorted by color."
+    },
+    {
+      "id": "science-koala-m-022",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "ecology",
+        "food-chain"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the food chain: Grass → Rabbit → Fox. Who eats the grass?",
+        "ttsText": "Look at the food chain: Grass, to Rabbit, to Fox. Who eats the grass?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q22-chain.webp",
+          "alt": "Illustration for science-koala-m-022: chain"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Fox",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Rabbit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The Grass eats itself",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The Sun",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Panah dari rumput menunjuk ke kelinci (Rabbit).",
+      "explanation": "In Grass → Rabbit → Fox, the rabbit eats the grass and the fox eats the rabbit."
+    },
+    {
+      "id": "science-koala-m-023",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "energy"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A car needs petrol (gas) or electricity to move. Humans need food to move. What do we call the thing that makes cars and humans move?",
+        "ttsText": "A car needs petrol or electricity to move. Humans need food to move. What do we call the thing that makes cars and humans move?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gravity",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Energy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sound",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Light",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kemampuan untuk bergerak atau melakukan kerja disebut energi.",
+      "explanation": "Fuel and food provide energy needed for movement."
+    },
+    {
+      "id": "science-koala-m-024",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "animals",
+        "mammals"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which group of animals are ALL mammals (have fur/hair and drink milk)?",
+        "ttsText": "Which group of animals are ALL mammals, meaning they have fur or hair and drink milk?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Snake, Lizard, Turtle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dog, Cat, Cow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Fish, Shark, Whale",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bird, Chicken, Duck",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Anjing, kucing, dan sapi semuanya berbulu dan menyusui anaknya.",
+      "explanation": "Dog, cat, and cow are all mammals. Snakes/lizards/turtles are reptiles, fish/sharks are fish, and birds/chickens/ducks are birds."
+    },
+    {
+      "id": "science-koala-m-025",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Mock Test"
+      },
+      "topics": [
+        "weather",
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If today is Monday and the weather forecast says it will rain in two days, what day will it rain?",
+        "ttsText": "If today is Monday and the weather forecast says it will rain in two days, what day will it rain?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-m-q25-rain.webp",
+          "alt": "Illustration for science-koala-m-025: rain"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuesday",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wednesday",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Thursday",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Friday",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Senin + 1 hari = Selasa; + 2 hari = Rabu (Wednesday).",
+      "explanation": "Two days after Monday is Wednesday (Monday → Tuesday → Wednesday)."
+    },
+    {
+      "id": "science-koala-p-001",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "living-things"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at a Koala and a Teddy Bear toy. Which statement is true?",
+        "ttsText": "Look at a Koala and a Teddy Bear toy. Which statement is true?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q01-koala-bear.webp",
+          "alt": "Illustration for science-koala-p-001: bear"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both need food to survive.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Only the Koala grows and changes.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Both can move by themselves.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Neither of them needs air.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Koala adalah makhluk hidup, sedangkan boneka beruang adalah benda mati.",
+      "explanation": "A koala is a living thing that grows and changes, while a teddy bear toy is non-living."
+    },
+    {
+      "id": "science-koala-p-002",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "animals",
+        "marsupials"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Kangaroos are famous Australian animals. Why do female kangaroos have a pouch?",
+        "ttsText": "Kangaroos are famous Australian animals. Why do female kangaroos have a pouch?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q02-kangaroo.webp",
+          "alt": "Illustration for science-koala-p-002: kangaroo"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "To store their food.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "To keep their babies safe and warm.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "To help them jump higher.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "To collect water.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Anak kanguru (joey) tinggal di dalam kantong induknya agar aman dan hangat.",
+      "explanation": "Female kangaroos carry and protect their young (joeys) inside their pouch."
+    },
+    {
+      "id": "science-koala-p-003",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "animals",
+        "birds"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these Australian animals is a bird that cannot fly?",
+        "ttsText": "Which of these Australian animals is a bird that cannot fly?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kookaburra",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Emu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Platypus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cockatoo",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Burung besar berkaki panjang dari Australia yang berlari cepat tetapi tidak bisa terbang.",
+      "explanation": "An emu is a large flightless bird native to Australia."
+    },
+    {
+      "id": "science-koala-p-004",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "animals",
+        "five-senses"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Koalas mostly eat Eucalyptus leaves. What sense do they use to check if the leaves are fresh?",
+        "ttsText": "Koalas mostly eat Eucalyptus leaves. What sense do they use to check if the leaves are fresh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q04-koala.webp",
+          "alt": "Illustration for science-koala-p-004: koala"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hearing",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Smell",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sound",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Balance",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Koala memiliki hidung besar untuk mencium aroma daun eukaliptus.",
+      "explanation": "Koalas use their strong sense of smell to sniff eucalyptus leaves before eating them."
+    },
+    {
+      "id": "science-koala-p-005",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "animals",
+        "classification"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A crocodile lives in water and on land. It has scales. Which group does it belong to?",
+        "ttsText": "A crocodile lives in water and on land. It has scales. Which group does it belong to?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q05-croc.webp",
+          "alt": "Illustration for science-koala-p-005: croc"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mammals",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Birds",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Reptiles",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Fish",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Hewan bersisik yang bertelur seperti buaya dan kadal termasuk reptil.",
+      "explanation": "Crocodiles have scaly skin and lay eggs, making them reptiles."
+    },
+    {
+      "id": "science-koala-p-006",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "plants",
+        "habitats"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "In the Australian Outback, it is very dry. What do plants need most to survive there?",
+        "ttsText": "In the Australian Outback, it is very dry. What do plants need most to survive there?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q06-outback.webp",
+          "alt": "Illustration for science-koala-p-006: outback"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rocks",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wind",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Water",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sand",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Di tempat yang sangat kering, yang paling langka dan dibutuhkan tumbuhan adalah air.",
+      "explanation": "All plants need water to survive, especially in dry environments like the Outback."
+    },
+    {
+      "id": "science-koala-p-007",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "plants",
+        "biology"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at a tree. Which part holds the plant in the ground and takes in water?",
+        "ttsText": "Look at a tree. Which part holds the plant in the ground and takes in water?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q07-tree.webp",
+          "alt": "Illustration for science-koala-p-007: tree"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Roots",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Leaves",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Flowers",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Trunk",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Bagian pohon yang menancap di dalam tanah.",
+      "explanation": "Roots anchor the tree in the ground and absorb water."
+    },
+    {
+      "id": "science-koala-p-008",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "matter",
+        "floating-sinking"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If you drop a stone and a dry leaf into a river, what will likely happen?",
+        "ttsText": "If you drop a stone and a dry leaf into a river, what will likely happen?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q08-river.webp",
+          "alt": "Illustration for science-koala-p-008: river"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Both will float.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Both will sink.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The stone floats, the leaf sinks.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The stone sinks, the leaf floats.",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Batu berat akan tenggelam, sedangkan daun kering ringan akan mengapung.",
+      "explanation": "The heavy stone sinks to the bottom while the light dry leaf floats on the surface."
+    },
+    {
+      "id": "science-koala-p-009",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "materials",
+        "properties"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Australia has many sheep. We use their wool to make jumpers. Why is wool good for clothes?",
+        "ttsText": "Australia has many sheep. We use their wool to make jumpers. Why is wool good for clothes?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q09-sheep.webp",
+          "alt": "Illustration for science-koala-p-009: sheep"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It is hard and strong.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "It is soft and keeps us warm.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "It is transparent (see-through).",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "It melts in the sun.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Wol domba digunakan untuk sweter (jumpers) karena lembut dan hangat.",
+      "explanation": "Wool is soft and traps body heat, keeping us warm."
+    },
+    {
+      "id": "science-koala-p-010",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "matter",
+        "states-of-matter"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "On a hot summer day in Sydney, an ice cream melts. This change is from:",
+        "ttsText": "On a hot summer day in Sydney, an ice cream melts. This change is from:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q10-ice.webp",
+          "alt": "Illustration for science-koala-p-010: ice"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Liquid to Gas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Solid to Liquid",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gas to Liquid",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Liquid to Solid",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Es krim awalnya padat (solid), lalu meleleh menjadi cair (liquid).",
+      "explanation": "Melting is the change of state from solid to liquid."
+    },
+    {
+      "id": "science-koala-p-011",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "materials",
+        "waterproof"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which material is best to make an umbrella for a rainy day?",
+        "ttsText": "Which material is best to make an umbrella for a rainy day?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q11-umbrella.webp",
+          "alt": "Illustration for science-koala-p-011: umbrella"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paper",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cotton cloth",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Plastic",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cardboard",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Payung butuh bahan kedap air (waterproof) yang tidak menyerap air hujan.",
+      "explanation": "Plastic is waterproof, whereas paper, cotton cloth, and cardboard absorb water."
+    },
+    {
+      "id": "science-koala-p-012",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "space",
+        "earth-and-sky"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When it is night time in Australia, where is the Sun?",
+        "ttsText": "When it is night time in Australia, where is the Sun?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Sun has disappeared forever.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Sun is shining on the other side of the Earth.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The Sun turned into the Moon.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The clouds are hiding the Sun.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Bumi berputar; saat satu sisi gelap (malam), sisi lainnya sedang siang.",
+      "explanation": "As Earth spins, the side facing away from the Sun experiences night while the other side has day."
+    },
+    {
+      "id": "science-koala-p-013",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "weather",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the weather symbol. What should you wear?",
+        "ttsText": "Look at the rainy cloud weather symbol. What should you wear?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q13-rain.webp",
+          "alt": "Illustration for science-koala-p-013: rain"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sunglasses and shorts",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Raincoat and boots",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pyjamas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Swimsuit",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gambar menunjukkan awan hujan (rain).",
+      "explanation": "The symbol shows rain, so wearing a raincoat and boots keeps you dry."
+    },
+    {
+      "id": "science-koala-p-014",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "forces",
+        "push-pull"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "To move a shopping trolley forward, what do you do?",
+        "ttsText": "To move a shopping trolley forward, what do you do?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q14-trolley.webp",
+          "alt": "Illustration for science-koala-p-014: trolley"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Push it",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lift it",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Drop it",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sit on it",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Untuk menggerakkan troli ke depan menjauhi kita, kita mendorongnya.",
+      "explanation": "Pushing applies a forward force away from you to move the trolley."
+    },
+    {
+      "id": "science-koala-p-015",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "forces",
+        "gravity"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Why does a ball roll down a hill without being pushed?",
+        "ttsText": "Why does a ball roll down a hill without being pushed?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Because of the wind",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Because of gravity",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Because the ball is alive",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Because the hill is hot",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gaya tarik Bumi yang menarik benda ke bawah disebut gravitasi.",
+      "explanation": "Gravity pulls objects downward toward the Earth, causing the ball to roll down the slope."
+    },
+    {
+      "id": "science-koala-p-016",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "light",
+        "sources-of-light"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which object produces light?",
+        "ttsText": "Which object produces light?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A mirror",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Sun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A spoon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A rock",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Cermin hanya memantulkan cahaya, bukan menghasilkan cahaya sendiri.",
+      "explanation": "The Sun is a light source that produces its own light; mirrors and spoons only reflect light."
+    },
+    {
+      "id": "science-koala-p-017",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "sound"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The Didgeridoo is a musical instrument. How does it make sound?",
+        "ttsText": "The Didgeridoo is a musical instrument. How does it make sound?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q17-didgeridoo.webp",
+          "alt": "Illustration for science-koala-p-017: didgeridoo"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "By melting",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "By vibration of air",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "By heating up",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "By changing color",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Semua bunyi dihasilkan oleh getaran (vibration).",
+      "explanation": "Sound is produced by vibrations; blowing into a didgeridoo makes the air inside vibrate."
+    },
+    {
+      "id": "science-koala-p-018",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "light",
+        "shadows"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at your shadow. When is your shadow the shortest?",
+        "ttsText": "Look at your shadow. When is your shadow the shortest?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q18-shadow.webp",
+          "alt": "Illustration for science-koala-p-018: shadow"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Early morning",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "At noon (midday)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Late afternoon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "At night",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Saat matahari berada paling tinggi di atas kepala, bayangan menjadi paling pendek.",
+      "explanation": "At noon (midday), the Sun is highest in the sky, creating the shortest shadow."
+    },
+    {
+      "id": "science-koala-p-019",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "living-things"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which group contains ONLY non-living things?",
+        "ttsText": "Which group contains ONLY non-living things?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Car, Cloud, Stone",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tree, Dog, Water",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Boy, Bicycle, Grass",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bird, Worm, Soil",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Singkirkan pilihan yang memuat pohon, anjing, anak laki-laki, rumput, burung, atau cacing.",
+      "explanation": "Car, cloud, and stone are all non-living. Every other group includes living organisms."
+    },
+    {
+      "id": "science-koala-p-020",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "environment",
+        "recycling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "We put plastic bottles in the yellow recycling bin. Why?",
+        "ttsText": "We put plastic bottles in the yellow recycling bin. Why?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q20-recycle.webp",
+          "alt": "Illustration for science-koala-p-020: recycle"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "To make them disappear.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "To make new things from old materials.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Because they are food.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "To feed the animals.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Daur ulang (recycling) mengolah bahan lama menjadi barang baru.",
+      "explanation": "Recycling turns used materials like plastic bottles into new useful products."
+    },
+    {
+      "id": "science-koala-p-021",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "energy",
+        "electricity"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A torch (flashlight) uses batteries. What do batteries provide?",
+        "ttsText": "A torch or flashlight uses batteries. What do batteries provide?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q21-torch.webp",
+          "alt": "Illustration for science-koala-p-021: torch"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Water",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Energy/Electricity",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sound",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Air",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Baterai menyimpan energi listrik agar senter bisa menyala.",
+      "explanation": "Batteries store chemical energy and supply electricity to power the torch."
+    },
+    {
+      "id": "science-koala-p-022",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "matter",
+        "mixtures"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these is a mixture?",
+        "ttsText": "Which of these is a mixture?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pure water",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Fruit salad",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A gold ring",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A block of ice",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Campuran (mixture) terdiri dari dua atau lebih bahan berbeda yang digabungkan.",
+      "explanation": "Fruit salad combines different kinds of fruit together, making it a mixture."
+    },
+    {
+      "id": "science-koala-p-023",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "tools",
+        "scientific-inquiry"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If you want to see things far away (like a bird in a tree), what tool helps you?",
+        "ttsText": "If you want to see things far away, like a bird in a tree, what tool helps you?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Microscope",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Binoculars",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ruler",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Thermometer",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Teropong dua mata untuk melihat benda jauh.",
+      "explanation": "Binoculars magnify distant objects so you can see them clearly."
+    },
+    {
+      "id": "science-koala-p-024",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "animals",
+        "mammals"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal lives in the ocean but breathes air like us?",
+        "ttsText": "Which animal lives in the ocean but breathes air like us?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q24-ocean.webp",
+          "alt": "Illustration for science-koala-p-024: ocean"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Shark",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Whale",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Clownfish",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jellyfish",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Paus adalah mamalia laut yang naik ke permukaan untuk bernapas dengan paru-paru.",
+      "explanation": "A whale is a marine mammal that breathes air through its lungs via a blowhole."
+    },
+    {
+      "id": "science-koala-p-025",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KSO A Prelim"
+      },
+      "topics": [
+        "scientific-inquiry",
+        "fair-test"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Tim wants to know which toy car goes fastest. What must he do to make it a fair test?",
+        "ttsText": "Tim wants to know which toy car goes fastest. What must he do to make it a fair test?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/koala-sci-p-q25-cars.webp",
+          "alt": "Illustration for science-koala-p-025: cars"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Push one car hard and the other gently.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Start them from the same line at the same time.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Put one on grass and one on the floor.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Use a broken car.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Agar adil (fair test), kondisi awal kedua mobil harus sama.",
+      "explanation": "Starting both cars from the same line at the same time on the same surface makes it a fair comparison."
+    }
+  ]
+}

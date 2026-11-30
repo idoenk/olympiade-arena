@@ -1,0 +1,4138 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-ceo",
+  "subject": "english",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — CEO Olympiad Adventure",
+  "subtitle": "Student Challenge TK A/B & Final Provinsi CEO (Animals, Fruits, Jobs, Weather & Vehicles)",
+  "questions": [
+    {
+      "id": "eng-ceo-tk-001",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "colors",
+        "fruits"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the color of this apple?",
+        "ttsText": "Look at the picture. What is the color of this apple?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-001-apple.webp",
+          "alt": "A bright green apple"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Red",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat gambar apelnya dengan teliti! Apel ini berwarna hijau (green).",
+      "explanation": "The apple in the picture is green."
+    },
+    {
+      "id": "eng-ceo-tk-002",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is ...",
+        "ttsText": "Look at the picture. What body part is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-002-teeth.webp",
+          "alt": "A set of upper and lower white teeth"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teeth",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tongue",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita memakai bagian tubuh putih ini untuk mengunyah makanan (gigi = teeth).",
+      "explanation": "The picture shows a set of white teeth."
+    },
+    {
+      "id": "eng-ceo-tk-003",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My father is a ...",
+        "ttsText": "Look at the picture. My father is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-003-journalist-m.webp",
+          "alt": "A male TV news reporter holding a microphone"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teacher",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Journalist",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ayah memegang mikrofon di acara berita TV (LIVE REPORT). Wartawan = journalist.",
+      "explanation": "He is reporting breaking news on TV, so he is a journalist."
+    },
+    {
+      "id": "eng-ceo-tk-004",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "fruits",
+        "taste"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which fruit has a sour taste?",
+        "ttsText": "Which fruit has a sour taste?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-004-sawo.webp",
+            "alt": "Sapodilla fruit"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-004-kiwi.webp",
+            "alt": "Sliced green kiwi fruit"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sour artinya asam. Kiwi rasanya asam segar, sedangkan sawo rasanya manis.",
+      "explanation": "Kiwi has a sour and tangy taste, while sapodilla (sawo) is sweet."
+    },
+    {
+      "id": "eng-ceo-tk-005",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal can fly high?",
+        "ttsText": "Which animal can fly high?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-005-ladybug.webp",
+            "alt": "Red ladybug with black spots"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-005-turkey.webp",
+            "alt": "A turkey standing on the ground"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kepik (ladybug) adalah serangga bersayap yang bisa terbang tinggi, sedangkan kalkun terlalu berat.",
+      "explanation": "A ladybug can fly high with its wings, while a domestic turkey stays on the ground."
+    },
+    {
+      "id": "eng-ceo-tk-006",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "We can eat using our ...",
+        "ttsText": "We can eat using our what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-006-mouth.webp",
+            "alt": "A smiling mouth"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-006-nose.webp",
+            "alt": "A nose"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Eat artinya makan. Kita makan memakai mulut (mouth).",
+      "explanation": "We eat food using our mouth."
+    },
+    {
+      "id": "eng-ceo-tk-007",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which color is Grey?",
+        "ttsText": "Which color is grey?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-007-grey.webp",
+            "alt": "Grey paint splash"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-007-brown.webp",
+            "alt": "Brown paint splash"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Grey artinya abu-abu, sedangkan brown artinya cokelat.",
+      "explanation": "Option A shows grey, while option B shows brown."
+    },
+    {
+      "id": "eng-ceo-tk-008",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "animals",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal has four legs?",
+        "ttsText": "Which animal has four legs?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-008-cat.webp",
+            "alt": "A cute cat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-008-caterpillar.webp",
+            "alt": "A green caterpillar on a leaf"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kucing (cat) punya 4 kaki, sedangkan ulat punya banyak kaki kecil.",
+      "explanation": "A cat has four legs."
+    },
+    {
+      "id": "eng-ceo-tk-009",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a mechanic?",
+        "ttsText": "Which one is a mechanic?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-009-mechanic.webp",
+            "alt": "A mechanic repairing a car engine"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-009-architect.webp",
+            "alt": "An architect holding building blueprints"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mechanic artinya montir yang memperbaiki mobil atau mesin.",
+      "explanation": "Option A shows a mechanic fixing a car."
+    },
+    {
+      "id": "eng-ceo-tk-010",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is a ...",
+        "ttsText": "Look at the picture. This is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-010-dragonfly.webp",
+          "alt": "A dragonfly with four wings"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dragonfly",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Butterfly",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Serangga dengan badan ramping panjang dan 4 sayap transparan ini adalah capung (dragonfly).",
+      "explanation": "The picture shows a dragonfly, not a butterfly."
+    },
+    {
+      "id": "eng-ceo-tk-011",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is sea transportation?",
+        "ttsText": "Which one is sea transportation?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-011-ship.webp",
+            "alt": "A large cruise ship"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-011-raft.webp",
+            "alt": "A wooden bamboo raft"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kapal laut besar (ship) berlayar di laut (sea), sedangkan rakit kayu biasanya di sungai.",
+      "explanation": "A cruise ship travels across the sea."
+    },
+    {
+      "id": "eng-ceo-tk-012",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My brother is a ...",
+        "ttsText": "Look at the picture. My brother is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-012-musician.webp",
+          "alt": "A man sitting and playing guitar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Actor",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Musician",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia sedang bermain gitar (musik). Pemusik = musician.",
+      "explanation": "He is playing a guitar, so he is a musician."
+    },
+    {
+      "id": "eng-ceo-tk-013",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "professions",
+        "places"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where does a doctor work?",
+        "ttsText": "Where does a doctor work?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-013-classroom.webp",
+            "alt": "A school classroom"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-013-hospital.webp",
+            "alt": "A hospital with an ambulance"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Dokter bekerja merawat orang sakit di rumah sakit (hospital).",
+      "explanation": "A doctor works in a hospital."
+    },
+    {
+      "id": "eng-ceo-tk-014",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Carrot is the favorite food of ...",
+        "ttsText": "Carrot is the favorite food of which animal?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-014-carrot.webp",
+          "alt": "Two orange carrots with green leaves"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-014-monkey.webp",
+            "alt": "A brown monkey"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-014-rabbit.webp",
+            "alt": "A white rabbit"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Wortel (carrot) adalah makanan kesukaan kelinci (rabbit).",
+      "explanation": "Rabbits love eating carrots."
+    },
+    {
+      "id": "eng-ceo-tk-015",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which number is Eight?",
+        "ttsText": "Which number is eight?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung dalam bahasa Inggris: six (6), seven (7), eight (8).",
+      "explanation": "Eight is the number 8."
+    },
+    {
+      "id": "eng-ceo-tk-016",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "colors",
+        "fruits"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the color of this mangosteen?",
+        "ttsText": "Look at the picture. What is the color of this mangosteen?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-016-mangosteen.webp",
+          "alt": "Purple mangosteen fruit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Purple",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Red",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kulit buah manggis (mangosteen) berwarna ungu (purple).",
+      "explanation": "The skin of a mangosteen is purple."
+    },
+    {
+      "id": "eng-ceo-tk-017",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is a ...",
+        "ttsText": "Look at the circled body part in the picture. This is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-017-tongue.webp",
+          "alt": "A mouth with the tongue circled"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teeth",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tongue",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian yang dilingkari adalah lidah (tongue).",
+      "explanation": "The circled part inside the mouth is the tongue."
+    },
+    {
+      "id": "eng-ceo-tk-018",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My sister is a ...",
+        "ttsText": "Look at the picture. My sister is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-018-journalist-f.webp",
+          "alt": "A female journalist reporting in front of a news van"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teacher",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Journalist",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia melaporkan berita di depan mobil liputan TV. Wartawan = journalist.",
+      "explanation": "She is reporting news in front of a TV news van, so she is a journalist."
+    },
+    {
+      "id": "eng-ceo-tk-019",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal can fly high?",
+        "ttsText": "Which animal can fly high?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-019-bee.webp",
+            "alt": "A flying honeybee"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-005-turkey.webp",
+            "alt": "A turkey standing on the ground"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lebah (bee) bisa terbang tinggi menggunakan sayapnya.",
+      "explanation": "A bee can fly high, whereas a turkey stays on the ground."
+    },
+    {
+      "id": "eng-ceo-tk-020",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "We can see using our ...",
+        "ttsText": "We can see using our what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-020-eyes.webp",
+            "alt": "A pair of eyes"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-006-nose.webp",
+            "alt": "A nose"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "See artinya melihat. Kita melihat menggunakan mata (eyes).",
+      "explanation": "We use our eyes to see."
+    },
+    {
+      "id": "eng-ceo-tk-021",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which color is Brown?",
+        "ttsText": "Which color is brown?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-007-grey.webp",
+            "alt": "Grey paint splash"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-007-brown.webp",
+            "alt": "Brown paint splash"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Brown artinya warna cokelat.",
+      "explanation": "Option B shows the color brown."
+    },
+    {
+      "id": "eng-ceo-tk-022",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "animals",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal has four legs?",
+        "ttsText": "Which animal has four legs?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-022-frog.webp",
+            "alt": "A green frog"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-008-caterpillar.webp",
+            "alt": "A green caterpillar on a leaf"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Katak (frog) memiliki 4 kaki untuk melompat.",
+      "explanation": "A frog has four legs."
+    },
+    {
+      "id": "eng-ceo-tk-023",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is an architect?",
+        "ttsText": "Which one is an architect?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-009-mechanic.webp",
+            "alt": "A mechanic fixing a car"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-009-architect.webp",
+            "alt": "An architect holding building plans"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Architect (arsitek) adalah orang yang merancang gambar bangunan.",
+      "explanation": "Option B shows an architect holding a blueprint of a building."
+    },
+    {
+      "id": "eng-ceo-tk-024",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is a ...",
+        "ttsText": "Look at the picture. This is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-024-worm.webp",
+          "alt": "A pink worm emerging from brown soil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Worm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ant",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan lunak tanpa kaki yang hidup di dalam tanah ini adalah cacing (worm).",
+      "explanation": "The picture shows a worm crawling in soil."
+    },
+    {
+      "id": "eng-ceo-tk-025",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My brother is a ...",
+        "ttsText": "Look at the picture. My brother is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-025-soldier.webp",
+          "alt": "A soldier riding a green tank"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Soldier",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Musician",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia memakai seragam hijau dan mengendarai tank. Tentara = soldier.",
+      "explanation": "He is wearing military gear inside a tank, so he is a soldier."
+    },
+    {
+      "id": "eng-ceo-tk-026",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "professions",
+        "places"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where does a teacher work?",
+        "ttsText": "Where does a teacher work?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-013-classroom.webp",
+            "alt": "A school classroom"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-013-hospital.webp",
+            "alt": "A hospital with an ambulance"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Guru (teacher) mengajar murid-murid di ruang kelas (classroom).",
+      "explanation": "A teacher works in a classroom."
+    },
+    {
+      "id": "eng-ceo-tk-027",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Banana is the favorite food of ...",
+        "ttsText": "Banana is the favorite food of which animal?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-027-banana.webp",
+          "alt": "Yellow bananas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-014-monkey.webp",
+            "alt": "A brown monkey"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-014-rabbit.webp",
+            "alt": "A white rabbit"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pisang (banana) adalah makanan kesukaan monyet (monkey).",
+      "explanation": "Monkeys love eating bananas."
+    },
+    {
+      "id": "eng-ceo-tk-028",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK A (Type B)"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which number is Six?",
+        "ttsText": "Which number is six?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung: one (1), two (2), three (3), four (4), five (5), six (6).",
+      "explanation": "Six is the number 6."
+    },
+    {
+      "id": "eng-ceo-tk-029",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What can a bee produce?",
+        "ttsText": "What can a bee produce?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-029-honey.webp",
+            "alt": "A jar of golden honey"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-029-eggs.webp",
+            "alt": "A basket of eggs"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lebah (bee) mengumpulkan nektar bunga dan menghasilkan madu (honey).",
+      "explanation": "Bees produce sweet honey."
+    },
+    {
+      "id": "eng-ceo-tk-030",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What can a chicken produce?",
+        "ttsText": "What can a chicken produce?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-029-honey.webp",
+            "alt": "A jar of golden honey"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-029-eggs.webp",
+            "alt": "A basket of eggs"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ayam (chicken) bertelur dan menghasilkan telur (eggs).",
+      "explanation": "Chickens lay eggs."
+    },
+    {
+      "id": "eng-ceo-tk-031",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "professions",
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does a fisherman catch?",
+        "ttsText": "What does a fisherman catch?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-031-fish.webp",
+            "alt": "A silver fish"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-031-bird.webp",
+            "alt": "A blue bird"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Fisherman artinya nelayan. Nelayan mencari ikan (fish) di laut.",
+      "explanation": "A fisherman catches fish."
+    },
+    {
+      "id": "eng-ceo-tk-032",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "professions",
+        "animals"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does a fisherman catch in the sea?",
+        "ttsText": "What does a fisherman catch in the sea?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-032-shrimp.webp",
+            "alt": "A red shrimp"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-024-worm.webp",
+            "alt": "A pink worm in soil"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Nelayan menangkap hewan laut seperti udang (shrimp), bukan cacing tanah.",
+      "explanation": "A fisherman catches seafood such as shrimp."
+    },
+    {
+      "id": "eng-ceo-tk-033",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "animals",
+        "comparison"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal is big?",
+        "ttsText": "Which animal is big? Hippopotamus or Koala?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hippopotamus",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Koala",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hippopotamus adalah kuda nil yang bertubuh sangat besar.",
+      "explanation": "A hippopotamus is much bigger than a koala."
+    },
+    {
+      "id": "eng-ceo-tk-034",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "animals",
+        "comparison"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal is big?",
+        "ttsText": "Which animal is big? Rhinoceros or Mouse?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rhinoceros",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mouse",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Rhinoceros adalah badak yang sangat besar, sedangkan mouse (tikus) kecil.",
+      "explanation": "A rhinoceros is very big, while a mouse is very small."
+    },
+    {
+      "id": "eng-ceo-tk-035",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "professions",
+        "places"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where does a pharmacist work?",
+        "ttsText": "Where does a pharmacist work?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-013-classroom.webp",
+            "alt": "A school classroom"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-035-pharmacy.webp",
+            "alt": "A pharmacy with medicine shelves"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pharmacist artinya apoteker yang menyiapkan obat (medicine) di apotek.",
+      "explanation": "A pharmacist works in a pharmacy where medicine is dispensed."
+    },
+    {
+      "id": "eng-ceo-tk-036",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a land vehicle?",
+        "ttsText": "Which one is a land vehicle?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-036-car.webp",
+            "alt": "A red car"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-036-helicopter.webp",
+            "alt": "A red helicopter"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Land vehicle artinya kendaraan darat. Mobil (car) berjalan di jalan raya.",
+      "explanation": "A car travels on land, while a helicopter flies in the air."
+    },
+    {
+      "id": "eng-ceo-tk-037",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is an air vehicle?",
+        "ttsText": "Which one is an air vehicle?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-037-submarine.webp",
+            "alt": "A pink submarine"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-036-helicopter.webp",
+            "alt": "A red helicopter"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Air vehicle artinya kendaraan udara yang bisa terbang seperti helikopter.",
+      "explanation": "A helicopter flies in the air, while a submarine goes underwater."
+    },
+    {
+      "id": "eng-ceo-tk-038",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which number is One?",
+        "ttsText": "Which number is one?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "One adalah angka pertama: 1.",
+      "explanation": "One is the number 1."
+    },
+    {
+      "id": "eng-ceo-tk-039",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a pomegranate?",
+        "ttsText": "Which one is a pomegranate?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-039-pomegranate.webp",
+            "alt": "Red pomegranate showing juicy seeds"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-039-dragonfruit.webp",
+            "alt": "Pink dragonfruit with white flesh"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pomegranate adalah buah delima yang berisi banyak biji merah berkilau.",
+      "explanation": "Option A is a pomegranate; option B is a dragonfruit."
+    },
+    {
+      "id": "eng-ceo-tk-040",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a dragonfruit?",
+        "ttsText": "Which one is a dragonfruit?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-039-pomegranate.webp",
+            "alt": "Red pomegranate"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-039-dragonfruit.webp",
+            "alt": "Pink dragonfruit with white speckled flesh"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Dragonfruit adalah buah naga berkulit merah muda dengan daging putih berbintik hitam.",
+      "explanation": "Option B is a dragonfruit."
+    },
+    {
+      "id": "eng-ceo-tk-041",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal does not have legs?",
+        "ttsText": "Which animal does not have legs?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-008-caterpillar.webp",
+            "alt": "A green caterpillar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-041-clownfish.webp",
+            "alt": "An orange and white fish"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ikan (fish) berenang dengan sirip dan tidak punya kaki.",
+      "explanation": "A fish has fins and no legs, while a caterpillar has tiny legs."
+    },
+    {
+      "id": "eng-ceo-tk-042",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal does not have legs?",
+        "ttsText": "Which animal does not have legs?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-008-caterpillar.webp",
+            "alt": "A green caterpillar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-024-worm.webp",
+            "alt": "A pink earthworm"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cacing (worm) melata di tanah tanpa kaki.",
+      "explanation": "A worm has no legs, whereas a caterpillar has small legs."
+    },
+    {
+      "id": "eng-ceo-tk-043",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "clothing",
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which accessory protects my head?",
+        "ttsText": "Which accessory protects my head?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-043-hat.webp",
+            "alt": "A yellow smiley hat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-043-sandals.webp",
+            "alt": "A pair of red sandals"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Head artinya kepala. Topi (hat) dipakai untuk melindungi kepala dari panas.",
+      "explanation": "A hat protects your head, while sandals are worn on your feet."
+    },
+    {
+      "id": "eng-ceo-tk-044",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "clothing",
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which accessory protects my foot?",
+        "ttsText": "Which accessory protects my foot?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-044-socks.webp",
+            "alt": "A pair of warm socks"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-044-scarf.webp",
+            "alt": "A red and white striped scarf"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Foot artinya kaki. Kaus kaki (socks) dipakai di kaki, sedangkan syal di leher.",
+      "explanation": "Socks are worn to protect and warm your feet."
+    },
+    {
+      "id": "eng-ceo-tk-045",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "professions"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My brother is a ...",
+        "ttsText": "Look at the picture. My brother is a what?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-045-firefighter.webp",
+          "alt": "A firefighter holding a water hose"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Firefighter",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Police",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia memakai seragam merah dan menyemprotkan air untuk memadamkan api.",
+      "explanation": "He is spraying water with a fire hose, so he is a firefighter."
+    },
+    {
+      "id": "eng-ceo-tk-046",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "numbers",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The number after ten is ...",
+        "ttsText": "The number after ten is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ten = 10. Angka tepat setelah 10 adalah 11 (eleven).",
+      "explanation": "The number after 10 (ten) is 11 (eleven)."
+    },
+    {
+      "id": "eng-ceo-tk-047",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "numbers",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The number after eleven is ...",
+        "ttsText": "The number after eleven is what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Eleven = 11. Angka setelah 11 adalah 12 (twelve).",
+      "explanation": "The number after 11 (eleven) is 12 (twelve)."
+    },
+    {
+      "id": "eng-ceo-tk-048",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "spelling",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture: S _ n. What is the missing letter?",
+        "ttsText": "Look at the picture of the sun. What letter completes the word S blank N?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-048-sun.webp",
+          "alt": "A bright yellow sun"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "u",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Matahari dalam bahasa Inggris adalah SUN (S-U-N).",
+      "explanation": "Adding 'u' completes the word 'Sun'."
+    },
+    {
+      "id": "eng-ceo-tk-049",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "spelling",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture: S t _ r. What is the missing letter?",
+        "ttsText": "Look at the picture of the star. What letter completes the word S, T, blank, R?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-tk-049-star.webp",
+          "alt": "A yellow five-pointed star"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "u",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bintang dalam bahasa Inggris adalah STAR (S-T-A-R).",
+      "explanation": "Adding 'a' completes the word 'Star'."
+    },
+    {
+      "id": "eng-ceo-tk-050",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a guava?",
+        "ttsText": "Which one is a guava?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-050-guava.webp",
+            "alt": "Green guava sliced open showing pink flesh"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-050-waterapple.webp",
+            "alt": "Red water apple"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Guava adalah jambu biji berkulit hijau dengan daging merah muda.",
+      "explanation": "Option A shows a guava; option B is a water apple (jambu air)."
+    },
+    {
+      "id": "eng-ceo-tk-051",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a wild animal?",
+        "ttsText": "Which one is a wild animal?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-051-lion.webp",
+            "alt": "A lion"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-051-bunny.webp",
+            "alt": "A fluffy pet rabbit"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Wild animal artinya hewan buas/liar. Singa (lion) adalah hewan buas.",
+      "explanation": "A lion is a wild animal, while a rabbit is a tame animal."
+    },
+    {
+      "id": "eng-ceo-tk-052",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B (Type B)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which one is a wild animal?",
+        "ttsText": "Which one is a wild animal?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-052-tiger.webp",
+            "alt": "An orange striped tiger"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-052-kitten.webp",
+            "alt": "A cute kitten"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Harimau (tiger) adalah hewan buas/liar di hutan, sedangkan kucing hewan peliharaan.",
+      "explanation": "A tiger is a wild animal, while a cat is a tame pet."
+    },
+    {
+      "id": "eng-ceo-tk-053",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge Bahasa Inggris TK B"
+      },
+      "topics": [
+        "food",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If I am hungry, which one would I choose?",
+        "ttsText": "If I am hungry, which one would I choose?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-053-water.webp",
+            "alt": "A bottle of water"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-tk-053-satay.webp",
+            "alt": "A plate of satay and vegetables"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hungry artinya lapar. Saat lapar kita memilih makanan, bukan hanya air minum.",
+      "explanation": "When we are hungry, we eat food (option B), while water is for when we are thirsty."
+    },
+    {
+      "id": "eng-ceo-tk-054",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this object?",
+        "ttsText": "What is the name of this object?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-01-bicycle.webp",
+          "alt": "A yellow and blue bicycle"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bicycle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Submarine",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hot-air balloon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Curtains",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan roda dua yang dikayuh ini adalah sepeda (bicycle).",
+      "explanation": "The picture shows a bicycle."
+    },
+    {
+      "id": "eng-ceo-tk-055",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is shown in the picture?",
+        "ttsText": "What animal is shown in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-02-crab.webp",
+          "alt": "A red crab with two claws"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eagle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Crab",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Peach",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Eggplant",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan merah bercapit dua yang hidup di pantai ini adalah kepiting (crab).",
+      "explanation": "The picture shows a red crab."
+    },
+    {
+      "id": "eng-ceo-tk-056",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What bird is shown in the picture?",
+        "ttsText": "What bird is shown in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-03-eagle.webp",
+          "alt": "A brown eagle spreading its wings"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eagle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Crab",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Blanket",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Earth",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung besar bersayap lebar dan berparuh tajam ini adalah elang (eagle).",
+      "explanation": "The picture shows an eagle flying."
+    },
+    {
+      "id": "eng-ceo-tk-057",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "nature",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What planet is shown in the picture?",
+        "ttsText": "What planet is shown in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-04-earth.webp",
+          "alt": "Planet Earth with blue oceans and green land"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Earth",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Peach",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hot-air balloon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Blanket",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Planet tempat kita tinggal dengan lautan biru dan daratan hijau adalah Bumi (Earth).",
+      "explanation": "The picture shows planet Earth."
+    },
+    {
+      "id": "eng-ceo-tk-058",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is this flying object called?",
+        "ttsText": "What is this flying object called?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-05-balloon.webp",
+          "alt": "A colorful striped hot-air balloon"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Submarine",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bicycle",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hot-air balloon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Eagle",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Balon warna-warni besar dengan keranjang di bawahnya adalah balon udara (hot-air balloon).",
+      "explanation": "The picture shows a colorful hot-air balloon."
+    },
+    {
+      "id": "eng-ceo-tk-059",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "home",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is hanging on the window?",
+        "ttsText": "What is hanging on the window?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-06-curtains.webp",
+          "alt": "Orange curtains hanging on a window"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blanket",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Curtains",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Eggplant",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bicycle",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kain penutup jendela disebut gorden (curtains).",
+      "explanation": "The picture shows curtains hanging on a window."
+    },
+    {
+      "id": "eng-ceo-tk-060",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What vehicle is this?",
+        "ttsText": "What vehicle is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-07-submarine.webp",
+          "alt": "An orange submarine with round windows"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bicycle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hot-air balloon",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Submarine",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Curtains",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan yang bisa menyelam di bawah laut adalah kapal selam (submarine).",
+      "explanation": "The picture shows a submarine."
+    },
+    {
+      "id": "eng-ceo-tk-061",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "food",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What vegetable is this?",
+        "ttsText": "What vegetable is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-08-eggplant.webp",
+          "alt": "A purple eggplant"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Peach",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Eggplant",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Crab",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Blanket",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sayuran berwarna ungu lonjong ini adalah terong (eggplant).",
+      "explanation": "The picture shows a purple eggplant."
+    },
+    {
+      "id": "eng-ceo-tk-062",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "home",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What object is shown in the picture?",
+        "ttsText": "What object is shown in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-09-blanket.webp",
+          "alt": "A folded maroon blanket"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Curtains",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blanket",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Earth",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Peach",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kain hangat yang dilipat untuk tidur ini adalah selimut (blanket).",
+      "explanation": "The picture shows a folded blanket."
+    },
+    {
+      "id": "eng-ceo-tk-063",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What fruit is this?",
+        "ttsText": "What fruit is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-10-peach.webp",
+          "alt": "A whole and sliced peach"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eggplant",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Peach",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Earth",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Crab",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berwarna oranye kemerahan dengan satu biji besar di tengah ini adalah persik (peach).",
+      "explanation": "The picture shows a peach."
+    },
+    {
+      "id": "eng-ceo-tk-064",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "weather",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the weather picture. Choose the correct word!",
+        "ttsText": "Look at the weather picture. Choose the correct word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-11-sunny.webp",
+          "alt": "Bright yellow sun shining behind a white cloud"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sunny",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Stormy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rainy",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Matahari bersinar cerah artinya cerah (sunny).",
+      "explanation": "The bright sun represents sunny weather."
+    },
+    {
+      "id": "eng-ceo-tk-065",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "weather",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the weather picture. Choose the correct word!",
+        "ttsText": "Look at the weather picture. Choose the correct word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-12-rainy.webp",
+          "alt": "Blue cloud with falling raindrops"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Windy",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Snowy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rainy",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Awan dengan tetesan air yang jatuh artinya hujan (rainy).",
+      "explanation": "Water drops falling from a cloud show rainy weather."
+    },
+    {
+      "id": "eng-ceo-tk-066",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "nature",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture. Choose the correct word!",
+        "ttsText": "Look at the picture. Choose the correct word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-13-seashells.webp",
+          "alt": "Seashells and a starfish"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Seaweed",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Seashells",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Seahorse",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Gambar menunjukkan cangkang kerang laut (seashells).",
+      "explanation": "The picture shows seashells found on the beach."
+    },
+    {
+      "id": "eng-ceo-tk-067",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Blue mixed with Red makes ...",
+        "ttsText": "Blue mixed with red makes what color?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-14-color-mix.webp",
+          "alt": "Blue circle plus red circle"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Purple",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Campuran warna biru dan merah menghasilkan warna ungu (purple).",
+      "explanation": "Mixing blue and red produces purple."
+    },
+    {
+      "id": "eng-ceo-tk-068",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "weather",
+        "adjectives"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the thermometer with a snowflake. Choose the correct word!",
+        "ttsText": "Look at the thermometer with a snowflake. Choose the correct word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-15-cool.webp",
+          "alt": "Blue thermometer next to a snowflake"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Warm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cool",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hot",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ada gambar kepingan salju dan suhu rendah berwarna biru, artinya dingin/sejuk (cool).",
+      "explanation": "The snowflake and low blue thermometer indicate cool temperature."
+    },
+    {
+      "id": "eng-ceo-tk-069",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "objects",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is shown in the picture?",
+        "ttsText": "What is shown in the picture?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-16-trophy.webp",
+          "alt": "A golden trophy with a star"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Trophy",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Medal",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mirror",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Piala emas untuk pemenang lomba disebut trophy.",
+      "explanation": "The picture shows a golden trophy."
+    },
+    {
+      "id": "eng-ceo-tk-070",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What are the children doing?",
+        "ttsText": "Look at the picture. What are the children doing?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-17-planting.webp",
+          "alt": "Two children planting and watering a potted sprout"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Singing",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sleeping",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Planting",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mereka sedang menanam dan menyiram bibit tanaman di pot (planting).",
+      "explanation": "The children are planting and watering a young plant."
+    },
+    {
+      "id": "eng-ceo-tk-071",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "nature",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is this bird home called?",
+        "ttsText": "What is this bird home called?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-18-nest.webp",
+          "alt": "A brown bird nest with eggs inside"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nest",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Net",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Chest",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sarang burung berisi telur disebut nest.",
+      "explanation": "The picture shows a bird's nest with eggs."
+    },
+    {
+      "id": "eng-ceo-tk-072",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal is this?",
+        "ttsText": "What animal is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-19-squirrel.webp",
+          "alt": "A brown squirrel with a bushy tail"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Raccoon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Squirrel",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Koala",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berekor lebat yang suka memanjat pohon dan makan kacang ini adalah tupai (squirrel).",
+      "explanation": "The picture shows a brown squirrel with a bushy tail."
+    },
+    {
+      "id": "eng-ceo-tk-073",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How does the boy feel?",
+        "ttsText": "Look at the picture. How does the boy feel?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-f23-20-sad.webp",
+          "alt": "A crying boy with tears on his cheeks"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Angry",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sleepy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sad",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Anak laki-laki itu sedang menangis meneteskan air mata, artinya sedih (sad).",
+      "explanation": "Tears are falling from his eyes because he feels sad."
+    },
+    {
+      "id": "eng-ceo-tk-074",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "alphabet",
+        "animals"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal starts with the letter C?",
+        "ttsText": "Which animal starts with the letter C?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-f23-21-cow.webp",
+            "alt": "A black and white cow"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-f23-21-lion.webp",
+            "alt": "A lion"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-f23-21-panda.webp",
+            "alt": "A panda"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cow (sapi) diawali huruf C, sedangkan Lion huruf L dan Panda huruf P.",
+      "explanation": "Cow starts with the letter C."
+    },
+    {
+      "id": "eng-ceo-tk-075",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Final Provinsi CEO 2023 Bahasa Inggris TK"
+      },
+      "topics": [
+        "alphabet",
+        "animals"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal starts with the letter C?",
+        "ttsText": "Which animal starts with the letter C?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-f23-22-elephant.webp",
+            "alt": "An elephant"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-f23-22-cat.webp",
+            "alt": "A cat"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/ceo-eng-f23-22-dolphin.webp",
+            "alt": "A dolphin"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cat (kucing) diawali huruf C, sedangkan Elephant huruf E dan Dolphin huruf D.",
+      "explanation": "Cat starts with the letter C."
+    },
+    {
+      "id": "eng-ceo-tk-076",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this vehicle?",
+        "ttsText": "What is the name of this vehicle?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-01-airplane.webp",
+          "alt": "A passenger airplane"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Airplane",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pedicab",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cruise Ship",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Motorcycle",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan bersayap yang terbang di langit adalah pesawat terbang (airplane).",
+      "explanation": "The picture shows an airplane."
+    },
+    {
+      "id": "eng-ceo-tk-077",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this vehicle?",
+        "ttsText": "What is the name of this vehicle?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-02-cruiseship.webp",
+          "alt": "A cruise ship sailing on blue waves"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Submarine",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cruise Ship",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bicycle",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Airplane",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kapal penumpang besar yang berlayar di laut disebut kapal pesiar (cruise ship).",
+      "explanation": "The picture shows a cruise ship on the water."
+    },
+    {
+      "id": "eng-ceo-tk-078",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this vehicle?",
+        "ttsText": "What is the name of this vehicle?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-05-motorcycle.webp",
+          "alt": "A blue motor scooter"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pedicab",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Airplane",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Motorcycle",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cruise Ship",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan bermotor roda dua ini adalah sepeda motor (motorcycle).",
+      "explanation": "The picture shows a blue motorcycle scooter."
+    },
+    {
+      "id": "eng-ceo-tk-079",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "vehicles",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the name of this vehicle?",
+        "ttsText": "What is the name of this vehicle?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-06-pedicab.webp",
+          "alt": "A three-wheeled pedicab"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bicycle",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Motorcycle",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pedicab",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Submarine",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Becak beroda tiga yang dikayuh disebut pedicab.",
+      "explanation": "The picture shows a traditional three-wheeled pedicab (becak)."
+    },
+    {
+      "id": "eng-ceo-tk-080",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which number matches the word \"NINE\"?",
+        "ttsText": "Which number matches the word nine?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung sampai sembilan: seven (7), eight (8), nine (9).",
+      "explanation": "Nine is the number 9."
+    },
+    {
+      "id": "eng-ceo-tk-081",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which number matches the word \"THREE\"?",
+        "ttsText": "Which number matches the word three?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "One (1), two (2), three (3).",
+      "explanation": "Three is the number 3."
+    },
+    {
+      "id": "eng-ceo-tk-082",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture and choose the matching word!",
+        "ttsText": "Look at the picture and choose the matching word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-13-owl.webp",
+          "alt": "A cute brown owl with big eyes"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Parrot",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Owl",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Eagle",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Pigeon",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung bermata bulat besar yang aktif di malam hari ini adalah burung hantu (owl).",
+      "explanation": "The picture shows an owl."
+    },
+    {
+      "id": "eng-ceo-tk-083",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture and choose the matching word!",
+        "ttsText": "Look at the picture and choose the matching word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-14-rooster.webp",
+          "alt": "A rooster with red comb and long tail"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hen",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Swan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Duck",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Rooster",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ayam jantan berjengger merah besar dan berekor panjang adalah rooster.",
+      "explanation": "The picture shows a rooster (male chicken)."
+    },
+    {
+      "id": "eng-ceo-tk-084",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture and choose the matching word!",
+        "ttsText": "Look at the picture and choose the matching word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-15-peacock.webp",
+          "alt": "A colorful blue and green peacock"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Swan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Duck",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pigeon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Peacock",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung dengan bulu ekor warna-warni yang indah ini adalah merak (peacock).",
+      "explanation": "The picture shows a peacock."
+    },
+    {
+      "id": "eng-ceo-tk-085",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture and choose the matching word!",
+        "ttsText": "Look at the picture and choose the matching word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-16-grasshopper.webp",
+          "alt": "A green grasshopper"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Grasshopper",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Butterfly",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mosquito",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Spider",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Serangga hijau berkaki belakang panjang yang suka melompat ini adalah belalang (grasshopper).",
+      "explanation": "The picture shows a green grasshopper."
+    },
+    {
+      "id": "eng-ceo-tk-086",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture and choose the matching word!",
+        "ttsText": "Look at the picture and choose the matching word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-17-lion.webp",
+          "alt": "A lion with a thick mane"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Horse",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tiger",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lion",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Monkey",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan bersurai tebal yang dijuluki raja hutan adalah singa (lion).",
+      "explanation": "The picture shows a lion."
+    },
+    {
+      "id": "eng-ceo-tk-087",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture and choose the matching word!",
+        "ttsText": "Look at the picture and choose the matching word.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-18-rhino.webp",
+          "alt": "A grey rhinoceros with a horn"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Elephant",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rhino",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hippo",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Giraffe",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan abu-abu besar yang punya cula di hidungnya adalah badak (rhino).",
+      "explanation": "The picture shows a rhino (rhinoceros) with a horn on its nose."
+    },
+    {
+      "id": "eng-ceo-tk-088",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "professions",
+        "spelling"
+      ],
+      "difficulty": 3,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the profession word for the picture: _ O _ R _ A _ I S _",
+        "ttsText": "Look at the picture. Which profession completes the word?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-19-journalist.webp",
+          "alt": "A TV reporter standing beside a broadcast van"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Journalist",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Scientist",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Dentist",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Pianist",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ia reporter berita di depan mobil TV. Cocokkan hurufnya: J-O-U-R-N-A-L-I-S-T.",
+      "explanation": "The letters J-O-U-R-N-A-L-I-S-T fit '_ O _ R _ A _ I S _' and match the TV reporter."
+    },
+    {
+      "id": "eng-ceo-tk-089",
+      "source": {
+        "competition": "CEO",
+        "year": 2023,
+        "paper": "Chaanakya Ekadanta Olympiad Bahasa Inggris TK"
+      },
+      "topics": [
+        "professions",
+        "spelling"
+      ],
+      "difficulty": 3,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the profession word for the picture: J _ D _ _",
+        "ttsText": "Look at the picture. Which profession completes the word starting with J?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/ceo-eng-olymp-20-judge.webp",
+          "alt": "A judge holding a wooden gavel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Judge",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Nurse",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pilot",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Baker",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hakim yang mengetuk palu sidang dalam bahasa Inggris adalah JUDGE (J-U-D-G-E).",
+      "explanation": "The letters J-U-D-G-E fit 'J _ D _ _' and match the judge holding a gavel."
+    }
+  ]
+}

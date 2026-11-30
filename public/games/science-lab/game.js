@@ -54,17 +54,29 @@ function renderMap() {
   });
 }
 
-function renderDots(total, results) {
+function renderDots(index, total, results) {
   const bar = $("dotsBar");
   bar.innerHTML = "";
   for (let i = 0; i < total; i++) {
-    const dot = document.createElement("i");
-    if (results[i]) dot.className = results[i].correct ? "ok" : "no";
-    bar.appendChild(dot);
+    const stone = document.createElement("span");
+    stone.className = "stone";
+    if (results[i]) {
+      stone.classList.add(results[i].correct ? "ok" : "no");
+      stone.textContent = results[i].correct ? "✓" : "×";
+    } else if (i === index) {
+      stone.classList.add("cur");
+      stone.textContent = String(i + 1);
+    } else {
+      stone.textContent = String(i + 1);
+    }
+    bar.appendChild(stone);
   }
 }
 
 function renderHearts(hearts, maxHearts, practiceMode) {
+  const pct = practiceMode ? 100 : Math.max(0, Math.round((hearts / maxHearts) * 100));
+  const bar = $("playerHpFill");
+  if (bar) bar.style.width = `${pct}%`;
   if (practiceMode) {
     $("heartsHud").textContent = "♾️ Latihan Bebas";
     return;
@@ -105,7 +117,7 @@ async function startShard(shardMeta) {
     mastery: player.mastery || {}
   });
 
-  $("stageTitle").textContent = shardMeta.title;
+  $("stageCrumb").innerHTML = `<span class="crumb-subj">Misi Lab Sains</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
   $("playerHud").textContent = `${player.avatar} ${player.name}`;
   $("hpFill").style.width = "100%";
   showScreen("gameScreen");
@@ -128,23 +140,26 @@ async function startShard(shardMeta) {
       hintBtn: $("hintBtn")
     },
     callbacks: {
-      onQuestionLoad({ total, score, hearts }) {
-        renderDots(total, session.results);
+      onQuestionLoad({ index, total, score, hearts }) {
+        renderDots(index, total, session.results);
         renderHearts(hearts, 4, practiceMode);
         $("scoreHud").textContent = `Skor ${score}`;
+        $("explorerSpeech").textContent = "Ketuk 🔊 untuk mendengar soal lagi, atau 💡 untuk melihat petunjuk!";
       },
-      onCorrect({ total, score, correctCount }) {
+      onCorrect({ index, total, score, correctCount }) {
         triggerLabFx();
         const hpPct = Math.max(0, Math.round(((total - correctCount) / total) * 100));
         $("hpFill").style.width = `${hpPct}%`;
         $("scoreHud").textContent = `Skor ${score}`;
-        renderDots(total, session.results);
+        renderDots(index, total, session.results);
         sayBubble("Wah! Ilmu sainsmu super tepat!");
+        $("explorerSpeech").textContent = "Keren! Eksperimen sainsmu berhasil dengan tepat!";
       },
-      onWrong({ total, hearts }) {
+      onWrong({ index, total, hearts }) {
         renderHearts(hearts, 4, practiceMode);
-        renderDots(total, session.results);
+        renderDots(index, total, session.results);
         sayBubble("Ayo amati gambar dan petunjuknya lagi!");
+        $("explorerSpeech").textContent = "Belum tepat! Baca penjelasan di kartu untuk belajar bersama ya.";
       },
       onFinish({ completed, score, stars, correctCount, total }) {
         $("resTitle").textContent = completed ? "Hore! Lab Sains Selesai!" : "Ayo Eksperimen Lagi!";

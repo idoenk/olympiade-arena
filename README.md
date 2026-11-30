@@ -16,25 +16,44 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 - **Kid-Friendly Audio & Accessibility:** Web Audio API synthesized sound effects (no audio assets required), Web Speech API narration (`id-ID` and `en-US`) with voice speed presets (`0.85x`, `1.0x`, `1.2x`), Practice Mode (unlimited hearts), and high-contrast focus states.
 - **Sharded Question Bank Architecture:** Questions are split by subject and grade band under `public/data/<subject>/<shard>.json` and indexed automatically via `public/data/index.json` so loading stays fast on tablets even as the bank grows to hundreds of questions.
 
-## Current Pilot Question Bank
+## Current Question Bank
 
 | Subject | Shard | Grade Band | Source | Questions | Diagrams |
 | --- | --- | --- | --- | ---: | ---: |
 | Math | `public/data/math/tk.json` | TK A & TK B | CEO | 30 | 21 WebP |
+| Math | `public/data/math/tk-ceo-final.json` | TK (Final) | CEO | 43 | 20 WebP |
+| Math | `public/data/math/tk-jso-final.json` | TK (Final Provinsi) | JSO | 25 | 0 WebP |
+| Math | `public/data/math/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 40 | 19 WebP |
+| Math | `public/data/math/tk-seamo.json` | TK (Paper K 2023–2025) | SEAMO | 44 | 63 WebP |
+| Math | `public/data/math/tk-wmi-final.json` | TK (Final 2024–2025) | WMI | 37 | 101 WebP |
+| Math | `public/data/math/tk-wmi-prelim.json` | TK (Prelim 2025) | WMI | 25 | 93 WebP |
+| Math | `public/data/math/tk-ycm.json` | TK (Penyisihan) | YCM | 30 | 20 WebP |
 | Math | `public/data/math/sd-1.json` | SD Kelas 1 | CEO | 28 | 5 WebP |
+| Math | `public/data/math/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Mock Test) | KOALA | 50 | 18 WebP |
+| Math | `public/data/math/sd-1-2-seamo.json` | SD Kelas 1–2 (Paper A 2023–2025) | SEAMO | 75 | 83 WebP |
+| Math | `public/data/math/sd-1-2-ycm.json` | SD Kelas 1–2 (Penyisihan) | YCM | 70 | 42 WebP |
 | Science | `public/data/science/tk.json` | TK | YCM | 30 | 31 WebP |
+| Science | `public/data/science/tk-ceo.json` | TK A/B & Final | CEO | 86 | 110 WebP |
+| Science | `public/data/science/tk-jso-final.json` | TK (Final Provinsi) | JSO | 19 | 33 WebP |
+| Science | `public/data/science/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 30 | 31 WebP |
+| Science | `public/data/science/sd-1.json` | SD Kelas 1 | CEO | 36 | 6 WebP |
+| Science | `public/data/science/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Mock Test) | KOALA | 50 | 34 WebP |
 | English | `public/data/english/tk.json` | TK | YCM | 30 | 63 WebP |
-| **Total** | **4 shards** | — | — | **118** | **120 WebP** |
+| English | `public/data/english/tk-ceo.json` | TK A/B & Final | CEO | 89 | 98 WebP |
+| English | `public/data/english/tk-jso-final.json` | TK (Final Provinsi) | JSO | 25 | 18 WebP |
+| English | `public/data/english/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 30 | 46 WebP |
+| English | `public/data/english/sd-1.json` | SD Kelas 1 | CEO | 37 | 10 WebP |
+| English | `public/data/english/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Trial) | KOALA | 50 | 18 WebP |
+| **Total** | **24 shards** | — | — | **1009** | **983 WebP** |
 
 ## Project Structure
 
 ```text
 olympiade-area/
-├── .gitignore                 # Excludes raw-pdfs/, bank-soal-pdfs/, staging/, .agents/
+├── .gitignore                 # Excludes raw-pdfs/, bank-soal/, staging/, .agents/
 ├── .github/workflows/
 │   └── deploy.yml             # Validates bank & deploys public/ to GitHub Pages
 ├── raw-pdfs/                  # [LOCAL ONLY, gitignored] Pilot source PDFs
-├── bank-soal-pdfs/            # [LOCAL ONLY, gitignored] Full Olympiad PDF corpus
 ├── staging/                   # [LOCAL ONLY, gitignored] Raw text, page PNGs, crops & drafts
 ├── scripts/                   # Local extraction, cropping, icon & validation pipeline
 │   ├── 01_extract_raw.py      # Extract text & render PNG pages (+ optional --embedded images)

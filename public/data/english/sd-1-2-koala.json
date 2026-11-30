@@ -1,0 +1,2547 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-2-koala",
+  "subject": "english",
+  "gradeBand": "sd-1-2",
+  "level": 3,
+  "title": "SD Kelas 1–2 — Koala English Olympiad (KEO A)",
+  "subtitle": "Koala English Olympiad Preliminary & Trial Paper (Grade 1–2)",
+  "questions": [
+    {
+      "id": "english-koala-t-001",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What kind of animal is Kevin?",
+        "ttsText": "What kind of animal is Kevin?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p1-koala.webp",
+          "alt": "Illustration for english-koala-t-001: koala"
+        },
+        "passage": {
+          "title": "Passage 1: Kevin the Koala",
+          "text": "Kevin the koala is not a bear. He is a marsupial. Kevin lives in a big eucalyptus tree. He loves to eat the green leaves. Kevin sleeps for a long time during the day. At night, he climbs and eats. He has soft, grey fur and a big, black nose."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A bear",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A marsupial",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A bird",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A reptile",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Baca kalimat kedua pada cerita: 'He is a ...'",
+      "explanation": "The passage states: 'Kevin the koala is not a bear. He is a marsupial.'"
+    },
+    {
+      "id": "english-koala-t-002",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where does Kevin the koala live?",
+        "ttsText": "Where does Kevin the koala live?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p1-koala.webp",
+          "alt": "Illustration for english-koala-t-002: koala"
+        },
+        "passage": {
+          "title": "Passage 1: Kevin the Koala",
+          "text": "Kevin the koala is not a bear. He is a marsupial. Kevin lives in a big eucalyptus tree. He loves to eat the green leaves. Kevin sleeps for a long time during the day. At night, he climbs and eats. He has soft, grey fur and a big, black nose."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In a cave",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "In a burrow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "In a tree",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "In the water",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari kalimat 'Kevin lives in...'",
+      "explanation": "The story says: 'Kevin lives in a big eucalyptus tree.'"
+    },
+    {
+      "id": "english-koala-t-003",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does Kevin love to eat?",
+        "ttsText": "What does Kevin love to eat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p1-koala.webp",
+          "alt": "Illustration for english-koala-t-003: koala"
+        },
+        "passage": {
+          "title": "Passage 1: Kevin the Koala",
+          "text": "Kevin the koala is not a bear. He is a marsupial. Kevin lives in a big eucalyptus tree. He loves to eat the green leaves. Kevin sleeps for a long time during the day. At night, he climbs and eats. He has soft, grey fur and a big, black nose."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Fish",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Green leaves",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Carrots",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Nuts",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari kata 'eat' di dalam cerita.",
+      "explanation": "The passage says: 'He loves to eat the green leaves.'"
+    },
+    {
+      "id": "english-koala-t-004",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When does Kevin sleep a lot?",
+        "ttsText": "When does Kevin sleep a lot?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p1-koala.webp",
+          "alt": "Illustration for english-koala-t-004: koala"
+        },
+        "passage": {
+          "title": "Passage 1: Kevin the Koala",
+          "text": "Kevin the koala is not a bear. He is a marsupial. Kevin lives in a big eucalyptus tree. He loves to eat the green leaves. Kevin sleeps for a long time during the day. At night, he climbs and eats. He has soft, grey fur and a big, black nose."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "During the night",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "During the day",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "When it is raining",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "In the winter",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan kalimat: 'Kevin sleeps for a long time...'",
+      "explanation": "The passage says: 'Kevin sleeps for a long time during the day.'"
+    },
+    {
+      "id": "english-koala-t-005",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does Kevin's fur feel and look like?",
+        "ttsText": "What does Kevin's fur feel and look like?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p1-koala.webp",
+          "alt": "Illustration for english-koala-t-005: koala"
+        },
+        "passage": {
+          "title": "Passage 1: Kevin the Koala",
+          "text": "Kevin the koala is not a bear. He is a marsupial. Kevin lives in a big eucalyptus tree. He loves to eat the green leaves. Kevin sleeps for a long time during the day. At night, he climbs and eats. He has soft, grey fur and a big, black nose."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Brown and white",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Soft and grey",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Black and yellow",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hard and brown",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Baca kalimat terakhir cerita.",
+      "explanation": "The passage ends with: 'He has soft, grey fur and a big, black nose.'"
+    },
+    {
+      "id": "english-koala-t-006",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does the Sydney Opera House look like?",
+        "ttsText": "What does the Sydney Opera House look like?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p2-opera.webp",
+          "alt": "Illustration for english-koala-t-006: opera"
+        },
+        "passage": {
+          "title": "Passage 2: The Sydney Opera House",
+          "text": "The Sydney Opera House is a famous building in Australia. It looks like big white sails on the water. Many people go there to see shows. It is near the Sydney Harbour Bridge. The bridge is very big and is called the \"Coat Hanger\"."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A big rock",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A tall tree",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Big white sails",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A long bridge",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari kalimat 'It looks like...'",
+      "explanation": "The passage says: 'It looks like big white sails on the water.'"
+    },
+    {
+      "id": "english-koala-t-007",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where is the Sydney Opera House located?",
+        "ttsText": "Where is the Sydney Opera House located?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p2-opera.webp",
+          "alt": "Illustration for english-koala-t-007: opera"
+        },
+        "passage": {
+          "title": "Passage 2: The Sydney Opera House",
+          "text": "The Sydney Opera House is a famous building in Australia. It looks like big white sails on the water. Many people go there to see shows. It is near the Sydney Harbour Bridge. The bridge is very big and is called the \"Coat Hanger\"."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In the desert",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "In Australia",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "On a farm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "In New Zealand",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Baca kalimat pertama cerita.",
+      "explanation": "The passage states: 'The Sydney Opera House is a famous building in Australia.'"
+    },
+    {
+      "id": "english-koala-t-008",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What can people do at the Opera House?",
+        "ttsText": "What can people do at the Opera House?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p2-opera.webp",
+          "alt": "Illustration for english-koala-t-008: opera"
+        },
+        "passage": {
+          "title": "Passage 2: The Sydney Opera House",
+          "text": "The Sydney Opera House is a famous building in Australia. It looks like big white sails on the water. Many people go there to see shows. It is near the Sydney Harbour Bridge. The bridge is very big and is called the \"Coat Hanger\"."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Play football",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "See shows",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Swim in the water",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Climb the building",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari kalimat 'Many people go there to...'",
+      "explanation": "The passage says: 'Many people go there to see shows.'"
+    },
+    {
+      "id": "english-koala-t-009",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What famous landmark is near the Sydney Opera House?",
+        "ttsText": "What famous landmark is near the Sydney Opera House?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p2-opera.webp",
+          "alt": "Illustration for english-koala-t-009: opera"
+        },
+        "passage": {
+          "title": "Passage 2: The Sydney Opera House",
+          "text": "The Sydney Opera House is a famous building in Australia. It looks like big white sails on the water. Many people go there to see shows. It is near the Sydney Harbour Bridge. The bridge is very big and is called the \"Coat Hanger\"."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A mountain",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Sydney Harbour Bridge",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A rainforest",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "A large zoo",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari kalimat 'It is near...'",
+      "explanation": "The passage says: 'It is near the Sydney Harbour Bridge.'"
+    },
+    {
+      "id": "english-koala-t-010",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the nickname for the Sydney Harbour Bridge?",
+        "ttsText": "What is the nickname for the Sydney Harbour Bridge?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-p2-bridge.webp",
+          "alt": "Illustration for english-koala-t-010: bridge"
+        },
+        "passage": {
+          "title": "Passage 2: The Sydney Opera House",
+          "text": "The Sydney Opera House is a famous building in Australia. It looks like big white sails on the water. Many people go there to see shows. It is near the Sydney Harbour Bridge. The bridge is very big and is called the \"Coat Hanger\"."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The Big Banana",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The Coat Hanger",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The Great Rock",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "The Steel Rainbow",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Baca kalimat terakhir cerita.",
+      "explanation": "The passage states: 'The bridge is very big and is called the \"Coat Hanger\".'"
+    },
+    {
+      "id": "english-koala-t-011",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct spelling.",
+        "ttsText": "Choose the correct spelling for the word sun.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "skn",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "sunn",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "sen",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "sun",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata bahasa Inggris untuk matahari dieja dengan s-u-n.",
+      "explanation": "The correct spelling is 'sun'."
+    },
+    {
+      "id": "english-koala-t-012",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct spelling for an Australian animal.",
+        "ttsText": "Choose the correct spelling for an Australian animal.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q12-flag.webp",
+          "alt": "Illustration for english-koala-t-012: flag"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "koala",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "coala",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "koalla",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "coalla",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Dimulai dengan huruf 'k' dan hanya satu huruf 'l'.",
+      "explanation": "The correct spelling is 'koala'."
+    },
+    {
+      "id": "english-koala-t-013",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct spelling.",
+        "ttsText": "Choose the correct spelling for the word fish.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "fish",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "fesh",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "fysh",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "fech",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata untuk ikan dieja f-i-s-h.",
+      "explanation": "The correct spelling is 'fish'."
+    },
+    {
+      "id": "english-koala-t-014",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct spelling.",
+        "ttsText": "Choose the correct spelling for the word tree.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tre",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "tree",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "tri",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "trei",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata untuk pohon memakai dua huruf 'e' di akhir.",
+      "explanation": "The correct spelling is 'tree'."
+    },
+    {
+      "id": "english-koala-t-015",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "spelling"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct spelling.",
+        "ttsText": "Choose the correct spelling for the word play.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "pley",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "plai",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "play",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "pla",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata untuk bermain diakhiri dengan 'a-y'.",
+      "explanation": "The correct spelling is 'play'."
+    },
+    {
+      "id": "english-koala-t-016",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "phonics",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is this?",
+        "ttsText": "Look at the picture. What is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q16-dog.webp",
+          "alt": "Illustration for english-koala-t-016: dog"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "log",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "fog",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "dog",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "dig",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Gambar menunjukkan seekor anjing.",
+      "explanation": "The picture shows a dog."
+    },
+    {
+      "id": "english-koala-t-017",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "phonics",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The apple is ______.",
+        "ttsText": "The apple is blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "rid",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "red",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "rod",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "rud",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Warna apel adalah merah (red).",
+      "explanation": "'Red' is the color word that completes 'The apple is red.'"
+    },
+    {
+      "id": "english-koala-t-018",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "phonics",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The cat is on the ______.",
+        "ttsText": "The cat is on the blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "met",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "mut",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "mat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "mit",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Keset atau alas dalam bahasa Inggris adalah 'mat'.",
+      "explanation": "'Mat' completes the sentence 'The cat is on the mat.'"
+    },
+    {
+      "id": "english-koala-t-019",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "sight-words",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look ______ the big boat!",
+        "ttsText": "Look blank the big boat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q19-boat.webp",
+          "alt": "Illustration for english-koala-t-019: boat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "it",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "as",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "at",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "'Look at...' artinya 'Lihatlah...'",
+      "explanation": "We use the preposition 'at' after 'look' when pointing to something: 'Look at the big boat!'"
+    },
+    {
+      "id": "english-koala-t-020",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "vocabulary",
+        "verbs"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A fish can ______.",
+        "ttsText": "A fish can blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "talk",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "walk",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "swim",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "run",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ikan hidup di air dan bisa berenang (swim).",
+      "explanation": "Fish live in water and swim."
+    },
+    {
+      "id": "english-koala-t-021",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word for blank (21) in the story.",
+        "ttsText": "Choose the best word for blank 21 in the story: The sun was very blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q21-sun.webp",
+          "alt": "Illustration for english-koala-t-021: sun"
+        },
+        "passage": {
+          "title": "Story: A Day at the Beach (Blank 21)",
+          "text": "My family and I went to the beach. The sun was very [[21]]. We built a big sandcastle with a tall tower. My brother found a pretty [[22]]. We saw a kangaroo hopping on the sand! It was very [[23]]. We ate yummy meat pies for lunch. I love to [[24]] in the cool water. It was a [[25]] day!"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "hot",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "cold",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "dark",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "wet",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Matahari bersinar terasa panas (hot).",
+      "explanation": "The sun is very hot at the beach."
+    },
+    {
+      "id": "english-koala-t-022",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word for blank (22) in the story.",
+        "ttsText": "Choose the best word for blank 22 in the story: My brother found a pretty blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q21-sun.webp",
+          "alt": "Illustration for english-koala-t-022: sun"
+        },
+        "passage": {
+          "title": "Story: A Day at the Beach (Blank 22)",
+          "text": "My family and I went to the beach. The sun was very [[21]]. We built a big sandcastle with a tall tower. My brother found a pretty [[22]]. We saw a kangaroo hopping on the sand! It was very [[23]]. We ate yummy meat pies for lunch. I love to [[24]] in the cool water. It was a [[25]] day!"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "rock",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "shell",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "leaf",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "stick",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Di pantai kita sering menemukan kerang (shell) yang cantik.",
+      "explanation": "A pretty shell is commonly found on the beach."
+    },
+    {
+      "id": "english-koala-t-023",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word for blank (23) in the story.",
+        "ttsText": "Choose the best word for blank 23 in the story: We saw a kangaroo hopping on the sand! It was very blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q21-sun.webp",
+          "alt": "Illustration for english-koala-t-023: sun"
+        },
+        "passage": {
+          "title": "Story: A Day at the Beach (Blank 23)",
+          "text": "My family and I went to the beach. The sun was very [[21]]. We built a big sandcastle with a tall tower. My brother found a pretty [[22]]. We saw a kangaroo hopping on the sand! It was very [[23]]. We ate yummy meat pies for lunch. I love to [[24]] in the cool water. It was a [[25]] day!"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "sad",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "funny",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "angry",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "sleepy",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Melihat kanguru melompat-lompat di pasir terasa lucu (funny).",
+      "explanation": "Seeing a kangaroo hopping on the sand is funny and entertaining."
+    },
+    {
+      "id": "english-koala-t-024",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word for blank (24) in the story.",
+        "ttsText": "Choose the best word for blank 24 in the story: I love to blank in the cool water.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q21-sun.webp",
+          "alt": "Illustration for english-koala-t-024: sun"
+        },
+        "passage": {
+          "title": "Story: A Day at the Beach (Blank 24)",
+          "text": "My family and I went to the beach. The sun was very [[21]]. We built a big sandcastle with a tall tower. My brother found a pretty [[22]]. We saw a kangaroo hopping on the sand! It was very [[23]]. We ate yummy meat pies for lunch. I love to [[24]] in the cool water. It was a [[25]] day!"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "sleep",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "read",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "swim",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "fly",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Aktivitas yang dilakukan di dalam air adalah berenang (swim).",
+      "explanation": "You swim in the cool water at the beach."
+    },
+    {
+      "id": "english-koala-t-025",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Trial"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word for blank (25) in the story.",
+        "ttsText": "Choose the best word for blank 25 in the story: It was a blank day!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-t-q21-sun.webp",
+          "alt": "Illustration for english-koala-t-025: sun"
+        },
+        "passage": {
+          "title": "Story: A Day at the Beach (Blank 25)",
+          "text": "My family and I went to the beach. The sun was very [[21]]. We built a big sandcastle with a tall tower. My brother found a pretty [[22]]. We saw a kangaroo hopping on the sand! It was very [[23]]. We ate yummy meat pies for lunch. I love to [[24]] in the cool water. It was a [[25]] day!"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "bad",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "great",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "short",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "okay",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mereka bersenang-senang di pantai, jadi harinya sangat menyenangkan (great).",
+      "explanation": "After a fun day at the beach, 'It was a great day!' fits best."
+    },
+    {
+      "id": "english-koala-p-001",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What pet do I have?",
+        "ttsText": "What pet do I have?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p1-cat.webp",
+          "alt": "Illustration for english-koala-p-001: cat"
+        },
+        "passage": {
+          "title": "Passage 1: My Pet Cat",
+          "text": "I have a pet cat. My cat is big. It can sit on the red mat. It likes to look at the hot sun. It is my cat."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A dog",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A cat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A hen",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Baca kalimat pertama cerita: 'I have a pet...'",
+      "explanation": "The story begins with 'I have a pet cat.'"
+    },
+    {
+      "id": "english-koala-p-002",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Is my cat big or small?",
+        "ttsText": "Is my cat big or small?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p1-cat.webp",
+          "alt": "Illustration for english-koala-p-002: cat"
+        },
+        "passage": {
+          "title": "Passage 1: My Pet Cat",
+          "text": "I have a pet cat. My cat is big. It can sit on the red mat. It likes to look at the hot sun. It is my cat."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Big",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Small",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "The story does not say",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Baca kalimat kedua: 'My cat is...'",
+      "explanation": "The story says: 'My cat is big.'"
+    },
+    {
+      "id": "english-koala-p-003",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where can the cat sit?",
+        "ttsText": "Where can the cat sit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p1-cat.webp",
+          "alt": "Illustration for english-koala-p-003: cat"
+        },
+        "passage": {
+          "title": "Passage 1: My Pet Cat",
+          "text": "I have a pet cat. My cat is big. It can sit on the red mat. It likes to look at the hot sun. It is my cat."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "In a cup",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "On a red mat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "In a bed",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Cari kalimat 'It can sit...'",
+      "explanation": "The story says: 'It can sit on the red mat.'"
+    },
+    {
+      "id": "english-koala-p-004",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does the cat like to look at?",
+        "ttsText": "What does the cat like to look at?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p1-cat.webp",
+          "alt": "Illustration for english-koala-p-004: cat"
+        },
+        "passage": {
+          "title": "Passage 1: My Pet Cat",
+          "text": "I have a pet cat. My cat is big. It can sit on the red mat. It likes to look at the hot sun. It is my cat."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A bug",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "The sun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A pen",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Cari kalimat 'It likes to look at...'",
+      "explanation": "The story says: 'It likes to look at the hot sun.'"
+    },
+    {
+      "id": "english-koala-p-005",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension",
+        "grammar"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The cat belongs to ______.",
+        "ttsText": "The cat belongs to blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p1-cat.webp",
+          "alt": "Illustration for english-koala-p-005: cat"
+        },
+        "passage": {
+          "title": "Passage 1: My Pet Cat",
+          "text": "I have a pet cat. My cat is big. It can sit on the red mat. It likes to look at the hot sun. It is my cat."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "you",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "my",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "me",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "'It is my cat' berarti kucing itu milik saya ('belongs to me').",
+      "explanation": "After 'belongs to', we use the object pronoun 'me'."
+    },
+    {
+      "id": "english-koala-p-006",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where is Tom in this story?",
+        "ttsText": "Where is Tom in this story?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p2-beach.webp",
+          "alt": "Illustration for english-koala-p-006: beach"
+        },
+        "passage": {
+          "title": "Passage 2: A Day at an Australian Beach",
+          "text": "Tom is in Australia for a holiday. It is a hot and sunny day, so he goes to a big, sandy beach. Tom sees a wombat near the bushes! The wombat is digging a deep hole with its short legs. \"I want to see the wombat up close!\" says Tom. He runs on the sand, but the wombat is very fast. It quickly runs into its hole. Tom cannot see it now. He decides to sit and wait quietly. Maybe the wombat will come out again."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "At the zoo",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "At a farm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "At a beach",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Baca kalimat kedua: 'so he goes to a big, sandy...'",
+      "explanation": "The passage states that Tom goes to a big, sandy beach."
+    },
+    {
+      "id": "english-koala-p-007",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What animal does Tom see?",
+        "ttsText": "What animal does Tom see?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p2-beach.webp",
+          "alt": "Illustration for english-koala-p-007: beach"
+        },
+        "passage": {
+          "title": "Passage 2: A Day at an Australian Beach",
+          "text": "Tom is in Australia for a holiday. It is a hot and sunny day, so he goes to a big, sandy beach. Tom sees a wombat near the bushes! The wombat is digging a deep hole with its short legs. \"I want to see the wombat up close!\" says Tom. He runs on the sand, but the wombat is very fast. It quickly runs into its hole. Tom cannot see it now. He decides to sit and wait quietly. Maybe the wombat will come out again."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A kangaroo",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A wombat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A koala",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Cari kalimat 'Tom sees a...'",
+      "explanation": "The story says: 'Tom sees a wombat near the bushes!'"
+    },
+    {
+      "id": "english-koala-p-008",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Why can Tom not see the wombat at the end?",
+        "ttsText": "Why can Tom not see the wombat at the end?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p2-beach.webp",
+          "alt": "Illustration for english-koala-p-008: beach"
+        },
+        "passage": {
+          "title": "Passage 2: A Day at an Australian Beach",
+          "text": "Tom is in Australia for a holiday. It is a hot and sunny day, so he goes to a big, sandy beach. Tom sees a wombat near the bushes! The wombat is digging a deep hole with its short legs. \"I want to see the wombat up close!\" says Tom. He runs on the sand, but the wombat is very fast. It quickly runs into its hole. Tom cannot see it now. He decides to sit and wait quietly. Maybe the wombat will come out again."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Because it is sleeping",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Because it ran into its hole",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Because it is hiding in a tree",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Perhatikan kalimat sebelum 'Tom cannot see it now.'",
+      "explanation": "The passage says: 'It quickly runs into its hole. Tom cannot see it now.'"
+    },
+    {
+      "id": "english-koala-p-009",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does the word \"digging\" mean in the story?",
+        "ttsText": "What does the word digging mean in the story?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p2-beach.webp",
+          "alt": "Illustration for english-koala-p-009: beach"
+        },
+        "passage": {
+          "title": "Passage 2: A Day at an Australian Beach",
+          "text": "Tom is in Australia for a holiday. It is a hot and sunny day, so he goes to a big, sandy beach. Tom sees a wombat near the bushes! The wombat is digging a deep hole with its short legs. \"I want to see the wombat up close!\" says Tom. He runs on the sand, but the wombat is very fast. It quickly runs into its hole. Tom cannot see it now. He decides to sit and wait quietly. Maybe the wombat will come out again."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Making a hole in the sand",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Running very fast",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Looking for food",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "'Digging a deep hole' berarti menggali lubang yang dalam.",
+      "explanation": "In the sentence 'The wombat is digging a deep hole', 'digging' means making a hole."
+    },
+    {
+      "id": "english-koala-p-010",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "reading-comprehension",
+        "inference"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How do you think Tom feels when he decides to wait quietly?",
+        "ttsText": "How do you think Tom feels when he decides to wait quietly?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p2-beach.webp",
+          "alt": "Illustration for english-koala-p-010: beach"
+        },
+        "passage": {
+          "title": "Passage 2: A Day at an Australian Beach",
+          "text": "Tom is in Australia for a holiday. It is a hot and sunny day, so he goes to a big, sandy beach. Tom sees a wombat near the bushes! The wombat is digging a deep hole with its short legs. \"I want to see the wombat up close!\" says Tom. He runs on the sand, but the wombat is very fast. It quickly runs into its hole. Tom cannot see it now. He decides to sit and wait quietly. Maybe the wombat will come out again."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Angry",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Patient",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Scared",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Duduk menunggu dengan tenang menunjukkan sikap sabar (patient).",
+      "explanation": "Sitting and waiting quietly shows that Tom is being patient."
+    },
+    {
+      "id": "english-koala-p-011",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "spelling",
+        "phonics"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the missing letter: b __ g",
+        "ttsText": "Fill in the missing letter for the picture: b, blank, g.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q11-bug.webp",
+          "alt": "Illustration for english-koala-p-011: bug"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "i",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "o",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "u",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gambar menunjukkan serangga (bug).",
+      "explanation": "The picture shows a bug, spelled b-u-g."
+    },
+    {
+      "id": "english-koala-p-012",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "spelling",
+        "phonics"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the missing letter: h __ t",
+        "ttsText": "Fill in the missing letter for the picture: h, blank, t.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q12-hat.webp",
+          "alt": "Illustration for english-koala-p-012: hat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "e",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "i",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gambar menunjukkan topi (hat).",
+      "explanation": "The picture shows a hat, spelled h-a-t."
+    },
+    {
+      "id": "english-koala-p-013",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "spelling",
+        "anagram"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Unscramble the letters to match the picture: n - e - p",
+        "ttsText": "Unscramble the letters n, e, p to match the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q13-pen.webp",
+          "alt": "Illustration for english-koala-p-013: pen"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "nep",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "pen",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "epn",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gambar menunjukkan pulpen (pen).",
+      "explanation": "The letters n-e-p unscramble to form 'pen'."
+    },
+    {
+      "id": "english-koala-p-014",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "spelling",
+        "anagram"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Unscramble the letters to match the picture: g - d - o",
+        "ttsText": "Unscramble the letters g, d, o to match the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q14-dog.webp",
+          "alt": "Illustration for english-koala-p-014: dog"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "dog",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "god",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "dgo",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gambar menunjukkan seekor anjing (dog).",
+      "explanation": "The letters g-d-o unscramble to form 'dog'."
+    },
+    {
+      "id": "english-koala-p-015",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "spelling",
+        "anagram"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Unscramble the letters to match the picture: d - e - r",
+        "ttsText": "Unscramble the letters d, e, r to match the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q15-red.webp",
+          "alt": "Illustration for english-koala-p-015: red"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "der",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "erd",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "red",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Gambar menunjukkan warna merah (red).",
+      "explanation": "The letters d-e-r unscramble to form 'red'."
+    },
+    {
+      "id": "english-koala-p-016",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "phonics",
+        "rhyme"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which word rhymes with hen?",
+        "ttsText": "Which word rhymes with hen?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q16-hen.webp",
+          "alt": "Illustration for english-koala-p-016: hen"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "hat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "pen",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "pig",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Cari kata yang bunyi akhirnya sama: '-en'.",
+      "explanation": "'Pen' rhymes with 'hen' because both end with the '-en' sound."
+    },
+    {
+      "id": "english-koala-p-017",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "sight-words",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I ______ to the zoo with my mum.",
+        "ttsText": "I blank to the zoo with my mum.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q17-zoo.webp",
+          "alt": "Illustration for english-koala-p-017: zoo"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "go",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "sit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "see",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Kata kerja yang cocok sebelum 'to the zoo' adalah pergi (go).",
+      "explanation": "'I go to the zoo with my mum' is the grammatically meaningful sentence."
+    },
+    {
+      "id": "english-koala-p-018",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these is an animal?",
+        "ttsText": "Which of these is an animal?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cup",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "ant",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "map",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "'Ant' artinya semut.",
+      "explanation": "An ant is an animal (insect), whereas a cup and a map are objects."
+    },
+    {
+      "id": "english-koala-p-019",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "sight-words",
+        "conjunctions"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The sun is hot, ______ ice is cold.",
+        "ttsText": "The sun is hot, blank, ice is cold.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-q19-sun-ice.webp",
+          "alt": "Illustration for english-koala-p-019: ice"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "and",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "not",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "but",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Panas dan dingin adalah dua hal yang berlawanan, gunakan kata hubung 'tetapi' (but).",
+      "explanation": "We use 'but' to contrast two opposite ideas: hot vs. cold."
+    },
+    {
+      "id": "english-koala-p-020",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "sight-words",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "______ are my friend.",
+        "ttsText": "Blank are my friend.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "You",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "We",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "It",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "'my friend' tunggal (satu orang) dan memakai 'are', sehingga subjeknya 'You'.",
+      "explanation": "'You are my friend' matches both 'are' and the singular noun 'friend'."
+    },
+    {
+      "id": "english-koala-p-021",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word to fill blank (21).",
+        "ttsText": "Choose the best word to fill blank 21: First, we put up our green blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p4-camp.webp",
+          "alt": "Illustration for english-koala-p-021: camp"
+        },
+        "passage": {
+          "title": "Story: Camping in the Forest (Blank 21)",
+          "text": "We go camping in the forest. First, we put up our green [[21]]. At night, it gets very [[22]] and we cannot see much. My dad makes a big, warm [[23]]. Now it is not so [[24]] anymore. We all sit together and [[25]] up at the bright stars in the sky."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "fire",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "tent",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "look",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Saat berkemah, hal pertama yang didirikan adalah tenda (tent).",
+      "explanation": "When camping, you put up a tent."
+    },
+    {
+      "id": "english-koala-p-022",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word to fill blank (22).",
+        "ttsText": "Choose the best word to fill blank 22: At night, it gets very blank and we cannot see much.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p4-camp.webp",
+          "alt": "Illustration for english-koala-p-022: camp"
+        },
+        "passage": {
+          "title": "Story: Camping in the Forest (Blank 22)",
+          "text": "We go camping in the forest. First, we put up our green [[21]]. At night, it gets very [[22]] and we cannot see much. My dad makes a big, warm [[23]]. Now it is not so [[24]] anymore. We all sit together and [[25]] up at the bright stars in the sky."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cold",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "look",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "dark",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Karena tidak bisa melihat banyak ('cannot see much'), berarti suasana menjadi gelap (dark).",
+      "explanation": "At night it gets dark, which is why they cannot see much."
+    },
+    {
+      "id": "english-koala-p-023",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word to fill blank (23).",
+        "ttsText": "Choose the best word to fill blank 23: My dad makes a big, warm blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p4-camp.webp",
+          "alt": "Illustration for english-koala-p-023: camp"
+        },
+        "passage": {
+          "title": "Story: Camping in the Forest (Blank 23)",
+          "text": "We go camping in the forest. First, we put up our green [[21]]. At night, it gets very [[22]] and we cannot see much. My dad makes a big, warm [[23]]. Now it is not so [[24]] anymore. We all sit together and [[25]] up at the bright stars in the sky."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "fire",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "tent",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "dark",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Ayah membuat api unggun (fire) yang besar dan hangat.",
+      "explanation": "Making a big, warm fire gives light and warmth at night."
+    },
+    {
+      "id": "english-koala-p-024",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word to fill blank (24).",
+        "ttsText": "Choose the best word to fill blank 24: Now it is not so blank anymore.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p4-camp.webp",
+          "alt": "Illustration for english-koala-p-024: camp"
+        },
+        "passage": {
+          "title": "Story: Camping in the Forest (Blank 24)",
+          "text": "We go camping in the forest. First, we put up our green [[21]]. At night, it gets very [[22]] and we cannot see much. My dad makes a big, warm [[23]]. Now it is not so [[24]] anymore. We all sit together and [[25]] up at the bright stars in the sky."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "look",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "cold",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "tent",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "Setelah ada api yang hangat, udara tidak lagi terasa dingin (cold).",
+      "explanation": "A warm fire makes it so it is not cold anymore."
+    },
+    {
+      "id": "english-koala-p-025",
+      "source": {
+        "competition": "KOALA",
+        "year": 2026,
+        "paper": "KEO A Prelim"
+      },
+      "topics": [
+        "cloze-story",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the best word to fill blank (25).",
+        "ttsText": "Choose the best word to fill blank 25: We all sit together and blank up at the bright stars in the sky.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/koala-eng-p-p4-camp.webp",
+          "alt": "Illustration for english-koala-p-025: camp"
+        },
+        "passage": {
+          "title": "Story: Camping in the Forest (Blank 25)",
+          "text": "We go camping in the forest. First, we put up our green [[21]]. At night, it gets very [[22]] and we cannot see much. My dad makes a big, warm [[23]]. Now it is not so [[24]] anymore. We all sit together and [[25]] up at the bright stars in the sky."
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "dark",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "fire",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "look",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "model-derived"
+      },
+      "hint": "'Look up at the bright stars' berarti menatap bintang-bintang yang terang.",
+      "explanation": "'Look' completes the phrase 'look up at the bright stars in the sky'."
+    }
+  ]
+}

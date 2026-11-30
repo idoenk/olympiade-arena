@@ -146,17 +146,18 @@
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
+      gap: 36px 18px;
+      padding-top: 24px;
     }
 
     .subj-card {
       position: relative;
       border-radius: 26px;
-      padding: 20px 18px 18px;
+      padding: 34px 18px 18px;
       display: flex;
       flex-direction: column;
       gap: 14px;
-      overflow: hidden;
+      overflow: visible;
       border: 2px solid rgba(255, 255, 255, 0.16);
       box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
     }
@@ -177,15 +178,13 @@
     }
 
     .subj-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
+      display: block;
+      text-align: center;
     }
 
     .subj-head h3 {
       margin: 0 0 4px;
-      font-size: 24px;
+      font-size: 20px;
       color: var(--oa-gold);
     }
 
@@ -197,9 +196,12 @@
     }
 
     .subj-icon {
-      width: 68px;
-      height: 68px;
-      flex-shrink: 0;
+      position: absolute;
+      top: -24px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 48px;
+      height: 48px;
       filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.4));
     }
 
@@ -212,13 +214,13 @@
 
     .shard-link {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 6px;
       background: rgba(255, 255, 255, 0.12);
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 16px;
-      padding: 10px 13px;
+      padding: 11px 14px;
       transition: transform 0.12s ease, background 0.15s ease;
     }
 
@@ -241,11 +243,20 @@
     }
 
     .shard-meta {
-      text-align: right;
-      flex-shrink: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 2px;
       font-size: 13px;
       font-weight: 800;
       color: var(--oa-gold);
+    }
+
+    .shard-meta small {
+      color: var(--oa-gold);
+      font-size: 13px;
+      font-weight: 800;
     }
 
     .subj-foot {

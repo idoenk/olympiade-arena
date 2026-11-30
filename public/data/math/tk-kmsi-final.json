@@ -1,0 +1,1941 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-kmsi-final",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — Grand Final KMSI 2025",
+  "subtitle": "Grand Final KMSI 2025 Level A (Hitung Hewan, Perbandingan < > =, Operasi Hitung, Buah & Pola Bentuk)",
+  "questions": [
+    {
+      "id": "math-kmsi-2025-tk-001",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kucing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kucing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box1.webp",
+          "alt": "Kotak 1 berisi 16 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung kepala kucing berwarna oranye di baris atas (3) lalu tambah baris bawah (3).",
+      "explanation": "Baris atas ada 3 kucing dan baris bawah ada 3 kucing, jadi total 6 kucing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-002",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah ayam yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah ayam yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box1.webp",
+          "alt": "Kotak 1 berisi 16 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung ayam putih berjengger merah di baris atas (3) ditambah baris bawah (2).",
+      "explanation": "Baris atas ada 3 ayam dan baris bawah ada 2 ayam, jadi total 5 ayam."
+    },
+    {
+      "id": "math-kmsi-2025-tk-003",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kambing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kambing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box1.webp",
+          "alt": "Kotak 1 berisi 16 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung kambing bertanduk di baris atas (2) ditambah baris bawah (3).",
+      "explanation": "Baris atas ada 2 kambing dan baris bawah ada 3 kambing, jadi total 5 kambing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-004",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kucing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kucing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box2.webp",
+          "alt": "Kotak 2 berisi 15 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Semua kucing berjejer rapi di baris paling atas sebelah kiri.",
+      "explanation": "Terdapat 6 kucing berjejer di baris atas."
+    },
+    {
+      "id": "math-kmsi-2025-tk-005",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah ayam yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah ayam yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box2.webp",
+          "alt": "Kotak 2 berisi 15 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Semua ayam ada di baris bawah sebelah kiri. Hitung satu per satu!",
+      "explanation": "Terdapat 5 ayam di baris bawah sebelah kiri."
+    },
+    {
+      "id": "math-kmsi-2025-tk-006",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kambing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kambing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box2.webp",
+          "alt": "Kotak 2 berisi 15 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan sisi kanan: ada 1 kambing di atas dan 3 kambing di bawah.",
+      "explanation": "1 kambing di baris atas + 3 kambing di baris bawah = 4 kambing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-007",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kucing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kucing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box3.webp",
+          "alt": "Kotak 3 berisi 16 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari kucing oranye di bagian tengah-kanan: 1 di atas dan 3 di bawah.",
+      "explanation": "1 kucing di baris atas + 3 kucing di baris bawah = 4 kucing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-008",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah ayam yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah ayam yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box3.webp",
+          "alt": "Kotak 3 berisi 16 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Di sebelah kiri ada 4 ayam di baris atas dan 4 ayam di baris bawah.",
+      "explanation": "4 ayam di baris atas + 4 ayam di baris bawah = 8 ayam."
+    },
+    {
+      "id": "math-kmsi-2025-tk-009",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kambing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kambing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box3.webp",
+          "alt": "Kotak 3 berisi 16 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat pojok kanan: ada 3 kambing di baris atas dan 1 kambing di baris bawah.",
+      "explanation": "3 kambing di baris atas + 1 kambing di baris bawah = 4 kambing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-010",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kucing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kucing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box4.webp",
+          "alt": "Kotak 4 berisi 14 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kucing berada di sisi kanan: 2 di baris atas dan 2 di baris bawah.",
+      "explanation": "2 kucing di baris atas + 2 kucing di baris bawah = 4 kucing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-011",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah ayam yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah ayam yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box4.webp",
+          "alt": "Kotak 4 berisi 14 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Semua ayam ada di baris bawah bagian tengah.",
+      "explanation": "Terdapat 4 ayam berjejer di baris bawah."
+    },
+    {
+      "id": "math-kmsi-2025-tk-012",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kambing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kambing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box4.webp",
+          "alt": "Kotak 4 berisi 14 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 5 kambing di baris atas ditambah 1 kambing di pojok kiri bawah.",
+      "explanation": "5 kambing di baris atas + 1 kambing di baris bawah = 6 kambing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-013",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kucing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kucing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box5.webp",
+          "alt": "Kotak 5 berisi 14 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Di sebelah kiri ada 5 kucing di baris atas dan 5 kucing di baris bawah.",
+      "explanation": "5 kucing di baris atas + 5 kucing di baris bawah = 10 kucing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-014",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah ayam yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah ayam yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box5.webp",
+          "alt": "Kotak 5 berisi 14 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat sisi kanan: ada 1 ayam di baris atas dan 1 ayam di pojok kanan bawah.",
+      "explanation": "1 ayam di baris atas + 1 ayam di baris bawah = 2 ayam."
+    },
+    {
+      "id": "math-kmsi-2025-tk-015",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kambing yang terdapat pada gambar?",
+        "ttsText": "Hitunglah berapa jumlah kambing yang terdapat pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p1-box5.webp",
+          "alt": "Kotak 5 berisi 14 gambar kepala kucing, ayam, dan kambing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat sisi kanan: ada 1 kambing di pojok kanan atas dan 1 kambing di baris bawah.",
+      "explanation": "1 kambing di baris atas + 1 kambing di baris bawah = 2 kambing."
+    },
+    {
+      "id": "math-kmsi-2025-tk-016",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tentukan simbol yang tepat untuk kotak kosong: 12 [ ? ] 15",
+        "ttsText": "Tentukan simbol perbandingan yang tepat antara 12 dan 15: lebih kecil, lebih besar, atau sama dengan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "< (lebih kecil)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "> (lebih besar)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "= (sama dengan)",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bandingkan 12 dengan 15. Ujung lancip simbol menunjuk angka yang lebih kecil!",
+      "explanation": "12 lebih kecil dari 15, jadi simbol yang tepat adalah 12 < 15."
+    },
+    {
+      "id": "math-kmsi-2025-tk-017",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tentukan simbol yang tepat untuk kotak kosong: 56 [ ? ] 47",
+        "ttsText": "Tentukan simbol perbandingan yang tepat antara 56 dan 47: lebih kecil, lebih besar, atau sama dengan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "< (lebih kecil)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "> (lebih besar)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "= (sama dengan)",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat angka puluhannya: 50 lebih besar daripada 40.",
+      "explanation": "56 lebih besar dari 47, jadi simbol yang tepat adalah 56 > 47."
+    },
+    {
+      "id": "math-kmsi-2025-tk-018",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tentukan simbol yang tepat untuk kotak kosong: 19 [ ? ] 28",
+        "ttsText": "Tentukan simbol perbandingan yang tepat antara 19 dan 28: lebih kecil, lebih besar, atau sama dengan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "< (lebih kecil)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "> (lebih besar)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "= (sama dengan)",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bandingkan 19 (belasan) dengan 28 (dua puluhan).",
+      "explanation": "19 lebih kecil dari 28, jadi simbol yang tepat adalah 19 < 28."
+    },
+    {
+      "id": "math-kmsi-2025-tk-019",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tentukan simbol yang tepat untuk kotak kosong: 10 [ ? ] 12",
+        "ttsText": "Tentukan simbol perbandingan yang tepat antara 10 dan 12: lebih kecil, lebih besar, atau sama dengan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "< (lebih kecil)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "> (lebih besar)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "= (sama dengan)",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat berhitung, angka 10 muncul sebelum angka 12.",
+      "explanation": "10 lebih kecil dari 12, jadi simbol yang tepat adalah 10 < 12."
+    },
+    {
+      "id": "math-kmsi-2025-tk-020",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tentukan simbol yang tepat untuk kotak kosong: 14 [ ? ] 18",
+        "ttsText": "Tentukan simbol perbandingan yang tepat antara 14 dan 18: lebih kecil, lebih besar, atau sama dengan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "< (lebih kecil)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "> (lebih besar)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "= (sama dengan)",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "14 dan 18 sama-sama belasan, lihat satuannya: 4 lebih kecil dari 8.",
+      "explanation": "14 lebih kecil dari 18, jadi simbol yang tepat adalah 14 < 18."
+    },
+    {
+      "id": "math-kmsi-2025-tk-021",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 17 − 15 + 17 = ...",
+        "ttsText": "Berapakah hasil dari 17 dikurangi 15 ditambah 17?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung dari kiri: 17 − 15 = 2, lalu tambahkan 17.",
+      "explanation": "17 − 15 = 2, kemudian 2 + 17 = 19."
+    },
+    {
+      "id": "math-kmsi-2025-tk-022",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 26 − 14 + 2 = ...",
+        "ttsText": "Berapakah hasil dari 26 dikurangi 14 ditambah 2?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung dulu 26 − 14 = 12, lalu tambah 2.",
+      "explanation": "26 − 14 = 12, kemudian 12 + 2 = 14."
+    },
+    {
+      "id": "math-kmsi-2025-tk-023",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 15 − 5 + 6 = ...",
+        "ttsText": "Berapakah hasil dari 15 dikurangi 5 ditambah 6?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "15 − 5 hasilnya pas 10, lalu tambahkan 6!",
+      "explanation": "15 − 5 = 10, kemudian 10 + 6 = 16."
+    },
+    {
+      "id": "math-kmsi-2025-tk-024",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 13 − 11 + 9 = ...",
+        "ttsText": "Berapakah hasil dari 13 dikurangi 11 ditambah 9?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 13 − 11 = 2, lalu 2 + 9.",
+      "explanation": "13 − 11 = 2, kemudian 2 + 9 = 11."
+    },
+    {
+      "id": "math-kmsi-2025-tk-025",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 9 − 6 + 13 = ...",
+        "ttsText": "Berapakah hasil dari 9 dikurangi 6 ditambah 13?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 9 − 6 = 3, lalu tambahkan 13.",
+      "explanation": "9 − 6 = 3, kemudian 3 + 13 = 16."
+    },
+    {
+      "id": "math-kmsi-2025-tk-026",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 12 + 5 − 7 = ...",
+        "ttsText": "Berapakah hasil dari 12 ditambah 5 dikurangi 7?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 12 + 5 = 17, lalu kurangi 7.",
+      "explanation": "12 + 5 = 17, kemudian 17 − 7 = 10."
+    },
+    {
+      "id": "math-kmsi-2025-tk-027",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 14 + 6 − 8 = ...",
+        "ttsText": "Berapakah hasil dari 14 ditambah 6 dikurangi 8?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "14 + 6 = 20, lalu kurangi 8.",
+      "explanation": "14 + 6 = 20, kemudian 20 − 8 = 12."
+    },
+    {
+      "id": "math-kmsi-2025-tk-028",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 8 + 12 − 5 = ...",
+        "ttsText": "Berapakah hasil dari 8 ditambah 12 dikurangi 5?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "8 + 12 = 20, lalu kurangi 5.",
+      "explanation": "8 + 12 = 20, kemudian 20 − 5 = 15."
+    },
+    {
+      "id": "math-kmsi-2025-tk-029",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 22 + 3 − 5 = ...",
+        "ttsText": "Berapakah hasil dari 22 ditambah 3 dikurangi 5?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "22 + 3 = 25, lalu kurangi 5.",
+      "explanation": "22 + 3 = 25, kemudian 25 − 5 = 20."
+    },
+    {
+      "id": "math-kmsi-2025-tk-030",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah hasil dari: 11 + 5 − 11 = ...",
+        "ttsText": "Berapakah hasil dari 11 ditambah 5 dikurangi 11?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "11 + 5 = 16, lalu 16 − 11. Atau 11 − 11 = 0 sehingga tersisa 5!",
+      "explanation": "11 + 5 = 16, kemudian 16 − 11 = 5."
+    },
+    {
+      "id": "math-kmsi-2025-tk-031",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah penjumlahan buah apel pada gambar!",
+        "ttsText": "Hitung jumlah buah apel di kotak kiri ditambah kotak kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p3-q21-apples.webp",
+          "alt": "5 apel ditambah 3 apel sama dengan kotak kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri ada 5 apel, kotak kanan ada 3 apel. Hitung 5 + 3!",
+      "explanation": "5 apel + 3 apel = 8 apel."
+    },
+    {
+      "id": "math-kmsi-2025-tk-032",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah pengurangan buah jeruk pada gambar!",
+        "ttsText": "Hitung jumlah buah jeruk di kotak kiri dikurangi kotak kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p3-q22-oranges.webp",
+          "alt": "11 jeruk dikurangi 5 jeruk sama dengan kotak kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri berisi 11 jeruk (4 + 4 + 3), kotak kanan berisi 5 jeruk.",
+      "explanation": "11 jeruk − 5 jeruk = 6 jeruk."
+    },
+    {
+      "id": "math-kmsi-2025-tk-033",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah pengurangan jumlah sisir pisang pada gambar!",
+        "ttsText": "Hitung jumlah sisir pisang di kotak kiri dikurangi kotak kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p3-q23-bananas.webp",
+          "alt": "2 sisir pisang dikurangi 1 sisir pisang sama dengan kotak kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri ada 2 sisir pisang, dikurangi 1 sisir pisang di kotak kanan.",
+      "explanation": "2 sisir pisang − 1 sisir pisang = 1 sisir pisang."
+    },
+    {
+      "id": "math-kmsi-2025-tk-034",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah penjumlahan jumlah tangkai ceri pada gambar!",
+        "ttsText": "Hitung jumlah tangkai ceri di kotak kiri ditambah kotak kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p3-q24-cherries.webp",
+          "alt": "4 tangkai ceri ditambah 6 tangkai ceri sama dengan kotak kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri ada 4 tangkai ceri, kotak kanan ada 6 tangkai ceri. Hitung 4 + 6!",
+      "explanation": "4 tangkai ceri + 6 tangkai ceri = 10 tangkai ceri."
+    },
+    {
+      "id": "math-kmsi-2025-tk-035",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah penjumlahan potong semangka pada gambar!",
+        "ttsText": "Hitung jumlah potong semangka di kotak kiri ditambah kotak kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p3-q25-watermelon.webp",
+          "alt": "2 potong semangka ditambah 5 potong semangka sama dengan kotak kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kotak kiri ada 2 potong semangka, kotak kanan ada 5 potong semangka.",
+      "explanation": "2 potong semangka + 5 potong semangka = 7 potong semangka."
+    },
+    {
+      "id": "math-kmsi-2025-tk-036",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bentuk yang tepat untuk melengkapi pola titik-titik!",
+        "ttsText": "Amati pola bentuk pada gambar, lalu pilih bentuk yang tepat untuk mengisi titik-titik!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p4-q26.webp",
+          "alt": "Pola persegi, lingkaran, segitiga atas, segitiga terbalik, titik-titik, lingkaran, segitiga atas, segitiga terbalik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Persegi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-square.webp",
+            "alt": "Bentuk persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-circle.webp",
+            "alt": "Bentuk lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Segitiga atas",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-up.webp",
+            "alt": "Bentuk segitiga mengarah ke atas"
+          }
+        },
+        {
+          "id": "D",
+          "text": "Segitiga terbalik",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-down.webp",
+            "alt": "Bentuk segitiga terbalik"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Polanya berulang setiap 4 bentuk: Persegi, Lingkaran, Segitiga atas, Segitiga terbalik.",
+      "explanation": "Sebelum Lingkaran selalu ada Persegi, jadi pola yang hilang adalah Persegi."
+    },
+    {
+      "id": "math-kmsi-2025-tk-037",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bentuk yang tepat untuk melengkapi pola titik-titik!",
+        "ttsText": "Amati pola bentuk pada gambar, lalu pilih bentuk yang tepat untuk mengisi titik-titik!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p4-q27.webp",
+          "alt": "Pola lingkaran, segitiga atas, segitiga terbalik, lingkaran, titik-titik, segitiga terbalik, lingkaran, segitiga atas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Persegi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-square.webp",
+            "alt": "Bentuk persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-circle.webp",
+            "alt": "Bentuk lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Segitiga atas",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-up.webp",
+            "alt": "Bentuk segitiga mengarah ke atas"
+          }
+        },
+        {
+          "id": "D",
+          "text": "Segitiga terbalik",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-down.webp",
+            "alt": "Bentuk segitiga terbalik"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Polanya berulang setiap 3 bentuk: Lingkaran, Segitiga atas, Segitiga terbalik.",
+      "explanation": "Setelah Lingkaran selalu muncul Segitiga atas."
+    },
+    {
+      "id": "math-kmsi-2025-tk-038",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bentuk yang tepat untuk melengkapi bagian awal pola!",
+        "ttsText": "Amati pola bentuk pada gambar, lalu pilih bentuk yang tepat untuk mengisi titik-titik di awal!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p4-q28.webp",
+          "alt": "Pola titik-titik, lingkaran, segitiga atas, persegi, lingkaran, segitiga atas, persegi, lingkaran"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lingkaran",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-circle.webp",
+            "alt": "Bentuk lingkaran"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Persegi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-square.webp",
+            "alt": "Bentuk persegi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Segitiga atas",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-up.webp",
+            "alt": "Bentuk segitiga mengarah ke atas"
+          }
+        },
+        {
+          "id": "D",
+          "text": "Segitiga terbalik",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-down.webp",
+            "alt": "Bentuk segitiga terbalik"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat urutan di kanan: sebelum Lingkaran selalu ada Persegi!",
+      "explanation": "Polanya Persegi, Lingkaran, Segitiga atas berulang, jadi bentuk pertama adalah Persegi."
+    },
+    {
+      "id": "math-kmsi-2025-tk-039",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bentuk yang tepat untuk melengkapi pola titik-titik!",
+        "ttsText": "Amati pola bentuk pada gambar, lalu pilih bentuk yang tepat untuk mengisi titik-titik!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p4-q29.webp",
+          "alt": "Pola persegi, persegi, segitiga atas, segitiga atas, titik-titik, persegi, segitiga atas, segitiga atas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Segitiga atas",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-up.webp",
+            "alt": "Bentuk segitiga mengarah ke atas"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-circle.webp",
+            "alt": "Bentuk lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Persegi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-square.webp",
+            "alt": "Bentuk persegi"
+          }
+        },
+        {
+          "id": "D",
+          "text": "Segitiga terbalik",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-down.webp",
+            "alt": "Bentuk segitiga terbalik"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap bentuk muncul dua kali berturut-turut: 2 Persegi, lalu 2 Segitiga atas.",
+      "explanation": "Setelah 2 Segitiga atas, pola kembali ke 2 Persegi, jadi yang hilang adalah Persegi."
+    },
+    {
+      "id": "math-kmsi-2025-tk-040",
+      "source": {
+        "competition": "KMSI",
+        "year": 2025,
+        "paper": "Grand Final KMSI 2025 Level A Matematika"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bentuk yang tepat untuk melengkapi pola titik-titik!",
+        "ttsText": "Amati pola bentuk pada gambar, lalu pilih bentuk yang tepat untuk mengisi titik-titik!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/kmsi-math-p4-q30.webp",
+          "alt": "Pola segitiga atas, segitiga terbalik, segitiga atas, titik-titik, segitiga atas, segitiga terbalik, segitiga atas, segitiga terbalik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Persegi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-square.webp",
+            "alt": "Bentuk persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Segitiga atas",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-up.webp",
+            "alt": "Bentuk segitiga mengarah ke atas"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Lingkaran",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-circle.webp",
+            "alt": "Bentuk lingkaran"
+          }
+        },
+        {
+          "id": "D",
+          "text": "Segitiga terbalik",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/kmsi-math-shape-tri-down.webp",
+            "alt": "Bentuk segitiga terbalik"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Polanya berselang-seling: segitiga atas, segitiga terbalik, segitiga atas, ...",
+      "explanation": "Setelah segitiga atas selalu muncul segitiga terbalik."
+    }
+  ]
+}

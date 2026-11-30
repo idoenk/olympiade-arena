@@ -1,0 +1,2146 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-wmi-final",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — WMI 2024–2025 Final",
+  "subtitle": "World Mathematics Invitational Final Round Grade K (2025 Booklet A & B, 2024 Booklet A & B)",
+  "questions": [
+    {
+      "id": "math-wmi-2025-final-a01",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung pengurangan bintang laut pada gambar!",
+        "ttsText": "Hitung jumlah bintang laut di kiri, lalu kurangi satu bintang laut!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q01.webp",
+          "alt": "7 bintang laut dikurangi 1 bintang laut"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q01-a.webp",
+            "alt": "6 bintang laut"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q01-b.webp",
+            "alt": "5 bintang laut"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q01-c.webp",
+            "alt": "8 bintang laut"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 7 bintang laut dikurangi 1 bintang laut.",
+      "explanation": "7 − 1 = 6 bintang laut (pilihan A)."
+    },
+    {
+      "id": "math-wmi-2025-final-a02",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa banyak balok hijau yang tepat terdiri dari 3 kubus?",
+        "ttsText": "Hitung ada berapa banyak balok hijau yang panjangnya tepat 3 kubus!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q02.webp",
+          "alt": "Kumpulan balok hijau berukuran 3 kubus dan 4 kubus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bedakan balok yang punya 3 kubus dengan balok yang lebih panjang (4 kubus)!",
+      "explanation": "Terdapat 8 balok hijau yang masing-masing terdiri dari 3 kubus."
+    },
+    {
+      "id": "math-wmi-2025-final-a03",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "measurement",
+        "comparison"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pensil manakah yang paling pendek di antara A, B, dan C?",
+        "ttsText": "Bandingkan panjang ketiga pensil pada kotak-kotak, lalu pilih pensil yang paling pendek!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q03.webp",
+          "alt": "Pensil A (5 kotak), Pensil B (6 kotak lebih), Pensil C (5.5 kotak)"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q03-a.webp",
+            "alt": "Pensil A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q03-b.webp",
+            "alt": "Pensil B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q03-c.webp",
+            "alt": "Pensil C"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah petak yang ditempati masing-masing pensil!",
+      "explanation": "Pensil A panjangnya 5 petak, lebih pendek daripada Pensil C dan Pensil B."
+    },
+    {
+      "id": "math-wmi-2025-final-a04",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tas kuning bernilai 3, tas cokelat bernilai 1 dan 1 (= 2). Berapakah jumlah nilai 2 tas cokelat dan 1 tas kuning?",
+        "ttsText": "Hitung total nilai dua tas cokelat ditambah satu tas kuning!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q04.webp",
+          "alt": "Tas kuning = 3, tas cokelat = 1 + 1 = 2; ditanya 2 tas cokelat + 1 tas kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Satu tas cokelat = 2 koin, jadi 2 tas cokelat = 4. Tambahkan 3 dari tas kuning!",
+      "explanation": "2 + 2 + 3 = 7."
+    },
+    {
+      "id": "math-wmi-2025-final-a05",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "shapes",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Persegi diwarnai putih, sedangkan persegi panjang diwarnai biru. Gambar manakah yang pewarnaannya benar?",
+        "ttsText": "Warnai persegi dengan warna putih dan persegi panjang dengan warna biru! Gambar mana yang benar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q05.webp",
+          "alt": "Bangunan tersusun dari persegi dan persegi panjang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q05-a.webp",
+            "alt": "Pilihan 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q05-b.webp",
+            "alt": "Pilihan 2"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q05-c.webp",
+            "alt": "Pilihan 3"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Atap, pintu, dan dua balok samping adalah persegi panjang (biru); jendela dan badan rumah adalah persegi (putih)!",
+      "explanation": "Pada pilihan C, seluruh persegi panjang (atap, pintu, sisi kiri-kanan) berwarna biru dan seluruh persegi berwarna putih."
+    },
+    {
+      "id": "math-wmi-2025-final-a06",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "patterns",
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Amati urutan pergeseran 2 segitiga biru pada bintang. Bintang mana yang menempati posisi kelima?",
+        "ttsText": "Perhatikan pola perpindahan dua segitiga biru di dalam bintang, lalu pilih gambar bintang kelima!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q06.webp",
+          "alt": "Urutan 3 bintang, bintang ke-4 kosong, dan bintang ke-5 ditunjuk jari"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q06-a.webp",
+            "alt": "Bintang A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q06-b.webp",
+            "alt": "Bintang B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q06-c.webp",
+            "alt": "Bintang C"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah, kedua segitiga biru bergeser satu ujung searah jarum jam!",
+      "explanation": "Mengikuti pergeseran searah jarum jam hingga langkah ke-5, kedua segitiga biru berada di ujung kiri bawah dan kanan bawah (pilihan C)."
+    },
+    {
+      "id": "math-wmi-2025-final-a07",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kertas persegi dilipat diagonal menjadi segitiga, lalu digunting sudut atas dan bagian tengahnya. Jika dibuka lagi, gambar mana hasilnya?",
+        "ttsText": "Bayangkan kertas dilipat segitiga lalu digunting di tengah! Gambar mana hasilnya jika dibuka?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q07.webp",
+          "alt": "Kertas biru dilipat diagonal lalu digunting"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q07-a.webp",
+            "alt": "4 lubang persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q07-b.webp",
+            "alt": "3 lubang di kiri atas"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q07-c.webp",
+            "alt": "3 lubang terpisah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Guntingan di sudut atas tepat mengenai garis lipatan diagonal, sehingga saat dibuka menjadi dua lubang yang berdekatan di kiri atas!",
+      "explanation": "Lubang di bagian tengah tetap 1 dan guntingan di puncak segitiga terbuka menjadi 2 lubang berdampingan di sudut kiri atas (pilihan B)."
+    },
+    {
+      "id": "math-wmi-2025-final-a08",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Potongan kaktus manakah yang cocok melengkapi bagian sobekan gambar?",
+        "ttsText": "Pilih potongan gambar yang pas melengkapi bagian kaktus yang hilang!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q08.webp",
+          "alt": "Gambar kaktus dalam bingkai dengan bagian kanan bawah hilang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q08-a.webp",
+            "alt": "Potongan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q08-b.webp",
+            "alt": "Potongan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q08-c.webp",
+            "alt": "Potongan C"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan bagian atas pot cokelat dan lekukan bawah kaktus hijau di gambar contoh kanan atas!",
+      "explanation": "Potongan C memiliki proporsi pot cokelat dan bagian bawah kaktus hijau yang tepat."
+    },
+    {
+      "id": "math-wmi-2025-final-a09",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "logic",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berdasarkan kode buah dan simbol di atas, buah apa saja yang sesuai dengan simbol □ ○ ◎ ○ ?",
+        "ttsText": "Cocokkan simbol persegi, lingkaran, lingkaran ganda, dan lingkaran dengan gambar buah!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q09.webp",
+          "alt": "Nanas=lingkaran, Apel=X, Pisang=segitiga, Ceri=persegi, Stroberi=lingkaran ganda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q09-a.webp",
+            "alt": "Stroberi, ceri, pisang, ceri"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q09-b.webp",
+            "alt": "Ceri, nanas, stroberi, nanas"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q09-c.webp",
+            "alt": "Ceri, stroberi, nanas, nanas"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "□ = ceri, ○ = nanas, ◎ = stroberi, ○ = nanas.",
+      "explanation": "Urutan □ ○ ◎ ○ adalah Ceri, Nanas, Stroberi, Nanas (pilihan B)."
+    },
+    {
+      "id": "math-wmi-2025-final-a10",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Urutkan ketiga kartu hitung dari hasil terbesar ke terkecil (kiri > tengah > kanan). Kartu mana yang menempati tanda tanya?",
+        "ttsText": "Hitung nilai ketiga kartu lalu urutkan dari paling besar ke paling kecil! Kartu mana yang paling kecil?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q10.webp",
+          "alt": "Kartu 6+1, 3+5, 8-2 diurutkan terbesar > tengah > ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6 + 1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8 − 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3 + 5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung nilainya: 6 + 1 = 7, 3 + 5 = 8, dan 8 − 2 = 6.",
+      "explanation": "Urutan dari terbesar ke terkecil adalah 8 (3 + 5) > 7 (6 + 1) > 6 (8 − 2), jadi tanda tanya adalah 8 − 2."
+    },
+    {
+      "id": "math-wmi-2025-final-a11",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "logic",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lima bola (putih, putih, hijau, putih, hijau) menggelinding turun ke dua lubang di bawah. Lubang pertama menampung 2 bola dan lubang kedua 2 bola. Bagaimana posisi bola di lubang?",
+        "ttsText": "Bola-bola menggelinding dari atas ke bawah! Bagaimana urutan bola yang masuk ke dua lubang tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q11.webp",
+          "alt": "5 bola di lereng (dari kanan: hijau, putih, hijau, putih, putih) menuju 2 lubang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q11-a.webp",
+            "alt": "Pilihan 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q11-b.webp",
+            "alt": "Pilihan 2"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q11-c.webp",
+            "alt": "Pilihan 3"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q11-d.webp",
+            "alt": "Pilihan 4"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bola paling kanan (hijau) jatuh lebih dulu ke dasar lubang pertama, diikuti bola ke-2 (putih). Lalu bola ke-3 (hijau) jatuh ke dasar lubang kedua!",
+      "explanation": "Lubang pertama terisi hijau (bawah) dan putih (atas), lubang kedua terisi hijau (bawah) dan putih (atas) seperti pada pilihan C."
+    },
+    {
+      "id": "math-wmi-2025-final-a12",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Semua bola dango di kotak kiri ditusuk ke 4 tusuk sate di kanan (masing-masing 3 bola). Piring manakah yang jumlah dan warna bolanya tepat?",
+        "ttsText": "Hitung jumlah bola merah, hijau, dan putih di kotak kiri, lalu cari piring yang jumlah warnanya sama persis!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q12.webp",
+          "alt": "3 bola merah, 3 bola hijau, 6 bola putih ditambah 4 tusuk sate"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q12-a.webp",
+            "alt": "Piring 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q12-b.webp",
+            "alt": "Piring 2"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q12-c.webp",
+            "alt": "Piring 3"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q12-d.webp",
+            "alt": "Piring 4"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Total ada 3 merah, 3 hijau, dan 6 putih.",
+      "explanation": "Hanya piring C yang memiliki tepat 3 bola merah, 3 bola hijau, dan 6 bola putih."
+    },
+    {
+      "id": "math-wmi-2025-final-a13",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet A"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika gambar digunting sepanjang garis putus-putus, lalu potongan bawah ditukar dengan atas atau disusun ulang, manakah pasangan potongan yang benar?",
+        "ttsText": "Gunting gambar sepanjang garis putus-putus di tengah! Pasangan potongan manakah yang benar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-a-q13.webp",
+          "alt": "Kotak besar digunting horizontal menjadi potongan atas dan bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q13-a.webp",
+            "alt": "Potongan 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q13-b.webp",
+            "alt": "Potongan 2"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q13-c.webp",
+            "alt": "Potongan 3"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-a-q13-d.webp",
+            "alt": "Potongan 4"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian atas memiliki garis mendatar di kotak kanan, dan bagian bawah memiliki segitiga mengarah ke kanan.",
+      "explanation": "Pilihan A menunjukkan potongan atas dan bawah yang diputar 180° dengan bentuk yang sesuai."
+    },
+    {
+      "id": "math-wmi-2025-final-b01",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "logic",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berdasarkan tabel sandi bentuk di atas, bilangan tiga angka apakah yang terbentuk dari 3 simbol di bawah?",
+        "ttsText": "Ganti setiap simbol dengan angkanya sesuai tabel sandi di atas!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q01.webp",
+          "alt": "Sandi simbol garis ke angka 0-9, contoh L dan T-terbalik = 42, ditanya 3 simbol"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "836",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "863",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "536",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "839",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Simbol pertama = 8, simbol kedua = 3, simbol ketiga = 6.",
+      "explanation": "Ketiga simbol berturut-turut bernilai 8, 3, dan 6, sehingga membentuk bilangan 836."
+    },
+    {
+      "id": "math-wmi-2025-final-b02",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lihat contoh piramida di kanan (5 − 2 = 3). Berapakah angka untuk tanda tanya pada piramida di tengah?",
+        "ttsText": "Amati aturan pengurangan pada piramida di kanan, lalu temukan angka di kotak tanda tanya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q02.webp",
+          "alt": "Piramida angka: bawah 7, 4, 2; tengah 3, ?; atas 1"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kotak di atas adalah selisih dua kotak di bawahnya: 7 − 4 = 3, lalu 4 − 2 = ?",
+      "explanation": "4 − 2 = 2 (dan di puncak 3 − 2 = 1 cocok!). Jadi tanda tanya bernilai 2."
+    },
+    {
+      "id": "math-wmi-2025-final-b04a",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dari ketiga persamaan hewan laut pada gambar, berapakah nilai 1 Ikan Merah?",
+        "ttsText": "Amati ketiga persamaan hewan laut, lalu tentukan berapa nilai satu Ikan Merah!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q04.webp",
+          "alt": "2 kuda laut + 1 ikan = 8; 1 kerang + 2 ikan = 9; 1 kuda laut + 2 kerang = 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coba Kerang = 1, maka Kuda Laut + 1 + 1 = 4 → Kuda Laut = 2. Cek apakah 2 + 2 + Ikan = 8 cocok!",
+      "explanation": "Kerang = 1, Kuda Laut = 2, maka dari baris pertama: 2 + 2 + Ikan Merah = 8 → Ikan Merah = 4."
+    },
+    {
+      "id": "math-wmi-2025-final-b04b",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dari ketiga persamaan hewan laut pada gambar, berapakah nilai 1 Kuda Laut?",
+        "ttsText": "Amati ketiga persamaan hewan laut, lalu tentukan berapa nilai satu Kuda Laut!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q04.webp",
+          "alt": "2 kuda laut + 1 ikan = 8; 1 kerang + 2 ikan = 9; 1 kuda laut + 2 kerang = 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jika Ikan Merah = 4, maka 2 Kuda Laut + 4 = 8.",
+      "explanation": "2 Kuda Laut = 8 − 4 = 4, sehingga 1 Kuda Laut = 2."
+    },
+    {
+      "id": "math-wmi-2025-final-b04c",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dari ketiga persamaan hewan laut pada gambar, berapakah nilai 1 Kerang Kuning?",
+        "ttsText": "Amati ketiga persamaan hewan laut, lalu tentukan berapa nilai satu Kerang Kuning!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q04.webp",
+          "alt": "2 kuda laut + 1 ikan = 8; 1 kerang + 2 ikan = 9; 1 kuda laut + 2 kerang = 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ikan Merah = 4. Di baris kedua: Kerang + 4 + 4 = 9!",
+      "explanation": "Kerang + 8 = 9, sehingga 1 Kerang Kuning = 1."
+    },
+    {
+      "id": "math-wmi-2025-final-b09a",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "observation",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan kereta di bawah dengan kereta lengkap di atas. Bagian apa yang hilang pada kereta bawah?",
+        "ttsText": "Bandingkan kereta di bawah dengan kereta contoh di atas! Bagian apa dari gambar yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q09-1.webp",
+          "alt": "Kereta lengkap di atas dan kereta yang kehilangan kotak merah di bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-yellow-sq.webp",
+            "alt": "Persegi kuning"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-red-sq.webp",
+            "alt": "Persegi merah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-blue-cir.webp",
+            "alt": "Lingkaran biru"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-yellow-bar.webp",
+            "alt": "Balok atap kuning"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan jendela sebelah kiri pada gerbong belakang!",
+      "explanation": "Bagian yang hilang pada gerbong belakang adalah jendela persegi merah (pilihan B)."
+    },
+    {
+      "id": "math-wmi-2025-final-b09b",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "observation",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan kereta di bawah dengan kereta lengkap di atas. Bagian apa yang hilang pada kereta bawah?",
+        "ttsText": "Bandingkan kereta di bawah dengan kereta contoh di atas! Bagian apa dari gambar yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q09-2.webp",
+          "alt": "Kereta lengkap di atas dan kereta yang kehilangan persegi kuning cerobong di bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-yellow-sq.webp",
+            "alt": "Persegi kuning"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-blue-tri.webp",
+            "alt": "Segitiga biru"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-smoke.webp",
+            "alt": "Tiga bulatan asap merah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-red-sq.webp",
+            "alt": "Persegi merah"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat bagian bawah cerobong asap di depan gerbong!",
+      "explanation": "Bagian yang hilang di bawah segitiga biru cerobong asap adalah persegi kuning (pilihan A)."
+    },
+    {
+      "id": "math-wmi-2025-final-b09c",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "observation",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan kereta di bawah dengan kereta lengkap di atas. Bagian apa yang hilang pada kereta bawah?",
+        "ttsText": "Bandingkan kereta di bawah dengan kereta contoh di atas! Bagian apa dari gambar yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q09-3.webp",
+          "alt": "Kereta lengkap di atas dan kereta yang kehilangan satu roda biru di bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-yellow-bar.webp",
+            "alt": "Balok atap kuning"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-smoke.webp",
+            "alt": "Tiga bulatan asap merah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-blue-cir.webp",
+            "alt": "Lingkaran biru"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-blue-tri.webp",
+            "alt": "Segitiga biru"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah roda biru di bagian bawah kereta!",
+      "explanation": "Kereta lengkap punya 3 roda biru, sedangkan di bawah hanya ada 2 roda sehingga hilang 1 lingkaran biru (pilihan C)."
+    },
+    {
+      "id": "math-wmi-2025-final-b09d",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Final Grade K Booklet B"
+      },
+      "topics": [
+        "observation",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan kereta di bawah dengan kereta lengkap di atas. Bagian apa yang hilang pada kereta bawah?",
+        "ttsText": "Bandingkan kereta di bawah dengan kereta contoh di atas! Bagian apa dari gambar yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25f-b-q09-4.webp",
+          "alt": "Kereta lengkap di atas dan kereta yang kehilangan atap kuning kanan di bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-red-sq.webp",
+            "alt": "Persegi merah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-yellow-sq.webp",
+            "alt": "Persegi kuning"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-blue-cir.webp",
+            "alt": "Lingkaran biru"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25f-b-q09-part-yellow-bar.webp",
+            "alt": "Balok atap kuning"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat bagian atas gerbong belakang di sebelah kanan!",
+      "explanation": "Bagian yang hilang adalah balok atap kuning di atas jendela biru (pilihan D)."
+    },
+    {
+      "id": "math-wmi-2024-final-a03",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "counting",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setiap baris kartu berjumlah sesuai angka di kanan (7 atau 10). Gambar manakah yang tepat mengisi kotak tanda tanya?",
+        "ttsText": "Hitung jumlah benda pada baris kedua agar totalnya sama dengan pasangannya di kanan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q03.webp",
+          "alt": "Baris 1: 2 beruang + 3 mobil + 2 dadu = 7; Baris 2: 4 kincir + ? + 5 dadu = 10"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q03-a.webp",
+            "alt": "2 pesawat merah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q03-b.webp",
+            "alt": "5 bola pantai"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q03-c.webp",
+            "alt": "1 ikan hiu"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Baris atas: 2 + 3 + 2 = 7. Maka baris bawah harus berjumlah 10: 4 + ? + 5 = 10!",
+      "explanation": "4 + 1 + 5 = 10, sehingga gambar yang tepat adalah 1 ikan hiu (pilihan C)."
+    },
+    {
+      "id": "math-wmi-2024-final-a04",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "observation",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah bayangan yang cocok dengan gambar dua karakter yang memegang bunga?",
+        "ttsText": "Perhatikan bentuk tangan, kaki, dan bunga yang dipegang! Bayangan manakah yang sama persis?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q04.webp",
+          "alt": "Karakter bulat oranye memegang bunga di tangan kanan dan karakter persegi panjang ungu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q04-a.webp",
+            "alt": "Bayangan 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q04-b.webp",
+            "alt": "Bayangan 2"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q04-c.webp",
+            "alt": "Bayangan 3"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cek arah kaki karakter ungu dan arah bunga di antara kedua karakter!",
+      "explanation": "Pilihan A memiliki bentuk kaki karakter ungu dan posisi bunga yang sama persis dengan gambar asli."
+    },
+    {
+      "id": "math-wmi-2024-final-a05",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "algebra",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Amati kedua timbangan seimbang di atas. Apa yang harus diletakkan di tanda tanya agar 2 matahari seimbang?",
+        "ttsText": "Amati timbangan bulan dan matahari di atas, lalu pilih isi kotak tanda tanya agar timbangan seimbang!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q05.webp",
+          "alt": "2 bintang = 1 bulan; 3 bintang = 1 matahari; ditanya 2 matahari = ?"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q05-a.webp",
+            "alt": "4 bintang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q05-b.webp",
+            "alt": "1 bulan dan 2 bintang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q05-c.webp",
+            "alt": "2 bulan dan 2 bintang"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "1 matahari = 3 bintang, jadi 2 matahari = 6 bintang. Karena 1 bulan = 2 bintang, 2 bulan + 2 bintang = 6 bintang!",
+      "explanation": "2 matahari = 6 bintang. 2 bulan (4 bintang) + 2 bintang = 6 bintang (pilihan C)."
+    },
+    {
+      "id": "math-wmi-2024-final-a07",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "logic",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sesuai aturan contoh (1 di belakang 2, atau 1 diletakkan lebih dulu lalu ditumpuk 2 dan 3), gambar mana hasil tumpukan 1 → 2 → 3?",
+        "ttsText": "Perhatikan contoh di kanan atas, lalu tumpuk garis miring, persegi panjang hijau, dan lingkaran secara berurutan!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q07.webp",
+          "alt": "Urutan tumpuk 1 garis miring, 2 persegi panjang hijau, 3 lingkaran putih"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q07-a.webp",
+            "alt": "Lingkaran di paling atas"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q07-b.webp",
+            "alt": "Garis miring di atas hijau, lingkaran di belakang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q07-c.webp",
+            "alt": "Garis miring di paling atas"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat contoh kanan atas: gambar ke-1 (lingkaran) menutupi gambar ke-2 (segitiga), artinya gambar ke-1 berada di paling depan!",
+      "explanation": "Gambar 1 (garis miring) berada paling depan, disusul 2 (persegi panjang hijau) di tengah, dan 3 (lingkaran) di paling belakang (pilihan B)."
+    },
+    {
+      "id": "math-wmi-2024-final-a09",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berdasarkan nilai bangun datar di atas, kelompok mana yang jumlah nilainya sama dengan dua kotak di sebelah kiri?",
+        "ttsText": "Hitung nilai kotak di kiri, lalu cari pilihan yang jumlah nilainya sama!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q09.webp",
+          "alt": "Segitiga=3, Persegi=4, Segilima=5, Segienam=6. Kotak kiri bernilai 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q09-a.webp",
+            "alt": "4+3+3+5 = 15"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q09-b.webp",
+            "alt": "4+6+6 = 16"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q09-c.webp",
+            "alt": "4 segitiga = 12"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kotak kiri = 3 + 4 + 5 = 12, kotak tengah = 4 + 4 + 4 = 12. Cari yang jumlahnya 12!",
+      "explanation": "Pilihan C berisi 4 segitiga hijau: 3 + 3 + 3 + 3 = 12."
+    },
+    {
+      "id": "math-wmi-2024-final-a10",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Urutkan ketiga kartu hitung dari hasil terkecil ke terbesar (kiri < tengah < kanan). Kartu mana yang menempati tanda tanya?",
+        "ttsText": "Hitung ketiga kartu lalu urutkan dari paling kecil ke paling besar! Kartu mana yang berada di tengah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q10.webp",
+          "alt": "Kartu 1+8, 4+2, 7-0 diurutkan terkecil < ? < terbesar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7 − 0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4 + 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1 + 8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "1 + 8 = 9, 4 + 2 = 6, dan 7 − 0 = 7.",
+      "explanation": "Urutan dari terkecil ke terbesar adalah 6 (4 + 2) < 7 (7 − 0) < 9 (1 + 8), jadi tanda tanya adalah 7 − 0."
+    },
+    {
+      "id": "math-wmi-2024-final-a11",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kertas kuning dilipat 3 bagian seperti akordeon, lalu digunting lubang kotak di tengah. Jika dibuka kembali, gambar mana hasilnya?",
+        "ttsText": "Kertas dilipat menjadi 4 lapisan lalu digunting lubang di tengah. Jika dibuka, ada berapa lubang dan di mana letaknya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q11.webp",
+          "alt": "Kertas kuning dilipat lalu digunting persegi di bagian tengah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q11-a.webp",
+            "alt": "3 lubang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q11-b.webp",
+            "alt": "4 lubang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q11-c.webp",
+            "alt": "2 lubang tipis"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q11-d.webp",
+            "alt": "2 lubang persegi"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan bagian kiri kertas tidak tergunting (lapisan terlipat ke luar), hanya 2 bagian yang tergunting tepat di garis lipatan tengah!",
+      "explanation": "Saat dibuka kembali, terbentuk 2 lubang persegi yang simetris seperti pada pilihan D."
+    },
+    {
+      "id": "math-wmi-2024-final-a12",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet A"
+      },
+      "topics": [
+        "patterns",
+        "geometry"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Roda berputar searah jarum jam setiap langkah. Bagaimana posisi tiga lingkaran kecil pada gambar ketiga?",
+        "ttsText": "Amati arah putaran roda dari gambar pertama ke kedua, lalu tentukan posisi tiga lingkaran pada gambar ketiga!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-a-q12.webp",
+          "alt": "Roda dengan lingkaran merah, putih, hitam berputar searah jarum jam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q12-a.webp",
+            "alt": "Pilihan 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q12-b.webp",
+            "alt": "Pilihan 2"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q12-c.webp",
+            "alt": "Pilihan 3"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-a-q12-d.webp",
+            "alt": "Pilihan 4"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ikuti posisi lingkaran merah dan segitiga kecil hitam di bagian dalam saat roda berputar 120° searah jarum jam!",
+      "explanation": "Setelah berputar dua kali searah jarum jam, lingkaran putih berada di atas, merah di kiri bawah, dan hitam di kanan bawah (pilihan A)."
+    },
+    {
+      "id": "math-wmi-2024-final-b01",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "counting",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Untuk membuat 1 tusuk sate dibutuhkan 1 persegi hijau, 1 oval kuning, dan 1 segitiga merah muda. Paling banyak ada berapa tusuk sate yang bisa dibuat?",
+        "ttsText": "Setiap tusuk sate butuh 1 persegi hijau, 1 oval kuning, dan 1 segitiga merah muda. Paling banyak bisa dibuat berapa tusuk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q01.webp",
+          "alt": "Kumpulan bentuk persegi hijau, oval kuning, dan segitiga merah muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung masing-masing bentuk yang persis sama: ada 4 oval kuning utuh (setengah oval tidak dihitung)!",
+      "explanation": "Terdapat 4 oval kuning utuh, sehingga paling banyak dapat dibuat 4 tusuk sate."
+    },
+    {
+      "id": "math-wmi-2024-final-b02",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "subtraction",
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika gambar kiri digabung dengan gambar kanan, bagian hitam akan menutupi kue di bawahnya. Ada berapa kue yang masih terlihat?",
+        "ttsText": "Gabungkan gambar kiri dan kanan! Bagian hitam akan menutupi kue di bawahnya. Berapa kue yang masih terlihat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q02.webp",
+          "alt": "6 kue di dalam segibanyak ditambah bentuk dengan dua sisi hitam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 6 kue seluruhnya. Bagian hitam di kiri dan kanan atas hanya menutupi 2 kue di sisi tersebut!",
+      "explanation": "2 kue tertutup bagian hitam dan 4 kue berada di bagian putih, jadi 4 kue masih terlihat."
+    },
+    {
+      "id": "math-wmi-2024-final-b03",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "logic",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dalam lomba Suit (Batu–Gunting–Kertas) dari bawah ke atas, pemenang melaju ke babak berikutnya. Nomor berapakah yang menjadi juara di puncak?",
+        "ttsText": "Tentukan pemenang batu gunting kertas di setiap pasangan dari bawah ke atas! Nomor berapakah yang menjadi juara?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q03.webp",
+          "alt": "Bagan turnamen batu gunting kertas peserta 1 sampai 8"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Babak 1: 1(G) vs 2(K)→2, 3(K) vs 4(B)→3, 5(K) vs 6(G)→6, 7(B) vs 8(G)→7. Lanjutkan ke atas!",
+      "explanation": "Babak 2: 2 vs 3 → 3 (Kertas), 6 vs 7 → 6 (Batu). Final: 3 (Kertas) vs 6 (Gunting? Lihat gambar: 6 mengeluarkan Batu mengalahkan 3? Di bagan 3=Kertas kalah oleh 6=Gunting!). Jadi juara = 6."
+    },
+    {
+      "id": "math-wmi-2024-final-b04",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "counting",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ikuti jalur kamar dari angka 1 sampai angka 14 tanpa menabrak dinding. Angka berapakah yang berada di kotak tanda tanya?",
+        "ttsText": "Telusuri jalur kamar dari 1 menuju 14! Angka berapakah yang menempati kotak tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q04.webp",
+          "alt": "Labirin kamar berurutan dari 1 sampai 14 dengan tanda tanya di baris atas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kamar 1 turun ke bawah: 1 → 2 → 3 → 4 → 5 → 6 → 7 → 8 → ?",
+      "explanation": "Urutan kamar mengikuti lorong tunggal: 1–5 di luar kiri-bawah, masuk ke 6–7–8 ke atas, lalu kamar berikutnya di tanda tanya adalah 9."
+    },
+    {
+      "id": "math-wmi-2024-final-b05",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "numbers",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Papan berisi bilangan 1 sampai 16. Bilangan berapakah yang tertutup oleh gambar sapi?",
+        "ttsText": "Papan ini berisi angka 1 sampai 16. Angka berapakah yang tertutup gambar sapi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q05.webp",
+          "alt": "Tabel 4x4 berisi angka 1-16 dengan gambar sapi di satu kotak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cek satu per satu mulai dari 1, 2, 3, ..., 16 untuk melihat angka mana yang tidak ada!",
+      "explanation": "Semua angka 1–16 ada di papan kecuali angka 12, jadi Sapi = 12."
+    },
+    {
+      "id": "math-wmi-2024-final-b06",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "patterns",
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Amati pola perpindahan kotak hitam pada papan 4×4. Gambar manakah yang mengisi papan ketiga yang kosong?",
+        "ttsText": "Setiap langkah ke kanan, kotak hitam turun satu baris! Pilih papan ketiga yang benar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q06.webp",
+          "alt": "Pola 4 papan 4x4 dengan papan ke-3 kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-b-q06-a.webp",
+            "alt": "Papan A"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-b-q06-b.webp",
+            "alt": "Papan B"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-b-q06-c.webp",
+            "alt": "Papan C"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi24f-b-q06-d.webp",
+            "alt": "Papan D"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kotak hitam di baris paling bawah akan berpindah kembali ke baris paling atas di langkah berikutnya!",
+      "explanation": "Setiap kotak hitam turun 1 baris (dari baris 4 kembali ke baris 1), sehingga papan ke-3 sesuai dengan pilihan B."
+    },
+    {
+      "id": "math-wmi-2024-final-b08",
+      "source": {
+        "competition": "WMI",
+        "year": 2024,
+        "paper": "WMI 2024 Final Grade K Booklet B"
+      },
+      "topics": [
+        "addition",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seperti contoh di kanan (3 + 3 + 2 = 8), pilih 3 angka di roda kiri yang jumlahnya tepat 19!",
+        "ttsText": "Pilih tiga angka di sekeliling roda yang jika dijumlahkan hasilnya tepat sembilan belas!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi24f-b-q08.webp",
+          "alt": "Roda berisi angka 4, 9, 5, 6, 7 dengan angka tengah 19"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 + 9 + 6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7 + 9 + 5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7 + 6 + 5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4 + 7 + 6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coba jumlahkan 4 + 9 = 13, lalu tambahkan 6!",
+      "explanation": "4 + 9 + 6 = 19 (pilihan A)."
+    }
+  ]
+}

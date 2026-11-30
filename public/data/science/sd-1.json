@@ -1,0 +1,1752 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1",
+  "subject": "science",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "SD Kelas 1 — Eksperimen & Alam",
+  "subtitle": "Student Challenge #7 Kelas 1 SD (Wujud Benda, Tumbuhan, Hewan, Cuaca & Cahaya)",
+  "questions": [
+    {
+      "id": "sci-ceo-sd1-001",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang bergerak dengan cara meloncat yaitu ...",
+        "ttsText": "Hewan yang bergerak dengan cara meloncat yaitu apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Katak",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ayam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kupu-kupu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hiu",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan ini hidup di dekat air dan punya kaki belakang yang kuat untuk melompat.",
+      "explanation": "Katak bergerak dengan cara melompat menggunakan kaki belakangnya yang kuat."
+    },
+    {
+      "id": "sci-ceo-sd1-002",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "reproduction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang berkembang biak dengan cara bertelur yaitu ...",
+        "ttsText": "Hewan yang berkembang biak dengan cara bertelur yaitu apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kambing",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ikan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kelinci",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kucing",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kambing, kelinci, dan kucing adalah mamalia yang melahirkan. Hewan air ini bertelur.",
+      "explanation": "Ikan berkembang biak dengan cara bertelur, sedangkan kambing, kelinci, dan kucing melahirkan."
+    },
+    {
+      "id": "sci-ceo-sd1-003",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "astronomy",
+        "nature"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Matahari terbit dari arah ...",
+        "ttsText": "Matahari terbit dari arah mana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Utara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Barat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Selatan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Timur",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap pagi matahari muncul di arah timur dan tenggelam di barat.",
+      "explanation": "Matahari terbit di sebelah timur dan terbenam di sebelah barat."
+    },
+    {
+      "id": "sci-ceo-sd1-004",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan berikut yang bisa hidup di air adalah ...",
+        "ttsText": "Hewan berikut yang bisa hidup di air adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kucing",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Burung",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ikan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kambing",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan ini bernapas dengan insang dan berenang memakai sirip.",
+      "explanation": "Ikan hidup di air dan bernapas menggunakan insang."
+    },
+    {
+      "id": "sci-ceo-sd1-005",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan pada gambar berikut hidup di ...",
+        "ttsText": "Hewan pada gambar berikut hidup di mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-sd1-005-crocodile.webp",
+          "alt": "Seekor buaya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Udara",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Darat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Air dan Darat",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buaya bisa berenang di sungai/rawa dan juga berjemur di daratan.",
+      "explanation": "Buaya adalah reptil yang hidup di dua alam, yaitu di air dan di darat."
+    },
+    {
+      "id": "sci-ceo-sd1-006",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "plants",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Warna daun pada umumnya adalah ...",
+        "ttsText": "Warna daun pada umumnya adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kuning",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hijau",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Merah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cokelat",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Daun mengandung zat hijau daun yang disebut klorofil.",
+      "explanation": "Daun umumnya berwarna hijau karena mengandung klorofil."
+    },
+    {
+      "id": "sci-ceo-sd1-007",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan mana yang hidup di darat dan di air?",
+        "ttsText": "Hewan mana yang hidup di darat dan di air?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Katak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ayam",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kelinci",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan amfibi ini bisa melompat di darat dan berenang di air.",
+      "explanation": "Katak adalah hewan amfibi yang hidup di darat dan di air."
+    },
+    {
+      "id": "sci-ceo-sd1-008",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "animals",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Burung menggunakan apa untuk terbang?",
+        "ttsText": "Burung menggunakan apa untuk terbang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sayap",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kaki",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ekor",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Telinga",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian tubuh burung yang dikepakkan di udara adalah sayap.",
+      "explanation": "Burung mengepakkan sayapnya untuk terbang di udara."
+    },
+    {
+      "id": "sci-ceo-sd1-009",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "plants"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang berada di bawah tanah yaitu ...",
+        "ttsText": "Bagian tumbuhan yang berada di bawah tanah yaitu apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Akar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bunga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Daun",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Batang",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bagian ini menancap di dalam tanah untuk menopang tumbuhan dan menyerap air.",
+      "explanation": "Akar adalah bagian tumbuhan yang berada di dalam tanah."
+    },
+    {
+      "id": "sci-ceo-sd1-010",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Alat transportasi pada gambar dinamakan ...",
+        "ttsText": "Alat transportasi pada gambar dinamakan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-sd1-010-ship.webp",
+          "alt": "Sebuah kapal laut besar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Becak",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Motor",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pesawat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kapal",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kendaraan besar ini berlayar di atas lautan.",
+      "explanation": "Gambar menunjukkan sebuah kapal laut besar."
+    },
+    {
+      "id": "sci-ceo-sd1-011",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "professions",
+        "vehicles"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Orang yang pekerjaannya mengendalikan kereta api yaitu ...",
+        "ttsText": "Orang yang pekerjaannya mengendalikan kereta api yaitu siapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-sd1-011-train.webp",
+          "alt": "Sebuah lokomotif kereta api"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sopir",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pilot",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Masinis",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Nahkoda",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sopir untuk mobil, pilot untuk pesawat, nahkoda untuk kapal, lalu kereta api oleh masinis.",
+      "explanation": "Pengemudi kereta api disebut masinis."
+    },
+    {
+      "id": "sci-ceo-sd1-012",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "weather",
+        "plants"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Para petani menanam padi di sawah saat musim ...",
+        "ttsText": "Para petani menanam padi di sawah saat musim apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-sd1-012-farmer.webp",
+          "alt": "Petani sedang menanam padi di sawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hujan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kemarau",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Semi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Dingin",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tanaman padi butuh banyak air agar sawah terairi dengan baik.",
+      "explanation": "Petani menanam padi saat musim hujan karena padi membutuhkan banyak air."
+    },
+    {
+      "id": "sci-ceo-sd1-013",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bencana yang sering terjadi di musim kemarau adalah ...",
+        "ttsText": "Bencana yang sering terjadi di musim kemarau adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tsunami",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kebakaran hutan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Banjir",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tanah longsor",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat musim kemarau cuaca panas dan daun-daun kering sehingga mudah terbakar.",
+      "explanation": "Cuaca panas dan kekeringan di musim kemarau sering memicu kebakaran hutan."
+    },
+    {
+      "id": "sci-ceo-sd1-014",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perubahan es batu menjadi air dinamakan ...",
+        "ttsText": "Perubahan es batu menjadi air dinamakan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Membeku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menguap",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mencair",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Menyublim",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda padat (es) berubah menjadi benda cair (air).",
+      "explanation": "Perubahan wujud dari padat (es) menjadi cair (air) disebut mencair."
+    },
+    {
+      "id": "sci-ceo-sd1-015",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD"
+      },
+      "topics": [
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita memasukkan air ke dalam freezer kulkas, air berubah menjadi es batu. Proses tersebut dinamakan ...",
+        "ttsText": "Saat air dimasukkan ke dalam kulkas dan berubah menjadi es batu, proses tersebut dinamakan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Membeku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menguap",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mencair",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Menyublim",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Air (cair) menjadi keras seperti es batu (padat) karena suhu dingin.",
+      "explanation": "Perubahan wujud dari cair menjadi padat disebut membeku."
+    },
+    {
+      "id": "sci-ceo-sd1-016",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "plants",
+        "animals"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang sering dihinggapi lebah untuk memproduksi madu yaitu ...",
+        "ttsText": "Bagian tumbuhan yang sering dihinggapi lebah untuk memproduksi madu yaitu apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bunganya",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Daunnya",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Batangnya",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Buahnya",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lebah menghisap nektar manis yang terdapat di dalam bunga.",
+      "explanation": "Lebah menghinggapi bunga untuk mengambil nektar sebagai bahan pembuat madu."
+    },
+    {
+      "id": "sci-ceo-sd1-017",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "body-parts",
+        "health"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian mulut yang sering digosok dengan sikat supaya bersih yaitu ...",
+        "ttsText": "Bagian mulut yang sering digosok supaya bersih yaitu apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-sd1-017-tooth.webp",
+          "alt": "Gambar gigi tersenyum sedang disikat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lidah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bibir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gigi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Telinga",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kita menyikatnya setiap pagi dan malam sebelum tidur agar tidak berlubang.",
+      "explanation": "Gigi digosok secara teratur agar tetap bersih dan sehat."
+    },
+    {
+      "id": "sci-ceo-sd1-018",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kita bisa mendengar suara menggunakan ...",
+        "ttsText": "Kita bisa mendengar suara menggunakan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Telinga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hidung",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mulut",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mata",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Indra pendengaran terletak di sisi kiri dan kanan kepala kita.",
+      "explanation": "Telinga adalah indra pendengaran untuk mendengar bunyi dan suara."
+    },
+    {
+      "id": "sci-ceo-sd1-019",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "animals",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kucing dapat mencium bau makanan menggunakan ...",
+        "ttsText": "Kucing dapat mencium bau makanan menggunakan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/ceo-sci-sd1-019-cat.webp",
+          "alt": "Seekor kucing duduk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cakarnya",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hidungnya",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ekornya",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mulutnya",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sama seperti manusia, kucing mencium bau memakai indra penciuman.",
+      "explanation": "Kucing menggunakan hidungnya yang peka untuk mencium bau makanan."
+    },
+    {
+      "id": "sci-ceo-sd1-020",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan di bawah ini yang bisa hidup di air dan di darat adalah ...",
+        "ttsText": "Hewan di bawah ini yang bisa hidup di air dan di darat adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Harimau",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Buaya",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hamster",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kelinci",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Harimau, hamster, dan kelinci hanya hidup di darat.",
+      "explanation": "Buaya dapat hidup dan beraktivitas di air maupun di darat."
+    },
+    {
+      "id": "sci-ceo-sd1-021",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 2)"
+      },
+      "topics": [
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit yang muncul pada malam hari yaitu ...",
+        "ttsText": "Benda langit yang muncul pada malam hari yaitu apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bulan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Matahari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pelangi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Awan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pada malam hari kita melihat bintang dan bulan bersinar di langit gelap.",
+      "explanation": "Bulan tampak bersinar terang di langit pada malam hari."
+    },
+    {
+      "id": "sci-ceo-sd1-022",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tubuh yang kita gunakan untuk mencium bau adalah ...",
+        "ttsText": "Bagian tubuh yang kita gunakan untuk mencium bau adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Telinga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mata",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hidung",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lidah",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Indra penciuman berada di tengah wajah kita.",
+      "explanation": "Hidung berfungsi sebagai indra penciuman untuk mencium berbagai aroma."
+    },
+    {
+      "id": "sci-ceo-sd1-023",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "light",
+        "objects"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda yang dapat menghasilkan cahaya di malam hari adalah ...",
+        "ttsText": "Benda yang dapat menghasilkan cahaya di malam hari adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Batu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Daun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lampu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Air",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat kamar gelap di malam hari, kita menyalakan benda ini agar terang.",
+      "explanation": "Lampu menghasilkan cahaya buatan untuk menerangi ruangan di malam hari."
+    },
+    {
+      "id": "sci-ceo-sd1-024",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "animals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang biasa dipelihara dan mengeluarkan suara \"meong\" adalah ...",
+        "ttsText": "Hewan yang biasa dipelihara dan mengeluarkan suara meong adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Anjing",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kucing",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Burung",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sapi",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan berbulu lembut ini suka mengeong saat lapar atau manja.",
+      "explanation": "Kucing mengeluarkan suara khas \"meong\"."
+    },
+    {
+      "id": "sci-ceo-sd1-025",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "nature",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Warna langit pada siang hari yang cerah adalah ...",
+        "ttsText": "Warna langit pada siang hari yang cerah adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hijau",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kuning",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Biru",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat ke atas saat cuaca cerah tanpa mendung!",
+      "explanation": "Pada siang hari yang cerah, langit tampak berwarna biru."
+    },
+    {
+      "id": "sci-ceo-sd1-026",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "plants",
+        "living-things"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tumbuhan memerlukan ... untuk bisa tumbuh besar dan membuat makanannya sendiri.",
+        "ttsText": "Tumbuhan memerlukan apa untuk bisa tumbuh besar dan membuat makanannya sendiri?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Api",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Air dan sinar matahari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gula",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Batu",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Tumbuhan melakukan fotosintesis menggunakan air, udara, dan cahaya matahari.",
+      "explanation": "Tumbuhan membutuhkan air dan sinar matahari untuk berfotosintesis dan tumbuh subur."
+    },
+    {
+      "id": "sci-ceo-sd1-027",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Es batu yang dibiarkan di tempat terbuka lama-kelamaan akan ...",
+        "ttsText": "Es batu yang dibiarkan di tempat terbuka lama-kelamaan akan bagaimana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengeras",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Membesar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mencair",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Menguap",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Suhu udara di luar kulkas lebih hangat daripada es batu.",
+      "explanation": "Karena terkena suhu lebih hangat di tempat terbuka, es batu akan mencair menjadi air."
+    },
+    {
+      "id": "sci-ceo-sd1-028",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa yang terjadi jika kamu mencampurkan gula ke dalam air panas lalu diaduk?",
+        "ttsText": "Apa yang terjadi jika kamu mencampurkan gula ke dalam air panas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gula akan mengambang.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Air akan membeku.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gula akan larut.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Air akan berubah warna menjadi merah.",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pernah membuat teh manis? Butiran gulanya menghilang menyatu dengan air.",
+      "explanation": "Gula akan larut di dalam air panas dan membuat air terasa manis."
+    },
+    {
+      "id": "sci-ceo-sd1-029",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "animals",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang memiliki kemampuan untuk terbang adalah ...",
+        "ttsText": "Hewan yang memiliki kemampuan untuk terbang adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gajah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kuda",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kupu-kupu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Ikan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari hewan yang mempunyai sayap indah warna-warni.",
+      "explanation": "Kupu-kupu memiliki sayap sehingga bisa terbang dari bunga ke bunga."
+    },
+    {
+      "id": "sci-ceo-sd1-030",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "weather",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa kita membutuhkan pakaian hangat saat cuaca dingin?",
+        "ttsText": "Mengapa kita membutuhkan pakaian saat cuaca dingin?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar terlihat bagus.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Untuk menjaga tubuh tetap hangat.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Agar mudah berlari.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Untuk menghalau sinar matahari.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jaket dan pakaian tebal membantu menahan panas tubuh agar tidak kedinginan.",
+      "explanation": "Pakaian tebal berfungsi menjaga suhu tubuh tetap hangat saat udara dingin."
+    },
+    {
+      "id": "sci-ceo-sd1-031",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "objects",
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda di bawah ini yang paling ringan (mudah tertiup angin) adalah ...",
+        "ttsText": "Benda di bawah ini yang paling ringan dan mudah tertiup angin adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Batu besar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bola kasti",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bulu ayam",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Buku tebal",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bayangkan benda mana yang langsung melayang jika kamu tiup pelan.",
+      "explanation": "Bulu ayam sangat ringan sehingga sangat mudah terbang tertiup angin."
+    },
+    {
+      "id": "sci-ceo-sd1-032",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "plants"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang tumbuh di bawah tanah dan berfungsi menyerap air adalah ...",
+        "ttsText": "Bagian tumbuhan yang tumbuh di bawah tanah dan berfungsi menyerap air adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Daun",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Batang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bunga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Akar",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Air dari dalam tanah diserap dari bagian paling bawah tumbuhan.",
+      "explanation": "Akar tumbuh di bawah tanah dan berfungsi menyerap air serta zat hara."
+    },
+    {
+      "id": "sci-ceo-sd1-033",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "light",
+        "astronomy"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa yang terjadi pada bayangan kita saat matahari berada tepat di atas kepala (siang hari bolong)?",
+        "ttsText": "Apa yang terjadi pada bayangan kita saat matahari berada tepat di atas kepala di siang hari bolong?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bayangan menjadi sangat panjang.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bayangan menjadi sangat pendek atau hampir hilang.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bayangan menghilang sepenuhnya sepanjang hari.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bayangan bergerak sangat cepat.",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat pagi dan sore bayangan panjang, sedangkan tepat jam 12 siang bayangan tepat di bawah kaki kita.",
+      "explanation": "Ketika matahari tepat di atas kepala, bayangan benda menjadi sangat pendek tepat di bawahnya."
+    },
+    {
+      "id": "sci-ceo-sd1-034",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah dari benda berikut yang termasuk benda padat?",
+        "ttsText": "Manakah dari benda berikut yang termasuk benda padat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air minum",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Udara",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pensil",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Minyak goreng",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda padat bentuknya tetap dan bisa digenggam, tidak mengalir seperti air atau minyak.",
+      "explanation": "Pensil adalah benda padat, air dan minyak benda cair, sedangkan udara adalah gas."
+    },
+    {
+      "id": "sci-ceo-sd1-035",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "matter",
+        "objects"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kita menekan sebuah spons (busa) yang basah, apa yang akan keluar dari spons tersebut?",
+        "ttsText": "Jika kita menekan sebuah spons yang basah, apa yang akan keluar dari spons tersebut?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Udara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Air",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pasir",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cahaya",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Spons basah menyerap banyak air di pori-porinya. Saat diperas, airnya keluar!",
+      "explanation": "Spons berpori menyerap air, sehingga saat ditekan air akan keluar darinya."
+    },
+    {
+      "id": "sci-ceo-sd1-036",
+      "source": {
+        "competition": "CEO",
+        "year": 2024,
+        "paper": "Student Challenge #7 Sains Kelas 1 SD (Set 3)"
+      },
+      "topics": [
+        "matter"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perubahan yang terjadi pada selembar kertas saat kamu meremasnya adalah ...",
+        "ttsText": "Perubahan yang terjadi pada selembar kertas saat kamu meremasnya adalah apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Berubah menjadi benda cair.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Beratnya bertambah.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bentuknya berubah, tapi bahannya tetap kertas.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kertas menjadi panas.",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kertas yang diremas menjadi kusut dan mengecil bentuknya, tetapi tidak berubah menjadi zat lain.",
+      "explanation": "Meremas kertas adalah perubahan fisik: bentuknya berubah, namun bahannya tetap kertas."
+    }
+  ]
+}

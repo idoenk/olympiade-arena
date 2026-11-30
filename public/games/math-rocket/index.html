@@ -113,6 +113,12 @@
       flex: none;
     }
 
+    @media (max-width: 679px) {
+      #stage {
+        height: 200px;
+      }
+    }
+
     .stage-top {
       position: absolute;
       top: 9px;
@@ -135,32 +141,6 @@
       border: 2px solid rgba(255, 255, 255, 0.15);
     }
 
-    .dots {
-      display: flex;
-      gap: 5px;
-      align-items: center;
-      background: rgba(16, 10, 44, 0.78);
-      padding: 6px 10px;
-      border-radius: 999px;
-      flex-wrap: wrap;
-    }
-
-    .dots i {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.25);
-    }
-
-    .dots i.ok {
-      background: var(--oa-gold);
-      box-shadow: 0 0 7px var(--oa-gold);
-    }
-
-    .dots i.no {
-      background: #ff6288;
-    }
-
     .hp-wrap {
       display: flex;
       align-items: center;
@@ -173,8 +153,12 @@
       border: 2px solid rgba(124, 255, 107, 0.4);
     }
 
+    .hp-wrap.player {
+      border-color: rgba(255, 111, 168, 0.55);
+    }
+
     .hp-bar {
-      width: clamp(75px, 18vw, 150px);
+      width: clamp(56px, 14vw, 130px);
       height: 13px;
       border-radius: 8px;
       background: #361957;
@@ -189,10 +173,14 @@
       transition: width 0.35s ease;
     }
 
+    .hp-wrap.player .hp-bar b {
+      background: linear-gradient(90deg, #ff5ea8, #ff857a);
+    }
+
     .hero {
       position: absolute;
       left: 5%;
-      bottom: 8%;
+      bottom: 22%;
       width: clamp(72px, 14vw, 118px);
       z-index: 3;
       filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.55));
@@ -201,7 +189,7 @@
     .foe {
       position: absolute;
       right: 7%;
-      bottom: 10%;
+      bottom: 22%;
       width: clamp(84px, 16vw, 138px);
       z-index: 3;
       filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.55));
@@ -240,10 +228,20 @@
     .stctrl {
       position: absolute;
       bottom: 8px;
-      right: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(calc(100% - max(6vw, 24px)), 780px);
       display: flex;
+      justify-content: space-between;
+      align-items: center;
       gap: 6px;
       z-index: 7;
+    }
+
+    .stctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
 
     .stctrl .oa-gh {
@@ -254,7 +252,7 @@
 
     .beam {
       position: absolute;
-      top: 55%;
+      top: 48%;
       left: 18%;
       width: 24px;
       height: 24px;
@@ -357,8 +355,7 @@
   <section id="gameScreen" class="scr">
     <div id="stage">
       <div class="stage-top">
-        <span class="pill-dark" id="stageTitle">Misi Matematika</span>
-        <span class="dots" id="dotsBar" aria-label="Progres soal"></span>
+        <span class="hp-wrap player" aria-label="Nyawa pemain"><span id="playerHud"></span> <span class="hp-bar"><b id="playerHpFill"></b></span></span>
         <span class="hp-wrap">🤖 Boss <span class="hp-bar"><b id="hpFill"></b></span></span>
       </div>
       <div class="hero" id="heroSprite" aria-hidden="true">
@@ -390,25 +387,46 @@
       </div>
       <div class="say" id="foeSay"></div>
       <div class="stctrl">
-        <button type="button" class="oa-gh" id="speedBtn" title="Kecepatan suara">⚡ 1.0x</button>
-        <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
-        <button type="button" class="oa-gh" id="backMapBtn">Peta</button>
-        <a class="oa-gh" href="../../index.html">🏠 Hub</a>
+        <div class="stctrl-group">
+          <a class="oa-gh" href="../../index.html" aria-label="Hub" title="Hub">🏠</a>
+          <button type="button" class="oa-gh" id="backMapBtn">🗺️ Peta</button>
+        </div>
+        <div class="stctrl-group">
+          <button type="button" class="oa-gh" id="speedBtn" title="Kecepatan suara">⚡ 1.0x</button>
+          <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+        </div>
       </div>
     </div>
 
     <div id="panel">
+      <div class="stage-crumb" id="stageCrumb"></div>
+      <div class="step-bar" id="dotsBar" aria-label="Progres soal"></div>
       <div class="hud">
         <span class="hearts" id="heartsHud" aria-label="Nyawa"></span>
-        <span id="playerHud" style="font-weight:800;color:#e4dcff"></span>
         <span class="score-badge" id="scoreHud">Skor 0</span>
       </div>
       <div class="oa-qcard">
+        <div class="explorer-banner">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="32" cy="32" r="30" fill="#ede6ff"/>
+            <circle cx="32" cy="34" r="18" fill="#ffffff" stroke="#5b34cc" stroke-width="3"/>
+            <rect x="20" y="26" width="24" height="15" rx="7" fill="#38bdf8"/>
+            <circle cx="27" cy="33" r="2.4" fill="#1e293b"/>
+            <circle cx="37" cy="33" r="2.4" fill="#1e293b"/>
+            <path d="M27 39q5 3.5 10 0" stroke="#1e293b" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <line x1="32" y1="16" x2="32" y2="10" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="32" cy="9" r="3.5" fill="#ff5ea8"/>
+          </svg>
+          <p class="explorer-speech" id="explorerSpeech">
+            Ketuk 🔊 untuk mendengar soal lagi, atau 💡 untuk melihat petunjuk!
+          </p>
+        </div>
+
         <div class="oa-qhead">
           <p class="oa-qtxt" id="qtxt"></p>
           <div class="oa-qtools">
-            <button type="button" class="oa-tbtn spk" id="spkBtn" aria-label="Bacakan soal">🔊</button>
-            <button type="button" class="oa-tbtn hint" id="hintBtn">💡 Petunjuk</button>
+            <button type="button" class="oa-tbtn spk" id="spkBtn" aria-label="Bacakan soal" title="Bacakan soal">🔊</button>
+            <button type="button" class="oa-tbtn hint" id="hintBtn" aria-label="Tampilkan petunjuk" title="Petunjuk">💡</button>
           </div>
         </div>
         <div class="oa-qmedia" id="qmedia"></div>
