@@ -5,16 +5,58 @@
 
 const STORAGE_KEY = "olympiadArenaV1";
 export const AVATARS = ["🚀", "🧪", "🦉", "🦁", "🐼", "🦊", "🌟", "🤖"];
+export const TIMER_MODES = ["off", "auto", "fixed"];
+
+export const DEFAULT_QUIZ_SETTINGS = {
+  practiceMode: false,
+  showHint: true,
+  questionsPerSession: 10,
+  showStage: true,
+  timerMode: "off",
+  timerPerQuestionSec: 30,
+  timerSessionMin: 10
+};
+
+function clampInt(value, min, max, fallback) {
+  const num = Number.parseInt(value, 10);
+  if (!Number.isFinite(num)) return fallback;
+  return Math.min(max, Math.max(min, num));
+}
+
+function sanitizeSettings(raw = {}) {
+  return {
+    mute: Boolean(raw.mute),
+    speedIdx: clampInt(raw.speedIdx, 0, 10, 0),
+    practiceMode: Boolean(raw.practiceMode),
+    showHint: raw.showHint === undefined ? DEFAULT_QUIZ_SETTINGS.showHint : Boolean(raw.showHint),
+    questionsPerSession: clampInt(
+      raw.questionsPerSession,
+      0,
+      100,
+      DEFAULT_QUIZ_SETTINGS.questionsPerSession
+    ),
+    showStage: raw.showStage === undefined ? DEFAULT_QUIZ_SETTINGS.showStage : Boolean(raw.showStage),
+    timerMode: TIMER_MODES.includes(raw.timerMode) ? raw.timerMode : DEFAULT_QUIZ_SETTINGS.timerMode,
+    timerPerQuestionSec: clampInt(
+      raw.timerPerQuestionSec,
+      5,
+      300,
+      DEFAULT_QUIZ_SETTINGS.timerPerQuestionSec
+    ),
+    timerSessionMin: clampInt(
+      raw.timerSessionMin,
+      1,
+      120,
+      DEFAULT_QUIZ_SETTINGS.timerSessionMin
+    )
+  };
+}
 
 function createDefaultState() {
   return {
     version: 1,
     currentPlayerId: "guest-1",
-    settings: {
-      mute: false,
-      speedIdx: 0,
-      practiceMode: false
-    },
+    settings: sanitizeSettings(),
     players: {
       "guest-1": {
         id: "guest-1",
@@ -46,7 +88,7 @@ export class ProgressStore {
       const merged = {
         ...def,
         ...parsed,
-        settings: { ...def.settings, ...(parsed.settings || {}) }
+        settings: sanitizeSettings({ ...def.settings, ...(parsed.settings || {}) })
       };
       if (!merged.players[merged.currentPlayerId]) {
         const firstId = Object.keys(merged.players)[0];
@@ -92,6 +134,24 @@ export class ProgressStore {
     this.state.settings.practiceMode = !this.state.settings.practiceMode;
     this._save();
     return this.state.settings.practiceMode;
+  }
+
+  updateSettings(patch = {}) {
+    this.state.settings = sanitizeSettings({
+      ...this.state.settings,
+      ...patch
+    });
+    this._save();
+    return this.state.settings;
+  }
+
+  resetQuizSettings() {
+    this.state.settings = sanitizeSettings({
+      ...this.state.settings,
+      ...DEFAULT_QUIZ_SETTINGS
+    });
+    this._save();
+    return this.state.settings;
   }
 
   getPlayers() {

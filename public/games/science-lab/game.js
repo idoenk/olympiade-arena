@@ -1,7 +1,7 @@
 import { ProgressStore } from "../../core/progress-store.js";
 import { AudioEngine, SPEED_PRESETS } from "../../core/audio-engine.js";
 import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
-import { QuizSession, escapeHtml } from "../../core/quiz-engine.js";
+import { QuizSession, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
 
 const SUBJECT = "science";
 const BASE_TITLE = document.title;
@@ -12,8 +12,18 @@ const $ = (id) => document.getElementById(id);
 let scienceShards = [];
 let currentShardMeta = null;
 let session = null;
-let missionCount = 10;
+let missionCount = store.getSettings().questionsPerSession;
 let navToken = 0;
+
+function getConfiguredCount() {
+  return store.getSettings().questionsPerSession;
+}
+
+function applyStageVisibility() {
+  const showStage = store.getSettings().showStage !== false;
+  $("stage")?.classList.toggle("stage-compact", !showStage);
+  return showStage;
+}
 
 function showScreen(id) {
   ["mapScreen", "gameScreen"].forEach((s) => $(s).classList.toggle("on", s === id));
@@ -87,6 +97,7 @@ function renderHearts(hearts, maxHearts, practiceMode) {
 }
 
 function sayBubble(text) {
+  if (store.getSettings().showStage === false) return;
   const el = $("foeSay");
   el.textContent = text;
   el.classList.add("on");
@@ -94,17 +105,27 @@ function sayBubble(text) {
 }
 
 function triggerLabFx() {
-  const hero = $("heroSprite");
-  const foe = $("foeSprite");
-  const orb = $("orbFx");
-  hero.classList.remove("hop");
-  foe.classList.remove("hit");
-  orb.classList.remove("fire");
-  void orb.offsetWidth;
-  hero.classList.add("hop");
-  orb.classList.add("fire");
-  setTimeout(() => foe.classList.add("hit"), 250);
+  if (store.getSettings().showStage !== false) {
+    const hero = $("heroSprite");
+    const foe = $("foeSprite");
+    const orb = $("orbFx");
+    hero.classList.remove("hop");
+    foe.classList.remove("hit");
+    orb.classList.remove("fire");
+    void orb.offsetWidth;
+    hero.classList.add("hop");
+    orb.classList.add("fire");
+    setTimeout(() => foe.classList.add("hit"), 250);
+  }
   audio.playSfx("chirp");
+}
+
+function renderTimerHud(formatted = "", urgent = false, visible = false) {
+  const el = $("timerHud");
+  if (!el) return;
+  el.hidden = !visible;
+  el.classList.toggle("warn", Boolean(visible && urgent));
+  if (visible) el.textContent = `⏱️ ${formatted}`;
 }
 
 function returnToMap({ historyMode = "push" } = {}) {
@@ -114,6 +135,7 @@ function returnToMap({ historyMode = "push" } = {}) {
   session?.destroy();
   session = null;
   currentShardMeta = null;
+  renderTimerHud("", false, false);
   document.title = BASE_TITLE;
   if (historyMode === "push") {
     syncShardUrl(null, { replace: false });
@@ -143,13 +165,20 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
   if (token !== navToken) return;
 
+  store.reload();
   document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const player = store.getCurrentPlayer();
-  const practiceMode = store.getSettings().practiceMode;
+  const settings = store.getSettings();
+  const practiceMode = settings.practiceMode;
+  const showHint = settings.showHint !== false;
+  applyStageVisibility();
+
   const queue = buildMissionQueue(data.questions, {
     count: missionCount,
     mastery: player.mastery || {}
   });
+  const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
+  renderTimerHud("", false, timeLimitMs > 0);
 
   $("stageCrumb").innerHTML = `<span class="crumb-subj">Misi Lab Sains</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
   $("playerHud").textContent = `${player.avatar} ${player.name}`;
@@ -157,10 +186,16 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   showScreen("gameScreen");
   updateToolbarLabels();
 
+  const idleSpeech = showHint
+    ? "Ketuk 🔊 untuk mendengar soal lagi, atau 💡 untuk melihat petunjuk!"
+    : "Ketuk 🔊 untuk mendengar soal lagi!";
+
   session = new QuizSession({
     questions: queue,
     shardKey: shardMeta.id,
     practiceMode,
+    showHint,
+    timeLimitMs,
     maxHearts: 4,
     audio,
     store,
@@ -178,7 +213,10 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         renderDots(index, total, session.results);
         renderHearts(hearts, 4, practiceMode);
         $("scoreHud").textContent = `Skor ${score}`;
-        $("explorerSpeech").textContent = "Ketuk 🔊 untuk mendengar soal lagi, atau 💡 untuk melihat petunjuk!";
+        $("explorerSpeech").textContent = idleSpeech;
+      },
+      onTimerTick({ formatted, urgent }) {
+        renderTimerHud(formatted, urgent, true);
       },
       onCorrect({ index, total, score, correctCount }) {
         triggerLabFx();
@@ -195,10 +233,16 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         sayBubble("Ayo amati gambar dan petunjuknya lagi!");
         $("explorerSpeech").textContent = "Belum tepat! Baca penjelasan di kartu untuk belajar bersama ya.";
       },
-      onFinish({ completed, score, stars, correctCount, total }) {
-        $("resTitle").textContent = completed ? "Hore! Lab Sains Selesai!" : "Ayo Eksperimen Lagi!";
+      onFinish({ completed, timedOut, score, stars, correctCount, total }) {
+        $("resTitle").textContent = timedOut
+          ? "⏰ Waktu Habis!"
+          : completed
+            ? "Hore! Lab Sains Selesai!"
+            : "Ayo Eksperimen Lagi!";
         $("resStars").textContent = "⭐".repeat(stars) + "☆".repeat(3 - stars);
-        $("resSummary").textContent = `Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${score}!`;
+        $("resSummary").textContent = timedOut
+          ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${score}.`
+          : `Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${score}!`;
         $("resultDialog").showModal();
       }
     }
@@ -221,7 +265,8 @@ $("mapPracticeBtn").onclick = () => {
   updateToolbarLabels();
 };
 $("mapCountBtn").onclick = () => {
-  missionCount = missionCount === 10 ? 0 : 10;
+  const finiteCount = getConfiguredCount() > 0 ? getConfiguredCount() : 10;
+  missionCount = missionCount === 0 ? finiteCount : 0;
   updateToolbarLabels();
 };
 $("backMapBtn").onclick = () => {
@@ -234,6 +279,15 @@ $("replayBtn").onclick = () => {
 $("resMapBtn").onclick = () => {
   returnToMap({ historyMode: "push" });
 };
+
+window.addEventListener("pageshow", () => {
+  store.reload();
+  applyStageVisibility();
+  if (!currentShardMeta) {
+    missionCount = getConfiguredCount();
+    updateToolbarLabels();
+  }
+});
 
 window.addEventListener("popstate", () => {
   const { shard } = getQueryParams();

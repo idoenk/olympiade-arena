@@ -277,9 +277,9 @@
     .profile-grid {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 18px 10px;
       justify-content: center;
-      margin: 12px 0 18px;
+      margin: 12px 0 20px;
     }
 
     .pchip {
@@ -288,7 +288,7 @@
       border-radius: 18px;
       padding: 10px 15px;
       font-weight: 800;
-      box-shadow: 0 5px 0 #9d86d6;
+      box-shadow: 0 4px 0 #9d86d6;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -379,6 +379,213 @@
       color: #bdb3e8;
       font-weight: 700;
     }
+
+    /* Settings Dialog Controls */
+    .settings-form {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 6px;
+    }
+
+    .setting-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .setting-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex: 1;
+    }
+
+    .setting-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.25;
+      cursor: pointer;
+    }
+
+    .setting-help {
+      margin: 0;
+      font-size: 12.5px;
+      color: #d7ceff;
+      line-height: 1.4;
+      font-weight: 600;
+    }
+
+    .oa-switch {
+      flex-shrink: 0;
+      accent-color: var(--oa-lime);
+      cursor: pointer;
+      margin: 0;
+    }
+
+    .oa-switch:focus-visible {
+      outline: 3px solid var(--oa-gold);
+      outline-offset: 3px;
+    }
+
+    /* Offline CSS pill fallback when native <input type="checkbox" switch> is unsupported */
+    .no-native-switch .oa-switch {
+      appearance: none;
+      -webkit-appearance: none;
+      position: relative;
+      width: 50px;
+      height: 28px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      border: 2px solid rgba(255, 255, 255, 0.32);
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .no-native-switch .oa-switch::before {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+      transition: transform 0.16s ease;
+    }
+
+    .no-native-switch .oa-switch:checked {
+      background: #38c94c;
+      border-color: #7cff6b;
+    }
+
+    .no-native-switch .oa-switch:checked::before {
+      transform: translateX(22px);
+    }
+
+    .setting-num-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .setting-num {
+      width: 74px;
+      padding: 6px 10px;
+      border-radius: 12px;
+      border: 2px solid #9d86d6;
+      background: #ffffff;
+      color: var(--oa-ink);
+      font-size: 16px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    .setting-unit {
+      font-size: 13px;
+      font-weight: 800;
+      color: #e2dbff;
+    }
+
+    .timer-modes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    @media (max-width: 420px) {
+      .timer-modes {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .timer-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px 8px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+
+    .timer-pill:has(input:checked),
+    .timer-pill.active {
+      background: var(--oa-cyan);
+      color: var(--oa-ink);
+      border-color: transparent;
+      box-shadow: 0 3px 0 var(--oa-cyan-dark);
+    }
+
+    .timer-pill:has(input:focus-visible) {
+      outline: 3px solid var(--oa-gold);
+      outline-offset: 2px;
+    }
+
+    .timer-sub {
+      background: rgba(16, 10, 44, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .timer-sub[hidden] {
+      display: none;
+    }
+
+    .timer-estimate {
+      margin: 0;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: rgba(56, 242, 255, 0.14);
+      border: 1px solid rgba(56, 242, 255, 0.32);
+      color: #ccf8ff;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
+    .settings-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .settings-actions-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .settings-save {
+      padding: 9px 22px;
+      font-size: 16px;
+    }
   </style>
 </head>
 <body>
@@ -392,10 +599,11 @@
         </div>
       </div>
       <div class="oa-row">
-        <button type="button" class="oa-gh" id="profileBtn">🌟 Juara Cilik</button>
-        <button type="button" class="oa-gh" id="boardBtn">🏆 Papan Skor</button>
         <button type="button" class="oa-gh" id="installBtn">📲 Pasang App</button>
+        <button type="button" class="oa-gh" id="settingsBtn" aria-label="Pengaturan" title="Pengaturan">⚙️</button>
         <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+        <button type="button" class="oa-gh" id="boardBtn">🏆 Papan Skor</button>
+        <button type="button" class="oa-gh" id="profileBtn">🌟 Juara Cilik</button>
       </div>
     </header>
 
@@ -439,7 +647,7 @@
   </main>
 
   <!-- Player Switcher Dialog -->
-  <dialog id="profileDialog" class="oa-dialog">
+  <dialog id="profileDialog" class="oa-dialog" closedby="any">
     <h3>Siapa yang Main?</h3>
     <div class="profile-grid" id="profileList"></div>
     <p style="margin:0 0 6px;text-align:center;font-size:14px;color:#d7ceff;font-weight:700">
@@ -456,7 +664,7 @@
   </dialog>
 
   <!-- Leaderboard Dialog -->
-  <dialog id="boardDialog" class="oa-dialog">
+  <dialog id="boardDialog" class="oa-dialog" closedby="any">
     <h3>🏆 Papan Skor Perangkat</h3>
     <div class="lb-list" id="boardList"></div>
     <div class="oa-row">
@@ -465,7 +673,7 @@
   </dialog>
 
   <!-- Add to Home Screen Helper Dialog -->
-  <dialog id="installDialog" class="oa-dialog">
+  <dialog id="installDialog" class="oa-dialog" closedby="any">
     <h3>📲 Pasang Seperti Aplikasi</h3>
     <p style="margin:0 0 10px;text-align:center;font-size:15px;color:#e2dbff">
       Pasang Olympiad Arena ke layar utama agar layar penuh tanpa address bar dan tetap bisa dimainkan saat offline!
@@ -492,8 +700,107 @@
     </div>
   </dialog>
 
+  <!-- Settings Dialog -->
+  <dialog id="settingsDialog" class="oa-dialog" closedby="any" aria-labelledby="settingsTitle">
+    <h3 id="settingsTitle">⚙️ Pengaturan</h3>
+    <form class="settings-form" id="settingsForm">
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-copy">
+            <label class="setting-title" for="setPracticeMode">♾️ Mode Latihan</label>
+            <p class="setting-help">Nyawa tak terbatas tanpa game over.</p>
+          </div>
+          <input id="setPracticeMode" type="checkbox" switch role="switch" class="oa-switch">
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-copy">
+            <label class="setting-title" for="setShowHint">💡 Tampilkan tombol Petunjuk</label>
+            <p class="setting-help">Sembunyikan untuk simulasi tanpa bantuan.</p>
+          </div>
+          <input id="setShowHint" type="checkbox" switch role="switch" class="oa-switch">
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-copy">
+            <label class="setting-title" for="setQuestionsPerSession">🎯 Jumlah soal per sesi</label>
+            <p class="setting-help">Isi 0 untuk semua soal.</p>
+          </div>
+          <div class="setting-num-wrap">
+            <input id="setQuestionsPerSession" class="setting-num" type="number" min="0" max="100" step="1" inputmode="numeric" required>
+            <span class="setting-unit">soal</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-copy">
+          <span class="setting-title" id="timerGroupLabel">⏱️ Batas Waktu (Timer)</span>
+          <p class="setting-help"></p>
+        </div>
+        <div class="timer-modes" role="radiogroup" aria-labelledby="timerGroupLabel">
+          <label class="timer-pill" data-timer-pill="off">
+            <input type="radio" name="timerMode" value="off" class="visually-hidden">
+            Tanpa batas
+          </label>
+          <label class="timer-pill" data-timer-pill="auto">
+            <input type="radio" name="timerMode" value="auto" class="visually-hidden">
+            Otomatis / soal
+          </label>
+          <label class="timer-pill" data-timer-pill="fixed">
+            <input type="radio" name="timerMode" value="fixed" class="visually-hidden">
+            Tetap / sesi
+          </label>
+        </div>
+
+        <div class="timer-sub" id="timerAutoWrap" hidden>
+          <div class="setting-row">
+            <label class="setting-title" for="setTimerPerQuestionSec">Waktu per soal</label>
+            <div class="setting-num-wrap">
+              <input id="setTimerPerQuestionSec" class="setting-num" type="number" min="5" max="300" step="5" inputmode="numeric">
+              <span class="setting-unit">detik</span>
+            </div>
+          </div>
+          <p class="timer-estimate" id="timerAutoEstimate"></p>
+        </div>
+
+        <div class="timer-sub" id="timerFixedWrap" hidden>
+          <div class="setting-row">
+            <label class="setting-title" for="setTimerSessionMin">Durasi per sesi</label>
+            <div class="setting-num-wrap">
+              <input id="setTimerSessionMin" class="setting-num" type="number" min="1" max="120" step="1" inputmode="numeric">
+              <span class="setting-unit">menit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-copy">
+            <label class="setting-title" for="setShowStage">🎬 Tampilkan animasi Stage</label>
+            <p class="setting-help">Khusus Matematika &amp; Sains.</p>
+          </div>
+          <input id="setShowStage" type="checkbox" switch role="switch" class="oa-switch">
+        </div>
+      </div>
+
+      <div class="settings-actions">
+        <button type="button" class="oa-gh" id="settingsResetBtn">↺ Default</button>
+        <div class="settings-actions-right">
+          <button type="button" class="oa-gh" data-close-dialog>Batal</button>
+          <button type="submit" class="oa-btn settings-save">Simpan</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
   <script type="module">
-    import { ProgressStore, AVATARS } from "./core/progress-store.js";
+    import { ProgressStore, AVATARS, DEFAULT_QUIZ_SETTINGS } from "./core/progress-store.js";
     import { AudioEngine } from "./core/audio-engine.js";
     import { loadCatalog } from "./core/data-loader.js";
     import { escapeHtml } from "./core/quiz-engine.js";
@@ -529,10 +836,23 @@
 
     const $ = (id) => document.getElementById(id);
 
+    if (!("switch" in HTMLInputElement.prototype)) {
+      document.documentElement.classList.add("no-native-switch");
+    }
+
     function wireDialogBackdrop(dialog) {
-      dialog.addEventListener("click", (e) => {
-        if (e.target === dialog) dialog.close();
-      });
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        dialog.addEventListener("click", (e) => {
+          if (e.target !== dialog) return;
+          const rect = dialog.getBoundingClientRect();
+          const inside =
+            rect.top <= e.clientY &&
+            e.clientY <= rect.top + rect.height &&
+            rect.left <= e.clientX &&
+            e.clientX <= rect.left + rect.width;
+          if (!inside) dialog.close();
+        });
+      }
       dialog.querySelectorAll("[data-close-dialog]").forEach((btn) => {
         btn.addEventListener("click", () => dialog.close());
       });
@@ -708,8 +1028,100 @@
         .join("");
     }
 
+    function getSelectedTimerMode() {
+      const checked = document.querySelector('#settingsForm input[name="timerMode"]:checked');
+      return checked ? checked.value : "off";
+    }
+
+    function formatDurationEstimate(questionCount, secPerQ) {
+      const qCount = Number.parseInt(questionCount, 10);
+      const sec = Number.parseInt(secPerQ, 10);
+      if (!Number.isFinite(sec) || sec <= 0) {
+        return "Masukkan waktu per soal (minimal 5 detik).";
+      }
+      if (!Number.isFinite(qCount) || qCount <= 0) {
+        return `Total waktu otomatis menyesuaikan jumlah soal paket (${sec} dtk/soal).`;
+      }
+      const totalSec = qCount * sec;
+      const mins = Math.floor(totalSec / 60);
+      const remSec = totalSec % 60;
+      const parts = [];
+      if (mins > 0) parts.push(`${mins} menit`);
+      if (remSec > 0 || mins === 0) parts.push(`${remSec} detik`);
+      return `Estimasi: ${parts.join(" ")} untuk ${qCount} soal (${sec} dtk/soal).`;
+    }
+
+    function syncTimerUi() {
+      const mode = getSelectedTimerMode();
+      document.querySelectorAll("[data-timer-pill]").forEach((pill) => {
+        pill.classList.toggle("active", pill.dataset.timerPill === mode);
+      });
+      const isAuto = mode === "auto";
+      const isFixed = mode === "fixed";
+      $("timerAutoWrap").hidden = !isAuto;
+      $("timerFixedWrap").hidden = !isFixed;
+      $("setTimerPerQuestionSec").required = isAuto;
+      $("setTimerSessionMin").required = isFixed;
+      if (isAuto) {
+        $("timerAutoEstimate").textContent = formatDurationEstimate(
+          $("setQuestionsPerSession").value,
+          $("setTimerPerQuestionSec").value
+        );
+      }
+    }
+
+    function populateSettingsForm(settings) {
+      $("setPracticeMode").checked = Boolean(settings.practiceMode);
+      $("setShowHint").checked = Boolean(settings.showHint);
+      $("setQuestionsPerSession").value = String(settings.questionsPerSession);
+      $("setShowStage").checked = Boolean(settings.showStage);
+      $("setTimerPerQuestionSec").value = String(settings.timerPerQuestionSec);
+      $("setTimerSessionMin").value = String(settings.timerSessionMin);
+      const radio = document.querySelector(
+        `#settingsForm input[name="timerMode"][value="${settings.timerMode}"]`
+      );
+      if (radio) radio.checked = true;
+      syncTimerUi();
+    }
+
     // Wire dialogs & buttons
-    ["profileDialog", "boardDialog", "installDialog"].forEach((id) => wireDialogBackdrop($(id)));
+    ["profileDialog", "boardDialog", "installDialog", "settingsDialog"].forEach((id) =>
+      wireDialogBackdrop($(id))
+    );
+
+    $("settingsBtn").onclick = () => {
+      store.reload();
+      populateSettingsForm(store.getSettings());
+      $("settingsDialog").showModal();
+    };
+    document.querySelectorAll('#settingsForm input[name="timerMode"]').forEach((el) => {
+      el.addEventListener("change", syncTimerUi);
+    });
+    $("setQuestionsPerSession").addEventListener("input", syncTimerUi);
+    $("setTimerPerQuestionSec").addEventListener("input", syncTimerUi);
+    $("settingsResetBtn").onclick = () => {
+      populateSettingsForm(DEFAULT_QUIZ_SETTINGS);
+      audio.playSfx("click");
+    };
+    $("settingsForm").onsubmit = (e) => {
+      e.preventDefault();
+      store.updateSettings({
+        practiceMode: $("setPracticeMode").checked,
+        showHint: $("setShowHint").checked,
+        questionsPerSession: $("setQuestionsPerSession").value,
+        showStage: $("setShowStage").checked,
+        timerMode: getSelectedTimerMode(),
+        timerPerQuestionSec: $("setTimerPerQuestionSec").value,
+        timerSessionMin: $("setTimerSessionMin").value
+      });
+      audio.playSfx("click");
+      $("settingsDialog").close();
+    };
+
+    window.addEventListener("pageshow", () => {
+      store.reload();
+      renderHeaderAndStats();
+    });
 
     $("profileBtn").onclick = () => {
       renderProfileDialog();

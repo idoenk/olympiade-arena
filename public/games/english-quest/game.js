@@ -1,7 +1,7 @@
 import { ProgressStore } from "../../core/progress-store.js";
 import { AudioEngine, SPEED_PRESETS } from "../../core/audio-engine.js";
 import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
-import { QuizSession, escapeHtml } from "../../core/quiz-engine.js";
+import { QuizSession, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
 
 const SUBJECT = "english";
 const BASE_TITLE = document.title;
@@ -12,8 +12,12 @@ const $ = (id) => document.getElementById(id);
 let englishShards = [];
 let currentShardMeta = null;
 let session = null;
-let missionCount = 10;
+let missionCount = store.getSettings().questionsPerSession;
 let navToken = 0;
+
+function getConfiguredCount() {
+  return store.getSettings().questionsPerSession;
+}
 
 function showScreen(id) {
   ["mapScreen", "gameScreen"].forEach((s) => $(s).classList.toggle("on", s === id));
@@ -84,6 +88,14 @@ function renderHearts(hearts, maxHearts, practiceMode) {
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));
 }
 
+function renderTimerHud(formatted = "", urgent = false, visible = false) {
+  const el = $("timerHud");
+  if (!el) return;
+  el.hidden = !visible;
+  el.classList.toggle("warn", Boolean(visible && urgent));
+  if (visible) el.textContent = `⏱️ ${formatted}`;
+}
+
 function returnToMap({ historyMode = "push" } = {}) {
   navToken += 1;
   const dialog = $("resultDialog");
@@ -91,6 +103,7 @@ function returnToMap({ historyMode = "push" } = {}) {
   session?.destroy();
   session = null;
   currentShardMeta = null;
+  renderTimerHud("", false, false);
   document.title = BASE_TITLE;
   if (historyMode === "push") {
     syncShardUrl(null, { replace: false });
@@ -120,22 +133,33 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
   if (token !== navToken) return;
 
+  store.reload();
   document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const player = store.getCurrentPlayer();
-  const practiceMode = store.getSettings().practiceMode;
+  const settings = store.getSettings();
+  const practiceMode = settings.practiceMode;
+  const showHint = settings.showHint !== false;
   const queue = buildMissionQueue(data.questions, {
     count: missionCount,
     mastery: player.mastery || {}
   });
+  const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
+  renderTimerHud("", false, timeLimitMs > 0);
 
   $("stageCrumb").innerHTML = `<span class="crumb-subj">English Island Quest</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
   showScreen("gameScreen");
   updateToolbarLabels();
 
+  const idleSpeech = showHint
+    ? "Tap 🔊 to hear the question again, or 💡 for help!"
+    : "Tap 🔊 to hear the question again!";
+
   session = new QuizSession({
     questions: queue,
     shardKey: shardMeta.id,
     practiceMode,
+    showHint,
+    timeLimitMs,
     maxHearts: 4,
     audio,
     store,
@@ -153,7 +177,10 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         renderTrail(index, total, session.results);
         renderHearts(hearts, 4, practiceMode);
         $("scoreHud").textContent = `Skor ${score}`;
-        $("explorerSpeech").textContent = "Tap 🔊 to hear the question again, or 💡 for help!";
+        $("explorerSpeech").textContent = idleSpeech;
+      },
+      onTimerTick({ formatted, urgent }) {
+        renderTimerHud(formatted, urgent, true);
       },
       onCorrect({ index, total, score }) {
         renderTrail(index, total, session.results);
@@ -165,10 +192,16 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         renderHearts(hearts, 4, practiceMode);
         $("explorerSpeech").textContent = "Good try! Lihat penjelasan di kartu untuk belajar bersama ya.";
       },
-      onFinish({ completed, score, stars, correctCount, total }) {
-        $("resTitle").textContent = completed ? "💎 Permata Pulau Didapat!" : "Ayo Jelajah Lagi!";
+      onFinish({ completed, timedOut, score, stars, correctCount, total }) {
+        $("resTitle").textContent = timedOut
+          ? "⏰ Waktu Habis!"
+          : completed
+            ? "💎 Permata Pulau Didapat!"
+            : "Ayo Jelajah Lagi!";
         $("resStars").textContent = "⭐".repeat(stars) + "☆".repeat(3 - stars);
-        $("resSummary").textContent = `Great work! Benar ${correctCount} dari ${total} soal dengan skor ${score}.`;
+        $("resSummary").textContent = timedOut
+          ? `Waktu habis! Benar ${correctCount} dari ${total} soal dengan skor ${score}.`
+          : `Great work! Benar ${correctCount} dari ${total} soal dengan skor ${score}.`;
         $("resultDialog").showModal();
       }
     }
@@ -191,7 +224,8 @@ $("mapPracticeBtn").onclick = () => {
   updateToolbarLabels();
 };
 $("mapCountBtn").onclick = () => {
-  missionCount = missionCount === 10 ? 0 : 10;
+  const finiteCount = getConfiguredCount() > 0 ? getConfiguredCount() : 10;
+  missionCount = missionCount === 0 ? finiteCount : 0;
   updateToolbarLabels();
 };
 $("backMapBtn").onclick = () => {
@@ -204,6 +238,14 @@ $("replayBtn").onclick = () => {
 $("resMapBtn").onclick = () => {
   returnToMap({ historyMode: "push" });
 };
+
+window.addEventListener("pageshow", () => {
+  store.reload();
+  if (!currentShardMeta) {
+    missionCount = getConfiguredCount();
+    updateToolbarLabels();
+  }
+});
 
 window.addEventListener("popstate", () => {
   const { shard } = getQueryParams();

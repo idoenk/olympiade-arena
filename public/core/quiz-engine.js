@@ -112,11 +112,45 @@ export function sanitizeRichHtmlToFragment(html) {
   return frag;
 }
 
+/**
+ * Compute session countdown duration in milliseconds from saved settings and
+ * actual queued question count (returns 0 when timer is disabled).
+ */
+export function computeSessionTimeLimitMs(settings = {}, questionCount = 0) {
+  const mode = settings?.timerMode || "off";
+  if (mode === "auto") {
+    const secPerQ = Math.max(5, Number.parseInt(settings.timerPerQuestionSec, 10) || 30);
+    return Math.max(1, questionCount) * secPerQ * 1000;
+  }
+  if (mode === "fixed") {
+    const mins = Math.max(1, Number.parseInt(settings.timerSessionMin, 10) || 10);
+    return mins * 60 * 1000;
+  }
+  return 0;
+}
+
+/**
+ * Format remaining milliseconds as MM:SS (or HH:MM:SS when >= 1 hour).
+ */
+export function formatClock(ms) {
+  const totalSec = Math.max(0, Math.ceil(ms / 1000));
+  const hrs = Math.floor(totalSec / 3600);
+  const mins = Math.floor((totalSec % 3600) / 60);
+  const secs = totalSec % 60;
+  const pad = (n) => String(n).padStart(2, "0");
+  if (hrs > 0) {
+    return `${pad(hrs)}:${pad(mins)}:${pad(secs)}`;
+  }
+  return `${pad(mins)}:${pad(secs)}`;
+}
+
 export class QuizSession {
   constructor({
     questions,
     shardKey,
     practiceMode = false,
+    showHint = true,
+    timeLimitMs = 0,
     maxHearts = 4,
     audio,
     store,
@@ -126,6 +160,9 @@ export class QuizSession {
     this.questions = questions;
     this.shardKey = shardKey;
     this.practiceMode = practiceMode;
+    this.showHint = showHint !== false;
+    this.timeLimitMs = Math.max(0, Number(timeLimitMs) || 0);
+    this.remainingMs = this.timeLimitMs;
     this.maxHearts = maxHearts;
     this.hearts = maxHearts;
     this.audio = audio;
@@ -139,27 +176,38 @@ export class QuizSession {
     this.streak = 0;
     this.correctCount = 0;
     this.locked = false;
+    this.finished = false;
     this.hintShown = false;
     this.results = [];
     this._seqKeyHandler = null;
+    this._visHandler = null;
+    this._timerLastTick = 0;
+    this._lastEmittedSec = -1;
   }
 
   start() {
     this.timers.clear();
     this._unbindSeqKeyboard();
+    this._unbindVisibility();
     this.index = 0;
     this.score = 0;
     this.streak = 0;
     this.correctCount = 0;
     this.hearts = this.maxHearts;
     this.results = [];
+    this.finished = false;
+    this.remainingMs = this.timeLimitMs;
+    this._lastEmittedSec = -1;
     this._bindControls();
+    this._startSessionTimer();
     this._renderCurrent();
   }
 
   destroy() {
+    this.finished = true;
     this.timers.clear();
     this._unbindSeqKeyboard();
+    this._unbindVisibility();
     this.audio?.stopSpeech();
   }
 
@@ -170,11 +218,64 @@ export class QuizSession {
     }
   }
 
+  _unbindVisibility() {
+    if (this._visHandler) {
+      document.removeEventListener("visibilitychange", this._visHandler);
+      this._visHandler = null;
+    }
+  }
+
+  _emitTimerTick(force = false) {
+    if (this.timeLimitMs <= 0) return;
+    const displaySec = Math.max(0, Math.ceil(this.remainingMs / 1000));
+    if (!force && displaySec === this._lastEmittedSec) return;
+    this._lastEmittedSec = displaySec;
+    const warnThresholdMs = Math.min(30000, Math.max(10000, Math.round(this.timeLimitMs * 0.2)));
+    this.callbacks.onTimerTick?.({
+      remainingMs: this.remainingMs,
+      totalMs: this.timeLimitMs,
+      formatted: formatClock(this.remainingMs),
+      urgent: this.remainingMs > 0 && this.remainingMs <= warnThresholdMs
+    });
+  }
+
+  _startSessionTimer() {
+    if (this.timeLimitMs <= 0) return;
+    this._timerLastTick = Date.now();
+    this._emitTimerTick(true);
+
+    this._visHandler = () => {
+      this._timerLastTick = Date.now();
+    };
+    document.addEventListener("visibilitychange", this._visHandler);
+
+    this.timers.every(() => {
+      if (this.finished) return;
+      const now = Date.now();
+      if (this.locked || document.hidden) {
+        this._timerLastTick = now;
+        return;
+      }
+      const delta = Math.max(0, now - this._timerLastTick);
+      this._timerLastTick = now;
+      this.remainingMs = Math.max(0, this.remainingMs - delta);
+      this._emitTimerTick(false);
+
+      if (this.remainingMs <= 0) {
+        this.locked = true;
+        this.audio?.stopSpeech();
+        this.audio?.playSfx("no");
+        this._finish(false, { timedOut: true });
+      }
+    }, 250);
+  }
+
   _bindControls() {
     if (this.dom.speakBtn) {
       this.dom.speakBtn.onclick = () => this.speakCurrent();
     }
     if (this.dom.hintBtn) {
+      this.dom.hintBtn.hidden = !this.showHint;
       this.dom.hintBtn.onclick = () => this.toggleHint();
     }
   }
@@ -190,6 +291,7 @@ export class QuizSession {
   }
 
   toggleHint() {
+    if (!this.showHint) return;
     const q = this.currentQuestion();
     if (!q || !this.dom.hintBox) return;
     this.hintShown = !this.hintShown;
@@ -234,10 +336,13 @@ export class QuizSession {
     }
 
     if (this.dom.hintBox) {
-      this.dom.hintBox.textContent = `💡 ${q.hint}`;
+      this.dom.hintBox.textContent = this.showHint ? `💡 ${q.hint}` : "";
       this.dom.hintBox.classList.remove("on");
     }
-    this.dom.hintBtn?.classList.remove("on");
+    if (this.dom.hintBtn) {
+      this.dom.hintBtn.hidden = !this.showHint;
+      this.dom.hintBtn.classList.remove("on");
+    }
 
     if (this.dom.explainBox) {
       this.dom.explainBox.textContent = "";
@@ -797,7 +902,13 @@ export class QuizSession {
     }, delayMs);
   }
 
-  _finish(completed) {
+  _finish(completed, { timedOut = false } = {}) {
+    if (this.finished) return;
+    this.finished = true;
+    this.timers.clear();
+    this._unbindSeqKeyboard();
+    this._unbindVisibility();
+
     const total = this.questions.length || 1;
     const ratio = this.correctCount / total;
     let stars = 0;
@@ -818,6 +929,8 @@ export class QuizSession {
     this.callbacks.onFinish?.({
       completed,
       passed: completed && ratio >= 0.6,
+      timedOut,
+      remainingMs: this.remainingMs,
       score: this.score,
       stars,
       correctCount: this.correctCount,

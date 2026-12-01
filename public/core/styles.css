@@ -144,6 +144,11 @@ dialog.oa-dialog {
   width: min(520px, calc(100vw - 24px));
   max-height: calc(100dvh - 32px);
   overflow-y: auto;
+  --scrollbar-thumb: #9d86d6;
+  --scrollbar-thumb-hover: #bdb0ea;
+  --scrollbar-track: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
   border: 3px solid var(--oa-gold);
   border-radius: 26px;
   background: #1f1754;
@@ -330,6 +335,59 @@ dialog.oa-dialog h3 {
   color: #ffffff;
 }
 
+.oa-tbtn[hidden],
+.timer-badge[hidden] {
+  display: none;
+}
+
+/* Compact stage mode when battle stage animations are hidden in Settings */
+#stage.stage-compact {
+  height: auto;
+  min-height: 0;
+  padding: 8px 0;
+}
+
+#stage.stage-compact > :not(.stctrl) {
+  display: none !important;
+}
+
+#stage.stage-compact .stctrl {
+  position: static;
+  left: auto;
+  bottom: auto;
+  transform: none;
+  margin: 0 auto;
+}
+
+/* Shared session countdown timer badge inside .hud */
+.timer-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 13px;
+  border-radius: 999px;
+  background: rgba(16, 10, 44, 0.82);
+  color: var(--oa-cyan);
+  border: 2px solid rgba(56, 242, 255, 0.45);
+  font-size: 15px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.timer-badge.warn {
+  background: #ffe4e6;
+  color: #9f1239;
+  border-color: #f43f5e;
+  animation: oa-timer-pulse 0.9s ease-in-out infinite;
+}
+
+@keyframes oa-timer-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
 .explorer-banner {
   width: 100%;
   display: flex;
@@ -466,6 +524,11 @@ dialog.oa-dialog h3 {
   text-align: left;
   max-block-size: 28vh;
   overflow-y: auto;
+  --scrollbar-thumb: #7b5ee3;
+  --scrollbar-thumb-hover: #5b3cc9;
+  --scrollbar-track: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
 }
 
 .oa-passage.on {
@@ -866,6 +929,65 @@ dialog.oa-dialog h3 {
   .oa-seq-tile {
     min-inline-size: clamp(50px, 12vw, 64px);
     min-block-size: clamp(50px, 12vw, 64px);
+  }
+}
+
+/* High-contrast and legacy WebKit scrollbar fallbacks (dialogs & passages only) */
+@media (prefers-contrast: more) {
+  dialog.oa-dialog {
+    --scrollbar-thumb: #ffd84d;
+    --scrollbar-thumb-hover: #fff1a8;
+    --scrollbar-track: #0d0829;
+  }
+
+  .oa-passage {
+    --scrollbar-thumb: #1d1546;
+    --scrollbar-thumb-hover: #000000;
+    --scrollbar-track: #ffffff;
+  }
+}
+
+@supports not (scrollbar-color: auto) {
+  dialog.oa-dialog,
+  .oa-passage {
+    scrollbar-width: auto;
+  }
+
+  dialog.oa-dialog::-webkit-scrollbar,
+  .oa-passage::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  dialog.oa-dialog::-webkit-scrollbar-button,
+  .oa-passage::-webkit-scrollbar-button {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+
+  dialog.oa-dialog::-webkit-scrollbar-corner,
+  .oa-passage::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  dialog.oa-dialog::-webkit-scrollbar-track,
+  .oa-passage::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+
+  dialog.oa-dialog::-webkit-scrollbar-thumb,
+  .oa-passage::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    background-clip: padding-box;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    min-height: 28px;
+  }
+
+  dialog.oa-dialog::-webkit-scrollbar-thumb:hover,
+  .oa-passage::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
   }
 }
 
