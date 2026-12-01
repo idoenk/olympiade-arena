@@ -1,9 +1,10 @@
 import { ProgressStore } from "../../core/progress-store.js";
 import { AudioEngine, SPEED_PRESETS } from "../../core/audio-engine.js";
-import { loadCatalog, loadShard, buildMissionQueue, getQueryParams } from "../../core/data-loader.js";
+import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
 import { QuizSession, escapeHtml } from "../../core/quiz-engine.js";
 
 const SUBJECT = "english";
+const BASE_TITLE = document.title;
 const store = new ProgressStore();
 const audio = new AudioEngine(store);
 const $ = (id) => document.getElementById(id);
@@ -12,6 +13,7 @@ let englishShards = [];
 let currentShardMeta = null;
 let session = null;
 let missionCount = 10;
+let navToken = 0;
 
 function showScreen(id) {
   ["mapScreen", "gameScreen"].forEach((s) => $(s).classList.toggle("on", s === id));
@@ -49,7 +51,7 @@ function renderMap() {
         <span>${stars}</span>
       </div>
     `;
-    btn.onclick = () => startShard(s);
+    btn.onclick = () => startShard(s, { historyMode: "push" });
     grid.appendChild(btn);
   });
 }
@@ -82,11 +84,43 @@ function renderHearts(hearts, maxHearts, practiceMode) {
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));
 }
 
-async function startShard(shardMeta) {
+function returnToMap({ historyMode = "push" } = {}) {
+  navToken += 1;
+  const dialog = $("resultDialog");
+  if (dialog?.open) dialog.close();
+  session?.destroy();
+  session = null;
+  currentShardMeta = null;
+  document.title = BASE_TITLE;
+  if (historyMode === "push") {
+    syncShardUrl(null, { replace: false });
+  } else if (historyMode === "replace") {
+    syncShardUrl(null, { replace: true });
+  }
+  renderMap();
+  showScreen("mapScreen");
+}
+
+async function startShard(shardMeta, { historyMode = "push" } = {}) {
+  const token = ++navToken;
+  const dialog = $("resultDialog");
+  if (dialog?.open) dialog.close();
   currentShardMeta = shardMeta;
-  if (session) session.destroy();
+  if (session) {
+    session.destroy();
+    session = null;
+  }
+
+  if (historyMode === "push") {
+    syncShardUrl(shardMeta.shardId, { replace: false });
+  } else if (historyMode === "replace") {
+    syncShardUrl(shardMeta.shardId, { replace: true });
+  }
 
   const data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
+  if (token !== navToken) return;
+
+  document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const player = store.getCurrentPlayer();
   const practiceMode = store.getSettings().practiceMode;
   const queue = buildMissionQueue(data.questions, {
@@ -161,20 +195,25 @@ $("mapCountBtn").onclick = () => {
   updateToolbarLabels();
 };
 $("backMapBtn").onclick = () => {
-  session?.destroy();
-  renderMap();
-  showScreen("mapScreen");
+  returnToMap({ historyMode: "push" });
 };
 $("replayBtn").onclick = () => {
   $("resultDialog").close();
-  if (currentShardMeta) startShard(currentShardMeta);
+  if (currentShardMeta) startShard(currentShardMeta, { historyMode: "none" });
 };
 $("resMapBtn").onclick = () => {
-  $("resultDialog").close();
-  session?.destroy();
-  renderMap();
-  showScreen("mapScreen");
+  returnToMap({ historyMode: "push" });
 };
+
+window.addEventListener("popstate", () => {
+  const { shard } = getQueryParams();
+  const match = shard ? englishShards.find((s) => s.shardId === shard) : null;
+  if (match) {
+    startShard(match, { historyMode: "none" });
+  } else {
+    returnToMap({ historyMode: "none" });
+  }
+});
 
 async function boot() {
   const catalog = await loadCatalog("../../");
@@ -182,9 +221,11 @@ async function boot() {
   renderMap();
 
   const { shard } = getQueryParams();
-  if (shard) {
-    const match = englishShards.find((s) => s.shardId === shard);
-    if (match) startShard(match);
+  const match = shard ? englishShards.find((s) => s.shardId === shard) : null;
+  if (match) {
+    startShard(match, { historyMode: "replace" });
+  } else {
+    syncShardUrl(null, { replace: true });
   }
 }
 

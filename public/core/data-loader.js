@@ -100,3 +100,26 @@ export function getQueryParams() {
     topic: params.get("topic") || "all"
   };
 }
+
+/**
+ * Synchronize the ?shard= query parameter with browser History without
+ * duplicating identical entries or losing unrelated query parameters.
+ */
+export function syncShardUrl(shardId, { replace = false } = {}) {
+  const url = new URL(window.location.href);
+  if (shardId) {
+    url.searchParams.set("shard", shardId);
+  } else {
+    url.searchParams.delete("shard");
+  }
+
+  const nextRelative = `${url.pathname}${url.search}${url.hash}`;
+  const currentRelative = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  const state = { shard: shardId || null };
+
+  if (replace || nextRelative === currentRelative) {
+    window.history.replaceState(state, "", nextRelative);
+  } else {
+    window.history.pushState(state, "", nextRelative);
+  }
+}
