@@ -857,7 +857,7 @@ export class QuizSession {
       this.streak += 1;
       const gain = 100 + Math.min(50, (this.streak - 1) * 15);
       this.score += gain;
-      this.audio?.feedback("correct");
+      this.audio?.feedback("correct", { lang: q.lang });
       this.callbacks.onCorrect?.({
         question: q,
         index: this.index,
@@ -872,7 +872,7 @@ export class QuizSession {
       if (!this.practiceMode) {
         this.hearts = Math.max(0, this.hearts - 1);
       }
-      this.audio?.feedback("wrong");
+      this.audio?.feedback("wrong", { lang: q.lang });
       this.callbacks.onWrong?.({
         question: q,
         index: this.index,

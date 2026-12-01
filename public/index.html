@@ -586,6 +586,14 @@
       padding: 9px 22px;
       font-size: 16px;
     }
+
+    .settings-footer {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      justify-content: center;
+    }
   </style>
 </head>
 <body>
@@ -599,7 +607,6 @@
         </div>
       </div>
       <div class="oa-row">
-        <button type="button" class="oa-gh" id="installBtn">📲 Pasang App</button>
         <button type="button" class="oa-gh" id="settingsBtn" aria-label="Pengaturan" title="Pengaturan">⚙️</button>
         <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
         <button type="button" class="oa-gh" id="boardBtn">🏆 Papan Skor</button>
@@ -797,6 +804,9 @@
         </div>
       </div>
     </form>
+    <div class="settings-footer">
+      <button type="button" class="oa-gh" id="installBtn">📲 Pasang App</button>
+    </div>
   </dialog>
 
   <script type="module">
@@ -1132,6 +1142,8 @@
       $("boardDialog").showModal();
     };
     $("installBtn").onclick = () => {
+      const settingsDialog = $("settingsDialog");
+      if (settingsDialog.open) settingsDialog.close();
       $("nativeInstallWrap").style.display = deferredInstallPrompt ? "block" : "none";
       $("installDialog").showModal();
     };

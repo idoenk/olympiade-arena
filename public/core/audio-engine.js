@@ -10,17 +10,32 @@ export const SPEED_PRESETS = [
 ];
 
 export const SPEECH_PRESETS = {
-  correct: [
-    { text: "Benar!", sfx: "win" },
-    { text: "Kicau... kicau... hebat!", sfx: "chirp", pitch: 1.42, rate: 1.12 },
-    { text: "Mantap!", sfx: "win", pitch: 1.2 },
-    { text: "Pintar sekali!", sfx: "chirp", pitch: 1.24 }
-  ],
-  wrong: [
-    { text: "Ups, belum tepat.", sfx: "no" },
-    { text: "Tet toot, coba lagi ya!", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
-    { text: "Hampir benar, perhatikan lagi ya.", sfx: "no" }
-  ]
+  "id-ID": {
+    correct: [
+      { text: "Benar!", sfx: "win" },
+      { text: "Kicau... kicau... hebat!", sfx: "chirp", pitch: 1.42, rate: 1.12 },
+      { text: "Mantap!", sfx: "win", pitch: 1.2 },
+      { text: "Pintar sekali!", sfx: "chirp", pitch: 1.24 }
+    ],
+    wrong: [
+      { text: "Ups, belum tepat.", sfx: "no" },
+      { text: "Tet toot, coba lagi ya!", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
+      { text: "Hampir benar, perhatikan lagi ya.", sfx: "no" }
+    ]
+  },
+  "en-US": {
+    correct: [
+      { text: "Correct!", sfx: "win" },
+      { text: "Tweet, tweet! Awesome!", sfx: "chirp", pitch: 1.38, rate: 1.1 },
+      { text: "Great job!", sfx: "win", pitch: 1.2 },
+      { text: "Super smart!", sfx: "chirp", pitch: 1.24 }
+    ],
+    wrong: [
+      { text: "Oops, not quite!", sfx: "no" },
+      { text: "Uh-oh, try again!", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
+      { text: "Almost! Look closely.", sfx: "no" }
+    ]
+  }
 };
 
 export class AudioEngine {
@@ -137,17 +152,28 @@ export class AudioEngine {
     window.speechSynthesis.speak(utter);
   }
 
-  feedback(type) {
-    const arr = SPEECH_PRESETS[type] || SPEECH_PRESETS.correct;
+  _resolveSpeechLang(lang) {
+    if (typeof lang === "string" && lang.toLowerCase().startsWith("en")) {
+      return "en-US";
+    }
+    return "id-ID";
+  }
+
+  feedback(type, { lang = "id-ID" } = {}) {
+    const resolvedLang = this._resolveSpeechLang(lang);
+    const bucket = SPEECH_PRESETS[resolvedLang] || SPEECH_PRESETS["id-ID"];
+    const kind = bucket[type] ? type : "correct";
+    const arr = bucket[kind];
+    const pickKey = `${resolvedLang}:${kind}`;
     let i = Math.floor(Math.random() * arr.length);
-    if (arr.length > 1 && i === this.lastPick[type]) {
+    if (arr.length > 1 && i === this.lastPick[pickKey]) {
       i = (i + 1) % arr.length;
     }
-    this.lastPick[type] = i;
+    this.lastPick[pickKey] = i;
     const preset = arr[i];
     this.playSfx(preset.sfx);
     this.speak(preset.text, {
-      lang: "id-ID",
+      lang: resolvedLang,
       pitch: preset.pitch ?? 1.12,
       rate: preset.rate ?? 1.05
     });
