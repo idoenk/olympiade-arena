@@ -190,6 +190,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah nilai dari: 11 + 12 + 13 + 14 + 15 + 16 + 17 + 18 + 19",
+        "html": "<p>Hitunglah nilai dari:</p><div class=\"math-eq math-block\">11 + 12 + 13 + 14 + 15 + 16 + 17 + 18 + 19</div>",
         "ttsText": "Hitung hasil penjumlahan berurutan dari sebelas sampai sembilan belas!",
         "media": null
       },
@@ -657,6 +658,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah nilai dari: 1 + 2 − 3 + 4 + 5 − 6 + 7 + 8 − 9 + 10 + 11 − 12",
+        "html": "<p>Hitunglah nilai dari:</p><div class=\"math-eq math-block\">1 + 2 &minus; 3 + 4 + 5 &minus; 6 + 7 + 8 &minus; 9 + 10 + 11 &minus; 12</div>",
         "ttsText": "Hitung satu tambah dua kurang tiga, tambah empat tambah lima kurang enam, hingga kurang dua belas!",
         "media": null
       },
@@ -909,6 +911,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Diketahui 2 ⊗ 2 = 6, 3 ⊗ 4 = 16, dan 2 ⊗ 4 = 12. Berapakah nilai dari 3 ⊗ 5?",
+        "html": "<p>Perhatikan pola operasi berikut:</p><div class=\"math-eq\"><div class=\"math-sym-grid\"><span>2</span><span>&otimes;</span><span>2</span><span>=</span><span class=\"math-rhs\">6</span><span>3</span><span>&otimes;</span><span>4</span><span>=</span><span class=\"math-rhs\">16</span><span>2</span><span>&otimes;</span><span>4</span><span>=</span><span class=\"math-rhs\">12</span><span>3</span><span>&otimes;</span><span>5</span><span>=</span><span class=\"math-rhs\"><span class=\"math-box\">?</span></span></div></div>",
         "ttsText": "Jika dua operasi dua sama dengan enam, tiga operasi empat sama dengan enam belas, dua operasi empat sama dengan dua belas, berapa tiga operasi lima?",
         "media": null
       },
@@ -1272,6 +1275,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Perhatikan 3 persamaan simbol: Wajik + Lingkaran = 36, Segitiga + Wajik = 40, Segitiga + Lingkaran = 42. Berapakah nilai Lingkaran?",
+        "html": "<p>Perhatikan 3 persamaan simbol berikut! Berapakah nilai <strong>Lingkaran</strong>?</p><div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">Wajik + Lingkaran</span><span class=\"math-op\">=</span><span class=\"math-rhs\">36</span><span class=\"math-lhs\">Segitiga + Wajik</span><span class=\"math-op\">=</span><span class=\"math-rhs\">40</span><span class=\"math-lhs\">Segitiga + Lingkaran</span><span class=\"math-op\">=</span><span class=\"math-rhs\">42</span></div></div>",
         "ttsText": "Wajik tambah lingkaran tiga puluh enam, segitiga tambah wajik empat puluh, segitiga tambah lingkaran empat puluh dua. Berapa nilai lingkaran?",
         "media": {
           "type": "image",
@@ -1376,6 +1380,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Diketahui 32 ÷ 4 × (3 − n) = 8. Berapakah nilai n?",
+        "html": "<p>Berapakah nilai <span class=\"math-eq\"><span class=\"math-var\">n</span></span>?</p><div class=\"math-eq math-block\">32 &divide; 4 &times; (3 &minus; <span class=\"math-var\">n</span>) = 8</div>",
         "ttsText": "Tiga puluh dua dibagi empat dikali dalam kurung tiga dikurangi n sama dengan delapan. Berapa nilai n?",
         "media": null
       },
@@ -1540,6 +1545,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Diketahui 3 ⊛ 1 = 8, 6 ⊛ 7 = 29, dan 4 ⊛ 3 = 13. Berapakah nilai dari 5 ⊛ 4?",
+        "html": "<p>Perhatikan pola operasi berikut:</p><div class=\"math-eq\"><div class=\"math-sym-grid\"><span>3</span><span>&#8859;</span><span>1</span><span>=</span><span class=\"math-rhs\">8</span><span>6</span><span>&#8859;</span><span>7</span><span>=</span><span class=\"math-rhs\">29</span><span>4</span><span>&#8859;</span><span>3</span><span>=</span><span class=\"math-rhs\">13</span><span>5</span><span>&#8859;</span><span>4</span><span>=</span><span class=\"math-rhs\"><span class=\"math-box\">?</span></span></div></div>",
         "ttsText": "Jika tiga operasi satu sama dengan delapan, enam operasi tujuh dua puluh sembilan, empat operasi tiga tiga belas, berapa lima operasi empat?",
         "media": null
       },
@@ -2067,6 +2073,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah hasil penjumlahan naik-turun berikut: 1 + 2 + 3 + ... + 9 + 10 + 9 + ... + 3 + 2 + 1",
+        "html": "<p>Hitunglah hasil penjumlahan naik-turun berikut:</p><div class=\"math-eq math-block\">1 + 2 + 3 + &hellip; + 9 + 10 + 9 + &hellip; + 3 + 2 + 1</div>",
         "ttsText": "Hitung penjumlahan satu sampai sepuluh lalu turun lagi sampai satu!",
         "media": null
       },
@@ -2653,6 +2660,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah nilai dari: 1 + 11 + 111 + 1111",
+        "html": "<p>Hitunglah nilai dari:</p><div class=\"math-eq math-block\">1 + 11 + 111 + 1111</div>",
         "ttsText": "Hitung satu tambah sebelas tambah seratus sebelas tambah seribu seratus sebelas!",
         "media": null
       },
@@ -2977,6 +2985,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Hitunglah nilai dari: 1 − 2 + 3 − 4 + 5 − 6 + ... + 19 − 20 + 21",
+        "html": "<p>Hitunglah nilai dari:</p><div class=\"math-eq math-block\">1 &minus; 2 + 3 &minus; 4 + 5 &minus; 6 + &hellip; + 19 &minus; 20 + 21</div>",
         "ttsText": "Hitung satu dikurangi dua ditambah tiga dikurangi empat, seterusnya sampai dikurangi dua puluh ditambah dua puluh satu!",
         "media": null
       },
@@ -3193,6 +3202,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Diketahui 20 = 2 × 2 × 5 dan 40 = 2 × 2 × 2 × 5. Bagaimanakah bentuk perkalian prima untuk 60?",
+        "html": "<p>Bagaimanakah bentuk perkalian prima untuk <span class=\"math-eq\">60</span>?</p><div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">20</span><span class=\"math-op\">=</span><span class=\"math-rhs\">2 &times; 2 &times; 5</span><span class=\"math-lhs\">40</span><span class=\"math-op\">=</span><span class=\"math-rhs\">2 &times; 2 &times; 2 &times; 5</span><span class=\"math-lhs\">60</span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
         "ttsText": "Dua puluh sama dengan dua kali dua kali lima. Bagaimanakah bentuk perkalian bilangan prima untuk enam puluh?",
         "media": null
       },
@@ -3200,21 +3210,25 @@
         {
           "id": "A",
           "text": "2 × 2 × 5",
+          "html": "<span class=\"math-eq\">2 &times; 2 &times; 5</span>",
           "media": null
         },
         {
           "id": "B",
           "text": "2 × 2 × 2 × 5",
+          "html": "<span class=\"math-eq\">2 &times; 2 &times; 2 &times; 5</span>",
           "media": null
         },
         {
           "id": "C",
           "text": "2 × 2 × 3 × 5",
+          "html": "<span class=\"math-eq\">2 &times; 2 &times; 3 &times; 5</span>",
           "media": null
         },
         {
           "id": "D",
           "text": "2 × 3 × 3 × 5",
+          "html": "<span class=\"math-eq\">2 &times; 3 &times; 3 &times; 5</span>",
           "media": null
         }
       ],
@@ -3356,6 +3370,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Perhatikan contoh arsiran pecahan 1/4 dan 3/4! Berapa pecahan bagian yang diarsir abu-abu pada persegi 3 × 3 di bawah?",
+        "html": "Perhatikan contoh arsiran pecahan <span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span> dan <span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>! Berapa pecahan bagian yang diarsir abu-abu pada persegi <span class=\"math-eq\">3 &times; 3</span> di bawah?",
         "ttsText": "Berapa bagian pecahan yang diarsir abu-abu pada persegi tiga kali tiga di bawah?",
         "media": {
           "type": "image",
@@ -3367,21 +3382,25 @@
         {
           "id": "A",
           "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
           "media": null
         },
         {
           "id": "B",
           "text": "3/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>",
           "media": null
         },
         {
           "id": "C",
           "text": "4/9",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">9</span></span></span>",
           "media": null
         },
         {
           "id": "D",
           "text": "5/9",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">5</span><span class=\"math-den\">9</span></span></span>",
           "media": null
         }
       ],
@@ -3651,6 +3670,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Gunakan cara cepat untuk menghitung: 88 × 5 + 88 × 4 + 88 × 1",
+        "html": "<p>Gunakan cara cepat untuk menghitung:</p><div class=\"math-eq math-block\">88 &times; 5 + 88 &times; 4 + 88 &times; 1</div>",
         "ttsText": "Hitung delapan puluh delapan kali lima ditambah delapan puluh delapan kali empat ditambah delapan puluh delapan kali satu!",
         "media": null
       },

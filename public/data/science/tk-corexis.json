@@ -1,0 +1,867 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-corexis",
+  "subject": "science",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — COREXIS Penyisihan 2026",
+  "subtitle": "COREXIS Competition 2026 TK Paket 5 & 6 (Wujud Benda, Campuran Warna, Hewan, Tumbuhan & Perubahan Wujud)",
+  "questions": [
+    {
+      "id": "sci-corexis-2026-tk-001",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["colors", "observation"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Merah dicampur biru menjadi …",
+        "ttsText": "Warna merah dicampur biru menjadi warna apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Hijau", "media": null },
+        { "id": "B", "text": "Jingga", "media": null },
+        { "id": "C", "text": "Ungu", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ingat warna buah anggur! Warna itu hasil campuran merah dan biru.",
+      "explanation": "Campuran warna primer merah dan biru menghasilkan warna sekunder ungu (pilihan C)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-002",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["colors", "observation"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kuning dicampur merah menjadi …",
+        "ttsText": "Warna kuning dicampur merah menjadi warna apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Jingga", "media": null },
+        { "id": "B", "text": "Cokelat", "media": null },
+        { "id": "C", "text": "Merah muda", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ingat warna buah jeruk atau wortel! Dalam bahasa Indonesia disebut jingga (oranye).",
+      "explanation": "Campuran warna kuning dan merah menghasilkan warna jingga atau oranye (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-003",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["senses", "food"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Air diberi garam terasa …",
+        "ttsText": "Air yang diberi garam rasanya apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Asin", "media": null },
+        { "id": "B", "text": "Pahit", "media": null },
+        { "id": "C", "text": "Manis", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Garam seperti air laut yang rasanya gurih dan asin.",
+      "explanation": "Garam memiliki rasa asin, sehingga air yang dicampur garam terasa asin (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-004",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["senses", "food"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Air diberi gula terasa …",
+        "ttsText": "Air yang diberi gula rasanya apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Asam", "media": null },
+        { "id": "B", "text": "Pahit", "media": null },
+        { "id": "C", "text": "Manis", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Gula dipakai untuk membuat teh atau sirup menjadi enak dan manis.",
+      "explanation": "Gula memiliki rasa manis, sehingga air yang diberi gula terasa manis (pilihan C)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-005",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["matter", "objects", "nature"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda yang terapung di air adalah …",
+        "ttsText": "Manakah benda yang bisa terapung di atas air?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Daun", "media": null },
+        { "id": "B", "text": "Batu", "media": null },
+        { "id": "C", "text": "Besi", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda yang ringan bisa mengapung, sedangkan benda berat seperti batu dan besi tenggelam.",
+      "explanation": "Daun sangat ringan sehingga terapung di permukaan air, sedangkan batu dan besi tenggelam (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-006",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh benda padat adalah …",
+        "ttsText": "Pilih gambar yang merupakan contoh benda padat!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-water.webp",
+            "alt": "Tetesan dan genangan air"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Uap Air",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-steam.webp",
+            "alt": "Kepulan uap air"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Es Batu",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-ice.webp",
+            "alt": "Kubus es batu"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda padat bentuknya tetap, keras, dan bisa dipegang langsung.",
+      "explanation": "Es batu adalah air yang membeku menjadi keras dan berbentuk tetap, sehingga termasuk benda padat (pilihan C)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-007",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh benda cair adalah …",
+        "ttsText": "Pilih gambar yang merupakan contoh benda cair!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-water.webp",
+            "alt": "Tetesan dan genangan air"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Uap Air",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-steam.webp",
+            "alt": "Kepulan uap air"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Es Batu",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-ice.webp",
+            "alt": "Kubus es batu"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda cair bisa mengalir dan membasahi permukaan.",
+      "explanation": "Air dapat mengalir dan mengikuti bentuk wadahnya, sehingga merupakan benda cair (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-008",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Contoh benda gas adalah …",
+        "ttsText": "Pilih gambar yang merupakan contoh benda gas!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-water.webp",
+            "alt": "Tetesan dan genangan air"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Uap Air",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-steam.webp",
+            "alt": "Kepulan uap air"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Es Batu",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p5-ice.webp",
+            "alt": "Kubus es batu"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda gas melayang di udara seperti asap atau uap dari air mendidih.",
+      "explanation": "Uap air berwujud gas yang melayang di udara (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-009",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["weather", "nature"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar berikut menunjukkan bahwa cuaca …",
+        "ttsText": "Gambar matahari bersama awan ini menunjukkan cuaca apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q09-weather.webp",
+          "alt": "Matahari bersinar sebagian tertutup awan"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Cerah", "media": null },
+        { "id": "B", "text": "Berawan", "media": null },
+        { "id": "C", "text": "Cerah berawan", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat gambarnya: ada matahari yang bersinar dan ada awan di depannya.",
+      "explanation": "Gambar matahari yang disertai awan melambangkan cuaca cerah berawan (pilihan C)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-010",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["weather", "nature"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar di bawah menunjukkan kegiatan yang terjadi pada musim …",
+        "ttsText": "Anak-anak membuat boneka salju terjadi pada musim apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q10-snowman.webp",
+          "alt": "Dua anak memakai jaket tebal membuat boneka salju"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Panas", "media": null },
+        { "id": "B", "text": "Gugur", "media": null },
+        { "id": "C", "text": "Dingin", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Salju turun saat udara sangat dingin, dan anak-anak memakai jaket serta syal.",
+      "explanation": "Bermain dan membuat boneka salju terjadi saat musim dingin (pilihan C)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-011",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["animals", "movement"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Binatang di bawah bergerak dengan menggunakan …",
+        "ttsText": "Binatang kupu-kupu pada gambar ini bergerak dengan menggunakan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q11-butterfly.webp",
+          "alt": "Ilustrasi seekor kupu-kupu"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Sayap", "media": null },
+        { "id": "B", "text": "Sirip", "media": null },
+        { "id": "C", "text": "Antena", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kupu-kupu berpindah tempat dengan cara terbang di udara.",
+      "explanation": "Kupu-kupu terbang menggunakan sayapnya (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-012",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["animals", "habitat"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar di bawah adalah rumah dari …",
+        "ttsText": "Gambar sarang yang menggantung di dahan ini adalah rumah dari hewan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q12-beehive.webp",
+          "alt": "Sarang lebah menggantung di ranting pohon"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Lumba-lumba", "media": null },
+        { "id": "B", "text": "Lebah", "media": null },
+        { "id": "C", "text": "Lalat", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan penghasil madu tinggal di sarang yang menggantung di pohon.",
+      "explanation": "Gambar tersebut adalah sarang lebah (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-013",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["animals", "body-parts"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak kaki jerapah adalah …",
+        "ttsText": "Ada berapa banyak kaki jerapah?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "4", "media": null },
+        { "id": "C", "text": "6", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jerapah adalah hewan darat berleher panjang seperti kuda atau sapi yang punya dua kaki depan dan dua kaki belakang.",
+      "explanation": "Jerapah adalah mamalia berkaki 4 (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-014",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["plants", "habitat", "nature"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tumbuhan di bawah hidup di …",
+        "ttsText": "Tumbuhan kaktus pada gambar ini biasa hidup di mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q14-cactus.webp",
+          "alt": "Tanaman kaktus berduri"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Gurun", "media": null },
+        { "id": "B", "text": "Samudera", "media": null },
+        { "id": "C", "text": "Gunung", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kaktus menyimpan air di batangnya agar tahan di tempat yang panas dan kering berpasir.",
+      "explanation": "Kaktus beradaptasi dengan duri dan batang penyimpan air untuk hidup di gurun (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-015",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["plants"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Daun melekat pada …",
+        "ttsText": "Daun pada tumbuhan melekat pada bagian apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Akar", "media": null },
+        { "id": "B", "text": "Bunga", "media": null },
+        { "id": "C", "text": "Batang", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Akar ada di dalam tanah, sedangkan bagian tegak di atas tanah tempat daun tumbuh disebut batang.",
+      "explanation": "Daun tumbuh dan melekat pada batang atau ranting tumbuhan (pilihan C)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-016",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["health", "body-parts", "objects"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar di bawah merupakan alat yang digunakan untuk membersihkan …",
+        "ttsText": "Alat pada gambar ini digunakan untuk memotong dan membersihkan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q16-clipper.webp",
+          "alt": "Gunting pemotong kuku"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Kuku", "media": null },
+        { "id": "B", "text": "Alis", "media": null },
+        { "id": "C", "text": "Rambut", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Alat ini adalah pemotong kuku (nail clipper) yang dipakai pada jari tangan dan kaki.",
+      "explanation": "Gambar tersebut adalah gunting kuku yang digunakan untuk merapikan dan membersihkan kuku (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-017",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["objects", "daily-life"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gambar di bawah merupakan alat yang digunakan untuk merapikan …",
+        "ttsText": "Alat setrika pada gambar ini digunakan untuk merapikan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p5-q17-iron.webp",
+          "alt": "Setrika pakaian"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Pakaian", "media": null },
+        { "id": "B", "text": "Rumah", "media": null },
+        { "id": "C", "text": "Tanaman", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setrika menghasilkan panas untuk melicinkan baju yang kusut.",
+      "explanation": "Setrika digunakan untuk melicinkan dan merapikan pakaian (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-018",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["objects", "daily-life"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu memasak dengan …",
+        "ttsText": "Ibu memasak di dapur menggunakan alat apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Mesin cuci", "media": null },
+        { "id": "B", "text": "Kompor", "media": null },
+        { "id": "C", "text": "Payung", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Alat dapur yang menghasilkan api atau panas untuk memasak makanan.",
+      "explanation": "Kompor digunakan untuk memasak, mesin cuci untuk mencuci baju, dan payung untuk melindungi dari hujan atau panas (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-019",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Air diletakkan di freezer akan …",
+        "ttsText": "Air yang diletakkan di dalam freezer kulkas akan menjadi apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Melebur", "media": null },
+        { "id": "B", "text": "Membeku", "media": null },
+        { "id": "C", "text": "Mencair", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Freezer sangat dingin sehingga air berubah menjadi es batu.",
+      "explanation": "Air yang didinginkan di dalam freezer berubah dari cair menjadi padat (es), proses ini disebut membeku (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-020",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 5 (CC26-I0-L5)"
+      },
+      "topics": ["matter", "observation"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Balon ditiup terus-menerus akan …",
+        "ttsText": "Apa yang terjadi jika balon ditiup terus-menerus sampai terlalu penuh?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Menyusut", "media": null },
+        { "id": "B", "text": "Meletus", "media": null },
+        { "id": "C", "text": "Membeku", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Jika udara terlalu banyak masuk ke balon, karet balon tidak kuat lagi menahannya dan berbunyi 'dor!'.",
+      "explanation": "Tekanan udara yang terlalu besar membuat balon pecah atau meletus (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-021",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 6 (CC26-I0-L6)"
+      },
+      "topics": ["living-things", "animals"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah yang merupakan contoh makhluk hidup?",
+        "ttsText": "Pilih gambar yang merupakan contoh makhluk hidup!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p6-q01-a-backpack.webp",
+            "alt": "Tas sekolah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p6-q01-b-frog.webp",
+            "alt": "Seekor katak"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/corexis-sci-p6-q01-c-clock.webp",
+            "alt": "Jam dinding"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Makhluk hidup bisa bernapas, makan, tumbuh, dan bergerak sendiri seperti hewan.",
+      "explanation": "Katak adalah hewan yang merupakan makhluk hidup, sedangkan tas dan jam adalah benda tak hidup (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-022",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 6 (CC26-I0-L6)"
+      },
+      "topics": ["nature", "daily-life"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Membuang sampah sembarangan dapat menyebabkan …",
+        "ttsText": "Membuang sampah sembarangan dapat menyebabkan bencana apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Tanah gersang", "media": null },
+        { "id": "B", "text": "Banjir", "media": null },
+        { "id": "C", "text": "Gunung meletus", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Sampah dapat menyumbat selokan dan sungai sehingga air hujan meluap.",
+      "explanation": "Sampah yang menyumbat aliran air hujan dapat menyebabkan banjir (pilihan B)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-023",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 6 (CC26-I0-L6)"
+      },
+      "topics": ["plants", "food"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Nasi dihasilkan dari …",
+        "ttsText": "Nasi yang kita makan dihasilkan dari tanaman apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Padi", "media": null },
+        { "id": "B", "text": "Singkong", "media": null },
+        { "id": "C", "text": "Pepaya", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Petani menanam tanaman ini di sawah, lalu digiling menjadi beras dan dimasak menjadi nasi.",
+      "explanation": "Padi diolah menjadi beras, lalu dimasak menjadi nasi (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-024",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 6 (CC26-I0-L6)"
+      },
+      "topics": ["matter", "states-of-matter"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lilin dipanaskan akan …",
+        "ttsText": "Lilin yang dipanaskan akan berubah menjadi apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Mencair", "media": null },
+        { "id": "B", "text": "Membeku", "media": null },
+        { "id": "C", "text": "Menguap", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Saat lilin dinyalakan, batang lilin yang padat meleleh menetes ke bawah.",
+      "explanation": "Lilin yang terkena panas berubah dari padat menjadi cair, disebut mencair (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-025",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 6 (CC26-I0-L6)"
+      },
+      "topics": ["matter", "objects"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kita bisa melihat ikan di dalam akuarium karena akuarium terbuat dari …",
+        "ttsText": "Kita bisa melihat ikan di dalam akuarium karena akuarium terbuat dari bahan apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Kaca", "media": null },
+        { "id": "B", "text": "Kain", "media": null },
+        { "id": "C", "text": "Logam", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pilih bahan yang bening, tembus pandang, dan tahan air.",
+      "explanation": "Kaca bersifat bening (tembus pandang) dan kedap air, sehingga ikan di dalam akuarium dapat terlihat jelas (pilihan A)."
+    },
+    {
+      "id": "sci-corexis-2026-tk-026",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS IPA TK Paket 6 (CC26-I0-L6)"
+      },
+      "topics": ["nature", "objects", "movement"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Agar dapat berputar, benda ini harus …",
+        "ttsText": "Agar kincir angin mainan ini dapat berputar, harus diapakan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/corexis-sci-p6-q20-pinwheel.webp",
+          "alt": "Kincir angin mainan"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Ditanam", "media": null },
+        { "id": "B", "text": "Ditiup", "media": null },
+        { "id": "C", "text": "Dibasahi", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kincir angin bergerak karena dorongan angin.",
+      "explanation": "Kincir angin mainan berputar ketika terkena angin atau ditiup (pilihan B)."
+    }
+  ]
+}

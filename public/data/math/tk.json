@@ -716,6 +716,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "7 + [ ? ] = 11. Angka berapa yang mengisi kotak kosong?",
+        "html": "<p>Angka berapa yang mengisi kotak kosong?</p><div class=\"math-eq math-block\">7 + <span class=\"math-box\">?</span> = 11</div>",
         "ttsText": "Tujuh ditambah berapa supaya hasilnya sebelas?",
         "media": null
       },
@@ -1083,6 +1084,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "[ ? ] - 3 = 4. Angka berapa yang mengisi kotak kosong?",
+        "html": "<p>Angka berapa yang mengisi kotak kosong?</p><div class=\"math-eq math-block\"><span class=\"math-box\">?</span> &minus; 3 = 4</div>",
         "ttsText": "Angka berapa jika dikurangi tiga hasilnya empat?",
         "media": null
       },

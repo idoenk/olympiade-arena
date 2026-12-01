@@ -15,6 +15,7 @@ import shutil
 import struct
 import sys
 from collections import Counter
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
@@ -26,6 +27,84 @@ VALID_LANGS = {"id-ID", "en-US"}
 VALID_TYPES = {"mcq", "sequence", "multi-select"}
 VALID_JOINERS = {"", " "}
 MAX_DIAGRAM_WIDTH = 600
+ALLOWED_RICH_TAGS = {"div", "span", "p", "br", "sup", "sub", "b", "strong", "i", "em"}
+VOID_RICH_TAGS = {"br"}
+ALLOWED_RICH_CLASSES = {
+    "math-eq",
+    "math-block",
+    "math-var",
+    "math-sqrt",
+    "math-radicand",
+    "math-frac",
+    "math-num",
+    "math-den",
+    "math-sym-grid",
+    "math-align",
+    "math-lhs",
+    "math-op",
+    "math-rhs",
+    "math-box",
+}
+
+
+class _RichHtmlValidator(HTMLParser):
+    def __init__(self, ctx: str, errors: list[str]) -> None:
+        super().__init__(convert_charrefs=True)
+        self.ctx = ctx
+        self.errors = errors
+        self.stack: list[str] = []
+
+    def _check_attrs(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        for attr_name, attr_val in attrs:
+            if attr_name != "class":
+                self.errors.append(f"{self.ctx}: disallowed attribute '{attr_name}' on <{tag}>")
+                continue
+            tokens = (attr_val or "").split()
+            for tok in tokens:
+                if tok not in ALLOWED_RICH_CLASSES:
+                    self.errors.append(f"{self.ctx}: disallowed class '{tok}' on <{tag}>")
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        t = tag.lower()
+        if t not in ALLOWED_RICH_TAGS:
+            self.errors.append(f"{self.ctx}: disallowed HTML tag <{tag}>")
+            return
+        self._check_attrs(t, attrs)
+        if t not in VOID_RICH_TAGS:
+            self.stack.append(t)
+
+    def handle_startendtag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        t = tag.lower()
+        if t not in ALLOWED_RICH_TAGS:
+            self.errors.append(f"{self.ctx}: disallowed HTML tag <{tag}/>")
+            return
+        self._check_attrs(t, attrs)
+
+    def handle_endtag(self, tag: str) -> None:
+        t = tag.lower()
+        if t not in ALLOWED_RICH_TAGS:
+            return
+        if t in VOID_RICH_TAGS:
+            self.errors.append(f"{self.ctx}: unexpected closing tag </{tag}> for void element")
+            return
+        if not self.stack or self.stack[-1] != t:
+            expected = f"</{self.stack[-1]}>" if self.stack else "none"
+            self.errors.append(f"{self.ctx}: mismatched closing tag </{tag}> (expected {expected})")
+            return
+        self.stack.pop()
+
+
+def validate_rich_html(html_val: Any, ctx: str, errors: list[str]) -> None:
+    if html_val is None:
+        return
+    if not isinstance(html_val, str) or not html_val.strip():
+        errors.append(f"{ctx}: html must be a non-empty string when present")
+        return
+    parser = _RichHtmlValidator(ctx, errors)
+    parser.feed(html_val)
+    parser.close()
+    if parser.stack:
+        errors.append(f"{ctx}: unclosed HTML tag(s): {', '.join(f'<{t}>' for t in parser.stack)}")
 
 
 def read_webp_dimensions(path: Path) -> tuple[int, int]:
@@ -168,6 +247,8 @@ def validate_shard_data(
                 errors.append(f"{qctx}: prompt.text must be a non-empty string")
             if not isinstance(ptts, str) or not ptts.strip():
                 errors.append(f"{qctx}: prompt.ttsText must be a non-empty string")
+            if "html" in prompt:
+                validate_rich_html(prompt.get("html"), f"{qctx}.prompt.html", errors)
             passage = prompt.get("passage")
             if passage is not None:
                 if not isinstance(passage, dict):
@@ -210,6 +291,8 @@ def validate_shard_data(
                     has_text = isinstance(otext, str) and bool(otext.strip())
                     if not has_text and omedia is None:
                         errors.append(f"{octx}: option must have non-empty text or media")
+                    if "html" in opt:
+                        validate_rich_html(opt.get("html"), f"{octx}.html", errors)
                     validate_media(omedia, octx, errors, checked_assets)
 
             if qtype == "mcq":

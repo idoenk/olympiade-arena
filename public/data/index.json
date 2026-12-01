@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "a5a1e799223c",
-  "totalQuestions": 1009,
-  "totalShards": 24,
+  "contentHash": "fbbf662fac6b",
+  "totalQuestions": 1085,
+  "totalShards": 27,
   "subjects": {
     "english": {
-      "questionCount": 261,
-      "shardCount": 6,
+      "questionCount": 291,
+      "shardCount": 7,
       "gradeBands": [
         "tk",
         "sd-1",
@@ -14,6 +14,7 @@
       ],
       "competitions": [
         "CEO",
+        "COREXIS",
         "JSO",
         "KMSI",
         "KOALA",
@@ -21,8 +22,8 @@
       ]
     },
     "math": {
-      "questionCount": 497,
-      "shardCount": 12,
+      "questionCount": 517,
+      "shardCount": 13,
       "gradeBands": [
         "tk",
         "sd-1",
@@ -30,6 +31,7 @@
       ],
       "competitions": [
         "CEO",
+        "COREXIS",
         "JSO",
         "KMSI",
         "KOALA",
@@ -39,8 +41,8 @@
       ]
     },
     "science": {
-      "questionCount": 251,
-      "shardCount": 6,
+      "questionCount": 277,
+      "shardCount": 7,
       "gradeBands": [
         "tk",
         "sd-1",
@@ -48,6 +50,7 @@
       ],
       "competitions": [
         "CEO",
+        "COREXIS",
         "JSO",
         "KMSI",
         "KOALA",
@@ -133,6 +136,46 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "id": "english/tk-corexis",
+      "shardId": "tk-corexis",
+      "subject": "english",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — COREXIS Penyisihan 2026",
+      "subtitle": "COREXIS Competition 2026 TK Paket 5 & 6 (Alphabet, Greetings, Actions, Shapes, Fruits, Animals & Classroom)",
+      "path": "./data/english/tk-corexis.json",
+      "questionCount": 30,
+      "competitions": [
+        "COREXIS"
+      ],
+      "topics": [
+        "adjectives",
+        "alphabet",
+        "animals",
+        "colors",
+        "conversation",
+        "daily-life",
+        "food",
+        "fruits",
+        "greetings",
+        "home",
+        "nature",
+        "objects",
+        "ordering",
+        "places",
+        "senses",
+        "shapes",
+        "spelling",
+        "vehicles",
+        "verbs",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2
       ]
     },
     {
@@ -330,6 +373,38 @@
         "patterns",
         "subtraction",
         "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/tk-corexis",
+      "shardId": "tk-corexis",
+      "subject": "math",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — COREXIS Penyisihan 2026",
+      "subtitle": "COREXIS Competition 2026 TK Paket 6 (Pola Gambar, Deret Bilangan, Bangun Datar & Aljabar Sederhana)",
+      "path": "./data/math/tk-corexis.json",
+      "questionCount": 20,
+      "competitions": [
+        "COREXIS"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "counting",
+        "geometry",
+        "logic",
+        "multiplication",
+        "numbers",
+        "observation",
+        "patterns",
+        "shapes",
+        "subtraction"
       ],
       "difficulties": [
         1,
@@ -742,6 +817,42 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "id": "science/tk-corexis",
+      "shardId": "tk-corexis",
+      "subject": "science",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — COREXIS Penyisihan 2026",
+      "subtitle": "COREXIS Competition 2026 TK Paket 5 & 6 (Wujud Benda, Campuran Warna, Hewan, Tumbuhan & Perubahan Wujud)",
+      "path": "./data/science/tk-corexis.json",
+      "questionCount": 26,
+      "competitions": [
+        "COREXIS"
+      ],
+      "topics": [
+        "animals",
+        "body-parts",
+        "colors",
+        "daily-life",
+        "food",
+        "habitat",
+        "health",
+        "living-things",
+        "matter",
+        "movement",
+        "nature",
+        "objects",
+        "observation",
+        "plants",
+        "senses",
+        "states-of-matter",
+        "weather"
+      ],
+      "difficulties": [
+        1
       ]
     },
     {

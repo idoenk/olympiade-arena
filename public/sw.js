@@ -2,8 +2,8 @@
  * Uses relative URLs resolved against self.registration.scope so deployments
  * work identically on localhost and GitHub Pages subpaths.
  */
-const CACHE_NAME = "olympiad-arena-v11";
-const DATA_CACHE = "olympiad-arena-data-v8";
+const CACHE_NAME = "olympiad-arena-v13";
+const DATA_CACHE = "olympiad-arena-data-v10";
 
 const SHELL_ASSETS = [
   "./",

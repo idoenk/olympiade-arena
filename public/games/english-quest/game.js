@@ -94,7 +94,7 @@ async function startShard(shardMeta) {
     mastery: player.mastery || {}
   });
 
-  $("stageTitle").textContent = shardMeta.title;
+  $("stageCrumb").innerHTML = `<span class="crumb-subj">English Island Quest</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
   showScreen("gameScreen");
   updateToolbarLabels();
 

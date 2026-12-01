@@ -22,6 +22,7 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | --- | --- | --- | --- | ---: | ---: |
 | Math | `public/data/math/tk.json` | TK A & TK B | CEO | 30 | 21 WebP |
 | Math | `public/data/math/tk-ceo-final.json` | TK (Final) | CEO | 43 | 20 WebP |
+| Math | `public/data/math/tk-corexis.json` | TK (Penyisihan 2026) | COREXIS | 20 | 15 WebP |
 | Math | `public/data/math/tk-jso-final.json` | TK (Final Provinsi) | JSO | 25 | 0 WebP |
 | Math | `public/data/math/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 40 | 19 WebP |
 | Math | `public/data/math/tk-seamo.json` | TK (Paper K 2023–2025) | SEAMO | 44 | 63 WebP |
@@ -34,17 +35,19 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | Math | `public/data/math/sd-1-2-ycm.json` | SD Kelas 1–2 (Penyisihan) | YCM | 70 | 42 WebP |
 | Science | `public/data/science/tk.json` | TK | YCM | 30 | 31 WebP |
 | Science | `public/data/science/tk-ceo.json` | TK A/B & Final | CEO | 86 | 110 WebP |
+| Science | `public/data/science/tk-corexis.json` | TK (Penyisihan 2026) | COREXIS | 26 | 14 WebP |
 | Science | `public/data/science/tk-jso-final.json` | TK (Final Provinsi) | JSO | 19 | 33 WebP |
 | Science | `public/data/science/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 30 | 31 WebP |
 | Science | `public/data/science/sd-1.json` | SD Kelas 1 | CEO | 36 | 6 WebP |
 | Science | `public/data/science/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Mock Test) | KOALA | 50 | 34 WebP |
 | English | `public/data/english/tk.json` | TK | YCM | 30 | 63 WebP |
 | English | `public/data/english/tk-ceo.json` | TK A/B & Final | CEO | 89 | 98 WebP |
+| English | `public/data/english/tk-corexis.json` | TK (Penyisihan 2026) | COREXIS | 30 | 27 WebP |
 | English | `public/data/english/tk-jso-final.json` | TK (Final Provinsi) | JSO | 25 | 18 WebP |
 | English | `public/data/english/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 30 | 46 WebP |
 | English | `public/data/english/sd-1.json` | SD Kelas 1 | CEO | 37 | 10 WebP |
 | English | `public/data/english/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Trial) | KOALA | 50 | 18 WebP |
-| **Total** | **24 shards** | — | — | **1009** | **983 WebP** |
+| **Total** | **27 shards** | — | — | **1085** | **1039 WebP** |
 
 ## Project Structure
 

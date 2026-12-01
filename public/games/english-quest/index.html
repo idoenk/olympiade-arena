@@ -117,6 +117,7 @@
 
     .quest-bar {
       width: 100%;
+      max-width: 780px;
       background: rgba(255, 255, 255, 0.9);
       border: 3px solid #ffffff;
       border-radius: 20px;
@@ -129,13 +130,33 @@
       box-shadow: 0 6px 16px rgba(15, 75, 80, 0.2);
     }
 
+    .stage-crumb {
+      color: #ffffff;
+      text-shadow: 0 1px 3px rgba(15, 41, 51, 0.45);
+    }
+
+    .stage-crumb .crumb-subj {
+      color: #fef08a;
+    }
+
     .trail-card {
       width: 100%;
+      max-width: 780px;
       background: rgba(255, 255, 255, 0.88);
       border: 3px solid #ffffff;
       border-radius: 20px;
       padding: 11px 14px;
       box-shadow: 0 6px 16px rgba(15, 75, 80, 0.18);
+    }
+
+    .hud {
+      width: 100%;
+      max-width: 780px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
     .trail-head {
@@ -234,17 +255,16 @@
     <div class="quest-wrap">
       <div class="quest-bar">
         <div class="oa-row">
+          <a class="oa-gh" href="../../index.html" aria-label="Hub" title="Hub">🏠</a>
           <button type="button" class="oa-gh" id="backMapBtn">🗺️ Peta</button>
-          <a class="oa-gh" href="../../index.html">🏠 Hub</a>
-          <strong id="stageTitle" style="color:#0f5132;font-size:15px">English Quest</strong>
         </div>
         <div class="oa-row">
-          <span class="hearts" id="heartsHud"></span>
-          <span class="score-badge" id="scoreHud">Skor 0</span>
           <button type="button" class="oa-gh" id="speedBtn" title="Kecepatan suara">⚡ 1.0x</button>
           <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
         </div>
       </div>
+
+      <div class="stage-crumb" id="stageCrumb"></div>
 
       <div class="trail-card">
         <div class="trail-head">
@@ -252,6 +272,11 @@
           <span>💎 Menuju Permata Pulau!</span>
         </div>
         <div class="stones" id="stonesBar"></div>
+      </div>
+
+      <div class="hud">
+        <span class="hearts" id="heartsHud" aria-label="Nyawa"></span>
+        <span class="score-badge" id="scoreHud">Skor 0</span>
       </div>
 
       <div class="oa-qcard">
@@ -271,7 +296,7 @@
         </div>
 
         <div class="oa-qhead">
-          <p class="oa-qtxt" id="qtxt"></p>
+          <div class="oa-qtxt" id="qtxt"></div>
           <div class="oa-qtools">
             <button type="button" class="oa-tbtn spk" id="spkBtn" aria-label="Listen to question" title="Listen to question">🔊</button>
             <button type="button" class="oa-tbtn hint" id="hintBtn" aria-label="Show hint" title="Hint">💡</button>

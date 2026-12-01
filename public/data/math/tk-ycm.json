@@ -1129,6 +1129,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "12 + a = 20. Berapakah nilai a?",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">12 + <span class=\"math-var\">a</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">20</span><span class=\"math-lhs\"><span class=\"math-var\">a</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
         "ttsText": "Dua belas ditambah a sama dengan dua puluh. Berapakah nilai a?",
         "media": null
       },
@@ -1172,6 +1173,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "b − 6 = 8. Berapakah nilai b?",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\"><span class=\"math-var\">b</span> &minus; 6</span><span class=\"math-op\">=</span><span class=\"math-rhs\">8</span><span class=\"math-lhs\"><span class=\"math-var\">b</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
         "ttsText": "b dikurangi enam sama dengan delapan. Berapakah nilai b?",
         "media": null
       },
@@ -1215,6 +1217,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "18 − c = 13. Berapakah nilai c?",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">18 &minus; <span class=\"math-var\">c</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">13</span><span class=\"math-lhs\"><span class=\"math-var\">c</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
         "ttsText": "Delapan belas dikurangi c sama dengan tiga belas. Berapakah nilai c?",
         "media": null
       },
@@ -1259,6 +1262,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Perhatikan urutan bilangan pada buah apel: a, 3, b, 5. Berapakah nilai a + b?",
+        "html": "Perhatikan urutan bilangan pada buah apel: <span class=\"math-eq\"><span class=\"math-var\">a</span>, 3, <span class=\"math-var\">b</span>, 5</span>. Berapakah nilai <span class=\"math-eq\"><span class=\"math-var\">a</span> + <span class=\"math-var\">b</span></span>?",
         "ttsText": "Temukan angka a dan b pada urutan apel, lalu hitung a ditambah b!",
         "media": {
           "type": "image",
@@ -1307,6 +1311,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Perhatikan urutan bilangan pada buah apel: a, 3, b, 5. Berapakah nilai b − a?",
+        "html": "Perhatikan urutan bilangan pada buah apel: <span class=\"math-eq\"><span class=\"math-var\">a</span>, 3, <span class=\"math-var\">b</span>, 5</span>. Berapakah nilai <span class=\"math-eq\"><span class=\"math-var\">b</span> &minus; <span class=\"math-var\">a</span></span>?",
         "ttsText": "Temukan angka a dan b pada urutan apel, lalu hitung b dikurangi a!",
         "media": {
           "type": "image",

@@ -530,6 +530,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Diketahui: ⊞ + ⊞ + ⊞ = 6. Nilai dari ⊞ adalah ...",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">&#8862; + &#8862; + &#8862;</span><span class=\"math-op\">=</span><span class=\"math-rhs\">6</span><span class=\"math-lhs\">&#8862;</span><span class=\"math-op\">=</span><span class=\"math-rhs\"><span class=\"math-box\"></span></span></div></div>",
         "ttsText": "Tiga kotak dijumlahkan sama dengan enam. Berapakah nilai satu kotak?",
         "media": null
       },
@@ -1478,6 +1479,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "3B adalah bilangan dua angka (puluhannya 3, satuannya B). Jika 3B + 42 = 80, nilai B adalah ...",
+        "html": "<p><span class=\"math-eq\">3<span class=\"math-var\">B</span></span> adalah bilangan dua angka (puluhannya 3, satuannya <span class=\"math-eq\"><span class=\"math-var\">B</span></span>).</p><div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">3<span class=\"math-var\">B</span> + 42</span><span class=\"math-op\">=</span><span class=\"math-rhs\">80</span><span class=\"math-lhs\"><span class=\"math-var\">B</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
         "ttsText": "Bilangan dua angka 3B ditambah 42 sama dengan 80. Berapakah angka satuan B?",
         "media": null
       },
@@ -2859,6 +2861,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Lebar persegi panjang pada gambar adalah 6 cm dan panjangnya p = 2 × l. Keliling persegi panjang tersebut adalah ...",
+        "html": "Lebar persegi panjang pada gambar adalah <span class=\"math-eq\">6 cm</span> dan panjangnya <span class=\"math-eq\"><span class=\"math-var\">p</span> = 2 &times; <span class=\"math-var\">l</span></span>. Keliling persegi panjang tersebut adalah &hellip;",
         "ttsText": "Lebar persegi panjang 6 sentimeter dan panjangnya dua kali lebar. Berapa kelilingnya?",
         "media": {
           "type": "image",
@@ -2911,6 +2914,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Dengan lebar 6 cm dan panjang p = 2 × l, luas persegi panjang pada gambar adalah ...",
+        "html": "Dengan lebar <span class=\"math-eq\">6 cm</span> dan panjang <span class=\"math-eq\"><span class=\"math-var\">p</span> = 2 &times; <span class=\"math-var\">l</span></span>, luas persegi panjang pada gambar adalah &hellip;",
         "ttsText": "Lebar persegi panjang 6 sentimeter dan panjangnya 12 sentimeter. Berapa luasnya?",
         "media": {
           "type": "image",
@@ -3112,6 +3116,7 @@
       "lang": "id-ID",
       "prompt": {
         "text": "Diketahui ⊞ + ⊠ = 7, dan ⊞ + ⊞ + ⊠ + ⊠ + ⊠ = 16. Nilai dari ⊠ adalah ...",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">&#8862; + &#8864;</span><span class=\"math-op\">=</span><span class=\"math-rhs\">7</span><span class=\"math-lhs\">&#8862; + &#8862; + &#8864; + &#8864; + &#8864;</span><span class=\"math-op\">=</span><span class=\"math-rhs\">16</span><span class=\"math-lhs\">&#8864;</span><span class=\"math-op\">=</span><span class=\"math-rhs\"><span class=\"math-box\"></span></span></div></div>",
         "ttsText": "Jika satu kotak tambah satu silang sama dengan 7, dan dua kotak tambah tiga silang sama dengan 16, berapakah nilai silang?",
         "media": null
       },

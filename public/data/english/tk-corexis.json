@@ -1,0 +1,1031 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-corexis",
+  "subject": "english",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — COREXIS Penyisihan 2026",
+  "subtitle": "COREXIS Competition 2026 TK Paket 5 & 6 (Alphabet, Greetings, Actions, Shapes, Fruits, Animals & Classroom)",
+  "questions": [
+    {
+      "id": "eng-corexis-2026-tk-001",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["alphabet", "ordering"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What letter comes right after the letter U?",
+        "ttsText": "What letter comes right after the letter U?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q01-letters.webp",
+          "alt": "Letter sequence U, blank, W"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "S", "media": null },
+        { "id": "B", "text": "T", "media": null },
+        { "id": "C", "text": "V", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Nyanyikan urutan huruf: ... S, T, U, ..., W!",
+      "explanation": "In the alphabet order S, T, U, V, W, the letter right after U is V (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-002",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["spelling", "animals", "vocabulary"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The missing letters to complete this word are …",
+        "ttsText": "What are the missing letters to complete the animal word W A blank R blank S?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q02-walrus.webp",
+          "alt": "Walrus illustration with text WA_R_S"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "U and L", "media": null },
+        { "id": "B", "text": "L and U", "media": null },
+        { "id": "C", "text": "R and E", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan bertaring di laut dingin ini bernama WALRUS. Huruf apa yang hilang di WA_R_S?",
+      "explanation": "The animal is a WALRUS (W-A-L-R-U-S), so the missing letters are L and U (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-003",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["alphabet", "animals", "vocabulary"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these animals starts with the letter \"C\"?",
+        "ttsText": "Which of these animals starts with the letter C?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q03-a-sheep.webp",
+            "alt": "Sheep"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q03-b-cockroach.webp",
+            "alt": "Cockroach"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q03-c-horse.webp",
+            "alt": "Horse"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "A adalah sheep (S), B adalah cockroach / kecoak (C), dan C adalah horse / pony (H/P).",
+      "explanation": "Cockroach starts with the letter C, while sheep starts with S and horse starts with H (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-004",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["greetings", "daily-life"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When you meet your teacher at 8.00 AM, what do you say to greet them?",
+        "ttsText": "When you meet your teacher at 8 o'clock in the morning, what do you say to greet them?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Good Day", "media": null },
+        { "id": "B", "text": "Good Morning", "media": null },
+        { "id": "C", "text": "Good Bye", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Pukul 8.00 AM adalah pagi hari. Sapaan selamat pagi dalam bahasa Inggris adalah Good Morning.",
+      "explanation": "At 8.00 AM (in the morning), we greet our teacher by saying 'Good Morning' (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-005",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["greetings", "conversation"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "\"Hello! My name is Ceysia.\"\nWhat are you doing when you say this to your friends?",
+        "ttsText": "Hello! My name is Ceysia. What are you doing when you say this to your friends?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Saying Thank you", "media": null },
+        { "id": "B", "text": "Introducing yourself", "media": null },
+        { "id": "C", "text": "Giving advice", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'My name is ...' artinya 'Nama saya ...', yaitu saat kita memperkenalkan diri.",
+      "explanation": "Saying 'Hello! My name is Ceysia' means you are introducing yourself (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-006",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["greetings", "conversation"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Anna: \"Alright, take care!\"\nMia: \"Thanks! …\"\nAnna: \"Bye-bye!\"\nWhat suitable sentence completes the dialogue?",
+        "ttsText": "Anna says: Alright, take care! Mia says: Thanks, blank! Anna says: Bye-bye! What suitable sentence completes the dialogue?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Good day", "media": null },
+        { "id": "B", "text": "Good bye", "media": null },
+        { "id": "C", "text": "Good night", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mereka sedang berpamitan ('take care' dan 'bye-bye'). Ucapan selamat tinggal adalah Good bye.",
+      "explanation": "When saying farewell ('take care', 'bye-bye'), the matching response is 'Good bye' (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-007",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["verbs", "daily-life", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture!\nMessi and Gavi always … together every morning.",
+        "ttsText": "Look at the picture! Messi and Gavi always blank together every morning.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q07-running.webp",
+          "alt": "Two boys running together outdoors"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Sit", "media": null },
+        { "id": "B", "text": "Run", "media": null },
+        { "id": "C", "text": "Dance", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kedua anak di gambar sedang berlari. Bahasa Inggris berlari adalah 'run'.",
+      "explanation": "The picture shows two boys running, so the correct verb is 'Run' (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-008",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["verbs", "daily-life", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture!\nFernandez likes to …\nHe needs a piece of paper and a pencil to do it.",
+        "ttsText": "Look at the picture! Fernandez likes to blank. He needs a piece of paper and a pencil to do it.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q08-writing.webp",
+          "alt": "Boy writing on paper with a pencil"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Eat", "media": null },
+        { "id": "B", "text": "Sleep", "media": null },
+        { "id": "C", "text": "Write", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Memakai kertas (paper) dan pensil (pencil) untuk menulis. Menulis dalam bahasa Inggris adalah 'write'.",
+      "explanation": "Using paper and a pencil to put words or lines down is 'Write' (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-009",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["colors", "nature"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Grass is …",
+        "ttsText": "What color is grass?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Sky blue", "media": null },
+        { "id": "B", "text": "Soft green", "media": null },
+        { "id": "C", "text": "Dark yellow", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Grass' artinya rumput. Rumput berwarna hijau ('green').",
+      "explanation": "Grass is green, so the correct answer is 'Soft green' (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-010",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["shapes", "objects"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the shape of the whiteboard?",
+        "ttsText": "What is the shape of the whiteboard?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q10-whiteboard.webp",
+          "alt": "Four-sided whiteboard on a stand"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Circle", "media": null },
+        { "id": "B", "text": "Square", "media": null },
+        { "id": "C", "text": "Triangle", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Papan tulis memiliki 4 sisi kotak (bukan lingkaran 'circle' dan bukan segitiga 'triangle').",
+      "explanation": "The whiteboard has 4 straight sides and 4 corners, matching 'Square' among the choices (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-011",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["fruits", "colors", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A fruit that has the same name as its color is …",
+        "ttsText": "Which fruit has the same name as its color?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q11-a-orange.webp",
+            "alt": "Oranges"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q11-b-coconut.webp",
+            "alt": "Coconuts"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q11-c-strawberry.webp",
+            "alt": "Strawberry"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah jeruk dalam bahasa Inggris adalah 'orange', sama dengan nama warnanya!",
+      "explanation": "An orange is both a fruit and a color (option A)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-012",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["fruits", "colors", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am yellow and long. Peel my skin to eat me! What am I?",
+        "ttsText": "I am yellow and long. Peel my skin to eat me! What am I?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Pumpkin", "media": null },
+        { "id": "B", "text": "Grapes", "media": null },
+        { "id": "C", "text": "Banana", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Buah berwarna kuning ('yellow'), panjang ('long'), dan dikupas kulitnya ('peel') adalah pisang.",
+      "explanation": "A banana is yellow, long, and peeled before eating (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-013",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["animals", "senses", "vocabulary"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "An … is known to have the sharpest eyes.",
+        "ttsText": "An blank is known to have the sharpest eyes.",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Eagle", "media": null },
+        { "id": "B", "text": "Elephant", "media": null },
+        { "id": "C", "text": "Eel", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hewan yang terkenal memiliki penglihatan paling tajam dari langit adalah burung elang ('eagle').",
+      "explanation": "Eagles are famous for their extremely sharp eyesight (option A)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-014",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["colors", "nature"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Let's color a happy sun! Which crayon is the perfect match?",
+        "ttsText": "Let's color a happy sun! Which crayon is the perfect match?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Sky blue", "media": null },
+        { "id": "B", "text": "Yellow", "media": null },
+        { "id": "C", "text": "Red", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Sun' artinya matahari. Matahari biasanya diwarnai kuning ('yellow').",
+      "explanation": "A bright sun is colored yellow (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-015",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["food", "nature", "vocabulary"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which part of spinach can we eat?",
+        "ttsText": "Which part of spinach can we eat?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Roots", "media": null },
+        { "id": "B", "text": "Seeds", "media": null },
+        { "id": "C", "text": "Leaves", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Spinach' adalah sayur bayam. Bagian bayam yang dimakan adalah daunnya ('leaves').",
+      "explanation": "Spinach is a leafy vegetable, so we eat its leaves (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-016",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["animals", "places", "nature"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture!\nAn owl can fly high in the sky. Where does he live when he wants to sleep?",
+        "ttsText": "Look at the picture! An owl can fly high in the sky. Where does he live when he wants to sleep?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q16-owl.webp",
+          "alt": "Owl sleeping on a tree branch at night"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "In the bedroom", "media": null },
+        { "id": "B", "text": "In the classroom", "media": null },
+        { "id": "C", "text": "In the tree", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat gambar burung hantu ('owl') yang sedang tidur di dahan pohon ('tree').",
+      "explanation": "Owls live and sleep in trees, as shown in the picture (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-017",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["animals", "verbs", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Bunny wants to eat a crunchy orange carrot on the high table. It … to get it.",
+        "ttsText": "Bunny wants to eat a crunchy orange carrot on the high table. It blank to get it.",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Hops", "media": null },
+        { "id": "B", "text": "Swims", "media": null },
+        { "id": "C", "text": "Sleeps", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Kelinci ('bunny') bergerak dengan cara melompat ('hops').",
+      "explanation": "Bunnies hop to jump up and reach things (option A)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-018",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["objects", "places", "home"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What doesn't belong in the classroom?",
+        "ttsText": "What doesn't belong in the classroom?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q18-a-bag-book.webp",
+            "alt": "School backpack, book, and ruler"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q18-b-stationery.webp",
+            "alt": "Scissors, notebook, pencil, sharpener, and eraser"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q18-c-phone-bed.webp",
+            "alt": "Telephone and bed"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari benda yang BUKAN untuk ruang kelas ('classroom'). Tempat tidur ada di kamar tidur!",
+      "explanation": "A bed and home telephone belong at home, not in a school classroom (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-019",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["objects", "daily-life"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Dave wants to make lines. He needs a …",
+        "ttsText": "Dave wants to make lines. He needs a ...",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q19-a-ruler.webp",
+            "alt": "Ruler"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q19-b-sharpener.webp",
+            "alt": "Pencil sharpener"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p5-q19-c-lunchbox.webp",
+            "alt": "Lunchbox"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Make lines' artinya membuat garis. Kita memakai penggaris ('ruler') untuk membuat garis lurus.",
+      "explanation": "We use a ruler (option A) to draw straight lines."
+    },
+    {
+      "id": "eng-corexis-2026-tk-020",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 5 (CC26-E0-L5)"
+      },
+      "topics": ["objects", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture! What is it?",
+        "ttsText": "Look at the picture! What is it?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p5-q20-paintbrush.webp",
+          "alt": "Paint brush"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Palette", "media": null },
+        { "id": "B", "text": "Paint brush", "media": null },
+        { "id": "C", "text": "Canvas", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Gambar tersebut adalah kuas lukis. Dalam bahasa Inggris disebut 'paint brush'.",
+      "explanation": "The picture shows a paint brush used for painting (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-021",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["alphabet", "fruits", "vocabulary"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these fruits does NOT start with the letter A?",
+        "ttsText": "Which of these fruits does not start with the letter A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p6-q06-a-avocado.webp",
+            "alt": "Avocado"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p6-q06-b-apricot.webp",
+            "alt": "Apricot"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p6-q06-c-jackfruit.webp",
+            "alt": "Jackfruit"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "A adalah Avocado (A), B adalah Apricot (A), sedangkan C adalah Jackfruit / nangka (huruf J).",
+      "explanation": "Avocado and apricot start with A, while jackfruit starts with the letter J (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-022",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["fruits", "colors", "adjectives"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Meghan wants to eat a red, crunchy fruit. What is it?",
+        "ttsText": "Meghan wants to eat a red, crunchy fruit. What is it?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p6-q07-a-banana.webp",
+            "alt": "Banana"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p6-q07-b-starfruit.webp",
+            "alt": "Starfruit"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/corexis-eng-p6-q07-c-apple.webp",
+            "alt": "Apples"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari buah berwarna merah ('red') dan renyah ('crunchy') saat digigit, yaitu apel!",
+      "explanation": "An apple is red and crunchy, whereas bananas and starfruits are yellow or green (option C)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-023",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["animals", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A baby duck who loves to \"Quack, quack!\" is called a …",
+        "ttsText": "A baby duck who loves to say quack quack is called a ...",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Chick", "media": null },
+        { "id": "B", "text": "Duckling", "media": null },
+        { "id": "C", "text": "Bunny", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "'Baby duck' adalah anak bebek. Dalam bahasa Inggris, anak bebek disebut 'duckling'.",
+      "explanation": "A baby duck is called a duckling (chick is a baby chicken, bunny is a baby rabbit) (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-024",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["shapes", "fruits"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What does a watermelon wedge look like?",
+        "ttsText": "What shape does a watermelon wedge look like?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p6-q09-watermelon.webp",
+          "alt": "Triangular slice of watermelon"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Triangle", "media": null },
+        { "id": "B", "text": "Circle", "media": null },
+        { "id": "C", "text": "Square", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Potongan semangka punya 3 sisi dan 3 sudut seperti segitiga ('triangle').",
+      "explanation": "A watermelon slice has three sides and looks like a triangle (option A)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-025",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["objects", "colors", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am colorful. I can color paper. What am I?",
+        "ttsText": "I am colorful. I can color paper. What am I?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Ruler", "media": null },
+        { "id": "B", "text": "Crayons", "media": null },
+        { "id": "C", "text": "Table", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Benda warna-warni ('colorful') yang dipakai mewarnai kertas adalah krayon ('crayons').",
+      "explanation": "Crayons are colorful tools used to color paper (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-026",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["animals", "verbs", "nature"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Duck lives in the pond. Duck has two wings. What does Duck do in the water?",
+        "ttsText": "Duck lives in the pond. Duck has two wings. What does Duck do in the water?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Swim", "media": null },
+        { "id": "B", "text": "Run", "media": null },
+        { "id": "C", "text": "Eat", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Di dalam air ('in the water'), bebek bergerak dengan cara berenang ('swim').",
+      "explanation": "Ducks swim in the water of a pond (option A)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-027",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["animals", "colors"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Zebras look like they are wearing cute pajamas. What two colors are on a zebra's coat?",
+        "ttsText": "Zebras look like they are wearing cute pajamas. What two colors are on a zebra's coat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/corexis-eng-p6-q15-zebra.webp",
+          "alt": "Striped zebra"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Blue and yellow", "media": null },
+        { "id": "B", "text": "Black and white", "media": null },
+        { "id": "C", "text": "Pink and green", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Zebra memiliki belang dua warna: hitam ('black') dan putih ('white').",
+      "explanation": "A zebra's striped coat is black and white (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-028",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["shapes", "vehicles", "verbs"],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Imagine a wheel on a toy car. What shape is it, and what does it do?",
+        "ttsText": "Imagine a wheel on a toy car. What shape is it, and what does it do?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "It is a square and it slides", "media": null },
+        { "id": "B", "text": "It is a circle and it rolls", "media": null },
+        { "id": "C", "text": "It is a triangle and it jumps", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Roda ('wheel') mobil mainan berbentuk lingkaran ('circle') dan bisa menggelinding ('rolls').",
+      "explanation": "A wheel is shaped like a circle so that it can roll smoothly (option B)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-029",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["verbs", "food", "daily-life"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Mona and Dara … fruits into the juicer to make smoothies.",
+        "ttsText": "Mona and Dara blank fruits into the juicer to make smoothies.",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Put", "media": null },
+        { "id": "B", "text": "Drink", "media": null },
+        { "id": "C", "text": "Eat", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Untuk membuat jus, kita memasukkan ('put') buah ke dalam juicer.",
+      "explanation": "We 'put' fruits into the juicer to blend them into smoothies (option A)."
+    },
+    {
+      "id": "eng-corexis-2026-tk-030",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Bahasa Inggris TK Paket 6 (CC26-E0-L6)"
+      },
+      "topics": ["animals", "vocabulary"],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A bird that can copy your words and talk to you is a …",
+        "ttsText": "A bird that can copy your words and talk to you is a ...",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Owl", "media": null },
+        { "id": "B", "text": "Parrot", "media": null },
+        { "id": "C", "text": "Canary", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Burung yang pintar menirukan suara ucapan manusia adalah burung beo/kakaktua ('parrot').",
+      "explanation": "Parrots are famous for copying human speech and talking (option B)."
+    }
+  ]
+}

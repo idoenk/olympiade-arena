@@ -43,6 +43,75 @@ export function escapeHtml(text) {
   })[ch]);
 }
 
+export const ALLOWED_MATH_TAGS = new Set([
+  "div",
+  "span",
+  "p",
+  "br",
+  "sup",
+  "sub",
+  "b",
+  "strong",
+  "i",
+  "em"
+]);
+
+export const ALLOWED_MATH_CLASSES = new Set([
+  "math-eq",
+  "math-block",
+  "math-var",
+  "math-sqrt",
+  "math-radicand",
+  "math-frac",
+  "math-num",
+  "math-den",
+  "math-sym-grid",
+  "math-align",
+  "math-lhs",
+  "math-op",
+  "math-rhs",
+  "math-box"
+]);
+
+/**
+ * Safely parse and sanitize rich equation markup into a DocumentFragment using
+ * a strict tag and class-token allowlist. Works identically offline across
+ * Chrome, Firefox, and Safari without third-party dependencies.
+ */
+export function sanitizeRichHtmlToFragment(html) {
+  const frag = document.createDocumentFragment();
+  if (typeof html !== "string" || !html.trim()) return frag;
+
+  const doc = new DOMParser().parseFromString(html, "text/html");
+
+  const walk = (sourceNode, targetParent) => {
+    for (const child of Array.from(sourceNode.childNodes)) {
+      if (child.nodeType === Node.TEXT_NODE) {
+        targetParent.appendChild(document.createTextNode(child.textContent ?? ""));
+      } else if (child.nodeType === Node.ELEMENT_NODE) {
+        const tag = child.tagName.toLowerCase();
+        if (!ALLOWED_MATH_TAGS.has(tag)) continue;
+
+        const cleanEl = document.createElement(tag);
+        const rawClass = child.getAttribute("class");
+        if (rawClass) {
+          const safeClasses = rawClass
+            .split(/\s+/)
+            .filter((token) => ALLOWED_MATH_CLASSES.has(token));
+          if (safeClasses.length > 0) {
+            cleanEl.className = safeClasses.join(" ");
+          }
+        }
+        walk(child, cleanEl);
+        targetParent.appendChild(cleanEl);
+      }
+    }
+  };
+
+  walk(doc.body, frag);
+  return frag;
+}
+
 export class QuizSession {
   constructor({
     questions,
@@ -143,7 +212,13 @@ export class QuizSession {
     this._unbindSeqKeyboard();
 
     if (this.dom.qText) {
-      this.dom.qText.textContent = `${this.index + 1}. ${q.prompt.text}`;
+      if (typeof q.prompt.html === "string" && q.prompt.html.trim()) {
+        this.dom.qText.classList.add("has-rich");
+        this.dom.qText.replaceChildren(sanitizeRichHtmlToFragment(q.prompt.html));
+      } else {
+        this.dom.qText.classList.remove("has-rich");
+        this.dom.qText.textContent = q.prompt.text;
+      }
     }
 
     this._renderPassage(q);
@@ -242,6 +317,33 @@ export class QuizSession {
     }
   }
 
+  _buildOptionContent(btn, opt) {
+    const badge = document.createElement("span");
+    badge.className = "opt-badge";
+    badge.textContent = opt.id;
+    btn.appendChild(badge);
+
+    if (opt.media?.src) {
+      const img = document.createElement("img");
+      img.src = opt.media.src;
+      img.alt = opt.media.alt || "";
+      img.decoding = "async";
+      btn.appendChild(img);
+    }
+
+    if (typeof opt.html === "string" && opt.html.trim()) {
+      const label = document.createElement("span");
+      label.className = "opt-label";
+      label.replaceChildren(sanitizeRichHtmlToFragment(opt.html));
+      btn.appendChild(label);
+    } else if (opt.text) {
+      const label = document.createElement("span");
+      label.className = "opt-label";
+      label.textContent = opt.text;
+      btn.appendChild(label);
+    }
+  }
+
   _renderMcq(q) {
     const count = q.options.length;
     this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}`;
@@ -252,17 +354,7 @@ export class QuizSession {
       btn.type = "button";
       btn.className = "oa-opt";
       btn.dataset.optId = opt.id;
-
-      const parts = [`<span class="opt-badge">${escapeHtml(opt.id)}</span>`];
-      if (opt.media?.src) {
-        parts.push(
-          `<img src="${escapeHtml(opt.media.src)}" alt="${escapeHtml(opt.media.alt)}" decoding="async">`
-        );
-      }
-      if (opt.text) {
-        parts.push(`<span class="opt-label">${escapeHtml(opt.text)}</span>`);
-      }
-      btn.innerHTML = parts.join("");
+      this._buildOptionContent(btn, opt);
       btn.addEventListener("click", () => this._handleAnswer(opt.id, btn));
       this.dom.optsBox.appendChild(btn);
     });
@@ -292,17 +384,7 @@ export class QuizSession {
       btn.className = "oa-opt";
       btn.dataset.optId = opt.id;
       btn.setAttribute("aria-pressed", "false");
-
-      const parts = [`<span class="opt-badge">${escapeHtml(opt.id)}</span>`];
-      if (opt.media?.src) {
-        parts.push(
-          `<img src="${escapeHtml(opt.media.src)}" alt="${escapeHtml(opt.media.alt)}" decoding="async">`
-        );
-      }
-      if (opt.text) {
-        parts.push(`<span class="opt-label">${escapeHtml(opt.text)}</span>`);
-      }
-      btn.innerHTML = parts.join("");
+      this._buildOptionContent(btn, opt);
       btn.addEventListener("click", () => {
         if (this.locked) return;
         if (selected.has(opt.id)) {

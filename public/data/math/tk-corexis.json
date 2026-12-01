@@ -1,0 +1,963 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-corexis",
+  "subject": "math",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — COREXIS Penyisihan 2026",
+  "subtitle": "COREXIS Competition 2026 TK Paket 6 (Pola Gambar, Deret Bilangan, Bangun Datar & Aljabar Sederhana)",
+  "questions": [
+    {
+      "id": "math-corexis-2026-tk-001",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola gambar di bawah! Gambar berikutnya adalah …",
+        "ttsText": "Perhatikan pola gambar ini! Gambar apa yang muncul berikutnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q01-seq.webp",
+          "alt": "Pola bangun datar: lonjong, segitiga, segilima, lonjong, segitiga"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/corexis-math-p6-q01-a-oval.webp",
+            "alt": "Bentuk lonjong"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/corexis-math-p6-q01-b-triangle.webp",
+            "alt": "Bentuk segitiga"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/corexis-math-p6-q01-c-pentagon.webp",
+            "alt": "Bentuk segilima"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Polanya berulang 3 bentuk: lonjong, segitiga, segilima. Setelah segitiga muncul bentuk apa?",
+      "explanation": "Urutan pola berulang adalah lonjong, segitiga, segilima. Setelah lonjong dan segitiga, bentuk berikutnya adalah segilima (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-002",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mana gambar yang tepat untuk mengisi titik-titik di awal pola?",
+        "ttsText": "Mana gambar yang tepat untuk mengisi titik-titik di awal pola ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q02-seq.webp",
+          "alt": "Pola bangun datar: titik-titik, lingkaran, segitiga, persegi panjang vertikal, lingkaran"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/corexis-math-p6-q02-a-rect.webp",
+            "alt": "Persegi panjang vertikal"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/corexis-math-p6-q02-b-triangle.webp",
+            "alt": "Segitiga"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/corexis-math-p6-q02-c-circle.webp",
+            "alt": "Lingkaran"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat gambar tepat sebelum lingkaran kedua di kanan. Gambar apakah itu?",
+      "explanation": "Polanya berulang 3 bentuk: persegi panjang, lingkaran, segitiga. Sebelum lingkaran selalu ada persegi panjang vertikal (pilihan A)."
+    },
+    {
+      "id": "math-corexis-2026-tk-003",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "numbers",
+        "counting",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar rumah bernomor! Angka yang hilang adalah …",
+        "ttsText": "Perhatikan gambar rumah bernomor sembilan, sepuluh, kosong, dua belas! Angka berapa yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q03-houses.webp",
+          "alt": "Empat rumah bernomor 9, 10, kotak kosong, dan 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung maju satu per satu: 9, 10, ..., 12.",
+      "explanation": "Urutan bilangan yang benar adalah 9, 10, 11, 12. Jadi angka yang hilang adalah 11 (pilihan A)."
+    },
+    {
+      "id": "math-corexis-2026-tk-004",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "numbers",
+        "counting",
+        "patterns"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar gerbong kereta! Angka yang hilang adalah …",
+        "ttsText": "Perhatikan gambar gerbong kereta bernomor delapan, kosong, enam, lima! Angka berapa yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q04-train.webp",
+          "alt": "Empat gerbong kereta bernomor 8, kosong, 6, dan 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sembilan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tujuh",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lima",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Angkanya menghitung mundur dari 8 ke 5: 8, ..., 6, 5.",
+      "explanation": "Urutan hitung mundur adalah 8, 7, 6, 5. Jadi angka yang hilang adalah Tujuh (pilihan B)."
+    },
+    {
+      "id": "math-corexis-2026-tk-005",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "numbers",
+        "patterns",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "2, …, 6, 8, 10.\nAngka setelah nomor 2 adalah …",
+        "ttsText": "Dua, titik-titik, enam, delapan, sepuluh. Angka setelah nomor dua adalah?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Ini pola lompat 2 (bilangan genap). Tambahkan 2 setelah angka 2.",
+      "explanation": "Setiap langkah bertambah 2: 2 + 2 = 4, lalu 6, 8, 10. Jadi jawabannya 4 (pilihan A)."
+    },
+    {
+      "id": "math-corexis-2026-tk-006",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk benda pada gambar adalah …",
+        "ttsText": "Apa bentuk benda pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q06-checkerboard.webp",
+          "alt": "Papan catur kotak hitam putih"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segi empat",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung jumlah sisi tepi papan catur tersebut. Ada 4 sisi sama panjang!",
+      "explanation": "Papan catur memiliki 4 sisi dan 4 sudut, sehingga berbentuk segi empat (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-007",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk benda pada gambar adalah …",
+        "ttsText": "Apa bentuk benda pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q07-basketball.webp",
+          "alt": "Bola basket berbentuk bundar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segi empat",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Bola terlihat bundar dan tidak memiliki sudut.",
+      "explanation": "Gambar bola basket tampak bundar seperti lingkaran (pilihan A)."
+    },
+    {
+      "id": "math-corexis-2026-tk-008",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk benda pada gambar adalah …",
+        "ttsText": "Apa bentuk alat musik pada gambar ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q08-triangle-inst.webp",
+          "alt": "Alat musik triangle dengan tiga sisi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segiempat",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung sisinya: ada 3 sisi lurus yang bertemu di 3 sudut.",
+      "explanation": "Alat musik triangle memiliki 3 sisi dan 3 sudut, sehingga berbentuk segitiga (pilihan B)."
+    },
+    {
+      "id": "math-corexis-2026-tk-009",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar kumpulan bangun datar! Berapa banyak lingkaran pada gambar?",
+        "ttsText": "Perhatikan gambar kumpulan bangun datar ini! Ada berapa banyak lingkaran yang bulat sempurna?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q09-shapes.webp",
+          "alt": "Kumpulan berbagai bangun datar: lingkaran, oval, segitiga, dan segiempat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung hanya lingkaran yang bulat sempurna (bukan bentuk lonjong/oval).",
+      "explanation": "Terdapat 3 lingkaran bulat (kanan atas, tengah kiri, dan tengah bawah). Tiga bentuk melengkung lainnya adalah oval/lonjong. Jadi jawabannya 3 (pilihan A)."
+    },
+    {
+      "id": "math-corexis-2026-tk-010",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar kumpulan bangun datar! Berapa banyak segiempat pada gambar?",
+        "ttsText": "Perhatikan gambar kumpulan bangun datar ini! Ada berapa banyak bangun segiempat yang punya empat sisi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q09-shapes.webp",
+          "alt": "Kumpulan berbagai bangun datar: lingkaran, oval, segitiga, dan segiempat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Segiempat adalah semua bangun dengan 4 sisi: persegi panjang, persegi, dan belah ketupat (wajik).",
+      "explanation": "Ada 3 persegi panjang (atas, kiri tegak, kanan bawah), 1 persegi (tengah atas), dan 3 belah ketupat/persegi miring. Totalnya 3 + 1 + 3 = 7 segiempat (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-011",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "patterns",
+        "numbers",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lanjutkan pola bilangan berikut:\n10, 15, 20, …, …",
+        "ttsText": "Lanjutkan pola bilangan: sepuluh, lima belas, dua puluh, titik-titik, titik-titik.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22 dan 24",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "23 dan 26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25 dan 30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Setiap angka bertambah 5. Hitung 20 + 5, lalu tambahkan 5 lagi!",
+      "explanation": "Pola selalu ditambah 5: 20 + 5 = 25 dan 25 + 5 = 30. Jadi jawabannya 25 dan 30 (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-012",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "patterns",
+        "numbers",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi pola bilangan berikut:\n6, …, 12, 15, …, 21",
+        "ttsText": "Lengkapi pola bilangan: enam, titik-titik, dua belas, lima belas, titik-titik, dua puluh satu.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8 dan 16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9 dan 16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9 dan 18",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Lihat jarak dari 12 ke 15, yaitu bertambah 3. Jadi 6 + 3 dan 15 + 3.",
+      "explanation": "Polanya selalu ditambah 3: 6 + 3 = 9, lalu 12, 15, 15 + 3 = 18, dan 21. Jadi jawabannya 9 dan 18 (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-013",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "patterns",
+        "multiplication",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "2, 4, 8, 16, …\nPola bilangan di atas adalah …",
+        "ttsText": "Dua, empat, delapan, enam belas. Pola bilangan tersebut menggunakan aturan apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ditambah 2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ditambah 4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Dikali 2",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Perhatikan: 2 menjadi 4 (dua kali lipat), 4 menjadi 8 (dua kali lipat), 8 menjadi 16.",
+      "explanation": "Setiap bilangan dikali 2 untuk mendapat bilangan berikutnya: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16 (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-014",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "numbers",
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan tabel bilangan berurutan! Berapa nilai a + c?",
+        "html": "Perhatikan tabel bilangan berurutan! Berapa nilai <span class=\"math-eq\"><span class=\"math-var\">a</span> + <span class=\"math-var\">c</span></span>?",
+        "ttsText": "Perhatikan tabel angka berurutan ini! Berapa hasil a ditambah c?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q14-grid.webp",
+          "alt": "Tabel bilangan berurutan: baris atas a, 12, b, 14, 15; baris bawah 16, 17, c, d, 20"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Angka sebelum 12 adalah a (11), dan angka sesudah 17 adalah c (18). Jumlahkan 11 + 18!",
+      "explanation": "Dari urutan tabel 11 sampai 20, diperoleh a = 11 dan c = 18. Maka a + c = 11 + 18 = 29 (pilihan B)."
+    },
+    {
+      "id": "math-corexis-2026-tk-015",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "numbers",
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan tabel bilangan berurutan! Berapa nilai d − b?",
+        "html": "Perhatikan tabel bilangan berurutan! Berapa nilai <span class=\"math-eq\"><span class=\"math-var\">d</span> &minus; <span class=\"math-var\">b</span></span>?",
+        "ttsText": "Perhatikan tabel angka berurutan ini! Berapa hasil d dikurangi b?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/corexis-math-p6-q14-grid.webp",
+          "alt": "Tabel bilangan berurutan: baris atas a, 12, b, 14, 15; baris bawah 16, 17, c, d, 20"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Angka di antara 12 dan 14 adalah b (13), dan angka sebelum 20 adalah d (19). Hitung 19 − 13!",
+      "explanation": "Dari tabel diperoleh b = 13 dan d = 19. Maka d − b = 19 − 13 = 6 (pilihan B)."
+    },
+    {
+      "id": "math-corexis-2026-tk-016",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "a + 8 = 12.\nBerapa nilai a?",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\"><span class=\"math-var\">a</span> + 8</span><span class=\"math-op\">=</span><span class=\"math-rhs\">12</span><span class=\"math-lhs\"><span class=\"math-var\">a</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
+        "ttsText": "a ditambah delapan sama dengan dua belas. Berapa nilai a?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 12 dikurangi 8, atau cari angka yang jika ditambah 8 hasilnya 12.",
+      "explanation": "Karena 4 + 8 = 12 (atau 12 − 8 = 4), nilai a = 4 (pilihan B)."
+    },
+    {
+      "id": "math-corexis-2026-tk-017",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "13 − b = 6.\nBerapa nilai b?",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">13 &minus; <span class=\"math-var\">b</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">6</span><span class=\"math-lhs\"><span class=\"math-var\">b</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
+        "ttsText": "Tiga belas dikurangi b sama dengan enam. Berapa nilai b?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Hitung 13 dikurangi 6 untuk mencari nilai b.",
+      "explanation": "13 − 7 = 6, sehingga nilai b = 7 (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-018",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "3 + c − 5 = 7.\nBerapa nilai c?",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">3 + <span class=\"math-var\">c</span> &minus; 5</span><span class=\"math-op\">=</span><span class=\"math-rhs\">7</span><span class=\"math-lhs\"><span class=\"math-var\">c</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&hellip;</span></div></div>",
+        "ttsText": "Tiga ditambah c dikurangi lima sama dengan tujuh. Berapa nilai c?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Berapa yang kalau dikurangi 5 hasilnya 7? Jawabannya 12. Lalu cari 3 + c = 12.",
+      "explanation": "Agar hasil akhirnya 7 setelah dikurangi 5, maka 3 + c harus sama dengan 7 + 5 = 12. Jadi c = 12 − 3 = 9 (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-019",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Φ + Φ = 16\n○ + ○ = 10\nΦ + ○ = …",
+        "html": "<div class=\"math-eq\"><div class=\"math-sym-grid\"><span>&Phi;</span><span>+</span><span>&Phi;</span><span>=</span><span class=\"math-rhs\">16</span><span>&#9675;</span><span>+</span><span>&#9675;</span><span>=</span><span class=\"math-rhs\">10</span><span>&Phi;</span><span>+</span><span>&#9675;</span><span>=</span><span class=\"math-rhs\"><span class=\"math-box\"></span></span></div></div>",
+        "ttsText": "Simbol phi ditambah phi sama dengan enam belas. Lingkaran ditambah lingkaran sama dengan sepuluh. Berapa phi ditambah lingkaran?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Cari setengah dari 16 (8) dan setengah dari 10 (5), lalu jumlahkan keduanya!",
+      "explanation": "Karena 8 + 8 = 16 maka Φ = 8, dan karena 5 + 5 = 10 maka ○ = 5. Jadi Φ + ○ = 8 + 5 = 13 (pilihan C)."
+    },
+    {
+      "id": "math-corexis-2026-tk-020",
+      "source": {
+        "competition": "COREXIS",
+        "year": 2026,
+        "paper": "COREXIS Matematika TK Paket 6 (CC26-M0-L6)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "4 + ω = Δ\nΔ − 3 = 8\nω = …",
+        "html": "<div class=\"math-eq\"><div class=\"math-align\"><span class=\"math-lhs\">4 + <span class=\"math-var\">&omega;</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\">&Delta;</span><span class=\"math-lhs\">&Delta; &minus; 3</span><span class=\"math-op\">=</span><span class=\"math-rhs\">8</span><span class=\"math-lhs\"><span class=\"math-var\">&omega;</span></span><span class=\"math-op\">=</span><span class=\"math-rhs\"><span class=\"math-box\"></span></span></div></div>",
+        "ttsText": "Empat ditambah omega sama dengan segitiga. Segitiga dikurangi tiga sama dengan delapan. Berapa nilai omega?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "ai-verified"
+      },
+      "hint": "Mulai dari baris kedua: Δ − 3 = 8, berarti Δ = 11. Lalu cari 4 + ω = 11.",
+      "explanation": "Dari Δ − 3 = 8 didapat Δ = 8 + 3 = 11. Lalu 4 + ω = 11, sehingga ω = 11 − 4 = 7 (pilihan B)."
+    }
+  ]
+}
