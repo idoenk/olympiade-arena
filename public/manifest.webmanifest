@@ -33,13 +33,13 @@
   ],
   "shortcuts": [
     {
-      "name": "Misi Roket Matematika",
+      "name": "Roket Matematika",
       "short_name": "Matematika",
       "url": "./games/math-rocket/",
       "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
-      "name": "Misi Lab Sains",
+      "name": "Lab Sains",
       "short_name": "Sains",
       "url": "./games/science-lab/",
       "icons": [{ "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]

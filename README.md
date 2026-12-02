@@ -10,8 +10,8 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 - **Single Hub PWA Launcher (`public/index.html`):** Unified home screen with child profile switcher, local device leaderboard, grade-band & competition filters, and an Add-to-Home-Screen installation guide.
 - **100% Offline & Zero External CDNs:** All CSS, ES modules, SVG visuals, PWA icons, and WebP diagrams are self-hosted and cached by `public/sw.js` using strict relative paths for GitHub Pages subpath compatibility.
 - **Three Themed Game Engines:**
-  - **Misi Roket Matematika (`public/games/math-rocket/`):** Cosmic rocket battle with Boss HP bar and beam FX.
-  - **Misi Lab Sains (`public/games/science-lab/`):** Junior science lab adventure against Dr. Kacau.
+  - **Roket Matematika (`public/games/math-rocket/`):** Cosmic rocket battle with Boss HP bar and beam FX.
+  - **Lab Sains (`public/games/science-lab/`):** Junior science lab adventure against Dr. Kacau.
   - **English Island Quest (`public/games/english-quest/`):** Storybook island stepping-stone trail with bilingual audio controls (`en-US` question narration + `id-ID` hints).
 - **Kid-Friendly Audio & Accessibility:** Web Audio API synthesized sound effects (no audio assets required), Web Speech API narration (`id-ID` and `en-US`) with voice speed presets (`0.85x`, `1.0x`, `1.2x`), Practice Mode (unlimited hearts), and high-contrast focus states.
 - **Sharded Question Bank Architecture:** Questions are split by subject and grade band under `public/data/<subject>/<shard>.json` and indexed automatically via `public/data/index.json` so loading stays fast on tablets even as the bank grows to hundreds of questions.

@@ -176,7 +176,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
   renderTimerHud("", false, timeLimitMs > 0);
 
-  $("stageCrumb").innerHTML = `<span class="crumb-subj">Misi Lab Sains</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
+  $("stageCrumb").innerHTML = `<span class="crumb-subj">Lab Sains</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
   $("playerHud").textContent = player.avatar;
   $("heroName").textContent = `${player.avatar} ${player.name}`;
   $("hpFill").style.width = "100%";
