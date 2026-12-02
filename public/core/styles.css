@@ -54,6 +54,7 @@ button {
 
 button:focus-visible,
 input:focus-visible,
+select:focus-visible,
 a:focus-visible {
   outline: 4px solid var(--oa-gold);
   outline-offset: 3px;
@@ -173,6 +174,268 @@ dialog.oa-dialog h3 {
   font-size: clamp(22px, 4vw, 28px);
   color: var(--oa-gold);
   text-align: center;
+}
+
+dialog.oa-dialog .oa-gh {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Shared Settings Dialog Controls */
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 6px;
+}
+
+.setting-item {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.setting-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.setting-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.setting-help {
+  margin: 0;
+  font-size: 12.5px;
+  color: #d7ceff;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.oa-switch {
+  flex-shrink: 0;
+  accent-color: var(--oa-lime);
+  cursor: pointer;
+  margin: 0;
+}
+
+.oa-switch:focus-visible {
+  outline: 3px solid var(--oa-gold);
+  outline-offset: 3px;
+}
+
+/* Offline CSS pill fallback when native <input type="checkbox" switch> is unsupported */
+.no-native-switch .oa-switch {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  width: 50px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  border: 2px solid rgba(255, 255, 255, 0.32);
+  transition: background 0.16s ease, border-color 0.16s ease;
+}
+
+.no-native-switch .oa-switch::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+  transition: transform 0.16s ease;
+}
+
+.no-native-switch .oa-switch:checked {
+  background: #38c94c;
+  border-color: #7cff6b;
+}
+
+.no-native-switch .oa-switch:checked::before {
+  transform: translateX(22px);
+}
+
+.setting-num-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.setting-num,
+.setting-select {
+  padding: 6px 10px;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 2px solid #9d86d6;
+  background: #ffffff;
+  color: var(--oa-ink);
+  color-scheme: light;
+  font-size: max(1rem, 16px);
+  font-weight: 800;
+}
+
+.setting-num {
+  width: 74px;
+  text-align: center;
+}
+
+.setting-select {
+  flex-shrink: 0;
+  min-width: 112px;
+  cursor: pointer;
+}
+
+.setting-unit {
+  font-size: 13px;
+  font-weight: 800;
+  color: #e2dbff;
+}
+
+.timer-modes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+@media (max-width: 420px) {
+  .timer-modes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.timer-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8px 8px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.timer-pill:has(input:checked),
+.timer-pill.active {
+  background: var(--oa-cyan);
+  color: var(--oa-ink);
+  border-color: transparent;
+  box-shadow: 0 3px 0 var(--oa-cyan-dark);
+}
+
+.timer-pill:has(input:focus-visible) {
+  outline: 3px solid var(--oa-gold);
+  outline-offset: 2px;
+}
+
+.timer-sub {
+  background: rgba(16, 10, 44, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.timer-sub[hidden] {
+  display: none;
+}
+
+.timer-estimate {
+  margin: 0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(56, 242, 255, 0.14);
+  border: 1px solid rgba(56, 242, 255, 0.32);
+  color: #ccf8ff;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.settings-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.settings-actions-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.settings-save {
+  padding: 9px 22px;
+  font-size: 16px;
+}
+
+.settings-footer {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.settings-footer-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.settings-update-status {
+  margin: 0;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ccf8ff;
+}
+
+.settings-update-status[hidden] {
+  display: none;
+}
+
+.settings-update-btn.is-ready {
+  background: var(--oa-gold);
+  color: var(--oa-ink);
+  border-color: transparent;
+  box-shadow: 0 3px 0 var(--oa-gold-dark);
 }
 
 /* Shared Quiz Card & Dynamic Option Grid */
@@ -363,6 +626,16 @@ dialog.oa-dialog h3 {
   bottom: auto;
   transform: none;
   margin: 0 auto;
+}
+
+/* Shared session countdown timer & score right-aligned wrapper inside .hud */
+.hud-right {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-left: auto;
+  flex-wrap: wrap;
 }
 
 /* Shared session countdown timer badge inside .hud */
@@ -995,6 +1268,94 @@ dialog.oa-dialog h3 {
   .oa-passage::-webkit-scrollbar-thumb:hover {
     background-color: var(--scrollbar-thumb-hover);
   }
+}
+
+/* Persistent non-blocking PWA update toast (Top Layer popover="manual" + offline fallback) */
+.oa-update-toast {
+  position: fixed;
+  inset: auto 12px calc(14px + env(safe-area-inset-bottom)) 12px;
+  margin-inline: auto;
+  width: fit-content;
+  max-width: min(460px, calc(100vw - 24px));
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 2px solid rgba(56, 242, 255, 0.55);
+  background: linear-gradient(160deg, #2b1a74 0%, #170f42 100%);
+  color: #ffffff;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(255, 216, 77, 0.25);
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  flex-wrap: wrap;
+  z-index: 9999;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.2s ease, transform 0.2s ease, display 0.2s ease, overlay 0.2s ease;
+  transition-behavior: allow-discrete;
+}
+
+.oa-update-toast[popover]:popover-open {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@starting-style {
+  .oa-update-toast[popover]:popover-open {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+.oa-update-toast.oa-toast-fallback {
+  display: none;
+}
+
+.oa-update-toast.oa-toast-fallback.is-open,
+.oa-update-toast.is-open {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.oa-toast-copy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: clamp(14px, 2.2vw, 15.5px);
+  font-weight: 800;
+  line-height: 1.3;
+  color: #fff8dc;
+}
+
+.oa-toast-icon {
+  flex: none;
+  font-size: 18px;
+}
+
+.oa-toast-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-left: auto;
+}
+
+.oa-toast-reload {
+  padding: 7px 16px;
+  font-size: 14px;
+  min-height: 36px;
+}
+
+.oa-toast-reload:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.oa-toast-dismiss {
+  padding: 6px 12px;
+  font-size: 13.5px;
+  min-height: 36px;
 }
 
 @media (prefers-reduced-motion: reduce) {

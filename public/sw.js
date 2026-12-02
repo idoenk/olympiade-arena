@@ -1,9 +1,17 @@
 /* Offline-first Service Worker for Olympiad Arena Single Hub PWA.
  * Uses relative URLs resolved against self.registration.scope so deployments
  * work identically on localhost and GitHub Pages subpaths.
+ *
+ * SHELL_VERSION and DATA_VERSION are stamped automatically during CI builds
+ * by scripts/stamp_sw.py; local dev keeps the "dev" defaults cleanly.
  */
-const CACHE_NAME = "olympiad-arena-v22";
-const DATA_CACHE = "olympiad-arena-data-v10";
+const SHELL_VERSION = "dev";
+const DATA_VERSION = "dev";
+const MEDIA_VERSION = "v1";
+
+const SHELL_CACHE = `oa-shell-${SHELL_VERSION}`;
+const DATA_CACHE = `oa-data-${DATA_VERSION}`;
+const MEDIA_CACHE = `oa-diagrams-${MEDIA_VERSION}`;
 
 const SHELL_ASSETS = [
   "./",
@@ -13,7 +21,9 @@ const SHELL_ASSETS = [
   "./core/audio-engine.js",
   "./core/data-loader.js",
   "./core/progress-store.js",
+  "./core/pwa-updater.js",
   "./core/quiz-engine.js",
+  "./core/settings-dialog.js",
   "./games/math-rocket/",
   "./games/math-rocket/index.html",
   "./games/math-rocket/game.js",
@@ -28,28 +38,70 @@ const SHELL_ASSETS = [
   "./assets/icons/apple-touch-icon-180.png"
 ];
 
+const DATA_PRECACHE_ASSETS = [
+  "./data/index.json"
+];
+
+async function precacheMissing(cacheName, assets) {
+  const cache = await caches.open(cacheName);
+  const missing = [];
+  for (const asset of assets) {
+    const existing = await cache.match(asset);
+    if (!existing) {
+      missing.push(asset);
+    }
+  }
+  if (!missing.length) return;
+
+  await Promise.all(
+    missing.map(async (asset) => {
+      const response = await fetch(new Request(asset, { cache: "reload" }));
+      if (!response.ok) {
+        throw new Error(`Precache failed for ${asset} (${response.status})`);
+      }
+      await cache.put(asset, response);
+    })
+  );
+}
+
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches
-      .open(CACHE_NAME)
-      .then((cache) => cache.addAll(SHELL_ASSETS))
-      .then(() => self.skipWaiting())
+    Promise.all([
+      precacheMissing(SHELL_CACHE, SHELL_ASSETS),
+      precacheMissing(DATA_CACHE, DATA_PRECACHE_ASSETS)
+    ])
   );
 });
 
 self.addEventListener("activate", (event) => {
+  const activeCaches = new Set([SHELL_CACHE, DATA_CACHE, MEDIA_CACHE]);
   event.waitUntil(
     caches
       .keys()
       .then((keys) =>
         Promise.all(
           keys
-            .filter((key) => key !== CACHE_NAME && key !== DATA_CACHE)
+            .filter((key) => !activeCaches.has(key))
             .map((key) => caches.delete(key))
         )
       )
       .then(() => self.clients.claim())
   );
+});
+
+self.addEventListener("message", (event) => {
+  const type = event.data && event.data.type;
+  if (type === "SKIP_WAITING") {
+    self.skipWaiting();
+    return;
+  }
+  if (type === "GET_VERSION" && event.ports && event.ports[0]) {
+    event.ports[0].postMessage({
+      shell: SHELL_VERSION,
+      data: DATA_VERSION,
+      media: MEDIA_VERSION
+    });
+  }
 });
 
 self.addEventListener("fetch", (event) => {
@@ -64,7 +116,10 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         const cached = await cache.match(request);
-        const networkPromise = fetch(request)
+        const networkPromise = fetch(request.url, {
+          cache: "no-cache",
+          credentials: "same-origin"
+        })
           .then((response) => {
             if (response && response.ok) {
               cache.put(request, response.clone());
@@ -78,22 +133,37 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Cache-first for app shell, scripts, icons, and WebP diagrams
+  // Stable cache-first tier for compressed WebP question diagrams
+  if (url.pathname.includes("/assets/diagrams/")) {
+    event.respondWith(
+      caches.open(MEDIA_CACHE).then(async (cache) => {
+        const cached = await cache.match(request, { ignoreSearch: true });
+        if (cached) return cached;
+        const response = await fetch(request);
+        if (response && response.ok) {
+          cache.put(request, response.clone());
+        }
+        return response;
+      })
+    );
+    return;
+  }
+
+  // Scoped cache-first for app shell, scripts, and PWA icons (atomic per SHELL_CACHE)
   event.respondWith(
-    caches.match(request, { ignoreSearch: true }).then(async (cached) => {
+    caches.open(SHELL_CACHE).then(async (cache) => {
+      const cached = await cache.match(request, { ignoreSearch: true });
       if (cached) return cached;
       try {
         const response = await fetch(request);
         if (response && response.ok) {
-          const targetCache = url.pathname.includes("/assets/diagrams/") ? DATA_CACHE : CACHE_NAME;
-          const cache = await caches.open(targetCache);
           cache.put(request, response.clone());
         }
         return response;
       } catch (err) {
-        // Fallback to hub shell on offline navigation
         if (request.mode === "navigate") {
-          return caches.match("./index.html");
+          const fallback = await cache.match("./index.html");
+          if (fallback) return fallback;
         }
         throw err;
       }

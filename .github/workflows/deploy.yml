@@ -32,6 +32,9 @@ jobs:
       - name: Validate question bank and assets
         run: python3 scripts/03_validate_bank.py --strict --check-index
 
+      - name: Stamp Service Worker cache versions
+        run: python3 scripts/stamp_sw.py
+
       - name: Setup Pages
         uses: actions/configure-pages@v6
 

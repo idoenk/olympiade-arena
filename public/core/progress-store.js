@@ -8,7 +8,7 @@ export const AVATARS = ["🚀", "🧪", "🦉", "🦁", "🐼", "🦊", "🌟", 
 export const TIMER_MODES = ["off", "auto", "fixed"];
 
 export const DEFAULT_QUIZ_SETTINGS = {
-  practiceMode: false,
+  maxHearts: 4,
   showHint: true,
   questionsPerSession: 10,
   showStage: true,
@@ -24,10 +24,17 @@ function clampInt(value, min, max, fallback) {
 }
 
 function sanitizeSettings(raw = {}) {
+  const fallbackHearts =
+    raw.maxHearts === undefined && raw.practiceMode === true
+      ? 0
+      : DEFAULT_QUIZ_SETTINGS.maxHearts;
+  const maxHearts = clampInt(raw.maxHearts, 0, 5, fallbackHearts);
+
   return {
     mute: Boolean(raw.mute),
     speedIdx: clampInt(raw.speedIdx, 0, 10, 0),
-    practiceMode: Boolean(raw.practiceMode),
+    maxHearts,
+    practiceMode: maxHearts === 0,
     showHint: raw.showHint === undefined ? DEFAULT_QUIZ_SETTINGS.showHint : Boolean(raw.showHint),
     questionsPerSession: clampInt(
       raw.questionsPerSession,
@@ -88,7 +95,7 @@ export class ProgressStore {
       const merged = {
         ...def,
         ...parsed,
-        settings: sanitizeSettings({ ...def.settings, ...(parsed.settings || {}) })
+        settings: sanitizeSettings(parsed.settings || {})
       };
       if (!merged.players[merged.currentPlayerId]) {
         const firstId = Object.keys(merged.players)[0];
@@ -131,7 +138,9 @@ export class ProgressStore {
   }
 
   togglePractice() {
-    this.state.settings.practiceMode = !this.state.settings.practiceMode;
+    const nextUnlimited = this.state.settings.maxHearts !== 0;
+    this.state.settings.maxHearts = nextUnlimited ? 0 : DEFAULT_QUIZ_SETTINGS.maxHearts;
+    this.state.settings.practiceMode = nextUnlimited;
     this._save();
     return this.state.settings.practiceMode;
   }

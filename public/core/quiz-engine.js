@@ -159,12 +159,15 @@ export class QuizSession {
   }) {
     this.questions = questions;
     this.shardKey = shardKey;
-    this.practiceMode = practiceMode;
+    const normalizedHearts = Number.isFinite(Number(maxHearts))
+      ? Math.max(0, Math.floor(Number(maxHearts)))
+      : 4;
+    this.maxHearts = normalizedHearts;
+    this.hearts = normalizedHearts;
+    this.practiceMode = Boolean(practiceMode) || this.maxHearts === 0;
     this.showHint = showHint !== false;
     this.timeLimitMs = Math.max(0, Number(timeLimitMs) || 0);
     this.remainingMs = this.timeLimitMs;
-    this.maxHearts = maxHearts;
-    this.hearts = maxHearts;
     this.audio = audio;
     this.store = store;
     this.dom = dom;
