@@ -233,7 +233,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 1px;
 }
 
 .setting-copy {
@@ -249,6 +249,10 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   color: #ffffff;
   line-height: 1.25;
   cursor: pointer;
+}
+
+.setting-title.setting-title-sub {
+  font-size: 13px;
 }
 
 .setting-help {
@@ -315,8 +319,8 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 .setting-num,
 .setting-select {
-  padding: 6px 10px;
-  min-height: 44px;
+  padding: 4px 10px;
+  min-height: 34px;
   border-radius: 12px;
   border: 2px solid #9d86d6;
   background: #ffffff;
@@ -333,12 +337,11 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 .setting-select {
   flex-shrink: 0;
-  min-width: 112px;
   cursor: pointer;
 }
 
 .setting-unit {
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 800;
   color: #e2dbff;
 }

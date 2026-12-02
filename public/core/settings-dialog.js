@@ -92,30 +92,29 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
-            <label class="setting-title" for="setMaxHearts">❤️ Jumlah nyawa</label>
+            <label class="setting-title" for="setMaxHearts">❤️ Jumlah Nyawa</label>
           </div>
           <select id="setMaxHearts" name="maxHearts" class="setting-select" aria-describedby="maxHeartsHelp">
-            <option value="0">0 (∞ Tanpa batas)</option>
-            <option value="1">1 nyawa</option>
-            <option value="2">2 nyawa</option>
-            <option value="3">3 nyawa</option>
-            <option value="4">4 nyawa</option>
-            <option value="5">5 nyawa</option>
+            <option value="0">0 (∞)</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
           </select>
         </div>
         <div class="setting-help" id="maxHeartsHelp">
-          Isi 0 untuk nyawa tanpa batas (mode latihan).
+          Pilih 0 untuk nyawa tanpa batas (mode latihan).
         </div>
       </div>
 
       <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
-            <label class="setting-title" for="setQuestionsPerSession">🎯 Jumlah soal per sesi</label>
+            <label class="setting-title" for="setQuestionsPerSession">🎯 Jumlah Soal per Sesi</label>
           </div>
           <div class="setting-num-wrap">
             <input id="setQuestionsPerSession" name="questionsPerSession" class="setting-num" type="number" min="0" max="100" step="1" inputmode="numeric" aria-describedby="questionsPerSessionHelp" required>
-            <span class="setting-unit">soal</span>
           </div>
         </div>
         <div class="setting-help" id="questionsPerSessionHelp">
@@ -134,11 +133,11 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
           </label>
           <label class="timer-pill" data-timer-pill="auto">
             <input type="radio" name="timerMode" value="auto" class="visually-hidden">
-            Otomatis / soal
+            Otomatis
           </label>
           <label class="timer-pill" data-timer-pill="fixed">
             <input type="radio" name="timerMode" value="fixed" class="visually-hidden">
-            Tetap / sesi
+            Tetap
           </label>
         </div>
 
@@ -148,7 +147,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
 
         <div class="timer-sub" id="timerAutoWrap" hidden>
           <div class="setting-row">
-            <label class="setting-title" for="setTimerPerQuestionSec">Waktu per soal</label>
+            <label class="setting-title setting-title-sub" for="setTimerPerQuestionSec">Estimasi per soal</label>
             <div class="setting-num-wrap">
               <input id="setTimerPerQuestionSec" name="timerPerQuestionSec" class="setting-num" type="number" min="5" max="300" step="5" inputmode="numeric">
               <span class="setting-unit">detik</span>
@@ -185,7 +184,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
           <input id="setSoundEnabled" name="soundEnabled" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="soundEnabledHelp">
         </div>
         <div class="setting-help" id="soundEnabledHelp">
-          Aktifkan efek suara dan pembacaan teks di seluruh aplikasi.
+          Aktifkan efek suara dan pembacaan teks.
         </div>
       </div>
 
