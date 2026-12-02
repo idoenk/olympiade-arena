@@ -18,13 +18,13 @@ export const SPEECH_PRESETS = {
   "id-ID": {
     correct: [
       { text: "Benar!", sfx: "win" },
-      { text: "Kicau... kicau..!", sfx: "chirp", pitch: 1.42, rate: 1.12 },
+      { text: "Kicau... Kicau...", sfx: "chirp", pitch: 1.42, rate: 1.12 },
       { text: "Mantap!", sfx: "win", pitch: 1.2 },
       { text: "Pintar sekali!", sfx: "chirp", pitch: 1.24 }
     ],
     wrong: [
       { text: "Ups, belum tepat.", sfx: "no" },
-      { text: "Salah!", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
+      { text: "Wah, masih salah.", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
       { text: "Hampir benar.", sfx: "no" }
     ]
   },
@@ -36,9 +36,9 @@ export const SPEECH_PRESETS = {
       { text: "Super smart!", sfx: "chirp", pitch: 1.24 }
     ],
     wrong: [
-      { text: "Oops, not quite!", sfx: "no" },
-      { text: "Wrong!", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
-      { text: "Almost!", sfx: "no" }
+      { text: "Oops, not quite.", sfx: "no" },
+      { text: "Hmm, still wrong.", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
+      { text: "Almost.", sfx: "no" }
     ]
   }
 };
