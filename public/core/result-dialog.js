@@ -1,0 +1,137 @@
+/**
+ * Reusable Result <dialog> component shared across all subject game screens.
+ * Handles accessible modal semantics, star clamping, and subject-specific
+ * titles, summaries, and map navigation labels.
+ */
+
+const DEFAULT_TITLES = {
+  default: "Misi Selesai!",
+  completed: "Hore! Misi Selesai!",
+  retry: "Ayo Coba Lagi!",
+  timedOut: "⏰ Waktu Habis!"
+};
+
+function defaultFormatSummary({ timedOut, correctCount, total, score }) {
+  return timedOut
+    ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}.`
+    : `Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}!`;
+}
+
+function buildDialogMarkup() {
+  return `
+    <h3 id="resTitle" tabindex="-1" autofocus></h3>
+    <div class="result-stars" id="resStars" role="img" aria-label="3 dari 3 bintang">⭐⭐⭐</div>
+    <p id="resSummary" class="result-summary"></p>
+    <div class="oa-row">
+      <button type="button" class="oa-btn" id="replayBtn"></button>
+      <button type="button" class="oa-alt" id="resMapBtn"></button>
+      <a class="oa-alt oa-alt-gh" id="resHomeLink" href="../../">🏠</a>
+    </div>
+  `;
+}
+
+/**
+ * Mounts (or reuses) the shared Result <dialog> in document.body and wires its actions.
+ * @param {object} options
+ * @param {object} [options.titles]
+ * @param {string} [options.titles.default]
+ * @param {string} [options.titles.completed]
+ * @param {string} [options.titles.retry]
+ * @param {string} [options.titles.timedOut]
+ * @param {string} [options.replayLabel]
+ * @param {string} [options.mapLabel]
+ * @param {string} [options.homeHref]
+ * @param {string} [options.homeLabel]
+ * @param {(result: object) => string} [options.formatSummary]
+ * @param {() => void} [options.onReplay]
+ * @param {() => void} [options.onBackToMap]
+ */
+export function mountResultDialog({
+  titles = {},
+  replayLabel = "Main Lagi",
+  mapLabel = "Buka Peta",
+  homeHref = "../../",
+  homeLabel = "Kembali ke Beranda",
+  formatSummary,
+  onReplay,
+  onBackToMap
+} = {}) {
+  const resolvedTitles = { ...DEFAULT_TITLES, ...titles };
+  const summaryFormatter = typeof formatSummary === "function" ? formatSummary : defaultFormatSummary;
+
+  let dialog = document.getElementById("resultDialog");
+  if (!dialog) {
+    dialog = document.createElement("dialog");
+    dialog.id = "resultDialog";
+    dialog.className = "oa-dialog";
+    dialog.setAttribute("closedby", "closerequest");
+    dialog.setAttribute("aria-labelledby", "resTitle");
+    dialog.setAttribute("aria-describedby", "resSummary");
+    dialog.innerHTML = buildDialogMarkup();
+    document.body.appendChild(dialog);
+  }
+
+  const byId = (id) => dialog.querySelector(`#${id}`);
+  const titleEl = byId("resTitle");
+  const starsEl = byId("resStars");
+  const summaryEl = byId("resSummary");
+  const replayBtn = byId("replayBtn");
+  const mapBtn = byId("resMapBtn");
+  const homeLink = byId("resHomeLink");
+
+  titleEl.textContent = resolvedTitles.default;
+  replayBtn.textContent = replayLabel;
+  mapBtn.textContent = mapLabel;
+  homeLink.setAttribute("href", homeHref);
+  homeLink.setAttribute("aria-label", homeLabel);
+  homeLink.setAttribute("title", homeLabel);
+
+  replayBtn.addEventListener("click", () => {
+    if (dialog.open) dialog.close();
+    onReplay?.();
+  });
+
+  mapBtn.addEventListener("click", () => {
+    if (dialog.open) dialog.close();
+    onBackToMap?.();
+  });
+
+  return {
+    dialog,
+    open(result = {}) {
+      const {
+        completed = false,
+        timedOut = false,
+        score = 0,
+        stars = 0,
+        correctCount = 0,
+        total = 0
+      } = result;
+      const safeStars = Math.max(0, Math.min(3, Number.parseInt(stars, 10) || 0));
+
+      titleEl.textContent = timedOut
+        ? resolvedTitles.timedOut
+        : completed
+          ? resolvedTitles.completed
+          : resolvedTitles.retry;
+      starsEl.textContent = "⭐".repeat(safeStars) + "☆".repeat(3 - safeStars);
+      starsEl.setAttribute("aria-label", `${safeStars} dari 3 bintang`);
+      summaryEl.textContent = summaryFormatter({
+        completed,
+        timedOut,
+        score,
+        stars: safeStars,
+        correctCount,
+        total
+      });
+
+      if (!dialog.open) {
+        dialog.showModal();
+      }
+      dialog.scrollTop = 0;
+    },
+    close() {
+      if (dialog.open) dialog.close();
+    }
+  };
+}

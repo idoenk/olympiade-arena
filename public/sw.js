@@ -35,6 +35,7 @@ const SHELL_ASSETS = [
   "./core/progress-store.js",
   "./core/pwa-updater.js",
   "./core/quiz-engine.js",
+  "./core/result-dialog.js",
   "./core/settings-dialog.js",
   "./games/math-rocket/",
   "./games/math-rocket/index.html",

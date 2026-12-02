@@ -4,6 +4,7 @@ import { mountAudioMenu } from "../../core/audio-menu.js";
 import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
 import { QuizSession, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
+import { mountResultDialog } from "../../core/result-dialog.js";
 import { mountSettingsDialog } from "../../core/settings-dialog.js";
 import { initPwaUpdater } from "../../core/pwa-updater.js";
 
@@ -125,8 +126,7 @@ function renderTimerHud(formatted = "", urgent = false, visible = false) {
 
 function returnToMap({ historyMode = "push" } = {}) {
   navToken += 1;
-  const dialog = $("resultDialog");
-  if (dialog?.open) dialog.close();
+  resultModal.close();
   session?.destroy();
   session = null;
   currentShardMeta = null;
@@ -143,8 +143,7 @@ function returnToMap({ historyMode = "push" } = {}) {
 
 async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const token = ++navToken;
-  const dialog = $("resultDialog");
-  if (dialog?.open) dialog.close();
+  resultModal.close();
   currentShardMeta = shardMeta;
   if (session) {
     session.destroy();
@@ -242,17 +241,8 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         sayBubble("Hehe, coba hitung pelan-pelan lagi ya!");
         $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: false });
       },
-      onFinish({ completed, timedOut, score, stars, correctCount, total }) {
-        $("resTitle").textContent = timedOut
-          ? "⏰ Waktu Habis!"
-          : completed
-            ? "Hore! Misi Roket Selesai!"
-            : "Ayo Coba Lagi!";
-        $("resStars").textContent = "⭐".repeat(stars) + "☆".repeat(3 - stars);
-        $("resSummary").textContent = timedOut
-          ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}.`
-          : `Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}!`;
-        $("resultDialog").showModal();
+      onFinish(result) {
+        resultModal.open(result);
       }
     }
   });
@@ -278,16 +268,24 @@ const settingsModal = mountSettingsDialog({
   }
 });
 
+const resultModal = mountResultDialog({
+  titles: {
+    default: "Misi Selesai!",
+    completed: "Hore! Misi Roket Selesai!",
+    retry: "Ayo Coba Lagi!"
+  },
+  mapLabel: "Peta",
+  onReplay: () => {
+    if (currentShardMeta) startShard(currentShardMeta, { historyMode: "none" });
+  },
+  onBackToMap: () => {
+    returnToMap({ historyMode: "push" });
+  }
+});
+
 // Wire controls
 $("mapSettingsBtn").onclick = () => settingsModal.open();
 $("backMapBtn").onclick = () => {
-  returnToMap({ historyMode: "push" });
-};
-$("replayBtn").onclick = () => {
-  $("resultDialog").close();
-  if (currentShardMeta) startShard(currentShardMeta, { historyMode: "none" });
-};
-$("resMapBtn").onclick = () => {
   returnToMap({ historyMode: "push" });
 };
 

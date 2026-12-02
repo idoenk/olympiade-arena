@@ -197,6 +197,20 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   box-shadow: 0 5px 0 #9d86d6;
 }
 
+/* Shared Result Dialog */
+.result-stars {
+  font-size: 42px;
+  text-align: center;
+  margin: 8px 0;
+}
+
+.result-summary {
+  text-align: center;
+  color: var(--oa-result-summary, #e2dbff);
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
 /* Shared Settings Dialog Controls */
 .settings-form {
   display: flex;
