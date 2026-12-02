@@ -1,5 +1,6 @@
 import { ProgressStore } from "../../core/progress-store.js";
-import { AudioEngine, SPEED_PRESETS } from "../../core/audio-engine.js";
+import { AudioEngine } from "../../core/audio-engine.js";
+import { mountAudioMenu } from "../../core/audio-menu.js";
 import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
 import { QuizSession, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
@@ -19,15 +20,12 @@ let session = null;
 let navToken = 0;
 
 function showScreen(id) {
+  audioMenu?.close();
   ["mapScreen", "gameScreen"].forEach((s) => $(s).classList.toggle("on", s === id));
 }
 
 function updateToolbarLabels() {
-  const settings = store.getSettings();
-  const muteIcon = settings.mute ? "🔇" : "🔊";
-  $("mapMuteBtn").textContent = muteIcon;
-  $("muteBtn").textContent = muteIcon;
-  $("speedBtn").textContent = SPEED_PRESETS[settings.speedIdx % SPEED_PRESETS.length].label;
+  audioMenu.sync();
 }
 
 function renderMap() {
@@ -136,6 +134,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const maxHearts = settings.maxHearts;
   const practiceMode = maxHearts === 0;
   const showHint = settings.showHint !== false;
+  const autoSpeak = settings.autoSpeak !== false;
   const queue = buildMissionQueue(data.questions, {
     count: settings.questionsPerSession,
     mastery: player.mastery || {}
@@ -155,6 +154,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
     shardKey: shardMeta.id,
     practiceMode,
     showHint,
+    autoSpeak,
     timeLimitMs,
     maxHearts,
     audio,
@@ -217,9 +217,17 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   session.start();
 }
 
+const audioMenu = mountAudioMenu({
+  store,
+  audio,
+  triggers: [$("mapAudioMenuBtn"), $("audioMenuBtn")],
+  lang: "en-US"
+});
+
 const settingsModal = mountSettingsDialog({
   store,
   audio,
+  lang: "en-US",
   pwaUpdater,
   onSave: () => {
     updateToolbarLabels();
@@ -227,15 +235,6 @@ const settingsModal = mountSettingsDialog({
 });
 
 $("mapSettingsBtn").onclick = () => settingsModal.open();
-$("mapMuteBtn").onclick = $("muteBtn").onclick = () => {
-  store.toggleMute();
-  updateToolbarLabels();
-};
-$("speedBtn").onclick = () => {
-  store.cycleSpeed(SPEED_PRESETS.length);
-  updateToolbarLabels();
-  audio.playSfx("click");
-};
 $("backMapBtn").onclick = () => {
   returnToMap({ historyMode: "push" });
 };

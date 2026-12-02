@@ -413,7 +413,7 @@
       </div>
       <div class="oa-row">
         <button type="button" class="oa-gh" id="settingsBtn" aria-label="Pengaturan" title="Pengaturan">⚙️</button>
-        <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+        <button type="button" class="oa-gh oa-audio-trigger" id="audioMenuBtn" aria-label="Pengaturan suara">🔊 1.0x</button>
         <button type="button" class="oa-gh" id="boardBtn">🏆 Papan Skor</button>
         <button type="button" class="oa-gh" id="profileBtn">🌟 Juara Cilik</button>
       </div>
@@ -515,6 +515,7 @@
   <script type="module">
     import { ProgressStore, AVATARS } from "./core/progress-store.js";
     import { AudioEngine } from "./core/audio-engine.js";
+    import { mountAudioMenu } from "./core/audio-menu.js";
     import { loadCatalog } from "./core/data-loader.js";
     import { escapeHtml } from "./core/quiz-engine.js";
     import { mountSettingsDialog } from "./core/settings-dialog.js";
@@ -581,7 +582,7 @@
       const player = store.getCurrentPlayer();
       const summary = store.getPlayerSummary(player);
       $("profileBtn").textContent = `${player.avatar} ${player.name}`;
-      $("muteBtn").textContent = store.getSettings().mute ? "🔇" : "🔊";
+      audioMenu.sync();
       $("heroGreeting").textContent = `Halo, ${player.name}! Siap jadi juara?`;
       $("statStars").textContent = `${summary.totalStars} ⭐`;
       $("statScore").textContent = String(summary.bestScore);
@@ -747,10 +748,21 @@
       wireDialogBackdrop($(id))
     );
 
+    const audioMenu = mountAudioMenu({
+      store,
+      audio,
+      triggers: [$("audioMenuBtn")],
+      lang: "id-ID"
+    });
+
     const settingsModal = mountSettingsDialog({
       store,
       audio,
+      lang: "id-ID",
       pwaUpdater,
+      onSave: () => {
+        audioMenu.sync();
+      },
       onInstall: () => {
         $("nativeInstallWrap").style.display = deferredInstallPrompt ? "block" : "none";
         $("installDialog").showModal();
@@ -778,10 +790,6 @@
       await deferredInstallPrompt.userChoice;
       deferredInstallPrompt = null;
       $("installDialog").close();
-    };
-    $("muteBtn").onclick = () => {
-      store.toggleMute();
-      renderHeaderAndStats();
     };
     $("newPlayerForm").onsubmit = (e) => {
       e.preventDefault();

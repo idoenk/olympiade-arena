@@ -8,8 +8,11 @@ export const AVATARS = ["🚀", "🧪", "🦉", "🦁", "🐼", "🦊", "🌟", 
 export const TIMER_MODES = ["off", "auto", "fixed"];
 
 export const DEFAULT_QUIZ_SETTINGS = {
+  mute: false,
+  speedIdx: 0,
   maxHearts: 4,
   showHint: true,
+  autoSpeak: true,
   questionsPerSession: 10,
   showStage: true,
   timerMode: "off",
@@ -36,6 +39,7 @@ function sanitizeSettings(raw = {}) {
     maxHearts,
     practiceMode: maxHearts === 0,
     showHint: raw.showHint === undefined ? DEFAULT_QUIZ_SETTINGS.showHint : Boolean(raw.showHint),
+    autoSpeak: raw.autoSpeak === undefined ? DEFAULT_QUIZ_SETTINGS.autoSpeak : Boolean(raw.autoSpeak),
     questionsPerSession: clampInt(
       raw.questionsPerSession,
       0,

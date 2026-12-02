@@ -371,7 +371,7 @@
         <a class="oa-gh" href="../../" aria-label="Hub" title="Hub">🏠</a>
         <div class="oa-row">
           <button type="button" class="oa-gh" id="mapSettingsBtn" aria-label="Pengaturan" title="Pengaturan">⚙️</button>
-          <button type="button" class="oa-gh" id="mapMuteBtn" aria-label="Suara">🔊</button>
+          <button type="button" class="oa-gh oa-audio-trigger" id="mapAudioMenuBtn" aria-label="Pengaturan suara">🔊 1.0x</button>
         </div>
       </div>
       <h1>🚀 Misi Roket Matematika</h1>
@@ -429,8 +429,7 @@
           <button type="button" class="oa-gh" id="backMapBtn">🗺️ Peta</button>
         </div>
         <div class="stctrl-group">
-          <button type="button" class="oa-gh" id="speedBtn" title="Kecepatan suara">⚡ 1.0x</button>
-          <button type="button" class="oa-gh" id="muteBtn" aria-label="Suara">🔊</button>
+          <button type="button" class="oa-gh oa-audio-trigger" id="audioMenuBtn" aria-label="Pengaturan suara">🔊 1.0x</button>
         </div>
       </div>
     </div>
@@ -465,8 +464,8 @@
         <div class="oa-qhead">
           <div class="oa-qtxt" id="qtxt"></div>
           <div class="oa-qtools">
-            <button type="button" class="oa-tbtn spk" id="spkBtn" aria-label="Bacakan soal" title="Bacakan soal">🔊</button>
-            <button type="button" class="oa-tbtn hint" id="hintBtn" aria-label="Tampilkan petunjuk" title="Petunjuk">💡</button>
+            <button type="button" class="oa-tbtn spk" id="spkBtn" aria-pressed="false" aria-label="Bacakan soal" title="Bacakan soal"></button>
+            <button type="button" class="oa-tbtn hint" id="hintBtn" aria-pressed="false" aria-label="Tampilkan petunjuk" title="Petunjuk"></button>
           </div>
         </div>
         <div class="oa-qmedia" id="qmedia"></div>
@@ -485,7 +484,7 @@
     <div class="oa-row">
       <button type="button" class="oa-btn" id="replayBtn">Main Lagi</button>
       <button type="button" class="oa-alt" id="resMapBtn">Pilih Paket</button>
-      <a class="oa-gh" href="../../">🏠 Hub</a>
+      <a class="oa-alt oa-alt-gh" href="../../">🏠</a>
     </div>
   </dialog>
 

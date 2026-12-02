@@ -150,6 +150,7 @@ export class QuizSession {
     shardKey,
     practiceMode = false,
     showHint = true,
+    autoSpeak = true,
     timeLimitMs = 0,
     maxHearts = 4,
     audio,
@@ -166,6 +167,7 @@ export class QuizSession {
     this.hearts = normalizedHearts;
     this.practiceMode = Boolean(practiceMode) || this.maxHearts === 0;
     this.showHint = showHint !== false;
+    this.autoSpeak = autoSpeak !== false;
     this.timeLimitMs = Math.max(0, Number(timeLimitMs) || 0);
     this.remainingMs = this.timeLimitMs;
     this.audio = audio;
@@ -184,6 +186,8 @@ export class QuizSession {
     this.results = [];
     this._seqKeyHandler = null;
     this._visHandler = null;
+    this._unsubSpeech = null;
+    this._passageBtn = null;
     this._timerLastTick = 0;
     this._lastEmittedSec = -1;
   }
@@ -192,6 +196,7 @@ export class QuizSession {
     this.timers.clear();
     this._unbindSeqKeyboard();
     this._unbindVisibility();
+    this._unbindSpeech();
     this.index = 0;
     this.score = 0;
     this.streak = 0;
@@ -202,6 +207,8 @@ export class QuizSession {
     this.remainingMs = this.timeLimitMs;
     this._lastEmittedSec = -1;
     this._bindControls();
+    this._unsubSpeech =
+      this.audio?.onSpeechStateChange?.((state) => this._syncSpeechButtons(state)) || null;
     this._startSessionTimer();
     this._renderCurrent();
   }
@@ -211,7 +218,16 @@ export class QuizSession {
     this.timers.clear();
     this._unbindSeqKeyboard();
     this._unbindVisibility();
+    this._unbindSpeech();
     this.audio?.stopSpeech();
+  }
+
+  _unbindSpeech() {
+    if (this._unsubSpeech) {
+      this._unsubSpeech();
+      this._unsubSpeech = null;
+    }
+    this._syncSpeechButtons({ speaking: false, source: null });
   }
 
   _unbindSeqKeyboard() {
@@ -275,7 +291,7 @@ export class QuizSession {
 
   _bindControls() {
     if (this.dom.speakBtn) {
-      this.dom.speakBtn.onclick = () => this.speakCurrent();
+      this.dom.speakBtn.onclick = () => this.toggleSpeakCurrent();
     }
     if (this.dom.hintBtn) {
       this.dom.hintBtn.hidden = !this.showHint;
@@ -287,10 +303,56 @@ export class QuizSession {
     return this.questions[this.index] || null;
   }
 
+  _syncSpeechButtons(state = { speaking: false, source: null }) {
+    const q = this.currentQuestion();
+    const isEnglish = q?.lang === "en-US";
+    const isSpeaking = Boolean(state?.speaking);
+    const source = state?.source || null;
+
+    if (this.dom.speakBtn) {
+      const active = isSpeaking && source === "question";
+      this.dom.speakBtn.classList.toggle("is-speaking", active);
+      this.dom.speakBtn.setAttribute("aria-pressed", String(active));
+      const label = active
+        ? (isEnglish ? "Stop speaking" : "Hentikan suara")
+        : (isEnglish ? "Listen to question" : "Bacakan soal");
+      this.dom.speakBtn.setAttribute("aria-label", label);
+      this.dom.speakBtn.setAttribute("title", label);
+    }
+
+    if (this._passageBtn) {
+      const active = isSpeaking && source === "passage";
+      this._passageBtn.classList.toggle("is-speaking", active);
+      this._passageBtn.setAttribute("aria-pressed", String(active));
+      const label = active
+        ? (isEnglish ? "Stop reading story" : "Hentikan pembacaan cerita")
+        : (isEnglish ? "Read story aloud" : "Bacakan cerita");
+      this._passageBtn.setAttribute("aria-label", label);
+      this._passageBtn.setAttribute("title", label);
+      const textEl = this._passageBtn.querySelector(".oa-passage-spk-label");
+      if (textEl) {
+        textEl.textContent = active
+          ? (isEnglish ? "Stop" : "Berhenti")
+          : (isEnglish ? "Story" : "Cerita");
+      }
+    }
+  }
+
   speakCurrent() {
     const q = this.currentQuestion();
     if (!q || !this.audio) return;
-    this.audio.speak(q.prompt.ttsText || q.prompt.text, { lang: q.lang || "id-ID" });
+    this.audio.speak(q.prompt.ttsText || q.prompt.text, {
+      lang: q.lang || "id-ID",
+      source: "question"
+    });
+  }
+
+  toggleSpeakCurrent() {
+    if (this.audio?.isSpeaking("question")) {
+      this.audio.stopSpeech();
+      return;
+    }
+    this.speakCurrent();
   }
 
   toggleHint() {
@@ -300,8 +362,9 @@ export class QuizSession {
     this.hintShown = !this.hintShown;
     this.dom.hintBox.classList.toggle("on", this.hintShown);
     this.dom.hintBtn?.classList.toggle("on", this.hintShown);
-    if (this.hintShown && q.hint) {
-      this.audio?.speak(q.hint, { lang: "id-ID" });
+    this.dom.hintBtn?.setAttribute("aria-pressed", String(this.hintShown));
+    if (this.hintShown && q.hint && this.autoSpeak) {
+      this.audio?.speak(q.hint, { lang: "id-ID", source: "hint" });
     }
   }
 
@@ -345,6 +408,7 @@ export class QuizSession {
     if (this.dom.hintBtn) {
       this.dom.hintBtn.hidden = !this.showHint;
       this.dom.hintBtn.classList.remove("on");
+      this.dom.hintBtn.setAttribute("aria-pressed", "false");
     }
 
     if (this.dom.explainBox) {
@@ -375,8 +439,12 @@ export class QuizSession {
       previousCorrect: previousResult ? previousResult.correct : null
     });
 
-    // Auto-read prompt shortly after question appears
-    this.timers.set(() => this.speakCurrent(), 260);
+    this._syncSpeechButtons(this.audio?.getSpeechState?.());
+
+    if (this.autoSpeak) {
+      // Auto-read prompt shortly after question appears
+      this.timers.set(() => this.speakCurrent(), 260);
+    }
   }
 
   _renderPassage(q) {
@@ -386,6 +454,7 @@ export class QuizSession {
     const passage = q.prompt?.passage;
 
     if (!passage || !passage.text) {
+      this._passageBtn = null;
       if (box) {
         box.innerHTML = "";
         box.classList.remove("on");
@@ -413,8 +482,8 @@ export class QuizSession {
     box.innerHTML = `
       <div class="oa-passage-head">
         ${titleHtml}
-        <button type="button" class="oa-passage-spk" aria-label="${isEnglish ? "Read story aloud" : "Bacakan cerita"}">
-          🔊 ${isEnglish ? "Story" : "Cerita"}
+        <button type="button" class="oa-passage-spk" aria-pressed="false" aria-label="${isEnglish ? "Read story aloud" : "Bacakan cerita"}" title="${isEnglish ? "Read story aloud" : "Bacakan cerita"}">
+          <span class="oa-passage-spk-label">${isEnglish ? "Story" : "Cerita"}</span>
         </button>
       </div>
       <p class="oa-passage-body">${formattedBody}</p>
@@ -422,9 +491,17 @@ export class QuizSession {
     box.classList.add("on");
 
     const spkBtn = box.querySelector(".oa-passage-spk");
+    this._passageBtn = spkBtn;
     if (spkBtn) {
       spkBtn.addEventListener("click", () => {
-        this.audio?.speak(passage.ttsText || passage.text, { lang: q.lang || "en-US" });
+        if (this.audio?.isSpeaking("passage")) {
+          this.audio.stopSpeech();
+          return;
+        }
+        this.audio?.speak(passage.ttsText || passage.text, {
+          lang: q.lang || "en-US",
+          source: "passage"
+        });
       });
     }
   }
@@ -938,6 +1015,7 @@ export class QuizSession {
     this.timers.clear();
     this._unbindSeqKeyboard();
     this._unbindVisibility();
+    this._unbindSpeech();
 
     const total = this.questions.length || 1;
     const ratio = this.correctCount / total;

@@ -4,10 +4,15 @@
  */
 
 export const SPEED_PRESETS = [
-  { mult: 1.0, label: "⚡ 1.0x" },
-  { mult: 1.18, label: "🚀 1.2x" },
-  { mult: 0.85, label: "🐢 0.85x" }
+  { idx: 0, id: "normal", mult: 1.0, name: "Normal", shortLabel: "1.0x", label: "⚡ 1.0x" },
+  { idx: 1, id: "fast", mult: 1.18, name: "Cepat", shortLabel: "1.2x", label: "🚀 1.2x" },
+  { idx: 2, id: "slow", mult: 0.85, name: "Lambat", shortLabel: "0.85x", label: "🐢 0.85x" }
 ];
+
+export const SPEED_PREVIEW_TEXT = {
+  "id-ID": "Halo! Ini contoh kecepatan suara.",
+  "en-US": "Hello! This is a voice speed test."
+};
 
 export const SPEECH_PRESETS = {
   "id-ID": {
@@ -44,6 +49,11 @@ export class AudioEngine {
     this.ctx = null;
     this.voices = [];
     this.lastPick = {};
+    this._speechToken = 0;
+    this._activeUtterance = null;
+    this._speechState = { speaking: false, source: null };
+    this._speechListeners = new Set();
+    this._speechWatchdog = null;
     this._initVoices();
   }
 
@@ -126,20 +136,89 @@ export class AudioEngine {
     }
   }
 
-  stopSpeech() {
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      window.speechSynthesis.cancel();
+  getSpeechState() {
+    return { ...this._speechState };
+  }
+
+  isSpeaking(source = null) {
+    return this._speechState.speaking && (source === null || this._speechState.source === source);
+  }
+
+  onSpeechStateChange(listener) {
+    if (typeof listener !== "function") return () => {};
+    this._speechListeners.add(listener);
+    return () => {
+      this._speechListeners.delete(listener);
+    };
+  }
+
+  _clearSpeechWatchdog() {
+    if (this._speechWatchdog) {
+      clearTimeout(this._speechWatchdog);
+      this._speechWatchdog = null;
     }
   }
 
-  speak(text, { lang = "id-ID", pitch = 1.08, rate = 1.02 } = {}) {
-    if (this.isMuted() || !text) return;
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+  _emitSpeechState(speaking, source = null) {
+    const nextSpeaking = Boolean(speaking);
+    const nextSource = nextSpeaking ? source || "generic" : null;
+    if (
+      this._speechState.speaking === nextSpeaking &&
+      this._speechState.source === nextSource
+    ) {
+      return;
+    }
+    this._speechState = { speaking: nextSpeaking, source: nextSource };
+    const snapshot = { ...this._speechState };
+    for (const listener of Array.from(this._speechListeners)) {
+      try {
+        listener(snapshot);
+      } catch {
+        // Keep speech lifecycle isolated from subscriber errors
+      }
+    }
+  }
 
-    this.stopSpeech();
+  _armSpeechWatchdog(token, delayMs = 700) {
+    this._clearSpeechWatchdog();
+    this._speechWatchdog = setTimeout(() => {
+      this._speechWatchdog = null;
+      if (token !== this._speechToken) return;
+      if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+      if (!window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+        this._activeUtterance = null;
+        this._emitSpeechState(false, null);
+        return;
+      }
+      this._armSpeechWatchdog(token, 350);
+    }, delayMs);
+  }
+
+  stopSpeech() {
+    this._speechToken += 1;
+    this._clearSpeechWatchdog();
+    this._activeUtterance = null;
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+    this._emitSpeechState(false, null);
+  }
+
+  speak(
+    text,
+    { lang = "id-ID", pitch = 1.08, rate = 1.02, source = "generic", speedMult = null, ignoreMute = false } = {}
+  ) {
+    if ((!ignoreMute && this.isMuted()) || !text) return false;
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
+
+    const token = ++this._speechToken;
+    this._clearSpeechWatchdog();
+    this._activeUtterance = null;
+    window.speechSynthesis.cancel();
+
     const utter = new SpeechSynthesisUtterance(String(text));
     utter.lang = lang;
-    const speed = this.getSpeedPreset().mult;
+    const speed = Number.isFinite(speedMult) ? speedMult : this.getSpeedPreset().mult;
     utter.rate = Math.min(1.6, Math.max(0.6, rate * speed));
     utter.pitch = pitch;
 
@@ -149,7 +228,25 @@ export class AudioEngine {
       this.voices.find((v) => v.lang.toLowerCase().startsWith(prefix));
     if (match) utter.voice = match;
 
+    const finish = () => {
+      if (token !== this._speechToken) return;
+      this._clearSpeechWatchdog();
+      this._activeUtterance = null;
+      this._emitSpeechState(false, null);
+    };
+
+    utter.onstart = () => {
+      if (token !== this._speechToken) return;
+      this._emitSpeechState(true, source);
+    };
+    utter.onend = finish;
+    utter.onerror = finish;
+
+    this._activeUtterance = utter;
+    this._emitSpeechState(true, source);
     window.speechSynthesis.speak(utter);
+    this._armSpeechWatchdog(token, 700);
+    return true;
   }
 
   _resolveSpeechLang(lang) {
@@ -157,6 +254,25 @@ export class AudioEngine {
       return "en-US";
     }
     return "id-ID";
+  }
+
+  previewSpeed(speedIdx, { lang = "id-ID", ignoreMute = false, source = null } = {}) {
+    const parsed = Number.parseInt(speedIdx, 10);
+    const safeIdx = Number.isFinite(parsed) && parsed >= 0 ? parsed % SPEED_PRESETS.length : 0;
+    const preset = SPEED_PRESETS[safeIdx];
+    const resolvedSource = source || `speed-test:${preset.idx}`;
+    if (this.isSpeaking(resolvedSource)) {
+      this.stopSpeech();
+      return false;
+    }
+    const resolvedLang = this._resolveSpeechLang(lang);
+    const sampleText = SPEED_PREVIEW_TEXT[resolvedLang] || SPEED_PREVIEW_TEXT["id-ID"];
+    return this.speak(sampleText, {
+      lang: resolvedLang,
+      speedMult: preset.mult,
+      ignoreMute,
+      source: resolvedSource
+    });
   }
 
   feedback(type, { lang = "id-ID" } = {}) {
@@ -175,7 +291,8 @@ export class AudioEngine {
     this.speak(preset.text, {
       lang: resolvedLang,
       pitch: preset.pitch ?? 1.12,
-      rate: preset.rate ?? 1.05
+      rate: preset.rate ?? 1.05,
+      source: "feedback"
     });
     return preset;
   }

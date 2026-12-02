@@ -29,6 +29,7 @@ const SHELL_ASSETS = [
   "./manifest.webmanifest",
   "./core/styles.css",
   "./core/audio-engine.js",
+  "./core/audio-menu.js",
   "./core/data-loader.js",
   "./core/explorer-speech.js",
   "./core/progress-store.js",

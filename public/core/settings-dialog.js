@@ -5,6 +5,7 @@
  */
 
 import { DEFAULT_QUIZ_SETTINGS } from "./progress-store.js";
+import { SPEED_PRESETS } from "./audio-engine.js";
 
 function formatDurationEstimate(questionCount, secPerQ) {
   const qCount = Number.parseInt(questionCount, 10);
@@ -66,6 +67,24 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
         }
       </div>`
     : "";
+
+  const speedPillsMarkup = SPEED_PRESETS.map(
+    (preset) => `
+          <div class="speed-pill" data-speed-pill="${preset.idx}">
+            <label class="speed-pill-select">
+              <input type="radio" name="speedIdx" value="${preset.idx}" class="visually-hidden">
+              <span class="speed-pill-text">${preset.name}</span>
+            </label>
+            <button
+              type="button"
+              class="speed-pill-test"
+              data-speed-test="${preset.idx}"
+              aria-pressed="false"
+              aria-label="Tes suara ${preset.name}"
+              title="Tes suara ${preset.name}"
+            ></button>
+          </div>`
+  ).join("");
 
   return `
     <h3 id="settingsTitle" tabindex="-1" autofocus>⚙️ Pengaturan</h3>
@@ -161,6 +180,39 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
+            <label class="setting-title" for="setSoundEnabled">🔊 Suara</label>
+          </div>
+          <input id="setSoundEnabled" name="soundEnabled" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="soundEnabledHelp">
+        </div>
+        <div class="setting-help" id="soundEnabledHelp">
+          Aktifkan efek suara dan pembacaan teks di seluruh aplikasi.
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-copy">
+          <span class="setting-title" id="speedGroupLabel">🗣️ Kecepatan suara</span>
+        </div>
+        <div class="speed-modes" id="speedModes" role="radiogroup" aria-labelledby="speedGroupLabel">
+          ${speedPillsMarkup}
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-copy">
+            <label class="setting-title" for="setAutoSpeak">📖 Bacakan teks otomatis</label>
+          </div>
+          <input id="setAutoSpeak" name="autoSpeak" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="autoSpeakHelp">
+        </div>
+        <div class="setting-help" id="autoSpeakHelp">
+          Bacakan soal dan petunjuk secara otomatis. Tombol speaker tetap bisa ditekan manual.
+        </div>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-row">
+          <div class="setting-copy">
             <label class="setting-title" for="setShowStage">🎬 Animasi Stage</label>
           </div>
           <input id="setShowStage" name="showStage" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="showStageHelp">
@@ -187,11 +239,12 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
  * @param {object} options
  * @param {import("./progress-store.js").ProgressStore} options.store
  * @param {import("./audio-engine.js").AudioEngine} [options.audio]
+ * @param {string} [options.lang]
  * @param {(settings: object) => void} [options.onSave]
  * @param {() => void} [options.onInstall]
  * @param {{ getState: () => object, subscribe: (fn: (s: object) => void) => () => void, checkForUpdates: (opts?: object) => Promise<object>, applyUpdate: () => boolean }} [options.pwaUpdater]
  */
-export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdater } = {}) {
+export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onInstall, pwaUpdater } = {}) {
   if (!("switch" in HTMLInputElement.prototype)) {
     document.documentElement.classList.add("no-native-switch");
   }
@@ -216,6 +269,9 @@ export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdate
   const form = byId("settingsForm");
   const maxHeartsEl = byId("setMaxHearts");
   const showHintEl = byId("setShowHint");
+  const soundEnabledEl = byId("setSoundEnabled");
+  const speedModesEl = byId("speedModes");
+  const autoSpeakEl = byId("setAutoSpeak");
   const questionsEl = byId("setQuestionsPerSession");
   const showStageEl = byId("setShowStage");
   const timerPerQEl = byId("setTimerPerQuestionSec");
@@ -228,12 +284,50 @@ export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdate
   const installBtn = byId("installBtn");
   const checkUpdateBtn = byId("checkUpdateBtn");
   const updateStatusMsg = byId("updateStatusMsg");
+  const speedTestBtns = Array.from(form.querySelectorAll("[data-speed-test]"));
 
   wireDialogDismiss(dialog);
 
   const getSelectedTimerMode = () => {
     const checked = form.querySelector('input[name="timerMode"]:checked');
     return checked ? checked.value : "off";
+  };
+
+  const getSelectedSpeedIdx = () => {
+    const checked = form.querySelector('input[name="speedIdx"]:checked');
+    const parsed = Number.parseInt(checked?.value ?? "0", 10);
+    return Number.isFinite(parsed) && parsed >= 0 ? parsed % SPEED_PRESETS.length : 0;
+  };
+
+  const stopDialogPreview = () => {
+    const state = audio?.getSpeechState?.();
+    if (state?.speaking && typeof state.source === "string" && state.source.startsWith("dialog-test:")) {
+      audio.stopSpeech();
+    }
+  };
+
+  const syncSpeakingTests = (speechState = audio?.getSpeechState?.()) => {
+    const activeSource = speechState?.speaking ? speechState.source : null;
+    speedTestBtns.forEach((btn) => {
+      const idx = btn.dataset.speedTest;
+      const speakingThis = activeSource === `dialog-test:${idx}`;
+      btn.classList.toggle("is-speaking", speakingThis);
+      btn.setAttribute("aria-pressed", String(speakingThis));
+    });
+  };
+
+  const syncAudioUi = () => {
+    const soundOn = soundEnabledEl.checked;
+    const speedIdx = getSelectedSpeedIdx();
+    form.querySelectorAll("[data-speed-pill]").forEach((pill) => {
+      pill.classList.toggle("active", Number.parseInt(pill.dataset.speedPill, 10) === speedIdx);
+    });
+    speedModesEl.classList.toggle("is-muted", !soundOn);
+    speedTestBtns.forEach((btn) => {
+      btn.disabled = !soundOn;
+    });
+    if (!soundOn) stopDialogPreview();
+    syncSpeakingTests();
   };
 
   const syncTimerUi = () => {
@@ -257,38 +351,74 @@ export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdate
   const populateForm = (settings) => {
     maxHeartsEl.value = String(settings.maxHearts ?? DEFAULT_QUIZ_SETTINGS.maxHearts);
     showHintEl.checked = Boolean(settings.showHint);
+    soundEnabledEl.checked = !settings.mute;
+    autoSpeakEl.checked = settings.autoSpeak !== false;
     questionsEl.value = String(settings.questionsPerSession);
     showStageEl.checked = Boolean(settings.showStage);
     timerPerQEl.value = String(settings.timerPerQuestionSec);
     timerMinEl.value = String(settings.timerSessionMin);
     const radio = form.querySelector(`input[name="timerMode"][value="${settings.timerMode}"]`);
     if (radio) radio.checked = true;
+    const safeSpeedIdx =
+      Number.isFinite(Number(settings.speedIdx)) && Number(settings.speedIdx) >= 0
+        ? Number(settings.speedIdx) % SPEED_PRESETS.length
+        : 0;
+    const speedRadio = form.querySelector(`input[name="speedIdx"][value="${safeSpeedIdx}"]`);
+    if (speedRadio) speedRadio.checked = true;
     syncTimerUi();
+    syncAudioUi();
   };
 
   form.querySelectorAll('input[name="timerMode"]').forEach((el) => {
     el.addEventListener("change", syncTimerUi);
   });
+  form.querySelectorAll('input[name="speedIdx"]').forEach((el) => {
+    el.addEventListener("change", syncAudioUi);
+  });
+  soundEnabledEl.addEventListener("change", syncAudioUi);
+  speedTestBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (btn.disabled) return;
+      const idx = Number.parseInt(btn.dataset.speedTest, 10);
+      audio?.previewSpeed(idx, {
+        lang,
+        ignoreMute: soundEnabledEl.checked,
+        source: `dialog-test:${idx}`
+      });
+    });
+  });
+  audio?.onSpeechStateChange?.(syncSpeakingTests);
+  dialog.addEventListener("close", stopDialogPreview);
   questionsEl.addEventListener("input", syncTimerUi);
   timerPerQEl.addEventListener("input", syncTimerUi);
 
   resetBtn.addEventListener("click", () => {
+    stopDialogPreview();
     populateForm(DEFAULT_QUIZ_SETTINGS);
     audio?.playSfx("click");
   });
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();
+    const nextMute = !soundEnabledEl.checked;
     const updated = store.updateSettings({
+      mute: nextMute,
+      speedIdx: getSelectedSpeedIdx(),
       maxHearts: Number.parseInt(maxHeartsEl.value, 10),
       showHint: showHintEl.checked,
+      autoSpeak: autoSpeakEl.checked,
       questionsPerSession: questionsEl.value,
       showStage: showStageEl.checked,
       timerMode: getSelectedTimerMode(),
       timerPerQuestionSec: timerPerQEl.value,
       timerSessionMin: timerMinEl.value
     });
-    audio?.playSfx("click");
+    if (nextMute) {
+      audio?.stopSpeech();
+    } else {
+      stopDialogPreview();
+      audio?.playSfx("click");
+    }
     dialog.close();
     onSave?.(updated);
   });
