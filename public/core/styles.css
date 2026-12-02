@@ -176,6 +176,10 @@ dialog.oa-dialog h3 {
   text-align: center;
 }
 
+dialog.oa-dialog h3[tabindex="-1"]:focus {
+  outline: none;
+}
+
 dialog.oa-dialog .oa-gh {
   background: rgba(255, 255, 255, 0.15);
   color: #ffffff;

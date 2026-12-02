@@ -68,7 +68,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
     : "";
 
   return `
-    <h3 id="settingsTitle">⚙️ Pengaturan</h3>
+    <h3 id="settingsTitle" tabindex="-1" autofocus>⚙️ Pengaturan</h3>
     <form class="settings-form" id="settingsForm">
       <div class="setting-item">
         <div class="setting-row">
@@ -340,6 +340,7 @@ export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdate
       populateForm(store.getSettings());
       if (hasUpdater) syncUpdateUi(pwaUpdater.getState());
       dialog.showModal();
+      dialog.scrollTop = 0;
     },
     close() {
       if (dialog.open) dialog.close();
