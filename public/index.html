@@ -103,8 +103,8 @@
       background: rgba(16, 10, 44, 0.72);
       border: 2px solid rgba(255, 216, 77, 0.35);
       border-radius: 18px;
-      padding: 9px 14px;
-      min-width: 108px;
+      padding: 8px 14px;
+      min-width: 90px;
       text-align: center;
     }
 
@@ -125,7 +125,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
+      gap: 15px;
       flex-wrap: wrap;
     }
 
@@ -591,7 +591,7 @@
       if (catalog) {
         $("statQuestions").textContent = String(catalog.totalQuestions);
         $("footMeta").textContent =
-          `Bank soal aktif: ${catalog.totalQuestions} soal (${catalog.totalShards} paket) · Hash ${catalog.contentHash}`;
+          `Tersedia: ${catalog.totalQuestions} soal (${catalog.totalShards} paket) · Hash ${catalog.contentHash}`;
       }
     }
 
