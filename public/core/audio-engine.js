@@ -18,7 +18,7 @@ export const SPEECH_PRESETS = {
   "id-ID": {
     correct: [
       { text: "Benar!", sfx: "win" },
-      { text: "Kicau... Kicau...", sfx: "chirp", pitch: 1.42, rate: 1.12 },
+      { text: "Kicau... kicau...", sfx: "chirp", pitch: 1.42, rate: 1.12 },
       { text: "Mantap!", sfx: "win", pitch: 1.2 },
       { text: "Pintar sekali!", sfx: "chirp", pitch: 1.24 }
     ],
