@@ -13,6 +13,16 @@ const SHELL_CACHE = `oa-shell-${SHELL_VERSION}`;
 const DATA_CACHE = `oa-data-${DATA_VERSION}`;
 const MEDIA_CACHE = `oa-diagrams-${MEDIA_VERSION}`;
 
+/**
+ * TEMPORARY LEGACY MIGRATION ESCAPE (@deprecated - safe to remove in future):
+ * Clients cached under legacy "olympiad-arena-*" keys (<= v23, pre-2f3221e)
+ * lack core/pwa-updater.js and can never send SKIP_WAITING. Calling
+ * skipWaiting() once when a legacy cache is detected frees stuck mobile/iPad
+ * clients without requiring force-close or hard reload. Remove this constant
+ * and the `hasLegacyCache` check in `install` once legacy clients have migrated.
+ */
+const LEGACY_CACHE_PREFIX = "olympiad-arena-";
+
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -66,10 +76,21 @@ async function precacheMissing(cacheName, assets) {
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    Promise.all([
-      precacheMissing(SHELL_CACHE, SHELL_ASSETS),
-      precacheMissing(DATA_CACHE, DATA_PRECACHE_ASSETS)
-    ])
+    (async () => {
+      const existingKeys = await caches.keys();
+      const hasLegacyCache = existingKeys.some((key) =>
+        key.startsWith(LEGACY_CACHE_PREFIX)
+      );
+      await Promise.all([
+        precacheMissing(SHELL_CACHE, SHELL_ASSETS),
+        precacheMissing(DATA_CACHE, DATA_PRECACHE_ASSETS)
+      ]);
+      // Temporary legacy migration escape: auto-activate only when migrating
+      // from pre-updater caches so modern oa-shell-* clients keep waiting toast.
+      if (hasLegacyCache) {
+        await self.skipWaiting();
+      }
+    })()
   );
 });
 

@@ -419,6 +419,10 @@ export function initPwaUpdater({
       }
     });
 
+    window.addEventListener("focus", () => {
+      checkForUpdates({ manual: false });
+    });
+
     window.addEventListener("online", () => {
       checkForUpdates({ manual: false });
     });
