@@ -2,6 +2,7 @@ import { ProgressStore } from "../../core/progress-store.js";
 import { AudioEngine, SPEED_PRESETS } from "../../core/audio-engine.js";
 import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
 import { QuizSession, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
+import { ExplorerSpeech } from "../../core/explorer-speech.js";
 import { mountSettingsDialog } from "../../core/settings-dialog.js";
 import { initPwaUpdater } from "../../core/pwa-updater.js";
 
@@ -146,9 +147,8 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   showScreen("gameScreen");
   updateToolbarLabels();
 
-  const idleSpeech = showHint
-    ? "Tap 🔊 to hear the question again, or 💡 for help!"
-    : "Tap 🔊 to hear the question again!";
+  const speech = new ExplorerSpeech({ subject: SUBJECT, lang: "en-US" });
+  let currentQuestionSpeech = "";
 
   session = new QuizSession({
     questions: queue,
@@ -169,11 +169,22 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
       hintBtn: $("hintBtn")
     },
     callbacks: {
-      onQuestionLoad({ index, total, score, hearts }) {
+      onQuestionLoad({ index, total, score, hearts, previousCorrect, streak }) {
         renderTrail(index, total, session.results);
         renderHearts(hearts, maxHearts, practiceMode);
         $("scoreHud").textContent = `Skor ${score}`;
-        $("explorerSpeech").textContent = idleSpeech;
+        currentQuestionSpeech = speech.forQuestionLoad({
+          index,
+          total,
+          previousCorrect,
+          streak
+        });
+        $("explorerSpeech").textContent = currentQuestionSpeech;
+      },
+      onInputStateChange({ question, type, ready }) {
+        $("explorerSpeech").textContent = ready
+          ? speech.forReadyToCheck({ type, lang: question.lang || "en-US" })
+          : currentQuestionSpeech;
       },
       onTimerTick({ formatted, urgent }) {
         renderTimerHud(formatted, urgent, true);
@@ -181,12 +192,12 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
       onCorrect({ index, total, score }) {
         renderTrail(index, total, session.results);
         $("scoreHud").textContent = `Skor ${score}`;
-        $("explorerSpeech").textContent = "Awesome job! Kamu melangkah lebih dekat ke Permata Pulau!";
+        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true });
       },
       onWrong({ index, total, hearts }) {
         renderTrail(index, total, session.results);
         renderHearts(hearts, maxHearts, practiceMode);
-        $("explorerSpeech").textContent = "Good try! Lihat penjelasan di kartu untuk belajar bersama ya.";
+        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: false });
       },
       onFinish({ completed, timedOut, score, stars, correctCount, total }) {
         $("resTitle").textContent = timedOut

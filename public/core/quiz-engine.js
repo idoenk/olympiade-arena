@@ -362,13 +362,17 @@ export class QuizSession {
       }
     }
 
+    const previousResult =
+      this.results.length > 0 ? this.results[this.results.length - 1] : null;
     this.callbacks.onQuestionLoad?.({
       question: q,
       index: this.index,
       total: this.questions.length,
       score: this.score,
       hearts: this.hearts,
-      correctCount: this.correctCount
+      correctCount: this.correctCount,
+      streak: this.streak,
+      previousCorrect: previousResult ? previousResult.correct : null
     });
 
     // Auto-read prompt shortly after question appears
@@ -536,6 +540,7 @@ export class QuizSession {
     wrap.appendChild(grid);
     wrap.appendChild(actionsRow);
 
+    let lastReady = false;
     const syncView = () => {
       optBtns.forEach((btn) => {
         const isOn = selected.has(btn.dataset.optId);
@@ -545,6 +550,15 @@ export class QuizSession {
       const ready = selected.size > 0;
       checkBtn.setAttribute("aria-disabled", String(!ready));
       checkBtn.classList.toggle("ready", ready);
+      if (!this.locked && ready !== lastReady) {
+        lastReady = ready;
+        this.callbacks.onInputStateChange?.({
+          question: q,
+          type: "multi-select",
+          ready,
+          selectedCount: selected.size
+        });
+      }
     };
 
     const submitMulti = () => {
@@ -726,7 +740,8 @@ export class QuizSession {
         : `${bank[bankIdx]} masuk ke kotak ${targetIdx + 1}`;
     };
 
-    const syncView = () => {
+    let lastReady = false;
+    const syncView = (emitChange = true) => {
       const nextEmpty = slots.findIndex((s) => !s.locked && !s.token);
       const usedSet = new Set(slots.filter((s) => s.bankIdx >= 0).map((s) => s.bankIdx));
 
@@ -762,6 +777,18 @@ export class QuizSession {
       const ready = isComplete();
       checkBtn.setAttribute("aria-disabled", String(!ready));
       checkBtn.classList.toggle("ready", ready);
+      if (emitChange && !this.locked && ready !== lastReady) {
+        lastReady = ready;
+        this.callbacks.onInputStateChange?.({
+          question: q,
+          type: "sequence",
+          ready,
+          filledCount: slots.filter((s) => Boolean(s.token)).length,
+          totalSlots: slots.length
+        });
+      } else if (!emitChange) {
+        lastReady = ready;
+      }
     };
 
     const submitSequence = () => {
@@ -829,7 +856,7 @@ export class QuizSession {
     };
     document.addEventListener("keydown", this._seqKeyHandler);
 
-    syncView();
+    syncView(false);
   }
 
   _handleAnswer(optionId, clickedBtn) {

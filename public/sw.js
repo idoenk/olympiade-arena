@@ -30,6 +30,7 @@ const SHELL_ASSETS = [
   "./core/styles.css",
   "./core/audio-engine.js",
   "./core/data-loader.js",
+  "./core/explorer-speech.js",
   "./core/progress-store.js",
   "./core/pwa-updater.js",
   "./core/quiz-engine.js",
