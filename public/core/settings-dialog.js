@@ -74,10 +74,9 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
         <div class="setting-row">
           <div class="setting-copy">
             <label class="setting-title" for="setMaxHearts">❤️ Jumlah nyawa</label>
-            <p class="setting-help" id="maxHeartsHelp">Isi 0 untuk nyawa tanpa batas tanpa game over (mode latihan).</p>
           </div>
           <select id="setMaxHearts" name="maxHearts" class="setting-select" aria-describedby="maxHeartsHelp">
-            <option value="0">0 (Tanpa batas)</option>
+            <option value="0">0 (∞ Tanpa batas)</option>
             <option value="1">1 nyawa</option>
             <option value="2">2 nyawa</option>
             <option value="3">3 nyawa</option>
@@ -85,30 +84,34 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
             <option value="5">5 nyawa</option>
           </select>
         </div>
+        <div class="setting-help" id="maxHeartsHelp">
+          Isi 0 untuk nyawa tanpa batas (mode latihan).
+        </div>
       </div>
 
       <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
-            <label class="setting-title" for="setQuestionsPerSession">🎯 Jumlah soal/sesi</label>
-            <p class="setting-help" id="questionsPerSessionHelp">Isi 0 untuk menampilkan semua soal.</p>
+            <label class="setting-title" for="setQuestionsPerSession">🎯 Jumlah soal per sesi</label>
           </div>
           <div class="setting-num-wrap">
             <input id="setQuestionsPerSession" name="questionsPerSession" class="setting-num" type="number" min="0" max="100" step="1" inputmode="numeric" aria-describedby="questionsPerSessionHelp" required>
             <span class="setting-unit">soal</span>
           </div>
         </div>
+        <div class="setting-help" id="questionsPerSessionHelp">
+          Isi 0 untuk menampilkan semua soal.
+        </div>
       </div>
 
       <div class="setting-item">
         <div class="setting-copy">
           <span class="setting-title" id="timerGroupLabel">⏱️ Batas Waktu</span>
-          <p class="setting-help"></p>
         </div>
         <div class="timer-modes" role="radiogroup" aria-labelledby="timerGroupLabel">
-          <label class="timer-pill" data-timer-pill="off">
-            <input type="radio" name="timerMode" value="off" class="visually-hidden">
-            Tanpa batas
+          <label class="timer-pill" data-timer-pill="off" title="Tanpa batas">
+            <input type="radio" name="timerMode" value="off" class="visually-hidden" aria-label="Tanpa batas">
+            <span aria-hidden="true">∞</span>
           </label>
           <label class="timer-pill" data-timer-pill="auto">
             <input type="radio" name="timerMode" value="auto" class="visually-hidden">
@@ -118,6 +121,10 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
             <input type="radio" name="timerMode" value="fixed" class="visually-hidden">
             Tetap / sesi
           </label>
+        </div>
+
+        <div class="setting-help" id="timerUnlimited" hidden>
+          Tanpa Batas
         </div>
 
         <div class="timer-sub" id="timerAutoWrap" hidden>
@@ -145,8 +152,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
-            <label class="setting-title" for="setShowHint">💡 Tampilkan petunjuk</label>
-            <p class="setting-help"></p>
+            <label class="setting-title" for="setShowHint">💡 Petunjuk soal</label>
           </div>
           <input id="setShowHint" name="showHint" type="checkbox" switch role="switch" class="oa-switch">
         </div>
@@ -155,10 +161,12 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
-            <label class="setting-title" for="setShowStage">🎬 Tampilkan animasi Stage</label>
-            <p class="setting-help" id="showStageHelp">Khusus Matematika &amp; Sains.</p>
+            <label class="setting-title" for="setShowStage">🎬 Animasi Stage</label>
           </div>
           <input id="setShowStage" name="showStage" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="showStageHelp">
+        </div>
+        <div class="setting-help" id="showStageHelp">
+          Khusus Matematika &amp; Sains.
         </div>
       </div>
 
@@ -212,6 +220,7 @@ export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdate
   const showStageEl = byId("setShowStage");
   const timerPerQEl = byId("setTimerPerQuestionSec");
   const timerMinEl = byId("setTimerSessionMin");
+  const timerUnlimited = byId("timerUnlimited");
   const timerAutoWrap = byId("timerAutoWrap");
   const timerFixedWrap = byId("timerFixedWrap");
   const timerAutoEstimate = byId("timerAutoEstimate");
@@ -232,8 +241,10 @@ export function mountSettingsDialog({ store, audio, onSave, onInstall, pwaUpdate
     form.querySelectorAll("[data-timer-pill]").forEach((pill) => {
       pill.classList.toggle("active", pill.dataset.timerPill === mode);
     });
+    const isOff = mode === "off";
     const isAuto = mode === "auto";
     const isFixed = mode === "fixed";
+    timerUnlimited.hidden = !isOff;
     timerAutoWrap.hidden = !isAuto;
     timerFixedWrap.hidden = !isFixed;
     timerPerQEl.required = isAuto;

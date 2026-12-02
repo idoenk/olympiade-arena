@@ -143,7 +143,7 @@ img {
 /* Native <dialog> modal styling */
 dialog.oa-dialog {
   width: min(520px, calc(100vw - 24px));
-  max-height: calc(100dvh - 32px);
+  max-height: calc(100dvh - 64px);
   overflow-y: auto;
   --scrollbar-thumb: #9d86d6;
   --scrollbar-thumb-hover: #bdb0ea;
@@ -170,7 +170,7 @@ dialog.oa-dialog::backdrop {
 }
 
 dialog.oa-dialog h3 {
-  margin: 0 0 10px;
+  margin: 0 0 20px;
   font-size: clamp(22px, 4vw, 28px);
   color: var(--oa-gold);
   text-align: center;
@@ -320,21 +320,23 @@ dialog.oa-dialog .oa-gh {
 
 .timer-modes {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(48px, auto) minmax(0, 1fr) minmax(0, 1fr);
   gap: 6px;
 }
 
-@media (max-width: 420px) {
+@media (max-width: 330px) {
   .timer-modes {
     grid-template-columns: 1fr;
   }
 }
 
 .timer-pill {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
+  min-height: 40px;
   padding: 8px 8px;
   border-radius: 12px;
   font-size: 13px;
@@ -344,6 +346,12 @@ dialog.oa-dialog .oa-gh {
   border: 1.5px solid rgba(255, 255, 255, 0.2);
   cursor: pointer;
   transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.timer-pill[data-timer-pill="off"] {
+  padding-inline: 14px;
+  font-size: 20px;
+  line-height: 1;
 }
 
 .timer-pill:has(input:checked),
@@ -617,7 +625,7 @@ dialog.oa-dialog .oa-gh {
 #stage.stage-compact {
   height: auto;
   min-height: 0;
-  padding: 8px 0;
+  padding: 24px 0 8px;
 }
 
 #stage.stage-compact > :not(.stctrl) {
@@ -1043,7 +1051,7 @@ dialog.oa-dialog .oa-gh {
 }
 
 /* Visually hidden accessibility utility */
-.visually-hidden:where(:not(:focus-within, :active)) {
+.visually-hidden {
   position: absolute !important;
   clip-path: inset(50%) !important;
   overflow: hidden !important;
