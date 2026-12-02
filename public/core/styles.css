@@ -146,7 +146,7 @@ img {
 /* Native <dialog> modal styling */
 dialog.oa-dialog {
   width: min(520px, calc(100vw - 24px));
-  max-height: calc(100dvh - 64px);
+  max-height: calc(100dvh - 180px);
   overflow-y: auto;
   --scrollbar-thumb: #9d86d6;
   --scrollbar-thumb-hover: #bdb0ea;
