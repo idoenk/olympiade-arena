@@ -1,0 +1,290 @@
+{
+  "schemaVersion": "1.0",
+  "format": "mp3",
+  "bitrate": "24k",
+  "channels": 1,
+  "voices": {
+    "en-US": "en-US-AnaNeural",
+    "id-ID": "id-ID-GadisNeural"
+  },
+  "clipCount": 118,
+  "questionCount": 69,
+  "entries": {
+    "jso-eng-001": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/6ef5da6fe866.mp3"
+    },
+    "jso-eng-002": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/9e2fcf67d4ea.mp3"
+    },
+    "jso-eng-003": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/678de01a2870.mp3"
+    },
+    "jso-eng-004": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/50f76ec9a733.mp3"
+    },
+    "jso-eng-005": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/251f7b74e85d.mp3"
+    },
+    "jso-eng-006": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/5b52c085690d.mp3"
+    },
+    "jso-eng-007": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/9af9cc31ed75.mp3"
+    },
+    "jso-eng-008": {
+      "prompt": "clips/en-US/79420b227e20.mp3",
+      "hint": "clips/id-ID/b5cbf8722ae2.mp3"
+    },
+    "jso-eng-009": {
+      "prompt": "clips/en-US/8b0c1a480410.mp3",
+      "hint": "clips/id-ID/932bb33e37b9.mp3"
+    },
+    "jso-eng-010": {
+      "prompt": "clips/en-US/8b0c1a480410.mp3",
+      "hint": "clips/id-ID/3db035e5b9c2.mp3"
+    },
+    "jso-eng-011": {
+      "prompt": "clips/en-US/8b0c1a480410.mp3",
+      "hint": "clips/id-ID/1719b3c1e2c2.mp3"
+    },
+    "jso-eng-012": {
+      "prompt": "clips/en-US/8b0c1a480410.mp3",
+      "hint": "clips/id-ID/0891d99c7950.mp3"
+    },
+    "jso-eng-013": {
+      "prompt": "clips/en-US/8b0c1a480410.mp3",
+      "hint": "clips/id-ID/22ee4be34589.mp3"
+    },
+    "jso-eng-014": {
+      "prompt": "clips/en-US/8b0c1a480410.mp3",
+      "hint": "clips/id-ID/7a18c91eda0b.mp3"
+    },
+    "jso-eng-015": {
+      "prompt": "clips/en-US/f764b0a537d3.mp3",
+      "hint": "clips/id-ID/5ab51e67d80e.mp3"
+    },
+    "jso-eng-016": {
+      "prompt": "clips/en-US/18f8796cd78c.mp3",
+      "hint": "clips/id-ID/5169aad10fd7.mp3"
+    },
+    "jso-eng-017": {
+      "prompt": "clips/en-US/d0e7e67b2f8b.mp3",
+      "hint": "clips/id-ID/f9b3f7b1a023.mp3"
+    },
+    "jso-eng-018": {
+      "prompt": "clips/en-US/aef42ec80467.mp3",
+      "hint": "clips/id-ID/64201a1c74fc.mp3"
+    },
+    "jso-eng-019": {
+      "prompt": "clips/en-US/d01fd8752378.mp3",
+      "hint": "clips/id-ID/defe02a9b7a6.mp3"
+    },
+    "jso-eng-020": {
+      "prompt": "clips/en-US/9a87cddf1bc0.mp3",
+      "hint": "clips/id-ID/46a733df28df.mp3"
+    },
+    "jso-eng-021": {
+      "prompt": "clips/en-US/b26c068d924e.mp3",
+      "hint": "clips/id-ID/efaff39c2917.mp3"
+    },
+    "jso-eng-022": {
+      "prompt": "clips/en-US/3a935c5035b7.mp3",
+      "hint": "clips/id-ID/5869fe48b6e8.mp3"
+    },
+    "jso-eng-023": {
+      "prompt": "clips/en-US/4c4c3c05c842.mp3",
+      "hint": "clips/id-ID/dfc4fea8ffff.mp3"
+    },
+    "jso-eng-024": {
+      "prompt": "clips/en-US/c1b1a960a9cb.mp3",
+      "hint": "clips/id-ID/f80d0c6660cd.mp3"
+    },
+    "jso-eng-025": {
+      "prompt": "clips/en-US/624184556332.mp3",
+      "hint": "clips/id-ID/54b62cf30273.mp3"
+    },
+    "jso-math-001": {
+      "prompt": "clips/id-ID/cfc8c9c6b5ee.mp3",
+      "hint": "clips/id-ID/9980c6c92fc5.mp3"
+    },
+    "jso-math-002": {
+      "prompt": "clips/id-ID/b7fd2276be77.mp3",
+      "hint": "clips/id-ID/47df5d498789.mp3"
+    },
+    "jso-math-003": {
+      "prompt": "clips/id-ID/1d90af3f44df.mp3",
+      "hint": "clips/id-ID/4a9cae93ff55.mp3"
+    },
+    "jso-math-004": {
+      "prompt": "clips/id-ID/18f38550fb64.mp3",
+      "hint": "clips/id-ID/a40baccda3bc.mp3"
+    },
+    "jso-math-005": {
+      "prompt": "clips/id-ID/f711293e66ea.mp3",
+      "hint": "clips/id-ID/45a5c1d45463.mp3"
+    },
+    "jso-math-006": {
+      "prompt": "clips/id-ID/7adf75fbb5fa.mp3",
+      "hint": "clips/id-ID/7dd3538e0a39.mp3"
+    },
+    "jso-math-007": {
+      "prompt": "clips/id-ID/8ba33c84877b.mp3",
+      "hint": "clips/id-ID/38b078e650bb.mp3"
+    },
+    "jso-math-008": {
+      "prompt": "clips/id-ID/235563666508.mp3",
+      "hint": "clips/id-ID/0ce1a08263ae.mp3"
+    },
+    "jso-math-009": {
+      "prompt": "clips/id-ID/729b2503ebd0.mp3",
+      "hint": "clips/id-ID/8647a582eccf.mp3"
+    },
+    "jso-math-010": {
+      "prompt": "clips/id-ID/3caf5e3063af.mp3",
+      "hint": "clips/id-ID/50a610c2ff11.mp3"
+    },
+    "jso-math-011": {
+      "prompt": "clips/id-ID/f4c54766bbee.mp3",
+      "hint": "clips/id-ID/3cc1725daae4.mp3"
+    },
+    "jso-math-012": {
+      "prompt": "clips/id-ID/baecfa474307.mp3",
+      "hint": "clips/id-ID/9c599aca557d.mp3"
+    },
+    "jso-math-013": {
+      "prompt": "clips/id-ID/244bf0c8c79c.mp3",
+      "hint": "clips/id-ID/6c7b5b1d97be.mp3"
+    },
+    "jso-math-014": {
+      "prompt": "clips/id-ID/dfa83d33daa3.mp3",
+      "hint": "clips/id-ID/93b63c2f3d28.mp3"
+    },
+    "jso-math-015": {
+      "prompt": "clips/id-ID/1023d9d6cfc8.mp3",
+      "hint": "clips/id-ID/ede436060fb6.mp3"
+    },
+    "jso-math-016": {
+      "prompt": "clips/id-ID/96e008314d86.mp3",
+      "hint": "clips/id-ID/5f939587028f.mp3"
+    },
+    "jso-math-017": {
+      "prompt": "clips/id-ID/f3f416b45e6b.mp3",
+      "hint": "clips/id-ID/a8fe68d3b130.mp3"
+    },
+    "jso-math-018": {
+      "prompt": "clips/id-ID/3a6403a5e4d2.mp3",
+      "hint": "clips/id-ID/13d975a45098.mp3"
+    },
+    "jso-math-019": {
+      "prompt": "clips/id-ID/19838afa4c29.mp3",
+      "hint": "clips/id-ID/092811efb184.mp3"
+    },
+    "jso-math-020": {
+      "prompt": "clips/id-ID/eee1d86ae786.mp3",
+      "hint": "clips/id-ID/a3de24554e31.mp3"
+    },
+    "jso-math-021": {
+      "prompt": "clips/id-ID/08843ce87ff3.mp3",
+      "hint": "clips/id-ID/1ebb1f9f4a9a.mp3"
+    },
+    "jso-math-022": {
+      "prompt": "clips/id-ID/019ead2eba32.mp3",
+      "hint": "clips/id-ID/301a593c8291.mp3"
+    },
+    "jso-math-023": {
+      "prompt": "clips/id-ID/2b1068427724.mp3",
+      "hint": "clips/id-ID/a74919738338.mp3"
+    },
+    "jso-math-024": {
+      "prompt": "clips/id-ID/0713b75a596d.mp3",
+      "hint": "clips/id-ID/04bf1ab3f0fe.mp3"
+    },
+    "jso-math-025": {
+      "prompt": "clips/id-ID/af698daaa920.mp3",
+      "hint": "clips/id-ID/06cba623c777.mp3"
+    },
+    "jso-sci-001": {
+      "prompt": "clips/id-ID/7da939640f13.mp3",
+      "hint": "clips/id-ID/00027f22b0e4.mp3"
+    },
+    "jso-sci-002": {
+      "prompt": "clips/id-ID/c8ebf50a53fe.mp3",
+      "hint": "clips/id-ID/1dad54b5ad35.mp3"
+    },
+    "jso-sci-003": {
+      "prompt": "clips/id-ID/7f5fe230cd06.mp3",
+      "hint": "clips/id-ID/4727faf587e2.mp3"
+    },
+    "jso-sci-004": {
+      "prompt": "clips/id-ID/7f5fe230cd06.mp3",
+      "hint": "clips/id-ID/26ce21ead6dd.mp3"
+    },
+    "jso-sci-005": {
+      "prompt": "clips/id-ID/7f5fe230cd06.mp3",
+      "hint": "clips/id-ID/9fa34c6ed1e8.mp3"
+    },
+    "jso-sci-006": {
+      "prompt": "clips/id-ID/7f5fe230cd06.mp3",
+      "hint": "clips/id-ID/a0213e2ce464.mp3"
+    },
+    "jso-sci-007": {
+      "prompt": "clips/id-ID/7f5fe230cd06.mp3",
+      "hint": "clips/id-ID/e300748122aa.mp3"
+    },
+    "jso-sci-008": {
+      "prompt": "clips/id-ID/7f5fe230cd06.mp3",
+      "hint": "clips/id-ID/b565f0ce492d.mp3"
+    },
+    "jso-sci-009": {
+      "prompt": "clips/id-ID/e203ce86a7a2.mp3",
+      "hint": "clips/id-ID/e28171a594a3.mp3"
+    },
+    "jso-sci-010": {
+      "prompt": "clips/id-ID/bfb6edee25ae.mp3",
+      "hint": "clips/id-ID/6cfa6f3520b9.mp3"
+    },
+    "jso-sci-011": {
+      "prompt": "clips/id-ID/035f794ebb1d.mp3",
+      "hint": "clips/id-ID/20076f111ca2.mp3"
+    },
+    "jso-sci-012": {
+      "prompt": "clips/id-ID/1ee5f3f17ced.mp3",
+      "hint": "clips/id-ID/296f2a57746c.mp3"
+    },
+    "jso-sci-013": {
+      "prompt": "clips/id-ID/69001fae376c.mp3",
+      "hint": "clips/id-ID/44d29cc93a44.mp3"
+    },
+    "jso-sci-014": {
+      "prompt": "clips/id-ID/07df1f6458e4.mp3",
+      "hint": "clips/id-ID/3454433a1e2e.mp3"
+    },
+    "jso-sci-015": {
+      "prompt": "clips/id-ID/07df1f6458e4.mp3",
+      "hint": "clips/id-ID/39601d4b844d.mp3"
+    },
+    "jso-sci-016": {
+      "prompt": "clips/id-ID/6b7d3873d924.mp3",
+      "hint": "clips/id-ID/4ba6b2b0c78e.mp3"
+    },
+    "jso-sci-017": {
+      "prompt": "clips/id-ID/07df1f6458e4.mp3",
+      "hint": "clips/id-ID/7d9a8e83e990.mp3"
+    },
+    "jso-sci-018": {
+      "prompt": "clips/id-ID/07df1f6458e4.mp3",
+      "hint": "clips/id-ID/53ea3a693310.mp3"
+    },
+    "jso-sci-019": {
+      "prompt": "clips/id-ID/c9a9dda58ed4.mp3",
+      "hint": "clips/id-ID/3b58980d44c3.mp3"
+    }
+  }
+}

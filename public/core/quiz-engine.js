@@ -448,7 +448,8 @@ export class QuizSession {
     if (!q || !this.audio) return;
     this.audio.speak(q.prompt.ttsText || q.prompt.text, {
       lang: q.lang || "id-ID",
-      source: "question"
+      source: "question",
+      audioKey: q.id ? { questionId: q.id, field: "prompt" } : null
     });
   }
 
@@ -469,7 +470,13 @@ export class QuizSession {
     this.dom.hintBtn?.classList.toggle("on", this.hintShown);
     this.dom.hintBtn?.setAttribute("aria-pressed", String(this.hintShown));
     if (this.hintShown && q.hint && this.autoSpeak) {
-      this.audio?.speak(q.hint, { lang: "id-ID", source: "hint" });
+      this.audio?.speak(q.hint, {
+        lang: "id-ID",
+        source: "hint",
+        audioKey: q.id ? { questionId: q.id, field: "hint" } : null
+      });
+    } else if (!this.hintShown && this.audio?.isSpeaking("hint")) {
+      this.audio.stopSpeech();
     }
   }
 
@@ -612,7 +619,8 @@ export class QuizSession {
         }
         this.audio?.speak(passage.ttsText || passage.text, {
           lang: q.lang || "en-US",
-          source: "passage"
+          source: "passage",
+          audioKey: q.id ? { questionId: q.id, field: "passage" } : null
         });
       });
     }

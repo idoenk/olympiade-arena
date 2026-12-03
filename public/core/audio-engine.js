@@ -1,7 +1,10 @@
 /**
- * Shared synthesized Web Audio API SFX and dual-language (id-ID / en-US)
- * Web Speech API TTS engine with zero external audio files.
+ * Shared synthesized Web Audio API SFX and hybrid dual-language (id-ID / en-US)
+ * speech engine supporting pre-generated MP3 clips via manifest lookup with
+ * seamless Web Speech API fallback.
  */
+
+import { detectBasePath, loadAudioManifest } from "./data-loader.js";
 
 export const SPEED_PRESETS = [
   { idx: 0, id: "normal", mult: 1.0, name: "Normal", shortLabel: "1.0x", label: "⚡ 1.0x" },
@@ -44,17 +47,25 @@ export const SPEECH_PRESETS = {
 };
 
 export class AudioEngine {
-  constructor(store) {
+  constructor(store, { basePath = null } = {}) {
     this.store = store;
+    this.basePath =
+      typeof basePath === "string"
+        ? basePath
+        : (typeof window !== "undefined" ? detectBasePath() : "./");
     this.ctx = null;
     this.voices = [];
     this.lastPick = {};
     this._speechToken = 0;
     this._activeUtterance = null;
+    this._clipPlayer = null;
+    this._manifest = null;
+    this._manifestPromise = null;
     this._speechState = { speaking: false, source: null };
     this._speechListeners = new Set();
     this._speechWatchdog = null;
     this._initVoices();
+    this._initManifest();
   }
 
   _initVoices() {
@@ -64,6 +75,47 @@ export class AudioEngine {
     };
     load();
     window.speechSynthesis.addEventListener?.("voiceschanged", load);
+  }
+
+  _initManifest() {
+    if (typeof window === "undefined" || typeof fetch !== "function") return;
+    this._manifestPromise = loadAudioManifest(this.basePath)
+      .then((manifest) => {
+        this._manifest = manifest;
+        return manifest;
+      })
+      .catch(() => ({ entries: {} }));
+  }
+
+  _ensureClipPlayer() {
+    if (typeof Audio === "undefined") return null;
+    if (!this._clipPlayer) {
+      this._clipPlayer = new Audio();
+      this._clipPlayer.preload = "auto";
+    }
+    return this._clipPlayer;
+  }
+
+  _stopClipPlayer() {
+    const player = this._clipPlayer;
+    if (!player) return;
+    player.onended = null;
+    player.onerror = null;
+    try {
+      player.pause();
+      if (player.currentTime) player.currentTime = 0;
+    } catch {
+      // Ignore media element reset errors when no source is loaded
+    }
+  }
+
+  _resolveClipUrl(audioKey, manifest = this._manifest) {
+    if (!audioKey || typeof audioKey !== "object") return null;
+    const { questionId, field } = audioKey;
+    if (!questionId || !field) return null;
+    const relPath = manifest?.entries?.[questionId]?.[field];
+    if (typeof relPath !== "string" || !relPath.startsWith("clips/")) return null;
+    return `${this.basePath}assets/audio/${relPath}`;
   }
 
   _ensureCtx() {
@@ -197,6 +249,7 @@ export class AudioEngine {
   stopSpeech() {
     this._speechToken += 1;
     this._clearSpeechWatchdog();
+    this._stopClipPlayer();
     this._activeUtterance = null;
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
@@ -204,17 +257,12 @@ export class AudioEngine {
     this._emitSpeechState(false, null);
   }
 
-  speak(
+  _speakWebSpeech(
     text,
-    { lang = "id-ID", pitch = 1.08, rate = 1.02, source = "generic", speedMult = null, ignoreMute = false } = {}
+    { token, lang = "id-ID", pitch = 1.08, rate = 1.02, source = "generic", speedMult = null }
   ) {
-    if ((!ignoreMute && this.isMuted()) || !text) return false;
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return false;
-
-    const token = ++this._speechToken;
-    this._clearSpeechWatchdog();
-    this._activeUtterance = null;
-    window.speechSynthesis.cancel();
+    if (token !== this._speechToken) return false;
+    if (!text || typeof window === "undefined" || !("speechSynthesis" in window)) return false;
 
     const utter = new SpeechSynthesisUtterance(String(text));
     utter.lang = lang;
@@ -247,6 +295,135 @@ export class AudioEngine {
     window.speechSynthesis.speak(utter);
     this._armSpeechWatchdog(token, 700);
     return true;
+  }
+
+  _playClipUrl(url, { token, source, speedMult, fallbackText, fallbackOpts }) {
+    if (token !== this._speechToken) return false;
+    const player = this._ensureClipPlayer();
+    if (!player) {
+      return this._speakWebSpeech(fallbackText, { token, ...fallbackOpts, source, speedMult });
+    }
+
+    const speed = Number.isFinite(speedMult) ? speedMult : this.getSpeedPreset().mult;
+    const clampedRate = Math.min(1.6, Math.max(0.6, speed));
+
+    const finish = () => {
+      if (token !== this._speechToken) return;
+      player.onended = null;
+      player.onerror = null;
+      this._emitSpeechState(false, null);
+    };
+
+    const fallback = () => {
+      if (token !== this._speechToken) return;
+      this._stopClipPlayer();
+      const started = this._speakWebSpeech(fallbackText, {
+        token,
+        ...fallbackOpts,
+        source,
+        speedMult
+      });
+      if (!started) {
+        this._emitSpeechState(false, null);
+      }
+    };
+
+    player.onended = finish;
+    player.onerror = fallback;
+    player.src = url;
+    player.playbackRate = clampedRate;
+    if ("preservesPitch" in player) player.preservesPitch = true;
+    if ("webkitPreservesPitch" in player) player.webkitPreservesPitch = true;
+
+    this._emitSpeechState(true, source);
+    let playPromise;
+    try {
+      playPromise = player.play();
+    } catch {
+      fallback();
+      return true;
+    }
+
+    if (playPromise && typeof playPromise.catch === "function") {
+      playPromise.catch((err) => {
+        if (token !== this._speechToken) return;
+        if (err && err.name === "NotAllowedError") {
+          this._stopClipPlayer();
+          this._emitSpeechState(false, null);
+          return;
+        }
+        fallback();
+      });
+    }
+    return true;
+  }
+
+  speak(
+    text,
+    {
+      lang = "id-ID",
+      pitch = 1.08,
+      rate = 1.02,
+      source = "generic",
+      speedMult = null,
+      ignoreMute = false,
+      audioKey = null
+    } = {}
+  ) {
+    if ((!ignoreMute && this.isMuted()) || (!text && !audioKey)) return false;
+
+    const token = ++this._speechToken;
+    this._clearSpeechWatchdog();
+    this._stopClipPlayer();
+    this._activeUtterance = null;
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+
+    const fallbackOpts = { lang, pitch, rate };
+
+    if (audioKey) {
+      if (this._manifest) {
+        const clipUrl = this._resolveClipUrl(audioKey, this._manifest);
+        if (clipUrl) {
+          return this._playClipUrl(clipUrl, {
+            token,
+            source,
+            speedMult,
+            fallbackText: text,
+            fallbackOpts
+          });
+        }
+      } else if (this._manifestPromise) {
+        this._emitSpeechState(true, source);
+        this._manifestPromise.then((manifest) => {
+          if (token !== this._speechToken) return;
+          const clipUrl = this._resolveClipUrl(audioKey, manifest);
+          if (clipUrl) {
+            this._playClipUrl(clipUrl, {
+              token,
+              source,
+              speedMult,
+              fallbackText: text,
+              fallbackOpts
+            });
+            return;
+          }
+          const started = this._speakWebSpeech(text, {
+            token,
+            ...fallbackOpts,
+            source,
+            speedMult
+          });
+          if (!started) {
+            this._emitSpeechState(false, null);
+          }
+        });
+        return true;
+      }
+    }
+
+    return this._speakWebSpeech(text, { token, ...fallbackOpts, source, speedMult });
   }
 
   _resolveSpeechLang(lang) {

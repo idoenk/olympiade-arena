@@ -58,6 +58,35 @@ export async function loadShard(subject, shardId, basePath = detectBasePath()) {
   return normalized;
 }
 
+/**
+ * Load the optional pre-generated audio manifest mapping questionId -> clip paths.
+ * Gracefully returns { entries: {} } when absent or offline so playback falls back to Web Speech API.
+ */
+export async function loadAudioManifest(basePath = detectBasePath()) {
+  const url = `${basePath}assets/audio/manifest.json`;
+  if (memoryCache.has(url)) return memoryCache.get(url);
+  const pending = fetch(url)
+    .then(async (res) => {
+      if (!res.ok) {
+        memoryCache.delete(url);
+        return { entries: {} };
+      }
+      const data = await res.json();
+      const normalized =
+        data && typeof data === "object" && data.entries && typeof data.entries === "object"
+          ? data
+          : { entries: {} };
+      memoryCache.set(url, normalized);
+      return normalized;
+    })
+    .catch(() => {
+      memoryCache.delete(url);
+      return { entries: {} };
+    });
+  memoryCache.set(url, pending);
+  return pending;
+}
+
 function shuffle(arr) {
   const copy = arr.slice();
   for (let i = copy.length - 1; i > 0; i--) {

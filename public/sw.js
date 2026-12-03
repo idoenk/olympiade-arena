@@ -8,10 +8,12 @@
 const SHELL_VERSION = "dev";
 const DATA_VERSION = "dev";
 const MEDIA_VERSION = "v1";
+const AUDIO_VERSION = "v1";
 
 const SHELL_CACHE = `oa-shell-${SHELL_VERSION}`;
 const DATA_CACHE = `oa-data-${DATA_VERSION}`;
 const MEDIA_CACHE = `oa-diagrams-${MEDIA_VERSION}`;
+const AUDIO_CACHE = `oa-audio-${AUDIO_VERSION}`;
 
 /**
  * TEMPORARY LEGACY MIGRATION ESCAPE (@deprecated - safe to remove in future):
@@ -52,8 +54,74 @@ const SHELL_ASSETS = [
 ];
 
 const DATA_PRECACHE_ASSETS = [
-  "./data/index.json"
+  "./data/index.json",
+  "./assets/audio/manifest.json"
 ];
+
+async function buildRangeResponse(fullResponse, rangeHeader) {
+  const buf = await fullResponse.arrayBuffer();
+  const total = buf.byteLength;
+  const match = /^bytes=(\d*)-(\d*)$/i.exec(rangeHeader.trim());
+  if (!match) {
+    return new Response(buf, {
+      status: 200,
+      headers: {
+        "Content-Type": fullResponse.headers.get("Content-Type") || "audio/mpeg",
+        "Content-Length": String(total),
+        "Accept-Ranges": "bytes"
+      }
+    });
+  }
+
+  let start = match[1] === "" ? 0 : Number.parseInt(match[1], 10);
+  let end = match[2] === "" ? total - 1 : Number.parseInt(match[2], 10);
+  if (match[1] === "" && match[2] !== "") {
+    const suffixLen = Number.parseInt(match[2], 10);
+    start = Math.max(0, total - suffixLen);
+    end = total - 1;
+  }
+
+  if (!Number.isFinite(start) || !Number.isFinite(end) || start >= total || start > end) {
+    return new Response(null, {
+      status: 416,
+      headers: { "Content-Range": `bytes */${total}` }
+    });
+  }
+
+  end = Math.min(end, total - 1);
+  const slice = buf.slice(start, end + 1);
+  return new Response(slice, {
+    status: 206,
+    statusText: "Partial Content",
+    headers: {
+      "Content-Type": fullResponse.headers.get("Content-Type") || "audio/mpeg",
+      "Content-Range": `bytes ${start}-${end}/${total}`,
+      "Content-Length": String(slice.byteLength),
+      "Accept-Ranges": "bytes"
+    }
+  });
+}
+
+async function serveCachedAudio(request) {
+  const cache = await caches.open(AUDIO_CACHE);
+  const cacheKey = new Request(request.url, { method: "GET" });
+  let fullResponse = await cache.match(cacheKey, { ignoreSearch: true });
+  if (!fullResponse) {
+    const networkResponse = await fetch(request.url, { credentials: "same-origin" });
+    if (!networkResponse || !networkResponse.ok) {
+      return networkResponse;
+    }
+    if (networkResponse.status === 200) {
+      await cache.put(cacheKey, networkResponse.clone());
+    }
+    fullResponse = networkResponse;
+  }
+  const rangeHeader = request.headers.get("range");
+  if (rangeHeader) {
+    return buildRangeResponse(fullResponse.clone(), rangeHeader);
+  }
+  return fullResponse;
+}
 
 async function precacheMissing(cacheName, assets) {
   const cache = await caches.open(cacheName);
@@ -98,7 +166,7 @@ self.addEventListener("install", (event) => {
 });
 
 self.addEventListener("activate", (event) => {
-  const activeCaches = new Set([SHELL_CACHE, DATA_CACHE, MEDIA_CACHE]);
+  const activeCaches = new Set([SHELL_CACHE, DATA_CACHE, MEDIA_CACHE, AUDIO_CACHE]);
   event.waitUntil(
     caches
       .keys()
@@ -123,7 +191,8 @@ self.addEventListener("message", (event) => {
     event.ports[0].postMessage({
       shell: SHELL_VERSION,
       data: DATA_VERSION,
-      media: MEDIA_VERSION
+      media: MEDIA_VERSION,
+      audio: AUDIO_VERSION
     });
   }
 });
@@ -135,8 +204,11 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Stale-while-revalidate for JSON question bank shards & catalog
-  if (url.pathname.includes("/data/") && url.pathname.endsWith(".json")) {
+  // Stale-while-revalidate for JSON question bank shards, catalog, and audio manifest
+  if (
+    (url.pathname.includes("/data/") && url.pathname.endsWith(".json")) ||
+    url.pathname.endsWith("/assets/audio/manifest.json")
+  ) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         const cached = await cache.match(request);
@@ -154,6 +226,12 @@ self.addEventListener("fetch", (event) => {
         return cached || (await networkPromise) || new Response("{}", { status: 503 });
       })
     );
+    return;
+  }
+
+  // Immutable Range-safe cache-first tier for pre-generated MP3 speech clips
+  if (url.pathname.includes("/assets/audio/clips/")) {
+    event.respondWith(serveCachedAudio(request));
     return;
   }
 

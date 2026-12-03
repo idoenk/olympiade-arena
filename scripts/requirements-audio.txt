@@ -1,0 +1,3 @@
+# Local audio synthesis dependencies for scripts/04_generate_audio.py.
+# Kept separate so CI validation (03_validate_bank.py, stamp_sw.py) remains stdlib-only.
+edge-tts>=7.0.0
