@@ -212,6 +212,13 @@ export class AudioEngine {
 
   _resolveClipUrl(audioKey, manifest = this._manifest) {
     if (!audioKey || typeof audioKey !== "object") return null;
+    if (audioKey.feedbackLang && audioKey.text) {
+      const fbPath = manifest?.feedback?.[audioKey.feedbackLang]?.[audioKey.text];
+      if (typeof fbPath === "string" && fbPath.startsWith("clips/")) {
+        return `${this.basePath}assets/audio/${fbPath}`;
+      }
+      return null;
+    }
     const { questionId, field } = audioKey;
     if (!questionId || !field) return null;
     const relPath = manifest?.entries?.[questionId]?.[field];
@@ -610,7 +617,8 @@ export class AudioEngine {
       lang: resolvedLang,
       pitch: preset.pitch ?? 1.12,
       rate: preset.rate ?? 1.05,
-      source: "feedback"
+      source: "feedback",
+      audioKey: { feedbackLang: resolvedLang, text: preset.text }
     });
     return preset;
   }

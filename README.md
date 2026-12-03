@@ -118,7 +118,7 @@ Open `http://localhost:8080/` in your browser.
 
 ## Pre-Generated TTS Audio Pipeline
 
-`scripts/04_generate_audio.py` generates phased, content-addressed **mono 24 kbps MP3** speech clips for question prompts (`prompt.ttsText`), hints (`hint`), and story passages (`prompt.passage.ttsText` / `text`), and maps them in `public/assets/audio/manifest.json` without modifying shard JSON files. Questions without an entry in `manifest.json` (or uncached while offline) automatically fall back to the browser Web Speech API.
+`scripts/04_generate_audio.py` generates phased, content-addressed **mono 24 kbps MP3** speech clips for question prompts (`prompt.ttsText`), hints (`hint`), story passages (`prompt.passage.ttsText` / `text`), and `SPEECH_PRESETS` feedback lines (`public/core/audio-engine.js`), and maps them in `public/assets/audio/manifest.json` without modifying shard JSON files. Questions or feedback lines without an entry in `manifest.json` (or uncached while offline) automatically fall back to the browser Web Speech API.
 
 ### Audio Generation Requirements
 - **System binary:** `ffmpeg` with `libmp3lame` support (for mono 24 kHz / 24 kbps CBR MP3 transcoding).
@@ -147,11 +147,14 @@ python3 -m venv .venv
 # Generate for a shard across all subjects (merges incrementally into manifest.json)
 .venv/bin/python scripts/04_generate_audio.py --shard tk-jso-final
 
-# Target a single subject/shard or an entire grade band
-.venv/bin/python scripts/04_generate_audio.py --shard english/sd-1-2-koala
-.venv/bin/python scripts/04_generate_audio.py --grade-band sd-1
+# Generate SPEECH_PRESETS feedback clips (id-ID & en-US)
+.venv/bin/python scripts/04_generate_audio.py --feedback
 
-# Optional flags: --subject, --all, --fields prompt hint passage, --force, --prune
+# Target a single subject/shard or an entire grade band (rate-limit-safe defaults: concurrency=2, delay=0.4s)
+.venv/bin/python scripts/04_generate_audio.py --shard english/sd-1-2-koala
+.venv/bin/python scripts/04_generate_audio.py --grade-band sd-1 --concurrency 2 --delay 0.4
+
+# Optional flags: --subject, --all, --fields prompt hint passage, --concurrency, --delay, --force, --prune
 ```
 
 After generating or pruning clips, verify manifest and clip integrity using system Python:

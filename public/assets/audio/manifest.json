@@ -7,9 +7,1124 @@
     "en-US": "en-US-AnaNeural",
     "id-ID": "id-ID-GadisNeural"
   },
-  "clipCount": 118,
-  "questionCount": 69,
+  "clipCount": 2072,
+  "questionCount": 1085,
+  "feedbackCount": 14,
+  "feedback": {
+    "en-US": {
+      "Almost.": "clips/en-US/b67687e1a95a.mp3",
+      "Awesome!": "clips/en-US/a749dd81ff71.mp3",
+      "Correct!": "clips/en-US/540cb5330901.mp3",
+      "Great job!": "clips/en-US/94f1435f3dde.mp3",
+      "Hmm, still wrong.": "clips/en-US/9203fd1007c9.mp3",
+      "Oops, not quite.": "clips/en-US/0fbf889c4cae.mp3",
+      "Super smart!": "clips/en-US/eaee28670f53.mp3"
+    },
+    "id-ID": {
+      "Benar!": "clips/id-ID/c916fc96d16e.mp3",
+      "Hampir benar.": "clips/id-ID/705a011cd17a.mp3",
+      "Kicau... kicau...": "clips/id-ID/8553feb48c5d.mp3",
+      "Mantap!": "clips/id-ID/d1ab3edf0187.mp3",
+      "Pintar sekali!": "clips/id-ID/ac401957adb3.mp3",
+      "Ups, belum tepat.": "clips/id-ID/dfccc98c54e2.mp3",
+      "Wah, masih salah.": "clips/id-ID/779819564988.mp3"
+    }
+  },
   "entries": {
+    "eng-ceo-sd1-001": {
+      "prompt": "clips/en-US/0848e959d861.mp3",
+      "hint": "clips/id-ID/93528064df35.mp3"
+    },
+    "eng-ceo-sd1-002": {
+      "prompt": "clips/en-US/c8082b9fae1a.mp3",
+      "hint": "clips/id-ID/cbee13e426e5.mp3"
+    },
+    "eng-ceo-sd1-003": {
+      "prompt": "clips/en-US/cbf1ebcedd75.mp3",
+      "hint": "clips/id-ID/d1a8c70876f8.mp3"
+    },
+    "eng-ceo-sd1-004": {
+      "prompt": "clips/en-US/b5cdd1eb3065.mp3",
+      "hint": "clips/id-ID/3de7d97839f7.mp3"
+    },
+    "eng-ceo-sd1-005": {
+      "prompt": "clips/en-US/b5cdd1eb3065.mp3",
+      "hint": "clips/id-ID/825ad1fe008d.mp3"
+    },
+    "eng-ceo-sd1-006": {
+      "prompt": "clips/en-US/1f98128c11a9.mp3",
+      "hint": "clips/id-ID/b5163401bfa7.mp3"
+    },
+    "eng-ceo-sd1-007": {
+      "prompt": "clips/en-US/8ecd56e20a79.mp3",
+      "hint": "clips/id-ID/0186bb55cbda.mp3"
+    },
+    "eng-ceo-sd1-008": {
+      "prompt": "clips/en-US/5d2e4c32ddd4.mp3",
+      "hint": "clips/id-ID/caefa1ef7f9a.mp3"
+    },
+    "eng-ceo-sd1-009": {
+      "prompt": "clips/en-US/f3936466a5ba.mp3",
+      "hint": "clips/id-ID/bc4f0187c4ab.mp3"
+    },
+    "eng-ceo-sd1-010": {
+      "prompt": "clips/en-US/16e2598e1536.mp3",
+      "hint": "clips/id-ID/26d17dcb54c4.mp3"
+    },
+    "eng-ceo-sd1-011": {
+      "prompt": "clips/en-US/10d25077e7a8.mp3",
+      "hint": "clips/id-ID/517b11c9f2a5.mp3"
+    },
+    "eng-ceo-sd1-012": {
+      "prompt": "clips/en-US/9eefbdf2819f.mp3",
+      "hint": "clips/id-ID/31a1bb0ceeb6.mp3"
+    },
+    "eng-ceo-sd1-013": {
+      "prompt": "clips/en-US/351de3c3f234.mp3",
+      "hint": "clips/id-ID/64f2dd8b223e.mp3"
+    },
+    "eng-ceo-sd1-014": {
+      "prompt": "clips/en-US/a692ee548352.mp3",
+      "hint": "clips/id-ID/4ff3febad06c.mp3"
+    },
+    "eng-ceo-sd1-015": {
+      "prompt": "clips/en-US/c21e897546cc.mp3",
+      "hint": "clips/id-ID/dc389be53259.mp3"
+    },
+    "eng-ceo-sd1-016": {
+      "prompt": "clips/en-US/b5cdd1eb3065.mp3",
+      "hint": "clips/id-ID/4c7efa10098b.mp3"
+    },
+    "eng-ceo-sd1-017": {
+      "prompt": "clips/en-US/76638ad40580.mp3",
+      "hint": "clips/id-ID/2aa676cb5496.mp3"
+    },
+    "eng-ceo-sd1-018": {
+      "prompt": "clips/en-US/fcd9952a2079.mp3",
+      "hint": "clips/id-ID/e1859904af45.mp3"
+    },
+    "eng-ceo-sd1-019": {
+      "prompt": "clips/en-US/96ea7cafe601.mp3",
+      "hint": "clips/id-ID/15afaa87896b.mp3"
+    },
+    "eng-ceo-sd1-020": {
+      "prompt": "clips/en-US/b2b3d4e8e003.mp3",
+      "hint": "clips/id-ID/743e71b541a8.mp3"
+    },
+    "eng-ceo-sd1-021": {
+      "prompt": "clips/en-US/ce7c26cc9385.mp3",
+      "hint": "clips/id-ID/206336ee4a6a.mp3"
+    },
+    "eng-ceo-sd1-022": {
+      "prompt": "clips/en-US/8ec18a2e1e0c.mp3",
+      "hint": "clips/id-ID/2258ddcaa886.mp3"
+    },
+    "eng-ceo-sd1-023": {
+      "prompt": "clips/en-US/f90fdc5c4b57.mp3",
+      "hint": "clips/id-ID/55b0df50bbbf.mp3"
+    },
+    "eng-ceo-sd1-024": {
+      "prompt": "clips/en-US/e53284fb9cd6.mp3",
+      "hint": "clips/id-ID/aa9a5a5fdc6f.mp3"
+    },
+    "eng-ceo-sd1-025": {
+      "prompt": "clips/en-US/2964a1fbe5ae.mp3",
+      "hint": "clips/id-ID/988b91b269a4.mp3"
+    },
+    "eng-ceo-sd1-026": {
+      "prompt": "clips/en-US/91a9174d366e.mp3",
+      "hint": "clips/id-ID/8fc04d19f080.mp3"
+    },
+    "eng-ceo-sd1-027": {
+      "prompt": "clips/en-US/69130a3a124f.mp3",
+      "hint": "clips/id-ID/a28529ea89a3.mp3"
+    },
+    "eng-ceo-sd1-028": {
+      "prompt": "clips/en-US/2bb8b156f4ba.mp3",
+      "hint": "clips/id-ID/fd3b3802a525.mp3"
+    },
+    "eng-ceo-sd1-029": {
+      "prompt": "clips/en-US/a09e5a909d30.mp3",
+      "hint": "clips/id-ID/e17e248ebf6f.mp3"
+    },
+    "eng-ceo-sd1-030": {
+      "prompt": "clips/en-US/b0cd08e6983c.mp3",
+      "hint": "clips/id-ID/da788a410172.mp3"
+    },
+    "eng-ceo-sd1-031": {
+      "prompt": "clips/en-US/8a07d65a4129.mp3",
+      "hint": "clips/id-ID/466d5fa25582.mp3"
+    },
+    "eng-ceo-sd1-032": {
+      "prompt": "clips/en-US/0f050ad3c37b.mp3",
+      "hint": "clips/id-ID/bf58d0771664.mp3"
+    },
+    "eng-ceo-sd1-033": {
+      "prompt": "clips/en-US/b8a41d0747b0.mp3",
+      "hint": "clips/id-ID/a03139fac1b0.mp3"
+    },
+    "eng-ceo-sd1-034": {
+      "prompt": "clips/en-US/6d5840b6a619.mp3",
+      "hint": "clips/id-ID/50eb1eb984d2.mp3"
+    },
+    "eng-ceo-sd1-035": {
+      "prompt": "clips/en-US/9915632d4394.mp3",
+      "hint": "clips/id-ID/701193c89faf.mp3"
+    },
+    "eng-ceo-sd1-036": {
+      "prompt": "clips/en-US/de3ba0b72978.mp3",
+      "hint": "clips/id-ID/fd47a83e009d.mp3"
+    },
+    "eng-ceo-sd1-037": {
+      "prompt": "clips/en-US/4590bc6b24f8.mp3",
+      "hint": "clips/id-ID/8581a415a504.mp3"
+    },
+    "eng-ceo-tk-001": {
+      "prompt": "clips/en-US/97243446da39.mp3",
+      "hint": "clips/id-ID/d1bb66e8cfed.mp3"
+    },
+    "eng-ceo-tk-002": {
+      "prompt": "clips/en-US/f9a8c894383e.mp3",
+      "hint": "clips/id-ID/00ca43692d2e.mp3"
+    },
+    "eng-ceo-tk-003": {
+      "prompt": "clips/en-US/f90fdc5c4b57.mp3",
+      "hint": "clips/id-ID/f27519f34b92.mp3"
+    },
+    "eng-ceo-tk-004": {
+      "prompt": "clips/en-US/8b6c66fcb9b4.mp3",
+      "hint": "clips/id-ID/31f5c9268409.mp3"
+    },
+    "eng-ceo-tk-005": {
+      "prompt": "clips/en-US/3c666764df48.mp3",
+      "hint": "clips/id-ID/519d4c703963.mp3"
+    },
+    "eng-ceo-tk-006": {
+      "prompt": "clips/en-US/7f0f88533b5a.mp3",
+      "hint": "clips/id-ID/c80926dd037b.mp3"
+    },
+    "eng-ceo-tk-007": {
+      "prompt": "clips/en-US/eb325ebfb6c7.mp3",
+      "hint": "clips/id-ID/c09b032801eb.mp3"
+    },
+    "eng-ceo-tk-008": {
+      "prompt": "clips/en-US/07d8a880a892.mp3",
+      "hint": "clips/id-ID/c451c0f3e708.mp3"
+    },
+    "eng-ceo-tk-009": {
+      "prompt": "clips/en-US/2cca824e549d.mp3",
+      "hint": "clips/id-ID/71fd20d0d53a.mp3"
+    },
+    "eng-ceo-tk-010": {
+      "prompt": "clips/en-US/8ae731ad849e.mp3",
+      "hint": "clips/id-ID/6425337e73d6.mp3"
+    },
+    "eng-ceo-tk-011": {
+      "prompt": "clips/en-US/78265139df09.mp3",
+      "hint": "clips/id-ID/3ed8173c9038.mp3"
+    },
+    "eng-ceo-tk-012": {
+      "prompt": "clips/en-US/f1563bc858a8.mp3",
+      "hint": "clips/id-ID/e87ce75034e2.mp3"
+    },
+    "eng-ceo-tk-013": {
+      "prompt": "clips/en-US/1ea339a21120.mp3",
+      "hint": "clips/id-ID/5ba43cdfcd04.mp3"
+    },
+    "eng-ceo-tk-014": {
+      "prompt": "clips/en-US/af6c90a4ac6b.mp3",
+      "hint": "clips/id-ID/d8233c253e78.mp3"
+    },
+    "eng-ceo-tk-015": {
+      "prompt": "clips/en-US/536ae04a363a.mp3",
+      "hint": "clips/id-ID/7a8b1e8b5b40.mp3"
+    },
+    "eng-ceo-tk-016": {
+      "prompt": "clips/en-US/c3ae3ac2c1bf.mp3",
+      "hint": "clips/id-ID/c8916084342f.mp3"
+    },
+    "eng-ceo-tk-017": {
+      "prompt": "clips/en-US/4e98f2f3d1f4.mp3",
+      "hint": "clips/id-ID/6bbdac2d63c8.mp3"
+    },
+    "eng-ceo-tk-018": {
+      "prompt": "clips/en-US/8247a624099e.mp3",
+      "hint": "clips/id-ID/f44ce138ac4d.mp3"
+    },
+    "eng-ceo-tk-019": {
+      "prompt": "clips/en-US/3c666764df48.mp3",
+      "hint": "clips/id-ID/59523c941ea1.mp3"
+    },
+    "eng-ceo-tk-020": {
+      "prompt": "clips/en-US/9d82f90c4fba.mp3",
+      "hint": "clips/id-ID/ef8b2c7f03ec.mp3"
+    },
+    "eng-ceo-tk-021": {
+      "prompt": "clips/en-US/b5cf97ba2450.mp3",
+      "hint": "clips/id-ID/76184261dcf7.mp3"
+    },
+    "eng-ceo-tk-022": {
+      "prompt": "clips/en-US/07d8a880a892.mp3",
+      "hint": "clips/id-ID/906fa32b5d7c.mp3"
+    },
+    "eng-ceo-tk-023": {
+      "prompt": "clips/en-US/249b9348d104.mp3",
+      "hint": "clips/id-ID/47a82242c8ef.mp3"
+    },
+    "eng-ceo-tk-024": {
+      "prompt": "clips/en-US/8ae731ad849e.mp3",
+      "hint": "clips/id-ID/eaa158b4334a.mp3"
+    },
+    "eng-ceo-tk-025": {
+      "prompt": "clips/en-US/f1563bc858a8.mp3",
+      "hint": "clips/id-ID/62fa49e3db4d.mp3"
+    },
+    "eng-ceo-tk-026": {
+      "prompt": "clips/en-US/fa6e9bf6b4fc.mp3",
+      "hint": "clips/id-ID/0fb84922038c.mp3"
+    },
+    "eng-ceo-tk-027": {
+      "prompt": "clips/en-US/30dedc8373c1.mp3",
+      "hint": "clips/id-ID/56294fc16aa3.mp3"
+    },
+    "eng-ceo-tk-028": {
+      "prompt": "clips/en-US/ac12473d20ce.mp3",
+      "hint": "clips/id-ID/cab54c700508.mp3"
+    },
+    "eng-ceo-tk-029": {
+      "prompt": "clips/en-US/92e3b42d3c64.mp3",
+      "hint": "clips/id-ID/1e984e334868.mp3"
+    },
+    "eng-ceo-tk-030": {
+      "prompt": "clips/en-US/72099a7c4155.mp3",
+      "hint": "clips/id-ID/6885bf1c69cd.mp3"
+    },
+    "eng-ceo-tk-031": {
+      "prompt": "clips/en-US/2b62a32fcc3a.mp3",
+      "hint": "clips/id-ID/4d2323e1f181.mp3"
+    },
+    "eng-ceo-tk-032": {
+      "prompt": "clips/en-US/eda948649ac5.mp3",
+      "hint": "clips/id-ID/949b84fbe99f.mp3"
+    },
+    "eng-ceo-tk-033": {
+      "prompt": "clips/en-US/b1f23050c777.mp3",
+      "hint": "clips/id-ID/23a1fe597789.mp3"
+    },
+    "eng-ceo-tk-034": {
+      "prompt": "clips/en-US/6391103c1efd.mp3",
+      "hint": "clips/id-ID/19cd62d6f136.mp3"
+    },
+    "eng-ceo-tk-035": {
+      "prompt": "clips/en-US/902e61f4693f.mp3",
+      "hint": "clips/id-ID/846aede1780e.mp3"
+    },
+    "eng-ceo-tk-036": {
+      "prompt": "clips/en-US/cf2a411f0eb7.mp3",
+      "hint": "clips/id-ID/44d243cc1e2a.mp3"
+    },
+    "eng-ceo-tk-037": {
+      "prompt": "clips/en-US/672080557db3.mp3",
+      "hint": "clips/id-ID/bbf3d77f0fe4.mp3"
+    },
+    "eng-ceo-tk-038": {
+      "prompt": "clips/en-US/cc1f23dc10de.mp3",
+      "hint": "clips/id-ID/d46de77a4be7.mp3"
+    },
+    "eng-ceo-tk-039": {
+      "prompt": "clips/en-US/d076b5d8d5c0.mp3",
+      "hint": "clips/id-ID/74f8b05748a9.mp3"
+    },
+    "eng-ceo-tk-040": {
+      "prompt": "clips/en-US/2ee9d919804e.mp3",
+      "hint": "clips/id-ID/f29f308bcf5a.mp3"
+    },
+    "eng-ceo-tk-041": {
+      "prompt": "clips/en-US/90d8e2424350.mp3",
+      "hint": "clips/id-ID/f354f68fe941.mp3"
+    },
+    "eng-ceo-tk-042": {
+      "prompt": "clips/en-US/90d8e2424350.mp3",
+      "hint": "clips/id-ID/cc1883af7def.mp3"
+    },
+    "eng-ceo-tk-043": {
+      "prompt": "clips/en-US/664be36ee231.mp3",
+      "hint": "clips/id-ID/a83e2d364b9c.mp3"
+    },
+    "eng-ceo-tk-044": {
+      "prompt": "clips/en-US/8a087da82eb6.mp3",
+      "hint": "clips/id-ID/64cca5e57e44.mp3"
+    },
+    "eng-ceo-tk-045": {
+      "prompt": "clips/en-US/f1563bc858a8.mp3",
+      "hint": "clips/id-ID/75afd2dc32e8.mp3"
+    },
+    "eng-ceo-tk-046": {
+      "prompt": "clips/en-US/dcb69f53f83f.mp3",
+      "hint": "clips/id-ID/e0ae6f2a7ed3.mp3"
+    },
+    "eng-ceo-tk-047": {
+      "prompt": "clips/en-US/907ef271b907.mp3",
+      "hint": "clips/id-ID/c03e0ffa734c.mp3"
+    },
+    "eng-ceo-tk-048": {
+      "prompt": "clips/en-US/3f9e1bb34539.mp3",
+      "hint": "clips/id-ID/64a1061dd953.mp3"
+    },
+    "eng-ceo-tk-049": {
+      "prompt": "clips/en-US/bd7c9db9f470.mp3",
+      "hint": "clips/id-ID/d6aaaa5492af.mp3"
+    },
+    "eng-ceo-tk-050": {
+      "prompt": "clips/en-US/8c120cf6857e.mp3",
+      "hint": "clips/id-ID/00a644ce9a57.mp3"
+    },
+    "eng-ceo-tk-051": {
+      "prompt": "clips/en-US/53ea852e4c20.mp3",
+      "hint": "clips/id-ID/da48f45fbe90.mp3"
+    },
+    "eng-ceo-tk-052": {
+      "prompt": "clips/en-US/53ea852e4c20.mp3",
+      "hint": "clips/id-ID/6a55a915b9ef.mp3"
+    },
+    "eng-ceo-tk-053": {
+      "prompt": "clips/en-US/7d929caaf4e7.mp3",
+      "hint": "clips/id-ID/cc49ea79964d.mp3"
+    },
+    "eng-ceo-tk-054": {
+      "prompt": "clips/en-US/2c165a92255b.mp3",
+      "hint": "clips/id-ID/eae721989d81.mp3"
+    },
+    "eng-ceo-tk-055": {
+      "prompt": "clips/en-US/ede2c09f55d9.mp3",
+      "hint": "clips/id-ID/8eb3a74af14c.mp3"
+    },
+    "eng-ceo-tk-056": {
+      "prompt": "clips/en-US/8952fd502ee1.mp3",
+      "hint": "clips/id-ID/fb0516f0f97b.mp3"
+    },
+    "eng-ceo-tk-057": {
+      "prompt": "clips/en-US/bab1df91eb93.mp3",
+      "hint": "clips/id-ID/311907a48227.mp3"
+    },
+    "eng-ceo-tk-058": {
+      "prompt": "clips/en-US/6971f14d3167.mp3",
+      "hint": "clips/id-ID/f399d09e449f.mp3"
+    },
+    "eng-ceo-tk-059": {
+      "prompt": "clips/en-US/729658b9a117.mp3",
+      "hint": "clips/id-ID/1108aa7852c4.mp3"
+    },
+    "eng-ceo-tk-060": {
+      "prompt": "clips/en-US/a2042420ff6f.mp3",
+      "hint": "clips/id-ID/2a1046015a3a.mp3"
+    },
+    "eng-ceo-tk-061": {
+      "prompt": "clips/en-US/813cae80a949.mp3",
+      "hint": "clips/id-ID/92468f43d0b1.mp3"
+    },
+    "eng-ceo-tk-062": {
+      "prompt": "clips/en-US/09ca8cd33bb5.mp3",
+      "hint": "clips/id-ID/87eb224f930d.mp3"
+    },
+    "eng-ceo-tk-063": {
+      "prompt": "clips/en-US/3f00099ae39b.mp3",
+      "hint": "clips/id-ID/7c1ea017ac67.mp3"
+    },
+    "eng-ceo-tk-064": {
+      "prompt": "clips/en-US/25c5c0132b6c.mp3",
+      "hint": "clips/id-ID/45bdaeb64e2f.mp3"
+    },
+    "eng-ceo-tk-065": {
+      "prompt": "clips/en-US/25c5c0132b6c.mp3",
+      "hint": "clips/id-ID/ee2e8e5e86e0.mp3"
+    },
+    "eng-ceo-tk-066": {
+      "prompt": "clips/en-US/3b7fe721c942.mp3",
+      "hint": "clips/id-ID/f76ef15b2f0e.mp3"
+    },
+    "eng-ceo-tk-067": {
+      "prompt": "clips/en-US/d70ad82880ec.mp3",
+      "hint": "clips/id-ID/96addb32ff5d.mp3"
+    },
+    "eng-ceo-tk-068": {
+      "prompt": "clips/en-US/962ced8eab94.mp3",
+      "hint": "clips/id-ID/9b7b4340895e.mp3"
+    },
+    "eng-ceo-tk-069": {
+      "prompt": "clips/en-US/54bbb3222c51.mp3",
+      "hint": "clips/id-ID/4b73786e6197.mp3"
+    },
+    "eng-ceo-tk-070": {
+      "prompt": "clips/en-US/a0329e54947b.mp3",
+      "hint": "clips/id-ID/1a94f6092e7b.mp3"
+    },
+    "eng-ceo-tk-071": {
+      "prompt": "clips/en-US/fc60bcd7e6fd.mp3",
+      "hint": "clips/id-ID/4062a83b7473.mp3"
+    },
+    "eng-ceo-tk-072": {
+      "prompt": "clips/en-US/6d7ce14abfcd.mp3",
+      "hint": "clips/id-ID/cacb83af1b07.mp3"
+    },
+    "eng-ceo-tk-073": {
+      "prompt": "clips/en-US/97a3b99c2b0d.mp3",
+      "hint": "clips/id-ID/3363f8c7b9d5.mp3"
+    },
+    "eng-ceo-tk-074": {
+      "prompt": "clips/en-US/e0877606bbb0.mp3",
+      "hint": "clips/id-ID/d38a30b8d2a7.mp3"
+    },
+    "eng-ceo-tk-075": {
+      "prompt": "clips/en-US/e0877606bbb0.mp3",
+      "hint": "clips/id-ID/3ed68be5ab2f.mp3"
+    },
+    "eng-ceo-tk-076": {
+      "prompt": "clips/en-US/725cc48f3efa.mp3",
+      "hint": "clips/id-ID/8875a326ee26.mp3"
+    },
+    "eng-ceo-tk-077": {
+      "prompt": "clips/en-US/725cc48f3efa.mp3",
+      "hint": "clips/id-ID/ed26ecbdc99a.mp3"
+    },
+    "eng-ceo-tk-078": {
+      "prompt": "clips/en-US/725cc48f3efa.mp3",
+      "hint": "clips/id-ID/8b9133c6338e.mp3"
+    },
+    "eng-ceo-tk-079": {
+      "prompt": "clips/en-US/725cc48f3efa.mp3",
+      "hint": "clips/id-ID/4f3ca4e26ca5.mp3"
+    },
+    "eng-ceo-tk-080": {
+      "prompt": "clips/en-US/9eb967592556.mp3",
+      "hint": "clips/id-ID/7462d7d42b60.mp3"
+    },
+    "eng-ceo-tk-081": {
+      "prompt": "clips/en-US/040a5b87f652.mp3",
+      "hint": "clips/id-ID/e86a35d2c771.mp3"
+    },
+    "eng-ceo-tk-082": {
+      "prompt": "clips/en-US/8c5a613e85cf.mp3",
+      "hint": "clips/id-ID/dfcb9c417535.mp3"
+    },
+    "eng-ceo-tk-083": {
+      "prompt": "clips/en-US/8c5a613e85cf.mp3",
+      "hint": "clips/id-ID/f6604876bf4b.mp3"
+    },
+    "eng-ceo-tk-084": {
+      "prompt": "clips/en-US/8c5a613e85cf.mp3",
+      "hint": "clips/id-ID/81e84d4e8b57.mp3"
+    },
+    "eng-ceo-tk-085": {
+      "prompt": "clips/en-US/8c5a613e85cf.mp3",
+      "hint": "clips/id-ID/ed14e8d5b6ee.mp3"
+    },
+    "eng-ceo-tk-086": {
+      "prompt": "clips/en-US/8c5a613e85cf.mp3",
+      "hint": "clips/id-ID/8083098b5d44.mp3"
+    },
+    "eng-ceo-tk-087": {
+      "prompt": "clips/en-US/8c5a613e85cf.mp3",
+      "hint": "clips/id-ID/d39823265efe.mp3"
+    },
+    "eng-ceo-tk-088": {
+      "prompt": "clips/en-US/c5049ddf4a7d.mp3",
+      "hint": "clips/id-ID/f42a8ffb1c3c.mp3"
+    },
+    "eng-ceo-tk-089": {
+      "prompt": "clips/en-US/bb60d0fa2b86.mp3",
+      "hint": "clips/id-ID/e39e9bd2b293.mp3"
+    },
+    "eng-corexis-2026-tk-001": {
+      "prompt": "clips/en-US/821d9ac62c02.mp3",
+      "hint": "clips/id-ID/4ff6ddcba622.mp3"
+    },
+    "eng-corexis-2026-tk-002": {
+      "prompt": "clips/en-US/7bf613e34001.mp3",
+      "hint": "clips/id-ID/36942f6dfaba.mp3"
+    },
+    "eng-corexis-2026-tk-003": {
+      "prompt": "clips/en-US/1d1adde492aa.mp3",
+      "hint": "clips/id-ID/fe9b2dba7ecb.mp3"
+    },
+    "eng-corexis-2026-tk-004": {
+      "prompt": "clips/en-US/14e4ef6ed443.mp3",
+      "hint": "clips/id-ID/febd7421cb00.mp3"
+    },
+    "eng-corexis-2026-tk-005": {
+      "prompt": "clips/en-US/801abe8c813f.mp3",
+      "hint": "clips/id-ID/2d69e4625965.mp3"
+    },
+    "eng-corexis-2026-tk-006": {
+      "prompt": "clips/en-US/1829f1be80e7.mp3",
+      "hint": "clips/id-ID/0ef2d827bbdd.mp3"
+    },
+    "eng-corexis-2026-tk-007": {
+      "prompt": "clips/en-US/825f823708dc.mp3",
+      "hint": "clips/id-ID/75de512278b7.mp3"
+    },
+    "eng-corexis-2026-tk-008": {
+      "prompt": "clips/en-US/2304d2d39a44.mp3",
+      "hint": "clips/id-ID/ca35998ae6e3.mp3"
+    },
+    "eng-corexis-2026-tk-009": {
+      "prompt": "clips/en-US/17c5ce30a160.mp3",
+      "hint": "clips/id-ID/cb1f58c6d518.mp3"
+    },
+    "eng-corexis-2026-tk-010": {
+      "prompt": "clips/en-US/72fba0ec652c.mp3",
+      "hint": "clips/id-ID/33e05c02814f.mp3"
+    },
+    "eng-corexis-2026-tk-011": {
+      "prompt": "clips/en-US/58e67e1cb0d4.mp3",
+      "hint": "clips/id-ID/968190078d7f.mp3"
+    },
+    "eng-corexis-2026-tk-012": {
+      "prompt": "clips/en-US/0cdc94688738.mp3",
+      "hint": "clips/id-ID/767c4fc7d2cd.mp3"
+    },
+    "eng-corexis-2026-tk-013": {
+      "prompt": "clips/en-US/9d2581ba0668.mp3",
+      "hint": "clips/id-ID/b9953815f511.mp3"
+    },
+    "eng-corexis-2026-tk-014": {
+      "prompt": "clips/en-US/482ac20eb164.mp3",
+      "hint": "clips/id-ID/45bd14cdf722.mp3"
+    },
+    "eng-corexis-2026-tk-015": {
+      "prompt": "clips/en-US/2086e4d4bb4c.mp3",
+      "hint": "clips/id-ID/0850509aadf5.mp3"
+    },
+    "eng-corexis-2026-tk-016": {
+      "prompt": "clips/en-US/0f5a179d8367.mp3",
+      "hint": "clips/id-ID/cc395e4f6cef.mp3"
+    },
+    "eng-corexis-2026-tk-017": {
+      "prompt": "clips/en-US/aacb977a80d7.mp3",
+      "hint": "clips/id-ID/5811c8460d73.mp3"
+    },
+    "eng-corexis-2026-tk-018": {
+      "prompt": "clips/en-US/bd192c4798fd.mp3",
+      "hint": "clips/id-ID/65a15d021963.mp3"
+    },
+    "eng-corexis-2026-tk-019": {
+      "prompt": "clips/en-US/adbed976b70e.mp3",
+      "hint": "clips/id-ID/cb4fdb3ace72.mp3"
+    },
+    "eng-corexis-2026-tk-020": {
+      "prompt": "clips/en-US/14ae8f725510.mp3",
+      "hint": "clips/id-ID/c5560c7bb268.mp3"
+    },
+    "eng-corexis-2026-tk-021": {
+      "prompt": "clips/en-US/40da7de5fd73.mp3",
+      "hint": "clips/id-ID/a9b25ace92dd.mp3"
+    },
+    "eng-corexis-2026-tk-022": {
+      "prompt": "clips/en-US/47ffe3075a43.mp3",
+      "hint": "clips/id-ID/25a46322bad0.mp3"
+    },
+    "eng-corexis-2026-tk-023": {
+      "prompt": "clips/en-US/cfcca93beaf0.mp3",
+      "hint": "clips/id-ID/4be905cdef29.mp3"
+    },
+    "eng-corexis-2026-tk-024": {
+      "prompt": "clips/en-US/c1fcb7a527a6.mp3",
+      "hint": "clips/id-ID/29d7469e7287.mp3"
+    },
+    "eng-corexis-2026-tk-025": {
+      "prompt": "clips/en-US/09d2959d61ee.mp3",
+      "hint": "clips/id-ID/765632a0fd30.mp3"
+    },
+    "eng-corexis-2026-tk-026": {
+      "prompt": "clips/en-US/ef7ccbd9a4b2.mp3",
+      "hint": "clips/id-ID/1d1669905ce5.mp3"
+    },
+    "eng-corexis-2026-tk-027": {
+      "prompt": "clips/en-US/68fc7cff1e75.mp3",
+      "hint": "clips/id-ID/7266d81594be.mp3"
+    },
+    "eng-corexis-2026-tk-028": {
+      "prompt": "clips/en-US/2e7c24f1eee0.mp3",
+      "hint": "clips/id-ID/b64b39173563.mp3"
+    },
+    "eng-corexis-2026-tk-029": {
+      "prompt": "clips/en-US/e2fe695860f0.mp3",
+      "hint": "clips/id-ID/df9c9830a299.mp3"
+    },
+    "eng-corexis-2026-tk-030": {
+      "prompt": "clips/en-US/f26673a456f7.mp3",
+      "hint": "clips/id-ID/57777b5bf106.mp3"
+    },
+    "eng-kmsi-2025-tk-001": {
+      "prompt": "clips/en-US/e7ddcc9868d6.mp3",
+      "hint": "clips/id-ID/712c0b134cbd.mp3"
+    },
+    "eng-kmsi-2025-tk-002": {
+      "prompt": "clips/en-US/009a2f48f6ee.mp3",
+      "hint": "clips/id-ID/faa7abe8557b.mp3"
+    },
+    "eng-kmsi-2025-tk-003": {
+      "prompt": "clips/en-US/3fb4915b3506.mp3",
+      "hint": "clips/id-ID/7c344cb19faa.mp3"
+    },
+    "eng-kmsi-2025-tk-004": {
+      "prompt": "clips/en-US/cc75b165d5cc.mp3",
+      "hint": "clips/id-ID/425bb5f3f193.mp3"
+    },
+    "eng-kmsi-2025-tk-005": {
+      "prompt": "clips/en-US/be63c450e08f.mp3",
+      "hint": "clips/id-ID/f4b5301e851a.mp3"
+    },
+    "eng-kmsi-2025-tk-006": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/611cd818f34e.mp3"
+    },
+    "eng-kmsi-2025-tk-007": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/968134e155df.mp3"
+    },
+    "eng-kmsi-2025-tk-008": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/b6e7cf1b575d.mp3"
+    },
+    "eng-kmsi-2025-tk-009": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/b3ec6e432128.mp3"
+    },
+    "eng-kmsi-2025-tk-010": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/1119e9942933.mp3"
+    },
+    "eng-kmsi-2025-tk-011": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/c123c5552cb6.mp3"
+    },
+    "eng-kmsi-2025-tk-012": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/8511b3172526.mp3"
+    },
+    "eng-kmsi-2025-tk-013": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/3a0c46c2c660.mp3"
+    },
+    "eng-kmsi-2025-tk-014": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/38fa5bbdf3e2.mp3"
+    },
+    "eng-kmsi-2025-tk-015": {
+      "prompt": "clips/en-US/0260654a8022.mp3",
+      "hint": "clips/id-ID/8b62c385f860.mp3"
+    },
+    "eng-kmsi-2025-tk-016": {
+      "prompt": "clips/en-US/59a501367fb1.mp3",
+      "hint": "clips/id-ID/f5abef461719.mp3"
+    },
+    "eng-kmsi-2025-tk-017": {
+      "prompt": "clips/en-US/59a501367fb1.mp3",
+      "hint": "clips/id-ID/84642f784d0c.mp3"
+    },
+    "eng-kmsi-2025-tk-018": {
+      "prompt": "clips/en-US/59a501367fb1.mp3",
+      "hint": "clips/id-ID/fc4c167321a6.mp3"
+    },
+    "eng-kmsi-2025-tk-019": {
+      "prompt": "clips/en-US/59a501367fb1.mp3",
+      "hint": "clips/id-ID/9cfde8e07d04.mp3"
+    },
+    "eng-kmsi-2025-tk-020": {
+      "prompt": "clips/en-US/59a501367fb1.mp3",
+      "hint": "clips/id-ID/d8c0c1a37710.mp3"
+    },
+    "eng-kmsi-2025-tk-021": {
+      "prompt": "clips/en-US/80aa133c8af2.mp3",
+      "hint": "clips/id-ID/90aa8e5b8262.mp3"
+    },
+    "eng-kmsi-2025-tk-022": {
+      "prompt": "clips/en-US/80aa133c8af2.mp3",
+      "hint": "clips/id-ID/b6a0e2e9548e.mp3"
+    },
+    "eng-kmsi-2025-tk-023": {
+      "prompt": "clips/en-US/80aa133c8af2.mp3",
+      "hint": "clips/id-ID/c38922ea9883.mp3"
+    },
+    "eng-kmsi-2025-tk-024": {
+      "prompt": "clips/en-US/80aa133c8af2.mp3",
+      "hint": "clips/id-ID/709b9e3540fa.mp3"
+    },
+    "eng-kmsi-2025-tk-025": {
+      "prompt": "clips/en-US/80aa133c8af2.mp3",
+      "hint": "clips/id-ID/733a3b09453e.mp3"
+    },
+    "eng-kmsi-2025-tk-026": {
+      "prompt": "clips/en-US/bf5cdf087b47.mp3",
+      "hint": "clips/id-ID/bf21c99fe68b.mp3"
+    },
+    "eng-kmsi-2025-tk-027": {
+      "prompt": "clips/en-US/117449a45c7c.mp3",
+      "hint": "clips/id-ID/d511ac31aa86.mp3"
+    },
+    "eng-kmsi-2025-tk-028": {
+      "prompt": "clips/en-US/bb22811613dc.mp3",
+      "hint": "clips/id-ID/a904232925e8.mp3"
+    },
+    "eng-kmsi-2025-tk-029": {
+      "prompt": "clips/en-US/42b8250b4032.mp3",
+      "hint": "clips/id-ID/2461d60009b1.mp3"
+    },
+    "eng-kmsi-2025-tk-030": {
+      "prompt": "clips/en-US/1732c273080f.mp3",
+      "hint": "clips/id-ID/a5a73c832f23.mp3"
+    },
+    "eng-ycm-2026-tk-001": {
+      "prompt": "clips/en-US/02d4f94a6253.mp3",
+      "hint": "clips/id-ID/74e573579601.mp3"
+    },
+    "eng-ycm-2026-tk-002": {
+      "prompt": "clips/en-US/02d4f94a6253.mp3",
+      "hint": "clips/id-ID/2c893fa9ac87.mp3"
+    },
+    "eng-ycm-2026-tk-003": {
+      "prompt": "clips/en-US/0d7a906c65fd.mp3",
+      "hint": "clips/id-ID/b9652ad4d4c9.mp3"
+    },
+    "eng-ycm-2026-tk-004": {
+      "prompt": "clips/en-US/0d7a906c65fd.mp3",
+      "hint": "clips/id-ID/8600032295a4.mp3"
+    },
+    "eng-ycm-2026-tk-005": {
+      "prompt": "clips/en-US/0d7a906c65fd.mp3",
+      "hint": "clips/id-ID/15ae0de13be4.mp3"
+    },
+    "eng-ycm-2026-tk-006": {
+      "prompt": "clips/en-US/6b8ed9e5c938.mp3",
+      "hint": "clips/id-ID/f87e4a4c1399.mp3"
+    },
+    "eng-ycm-2026-tk-007": {
+      "prompt": "clips/en-US/15f9a59e0bd1.mp3",
+      "hint": "clips/id-ID/a1a0e04eb2d6.mp3"
+    },
+    "eng-ycm-2026-tk-008": {
+      "prompt": "clips/en-US/b4ad4ea8f5d1.mp3",
+      "hint": "clips/id-ID/e32c14bf4ca0.mp3"
+    },
+    "eng-ycm-2026-tk-009": {
+      "prompt": "clips/en-US/712b8caf2035.mp3",
+      "hint": "clips/id-ID/578913fa381b.mp3"
+    },
+    "eng-ycm-2026-tk-010": {
+      "prompt": "clips/en-US/68c0591e9899.mp3",
+      "hint": "clips/id-ID/e85989eb9cbe.mp3"
+    },
+    "eng-ycm-2026-tk-011": {
+      "prompt": "clips/en-US/d68f9716cb69.mp3",
+      "hint": "clips/id-ID/a49ef14e6d6e.mp3"
+    },
+    "eng-ycm-2026-tk-012": {
+      "prompt": "clips/en-US/3f270605b4e5.mp3",
+      "hint": "clips/id-ID/468d412f60e4.mp3"
+    },
+    "eng-ycm-2026-tk-013": {
+      "prompt": "clips/en-US/5857d63860d3.mp3",
+      "hint": "clips/id-ID/e7c50f8c962b.mp3"
+    },
+    "eng-ycm-2026-tk-014": {
+      "prompt": "clips/en-US/af50893f9738.mp3",
+      "hint": "clips/id-ID/e602aa79d0be.mp3"
+    },
+    "eng-ycm-2026-tk-015": {
+      "prompt": "clips/en-US/b9364637b11c.mp3",
+      "hint": "clips/id-ID/a8add179fc97.mp3"
+    },
+    "eng-ycm-2026-tk-016": {
+      "prompt": "clips/en-US/b28ac37805b8.mp3",
+      "hint": "clips/id-ID/cef9e83544e3.mp3"
+    },
+    "eng-ycm-2026-tk-017": {
+      "prompt": "clips/en-US/007837af8db3.mp3",
+      "hint": "clips/id-ID/b3542ace2eb6.mp3"
+    },
+    "eng-ycm-2026-tk-018": {
+      "prompt": "clips/en-US/d392dddd1047.mp3",
+      "hint": "clips/id-ID/074baa07b58c.mp3"
+    },
+    "eng-ycm-2026-tk-019": {
+      "prompt": "clips/en-US/a97a6b4863e0.mp3",
+      "hint": "clips/id-ID/a6489d794375.mp3"
+    },
+    "eng-ycm-2026-tk-020": {
+      "prompt": "clips/en-US/db64744acc75.mp3",
+      "hint": "clips/id-ID/c4a68c81a292.mp3"
+    },
+    "eng-ycm-2026-tk-021": {
+      "prompt": "clips/en-US/4af702239691.mp3",
+      "hint": "clips/id-ID/775303e09985.mp3"
+    },
+    "eng-ycm-2026-tk-022": {
+      "prompt": "clips/en-US/6f923c874b66.mp3",
+      "hint": "clips/id-ID/c975654ac729.mp3"
+    },
+    "eng-ycm-2026-tk-023": {
+      "prompt": "clips/en-US/242921913337.mp3",
+      "hint": "clips/id-ID/9a09f46545bd.mp3"
+    },
+    "eng-ycm-2026-tk-024": {
+      "prompt": "clips/en-US/2ca462e4b5f9.mp3",
+      "hint": "clips/id-ID/5b4fc220d7e4.mp3"
+    },
+    "eng-ycm-2026-tk-025": {
+      "prompt": "clips/en-US/29ff5d1c9134.mp3",
+      "hint": "clips/id-ID/3de4a8b182ce.mp3"
+    },
+    "eng-ycm-2026-tk-026": {
+      "prompt": "clips/en-US/4962daf54eef.mp3",
+      "hint": "clips/id-ID/1acfa7ee9a7f.mp3"
+    },
+    "eng-ycm-2026-tk-027": {
+      "prompt": "clips/en-US/0ebbe492d1e9.mp3",
+      "hint": "clips/id-ID/9a06b5158415.mp3"
+    },
+    "eng-ycm-2026-tk-028": {
+      "prompt": "clips/en-US/57eabb3069f4.mp3",
+      "hint": "clips/id-ID/3b2e63d6333a.mp3"
+    },
+    "eng-ycm-2026-tk-029": {
+      "prompt": "clips/en-US/510ab052577a.mp3",
+      "hint": "clips/id-ID/eb2ce387031f.mp3"
+    },
+    "eng-ycm-2026-tk-030": {
+      "prompt": "clips/en-US/1d525eaa5052.mp3",
+      "hint": "clips/id-ID/3f4f079d2233.mp3"
+    },
+    "english-koala-p-001": {
+      "prompt": "clips/en-US/7293ff6fe2b6.mp3",
+      "hint": "clips/id-ID/ec92c0d97b75.mp3",
+      "passage": "clips/en-US/5d177cdd99a3.mp3"
+    },
+    "english-koala-p-002": {
+      "prompt": "clips/en-US/f4ae2952a128.mp3",
+      "hint": "clips/id-ID/25535962ffa0.mp3",
+      "passage": "clips/en-US/5d177cdd99a3.mp3"
+    },
+    "english-koala-p-003": {
+      "prompt": "clips/en-US/4d2289a19fa7.mp3",
+      "hint": "clips/id-ID/566f62dbf372.mp3",
+      "passage": "clips/en-US/5d177cdd99a3.mp3"
+    },
+    "english-koala-p-004": {
+      "prompt": "clips/en-US/da778552b119.mp3",
+      "hint": "clips/id-ID/41708f505e9f.mp3",
+      "passage": "clips/en-US/5d177cdd99a3.mp3"
+    },
+    "english-koala-p-005": {
+      "prompt": "clips/en-US/7ba719bb01ab.mp3",
+      "hint": "clips/id-ID/8ee3865008fc.mp3",
+      "passage": "clips/en-US/5d177cdd99a3.mp3"
+    },
+    "english-koala-p-006": {
+      "prompt": "clips/en-US/4d2cd7cfe4ea.mp3",
+      "hint": "clips/id-ID/642f850ed5a2.mp3",
+      "passage": "clips/en-US/1ff5c8690a1e.mp3"
+    },
+    "english-koala-p-007": {
+      "prompt": "clips/en-US/c097c87ce19e.mp3",
+      "hint": "clips/id-ID/387edfbee638.mp3",
+      "passage": "clips/en-US/1ff5c8690a1e.mp3"
+    },
+    "english-koala-p-008": {
+      "prompt": "clips/en-US/9e18cb6a2c96.mp3",
+      "hint": "clips/id-ID/516e6799d0f5.mp3",
+      "passage": "clips/en-US/1ff5c8690a1e.mp3"
+    },
+    "english-koala-p-009": {
+      "prompt": "clips/en-US/8c27946f1a16.mp3",
+      "hint": "clips/id-ID/4ceae8b168ec.mp3",
+      "passage": "clips/en-US/1ff5c8690a1e.mp3"
+    },
+    "english-koala-p-010": {
+      "prompt": "clips/en-US/8b3316bbee7a.mp3",
+      "hint": "clips/id-ID/8b781db1cfa9.mp3",
+      "passage": "clips/en-US/1ff5c8690a1e.mp3"
+    },
+    "english-koala-p-011": {
+      "prompt": "clips/en-US/e21bde313a4a.mp3",
+      "hint": "clips/id-ID/4d60842ccf2c.mp3"
+    },
+    "english-koala-p-012": {
+      "prompt": "clips/en-US/e3c1ec0cd738.mp3",
+      "hint": "clips/id-ID/14f0fc404807.mp3"
+    },
+    "english-koala-p-013": {
+      "prompt": "clips/en-US/ff89060c634a.mp3",
+      "hint": "clips/id-ID/5b3ce868ecc6.mp3"
+    },
+    "english-koala-p-014": {
+      "prompt": "clips/en-US/21b32cacbf3f.mp3",
+      "hint": "clips/id-ID/4ceb9c8edef0.mp3"
+    },
+    "english-koala-p-015": {
+      "prompt": "clips/en-US/afc455a42e43.mp3",
+      "hint": "clips/id-ID/3665529f9d27.mp3"
+    },
+    "english-koala-p-016": {
+      "prompt": "clips/en-US/efaecd1367ce.mp3",
+      "hint": "clips/id-ID/978a72514775.mp3"
+    },
+    "english-koala-p-017": {
+      "prompt": "clips/en-US/51dd466492fc.mp3",
+      "hint": "clips/id-ID/fdcfe503db00.mp3"
+    },
+    "english-koala-p-018": {
+      "prompt": "clips/en-US/f3b0789efe16.mp3",
+      "hint": "clips/id-ID/c8ae37dbba4b.mp3"
+    },
+    "english-koala-p-019": {
+      "prompt": "clips/en-US/b0fda2a95556.mp3",
+      "hint": "clips/id-ID/7f641811d301.mp3"
+    },
+    "english-koala-p-020": {
+      "prompt": "clips/en-US/387c8c5c77bf.mp3",
+      "hint": "clips/id-ID/cf55c5bd308b.mp3"
+    },
+    "english-koala-p-021": {
+      "prompt": "clips/en-US/83a3ca9973c7.mp3",
+      "hint": "clips/id-ID/3478ee02895d.mp3",
+      "passage": "clips/en-US/06c60f3a74d5.mp3"
+    },
+    "english-koala-p-022": {
+      "prompt": "clips/en-US/3f6af48e4071.mp3",
+      "hint": "clips/id-ID/3ddec83bea3d.mp3",
+      "passage": "clips/en-US/06c60f3a74d5.mp3"
+    },
+    "english-koala-p-023": {
+      "prompt": "clips/en-US/dc3e92ffcec0.mp3",
+      "hint": "clips/id-ID/27de02523cb0.mp3",
+      "passage": "clips/en-US/06c60f3a74d5.mp3"
+    },
+    "english-koala-p-024": {
+      "prompt": "clips/en-US/e205ab5c5b91.mp3",
+      "hint": "clips/id-ID/a6dbc10df407.mp3",
+      "passage": "clips/en-US/06c60f3a74d5.mp3"
+    },
+    "english-koala-p-025": {
+      "prompt": "clips/en-US/751c555f94c3.mp3",
+      "hint": "clips/id-ID/4175ad21c0cf.mp3",
+      "passage": "clips/en-US/06c60f3a74d5.mp3"
+    },
+    "english-koala-t-001": {
+      "prompt": "clips/en-US/c24ac827fac2.mp3",
+      "hint": "clips/id-ID/0475d5d7bc64.mp3",
+      "passage": "clips/en-US/57c904c63fe5.mp3"
+    },
+    "english-koala-t-002": {
+      "prompt": "clips/en-US/204caba7bae0.mp3",
+      "hint": "clips/id-ID/cb77ba11fe3e.mp3",
+      "passage": "clips/en-US/57c904c63fe5.mp3"
+    },
+    "english-koala-t-003": {
+      "prompt": "clips/en-US/25fe2afa955a.mp3",
+      "hint": "clips/id-ID/ff31860d40bb.mp3",
+      "passage": "clips/en-US/57c904c63fe5.mp3"
+    },
+    "english-koala-t-004": {
+      "prompt": "clips/en-US/c8eedb6af4fe.mp3",
+      "hint": "clips/id-ID/3db7c2e56381.mp3",
+      "passage": "clips/en-US/57c904c63fe5.mp3"
+    },
+    "english-koala-t-005": {
+      "prompt": "clips/en-US/20e456ad5c88.mp3",
+      "hint": "clips/id-ID/1a4031ec6933.mp3",
+      "passage": "clips/en-US/57c904c63fe5.mp3"
+    },
+    "english-koala-t-006": {
+      "prompt": "clips/en-US/4dd942c8c63a.mp3",
+      "hint": "clips/id-ID/367d0f51cbc7.mp3",
+      "passage": "clips/en-US/e1fdb93d1734.mp3"
+    },
+    "english-koala-t-007": {
+      "prompt": "clips/en-US/7236a8fc6694.mp3",
+      "hint": "clips/id-ID/729f1ba748b2.mp3",
+      "passage": "clips/en-US/e1fdb93d1734.mp3"
+    },
+    "english-koala-t-008": {
+      "prompt": "clips/en-US/a14bbdeee119.mp3",
+      "hint": "clips/id-ID/6dd95d24c198.mp3",
+      "passage": "clips/en-US/e1fdb93d1734.mp3"
+    },
+    "english-koala-t-009": {
+      "prompt": "clips/en-US/20315ecc316b.mp3",
+      "hint": "clips/id-ID/86433d269611.mp3",
+      "passage": "clips/en-US/e1fdb93d1734.mp3"
+    },
+    "english-koala-t-010": {
+      "prompt": "clips/en-US/dc44b5c1d724.mp3",
+      "hint": "clips/id-ID/1a4031ec6933.mp3",
+      "passage": "clips/en-US/e1fdb93d1734.mp3"
+    },
+    "english-koala-t-011": {
+      "prompt": "clips/en-US/d25d51d3b233.mp3",
+      "hint": "clips/id-ID/e11e58b5c29a.mp3"
+    },
+    "english-koala-t-012": {
+      "prompt": "clips/en-US/2915f48ec1a2.mp3",
+      "hint": "clips/id-ID/2d64c227d19c.mp3"
+    },
+    "english-koala-t-013": {
+      "prompt": "clips/en-US/be135cafd79b.mp3",
+      "hint": "clips/id-ID/d476d511efdc.mp3"
+    },
+    "english-koala-t-014": {
+      "prompt": "clips/en-US/40f9b49f6268.mp3",
+      "hint": "clips/id-ID/34a15e489384.mp3"
+    },
+    "english-koala-t-015": {
+      "prompt": "clips/en-US/dfc7e8dc634e.mp3",
+      "hint": "clips/id-ID/3e5ca2b9f74a.mp3"
+    },
+    "english-koala-t-016": {
+      "prompt": "clips/en-US/3d97cc40d7a6.mp3",
+      "hint": "clips/id-ID/f34d01e30a38.mp3"
+    },
+    "english-koala-t-017": {
+      "prompt": "clips/en-US/720ef8889ae6.mp3",
+      "hint": "clips/id-ID/12620109a614.mp3"
+    },
+    "english-koala-t-018": {
+      "prompt": "clips/en-US/3e27043a2fc9.mp3",
+      "hint": "clips/id-ID/861028252445.mp3"
+    },
+    "english-koala-t-019": {
+      "prompt": "clips/en-US/73f9ba1c35dc.mp3",
+      "hint": "clips/id-ID/d9fbb2a446a2.mp3"
+    },
+    "english-koala-t-020": {
+      "prompt": "clips/en-US/47cbe7a66279.mp3",
+      "hint": "clips/id-ID/d00ac9908ae2.mp3"
+    },
+    "english-koala-t-021": {
+      "prompt": "clips/en-US/52ee856ebf1e.mp3",
+      "hint": "clips/id-ID/764f144644a2.mp3",
+      "passage": "clips/en-US/b2aba1d77296.mp3"
+    },
+    "english-koala-t-022": {
+      "prompt": "clips/en-US/1eea7f12e5c8.mp3",
+      "hint": "clips/id-ID/a8143b8966c5.mp3",
+      "passage": "clips/en-US/b2aba1d77296.mp3"
+    },
+    "english-koala-t-023": {
+      "prompt": "clips/en-US/e2da80e9bb5f.mp3",
+      "hint": "clips/id-ID/7ea822bd029c.mp3",
+      "passage": "clips/en-US/b2aba1d77296.mp3"
+    },
+    "english-koala-t-024": {
+      "prompt": "clips/en-US/7a28e9a636eb.mp3",
+      "hint": "clips/id-ID/17093d222290.mp3",
+      "passage": "clips/en-US/b2aba1d77296.mp3"
+    },
+    "english-koala-t-025": {
+      "prompt": "clips/en-US/78b75d7977f8.mp3",
+      "hint": "clips/id-ID/2a753272de41.mp3",
+      "passage": "clips/en-US/b2aba1d77296.mp3"
+    },
     "jso-eng-001": {
       "prompt": "clips/en-US/79420b227e20.mp3",
       "hint": "clips/id-ID/6ef5da6fe866.mp3"
@@ -285,6 +1400,3006 @@
     "jso-sci-019": {
       "prompt": "clips/id-ID/c9a9dda58ed4.mp3",
       "hint": "clips/id-ID/3b58980d44c3.mp3"
+    },
+    "math-ceo-final-001": {
+      "prompt": "clips/id-ID/c36fe7c9f6c1.mp3",
+      "hint": "clips/id-ID/49605db39c04.mp3"
+    },
+    "math-ceo-final-002": {
+      "prompt": "clips/id-ID/dfb424e0f76b.mp3",
+      "hint": "clips/id-ID/e8c6a09bd85c.mp3"
+    },
+    "math-ceo-final-003": {
+      "prompt": "clips/id-ID/6425f823d04f.mp3",
+      "hint": "clips/id-ID/e0d04063669e.mp3"
+    },
+    "math-ceo-final-004": {
+      "prompt": "clips/id-ID/f853f5d064e9.mp3",
+      "hint": "clips/id-ID/e3563a8969d7.mp3"
+    },
+    "math-ceo-final-005": {
+      "prompt": "clips/id-ID/7494972a17e6.mp3",
+      "hint": "clips/id-ID/977e406dfe29.mp3"
+    },
+    "math-ceo-final-006": {
+      "prompt": "clips/id-ID/cd999fa48437.mp3",
+      "hint": "clips/id-ID/a8f1b3703355.mp3"
+    },
+    "math-ceo-final-007": {
+      "prompt": "clips/id-ID/38c6d2f1f290.mp3",
+      "hint": "clips/id-ID/5d21c7981d39.mp3"
+    },
+    "math-ceo-final-008": {
+      "prompt": "clips/id-ID/26508085b74d.mp3",
+      "hint": "clips/id-ID/9d0fa1a31a1a.mp3"
+    },
+    "math-ceo-final-009": {
+      "prompt": "clips/id-ID/d9cc18563a77.mp3",
+      "hint": "clips/id-ID/83788c9df7be.mp3"
+    },
+    "math-ceo-final-010": {
+      "prompt": "clips/id-ID/1610d2bcd4bf.mp3",
+      "hint": "clips/id-ID/cf85151a86f5.mp3"
+    },
+    "math-ceo-final-011": {
+      "prompt": "clips/id-ID/48899482cb87.mp3",
+      "hint": "clips/id-ID/5c905b5b968c.mp3"
+    },
+    "math-ceo-final-012": {
+      "prompt": "clips/id-ID/620f5986503a.mp3",
+      "hint": "clips/id-ID/de2ad0adcd3f.mp3"
+    },
+    "math-ceo-final-013": {
+      "prompt": "clips/id-ID/428f04a5aaf8.mp3",
+      "hint": "clips/id-ID/5d28214ca47d.mp3"
+    },
+    "math-ceo-final-014": {
+      "prompt": "clips/id-ID/8907f1bd0ee3.mp3",
+      "hint": "clips/id-ID/07d8b9a38341.mp3"
+    },
+    "math-ceo-final-015": {
+      "prompt": "clips/id-ID/a6c291da25c6.mp3",
+      "hint": "clips/id-ID/3b8582c756b3.mp3"
+    },
+    "math-ceo-final-016": {
+      "prompt": "clips/id-ID/b9aa48a71bbf.mp3",
+      "hint": "clips/id-ID/936b714eb20a.mp3"
+    },
+    "math-ceo-final-017": {
+      "prompt": "clips/id-ID/18e25a896906.mp3",
+      "hint": "clips/id-ID/05153793a6f4.mp3"
+    },
+    "math-ceo-final-018": {
+      "prompt": "clips/id-ID/3136e4961ab6.mp3",
+      "hint": "clips/id-ID/3dc345f26a9b.mp3"
+    },
+    "math-ceo-final-019": {
+      "prompt": "clips/id-ID/f1fb77b20e37.mp3",
+      "hint": "clips/id-ID/43ec477ec867.mp3"
+    },
+    "math-ceo-final-020": {
+      "prompt": "clips/id-ID/c8d6dc0cfe6f.mp3",
+      "hint": "clips/id-ID/020f89ad50ae.mp3"
+    },
+    "math-ceo-final-021": {
+      "prompt": "clips/id-ID/345e63193a78.mp3",
+      "hint": "clips/id-ID/85cbd9c029d6.mp3"
+    },
+    "math-ceo-final-022": {
+      "prompt": "clips/id-ID/f76b84f391cf.mp3",
+      "hint": "clips/id-ID/cba2a45a9ad1.mp3"
+    },
+    "math-ceo-final-023": {
+      "prompt": "clips/id-ID/31bab5c2bbd2.mp3",
+      "hint": "clips/id-ID/3e46a9134dba.mp3"
+    },
+    "math-ceo-final-024": {
+      "prompt": "clips/id-ID/7bd9d8567f18.mp3",
+      "hint": "clips/id-ID/16eb39d87a0e.mp3"
+    },
+    "math-ceo-final-025": {
+      "prompt": "clips/id-ID/9c481543380f.mp3",
+      "hint": "clips/id-ID/fdae572c6e6a.mp3"
+    },
+    "math-ceo-final-026": {
+      "prompt": "clips/id-ID/854841700e76.mp3",
+      "hint": "clips/id-ID/cab2a59469ab.mp3"
+    },
+    "math-ceo-final-027": {
+      "prompt": "clips/id-ID/8c11a2848bcc.mp3",
+      "hint": "clips/id-ID/8c0e0eb5c9e5.mp3"
+    },
+    "math-ceo-final-028": {
+      "prompt": "clips/id-ID/c0cc225692ef.mp3",
+      "hint": "clips/id-ID/0732b30bf730.mp3"
+    },
+    "math-ceo-final-029": {
+      "prompt": "clips/id-ID/ea1ddccfd268.mp3",
+      "hint": "clips/id-ID/7dd75a93b490.mp3"
+    },
+    "math-ceo-final-030": {
+      "prompt": "clips/id-ID/abfc4cd7bd5a.mp3",
+      "hint": "clips/id-ID/a57d64a57ed3.mp3"
+    },
+    "math-ceo-final-031": {
+      "prompt": "clips/id-ID/ae7cf4126e15.mp3",
+      "hint": "clips/id-ID/90fe0cfdf04f.mp3"
+    },
+    "math-ceo-final-032": {
+      "prompt": "clips/id-ID/79d9007ed5d3.mp3",
+      "hint": "clips/id-ID/b09e6e5d753d.mp3"
+    },
+    "math-ceo-final-033": {
+      "prompt": "clips/id-ID/fddcbc6a8d18.mp3",
+      "hint": "clips/id-ID/8e6462c524ad.mp3"
+    },
+    "math-ceo-final-034": {
+      "prompt": "clips/id-ID/dd15ebc7d7dc.mp3",
+      "hint": "clips/id-ID/d9066516c8ff.mp3"
+    },
+    "math-ceo-final-035": {
+      "prompt": "clips/id-ID/871f2cea6a2a.mp3",
+      "hint": "clips/id-ID/a38e1ae7bbb1.mp3"
+    },
+    "math-ceo-final-036": {
+      "prompt": "clips/id-ID/1a87a57bd35d.mp3",
+      "hint": "clips/id-ID/7f00b69d5acc.mp3"
+    },
+    "math-ceo-final-037": {
+      "prompt": "clips/id-ID/9c0f55f2eddb.mp3",
+      "hint": "clips/id-ID/a909f16e6ea6.mp3"
+    },
+    "math-ceo-final-038": {
+      "prompt": "clips/id-ID/17b9cb1250cb.mp3",
+      "hint": "clips/id-ID/6007dd7288a2.mp3"
+    },
+    "math-ceo-final-039": {
+      "prompt": "clips/id-ID/6b09130f2275.mp3",
+      "hint": "clips/id-ID/a95ccdd43b33.mp3"
+    },
+    "math-ceo-final-040": {
+      "prompt": "clips/id-ID/6ed6073bbfac.mp3",
+      "hint": "clips/id-ID/329f124cf0cc.mp3"
+    },
+    "math-ceo-final-041": {
+      "prompt": "clips/id-ID/5357f17a85f4.mp3",
+      "hint": "clips/id-ID/62d2e21ae507.mp3"
+    },
+    "math-ceo-final-042": {
+      "prompt": "clips/id-ID/1a865d6251a9.mp3",
+      "hint": "clips/id-ID/6524626422d5.mp3"
+    },
+    "math-ceo-final-043": {
+      "prompt": "clips/id-ID/23e9b0ae9902.mp3",
+      "hint": "clips/id-ID/b0672de1c777.mp3"
+    },
+    "math-ceo-sd1-001": {
+      "prompt": "clips/id-ID/f990aae93dce.mp3",
+      "hint": "clips/id-ID/be0d29fe3677.mp3"
+    },
+    "math-ceo-sd1-002": {
+      "prompt": "clips/id-ID/1f4c286ed7bf.mp3",
+      "hint": "clips/id-ID/38716cfc2ddd.mp3"
+    },
+    "math-ceo-sd1-003": {
+      "prompt": "clips/id-ID/f0bfed628ada.mp3",
+      "hint": "clips/id-ID/352ef0258d86.mp3"
+    },
+    "math-ceo-sd1-004": {
+      "prompt": "clips/id-ID/26bf0686bd9c.mp3",
+      "hint": "clips/id-ID/da6e95caecfa.mp3"
+    },
+    "math-ceo-sd1-005": {
+      "prompt": "clips/id-ID/5b7dde39b084.mp3",
+      "hint": "clips/id-ID/b9aff7b895fb.mp3"
+    },
+    "math-ceo-sd1-006": {
+      "prompt": "clips/id-ID/f7857a9d06a3.mp3",
+      "hint": "clips/id-ID/cb96aaabf22d.mp3"
+    },
+    "math-ceo-sd1-007": {
+      "prompt": "clips/id-ID/09400103f981.mp3",
+      "hint": "clips/id-ID/a68a7834d670.mp3"
+    },
+    "math-ceo-sd1-008": {
+      "prompt": "clips/id-ID/4cbc09340e37.mp3",
+      "hint": "clips/id-ID/06ab6529e257.mp3"
+    },
+    "math-ceo-sd1-009": {
+      "prompt": "clips/id-ID/14d5bbeb84ce.mp3",
+      "hint": "clips/id-ID/340f5a321524.mp3"
+    },
+    "math-ceo-sd1-010": {
+      "prompt": "clips/id-ID/db3ff01aa99c.mp3",
+      "hint": "clips/id-ID/12bcfbf183dd.mp3"
+    },
+    "math-ceo-sd1-011": {
+      "prompt": "clips/id-ID/64dddf04b809.mp3",
+      "hint": "clips/id-ID/a03bd7d1c3af.mp3"
+    },
+    "math-ceo-sd1-012": {
+      "prompt": "clips/id-ID/03bb65498148.mp3",
+      "hint": "clips/id-ID/5d416a0311b3.mp3"
+    },
+    "math-ceo-sd1-013": {
+      "prompt": "clips/id-ID/4b40df976534.mp3",
+      "hint": "clips/id-ID/f9fbdb34be2e.mp3"
+    },
+    "math-ceo-sd1-014": {
+      "prompt": "clips/id-ID/420b1db6a7b1.mp3",
+      "hint": "clips/id-ID/cc3afa392e63.mp3"
+    },
+    "math-ceo-sd1-015": {
+      "prompt": "clips/id-ID/903976e6f8aa.mp3",
+      "hint": "clips/id-ID/2b232a968dce.mp3"
+    },
+    "math-ceo-sd1-016": {
+      "prompt": "clips/id-ID/157a882474e4.mp3",
+      "hint": "clips/id-ID/0bb462a8122c.mp3"
+    },
+    "math-ceo-sd1-017": {
+      "prompt": "clips/id-ID/9c0f55f2eddb.mp3",
+      "hint": "clips/id-ID/1603830b7259.mp3"
+    },
+    "math-ceo-sd1-018": {
+      "prompt": "clips/id-ID/5d504a102c9a.mp3",
+      "hint": "clips/id-ID/6a5028ff45a6.mp3"
+    },
+    "math-ceo-sd1-019": {
+      "prompt": "clips/id-ID/c7cadf3efa7d.mp3",
+      "hint": "clips/id-ID/91a354ef200a.mp3"
+    },
+    "math-ceo-sd1-020": {
+      "prompt": "clips/id-ID/f731ca79042c.mp3",
+      "hint": "clips/id-ID/4db62d0cd08a.mp3"
+    },
+    "math-ceo-sd1-021": {
+      "prompt": "clips/id-ID/6c5a6e0a51db.mp3",
+      "hint": "clips/id-ID/a8d654c6f36a.mp3"
+    },
+    "math-ceo-sd1-022": {
+      "prompt": "clips/id-ID/18d17d0ec610.mp3",
+      "hint": "clips/id-ID/8e204e4f9ec8.mp3"
+    },
+    "math-ceo-sd1-023": {
+      "prompt": "clips/id-ID/01b2f3790b38.mp3",
+      "hint": "clips/id-ID/c5bfe95fa87c.mp3"
+    },
+    "math-ceo-sd1-024": {
+      "prompt": "clips/id-ID/0f3859b8ba6f.mp3",
+      "hint": "clips/id-ID/b76ab3c1951c.mp3"
+    },
+    "math-ceo-sd1-025": {
+      "prompt": "clips/id-ID/475ee01c1c2c.mp3",
+      "hint": "clips/id-ID/02d24c65c6b6.mp3"
+    },
+    "math-ceo-sd1-026": {
+      "prompt": "clips/id-ID/febb3b4734ef.mp3",
+      "hint": "clips/id-ID/87c9af3691a2.mp3"
+    },
+    "math-ceo-sd1-027": {
+      "prompt": "clips/id-ID/316f366fc3b6.mp3",
+      "hint": "clips/id-ID/5a3fea5cfef5.mp3"
+    },
+    "math-ceo-sd1-028": {
+      "prompt": "clips/id-ID/c126516ebba0.mp3",
+      "hint": "clips/id-ID/83cc7af2a8f9.mp3"
+    },
+    "math-ceo-tka-001": {
+      "prompt": "clips/id-ID/0a04944e82c9.mp3",
+      "hint": "clips/id-ID/f13bc182e78b.mp3"
+    },
+    "math-ceo-tka-002": {
+      "prompt": "clips/id-ID/056150aef65b.mp3",
+      "hint": "clips/id-ID/5f18114f8cec.mp3"
+    },
+    "math-ceo-tka-003": {
+      "prompt": "clips/id-ID/a043e732b4ff.mp3",
+      "hint": "clips/id-ID/5c7e035391ce.mp3"
+    },
+    "math-ceo-tka-004": {
+      "prompt": "clips/id-ID/c5b78a7c4a07.mp3",
+      "hint": "clips/id-ID/5500790dd5f7.mp3"
+    },
+    "math-ceo-tka-005": {
+      "prompt": "clips/id-ID/ce7fd4dd39ee.mp3",
+      "hint": "clips/id-ID/1a7a583c7f7d.mp3"
+    },
+    "math-ceo-tka-006": {
+      "prompt": "clips/id-ID/a3edb01c39c1.mp3",
+      "hint": "clips/id-ID/f7d922ec3889.mp3"
+    },
+    "math-ceo-tka-007": {
+      "prompt": "clips/id-ID/9d662b279458.mp3",
+      "hint": "clips/id-ID/2ca950f5acaf.mp3"
+    },
+    "math-ceo-tka-008": {
+      "prompt": "clips/id-ID/73bdb36c2ea7.mp3",
+      "hint": "clips/id-ID/a69f3a2df364.mp3"
+    },
+    "math-ceo-tka-009": {
+      "prompt": "clips/id-ID/d2ec6e4e8736.mp3",
+      "hint": "clips/id-ID/346576e134de.mp3"
+    },
+    "math-ceo-tka-010": {
+      "prompt": "clips/id-ID/f290aa8706bf.mp3",
+      "hint": "clips/id-ID/181db2b779b0.mp3"
+    },
+    "math-ceo-tka-011": {
+      "prompt": "clips/id-ID/0d435bd80ef8.mp3",
+      "hint": "clips/id-ID/432c292a7856.mp3"
+    },
+    "math-ceo-tka-012": {
+      "prompt": "clips/id-ID/d3a497cb384d.mp3",
+      "hint": "clips/id-ID/3f6177be3dcf.mp3"
+    },
+    "math-ceo-tka-013": {
+      "prompt": "clips/id-ID/f4e9dd9de0bd.mp3",
+      "hint": "clips/id-ID/56e145d7e516.mp3"
+    },
+    "math-ceo-tka-014": {
+      "prompt": "clips/id-ID/25fbfb3eeb5d.mp3",
+      "hint": "clips/id-ID/07aedc60d077.mp3"
+    },
+    "math-ceo-tka-015": {
+      "prompt": "clips/id-ID/4e1423316186.mp3",
+      "hint": "clips/id-ID/ae22c4aad62c.mp3"
+    },
+    "math-ceo-tkb-001": {
+      "prompt": "clips/id-ID/ed8ee764e88a.mp3",
+      "hint": "clips/id-ID/1d203fada03a.mp3"
+    },
+    "math-ceo-tkb-002": {
+      "prompt": "clips/id-ID/6f3ac564ef42.mp3",
+      "hint": "clips/id-ID/91a304e09ba5.mp3"
+    },
+    "math-ceo-tkb-003": {
+      "prompt": "clips/id-ID/dfdb4ba4448e.mp3",
+      "hint": "clips/id-ID/f0da207cec1f.mp3"
+    },
+    "math-ceo-tkb-004": {
+      "prompt": "clips/id-ID/5cf91ff123ef.mp3",
+      "hint": "clips/id-ID/5fb8a0d11339.mp3"
+    },
+    "math-ceo-tkb-005": {
+      "prompt": "clips/id-ID/24c2eac2bfa0.mp3",
+      "hint": "clips/id-ID/35dddd7df1ab.mp3"
+    },
+    "math-ceo-tkb-006": {
+      "prompt": "clips/id-ID/262f506fd21e.mp3",
+      "hint": "clips/id-ID/75934bfc5f1e.mp3"
+    },
+    "math-ceo-tkb-007": {
+      "prompt": "clips/id-ID/5b7a268547c9.mp3",
+      "hint": "clips/id-ID/a08d4ff7c1a3.mp3"
+    },
+    "math-ceo-tkb-008": {
+      "prompt": "clips/id-ID/acc2b1e314b6.mp3",
+      "hint": "clips/id-ID/55f5cf2caffc.mp3"
+    },
+    "math-ceo-tkb-009": {
+      "prompt": "clips/id-ID/341901c5d43d.mp3",
+      "hint": "clips/id-ID/da8365d69357.mp3"
+    },
+    "math-ceo-tkb-010": {
+      "prompt": "clips/id-ID/0bad66718e16.mp3",
+      "hint": "clips/id-ID/521978a21266.mp3"
+    },
+    "math-ceo-tkb-011": {
+      "prompt": "clips/id-ID/3cb3111161e4.mp3",
+      "hint": "clips/id-ID/f74a95939dc5.mp3"
+    },
+    "math-ceo-tkb-012": {
+      "prompt": "clips/id-ID/7bcd6d01966a.mp3",
+      "hint": "clips/id-ID/bd7267d68c39.mp3"
+    },
+    "math-ceo-tkb-013": {
+      "prompt": "clips/id-ID/127e9e7c3093.mp3",
+      "hint": "clips/id-ID/8d758280640d.mp3"
+    },
+    "math-ceo-tkb-014": {
+      "prompt": "clips/id-ID/d3c4ccf61af9.mp3",
+      "hint": "clips/id-ID/24d3a7b0238d.mp3"
+    },
+    "math-ceo-tkb-015": {
+      "prompt": "clips/id-ID/d63c72edfd58.mp3",
+      "hint": "clips/id-ID/fea32e6c28d3.mp3"
+    },
+    "math-corexis-2026-tk-001": {
+      "prompt": "clips/id-ID/475985c395c5.mp3",
+      "hint": "clips/id-ID/809093b540a9.mp3"
+    },
+    "math-corexis-2026-tk-002": {
+      "prompt": "clips/id-ID/fe03d384ec15.mp3",
+      "hint": "clips/id-ID/7126afbf8392.mp3"
+    },
+    "math-corexis-2026-tk-003": {
+      "prompt": "clips/id-ID/39494214afa8.mp3",
+      "hint": "clips/id-ID/c0f0918a779f.mp3"
+    },
+    "math-corexis-2026-tk-004": {
+      "prompt": "clips/id-ID/e4601c7811e6.mp3",
+      "hint": "clips/id-ID/a5527631e18e.mp3"
+    },
+    "math-corexis-2026-tk-005": {
+      "prompt": "clips/id-ID/12ed72e44e08.mp3",
+      "hint": "clips/id-ID/22b20d9fc139.mp3"
+    },
+    "math-corexis-2026-tk-006": {
+      "prompt": "clips/id-ID/a5f15e4241f4.mp3",
+      "hint": "clips/id-ID/edf0e33c51e2.mp3"
+    },
+    "math-corexis-2026-tk-007": {
+      "prompt": "clips/id-ID/a5f15e4241f4.mp3",
+      "hint": "clips/id-ID/70c906291c57.mp3"
+    },
+    "math-corexis-2026-tk-008": {
+      "prompt": "clips/id-ID/c6e3cec80709.mp3",
+      "hint": "clips/id-ID/71dfaaf6ef60.mp3"
+    },
+    "math-corexis-2026-tk-009": {
+      "prompt": "clips/id-ID/7edc9ed760fe.mp3",
+      "hint": "clips/id-ID/e378922364df.mp3"
+    },
+    "math-corexis-2026-tk-010": {
+      "prompt": "clips/id-ID/85f4359171b5.mp3",
+      "hint": "clips/id-ID/20178fc6b92a.mp3"
+    },
+    "math-corexis-2026-tk-011": {
+      "prompt": "clips/id-ID/25772d4a9797.mp3",
+      "hint": "clips/id-ID/2b615cdda6dc.mp3"
+    },
+    "math-corexis-2026-tk-012": {
+      "prompt": "clips/id-ID/088c8380b8e2.mp3",
+      "hint": "clips/id-ID/9fdc7e2b240d.mp3"
+    },
+    "math-corexis-2026-tk-013": {
+      "prompt": "clips/id-ID/1cdbaa36ff35.mp3",
+      "hint": "clips/id-ID/a9b748b57ac0.mp3"
+    },
+    "math-corexis-2026-tk-014": {
+      "prompt": "clips/id-ID/0a4069f612e4.mp3",
+      "hint": "clips/id-ID/dd5dac183440.mp3"
+    },
+    "math-corexis-2026-tk-015": {
+      "prompt": "clips/id-ID/494aad6bad87.mp3",
+      "hint": "clips/id-ID/92cb9925e96d.mp3"
+    },
+    "math-corexis-2026-tk-016": {
+      "prompt": "clips/id-ID/3f9bedeb56f9.mp3",
+      "hint": "clips/id-ID/07e4531c4550.mp3"
+    },
+    "math-corexis-2026-tk-017": {
+      "prompt": "clips/id-ID/049dc1077184.mp3",
+      "hint": "clips/id-ID/7cc799cce486.mp3"
+    },
+    "math-corexis-2026-tk-018": {
+      "prompt": "clips/id-ID/98a5f698ce23.mp3",
+      "hint": "clips/id-ID/64b6d4932373.mp3"
+    },
+    "math-corexis-2026-tk-019": {
+      "prompt": "clips/id-ID/13fbc51db0d3.mp3",
+      "hint": "clips/id-ID/28e89dd4e93e.mp3"
+    },
+    "math-corexis-2026-tk-020": {
+      "prompt": "clips/id-ID/05db911368ab.mp3",
+      "hint": "clips/id-ID/7b280c51a10b.mp3"
+    },
+    "math-kmsi-2025-tk-001": {
+      "prompt": "clips/id-ID/e6eb80e4d4af.mp3",
+      "hint": "clips/id-ID/b4c85f357f9a.mp3"
+    },
+    "math-kmsi-2025-tk-002": {
+      "prompt": "clips/id-ID/4e449805d4f9.mp3",
+      "hint": "clips/id-ID/5a934f83ec15.mp3"
+    },
+    "math-kmsi-2025-tk-003": {
+      "prompt": "clips/id-ID/bb4c69e56075.mp3",
+      "hint": "clips/id-ID/8dc3d7b56105.mp3"
+    },
+    "math-kmsi-2025-tk-004": {
+      "prompt": "clips/id-ID/e6eb80e4d4af.mp3",
+      "hint": "clips/id-ID/677e14bea878.mp3"
+    },
+    "math-kmsi-2025-tk-005": {
+      "prompt": "clips/id-ID/4e449805d4f9.mp3",
+      "hint": "clips/id-ID/632754358ae1.mp3"
+    },
+    "math-kmsi-2025-tk-006": {
+      "prompt": "clips/id-ID/bb4c69e56075.mp3",
+      "hint": "clips/id-ID/77101eaba1b2.mp3"
+    },
+    "math-kmsi-2025-tk-007": {
+      "prompt": "clips/id-ID/e6eb80e4d4af.mp3",
+      "hint": "clips/id-ID/c562ad361d75.mp3"
+    },
+    "math-kmsi-2025-tk-008": {
+      "prompt": "clips/id-ID/4e449805d4f9.mp3",
+      "hint": "clips/id-ID/b129198bfa14.mp3"
+    },
+    "math-kmsi-2025-tk-009": {
+      "prompt": "clips/id-ID/bb4c69e56075.mp3",
+      "hint": "clips/id-ID/7852757fbc44.mp3"
+    },
+    "math-kmsi-2025-tk-010": {
+      "prompt": "clips/id-ID/e6eb80e4d4af.mp3",
+      "hint": "clips/id-ID/9ab5f7ba6889.mp3"
+    },
+    "math-kmsi-2025-tk-011": {
+      "prompt": "clips/id-ID/4e449805d4f9.mp3",
+      "hint": "clips/id-ID/077a0566e95f.mp3"
+    },
+    "math-kmsi-2025-tk-012": {
+      "prompt": "clips/id-ID/bb4c69e56075.mp3",
+      "hint": "clips/id-ID/d8f240656b6f.mp3"
+    },
+    "math-kmsi-2025-tk-013": {
+      "prompt": "clips/id-ID/e6eb80e4d4af.mp3",
+      "hint": "clips/id-ID/d4471c7e844f.mp3"
+    },
+    "math-kmsi-2025-tk-014": {
+      "prompt": "clips/id-ID/4e449805d4f9.mp3",
+      "hint": "clips/id-ID/e79cdd5cb763.mp3"
+    },
+    "math-kmsi-2025-tk-015": {
+      "prompt": "clips/id-ID/bb4c69e56075.mp3",
+      "hint": "clips/id-ID/ba9bca4b7b8f.mp3"
+    },
+    "math-kmsi-2025-tk-016": {
+      "prompt": "clips/id-ID/6100b47027fb.mp3",
+      "hint": "clips/id-ID/1920840e5847.mp3"
+    },
+    "math-kmsi-2025-tk-017": {
+      "prompt": "clips/id-ID/d3e643b15a31.mp3",
+      "hint": "clips/id-ID/5a8543552904.mp3"
+    },
+    "math-kmsi-2025-tk-018": {
+      "prompt": "clips/id-ID/3741a11d4696.mp3",
+      "hint": "clips/id-ID/04aa88ddfbd3.mp3"
+    },
+    "math-kmsi-2025-tk-019": {
+      "prompt": "clips/id-ID/7a8ec1be6a12.mp3",
+      "hint": "clips/id-ID/d4552c4d4a08.mp3"
+    },
+    "math-kmsi-2025-tk-020": {
+      "prompt": "clips/id-ID/c28c7f35e793.mp3",
+      "hint": "clips/id-ID/e43fe053e7e4.mp3"
+    },
+    "math-kmsi-2025-tk-021": {
+      "prompt": "clips/id-ID/0fd34e33db83.mp3",
+      "hint": "clips/id-ID/b60d275098ed.mp3"
+    },
+    "math-kmsi-2025-tk-022": {
+      "prompt": "clips/id-ID/fd9967ecbe51.mp3",
+      "hint": "clips/id-ID/ad87e9bc8ebd.mp3"
+    },
+    "math-kmsi-2025-tk-023": {
+      "prompt": "clips/id-ID/d25b41e0d337.mp3",
+      "hint": "clips/id-ID/964ebc39cbf7.mp3"
+    },
+    "math-kmsi-2025-tk-024": {
+      "prompt": "clips/id-ID/5d66375fc9d2.mp3",
+      "hint": "clips/id-ID/0ae22616233a.mp3"
+    },
+    "math-kmsi-2025-tk-025": {
+      "prompt": "clips/id-ID/d46227b1d5bc.mp3",
+      "hint": "clips/id-ID/b2e1a4e9dd98.mp3"
+    },
+    "math-kmsi-2025-tk-026": {
+      "prompt": "clips/id-ID/62da126da3e9.mp3",
+      "hint": "clips/id-ID/6383f2e0113e.mp3"
+    },
+    "math-kmsi-2025-tk-027": {
+      "prompt": "clips/id-ID/55b2784abde7.mp3",
+      "hint": "clips/id-ID/b33f1c6e5fa8.mp3"
+    },
+    "math-kmsi-2025-tk-028": {
+      "prompt": "clips/id-ID/73ab3d7148f3.mp3",
+      "hint": "clips/id-ID/235f041f5ebe.mp3"
+    },
+    "math-kmsi-2025-tk-029": {
+      "prompt": "clips/id-ID/d76038b490b4.mp3",
+      "hint": "clips/id-ID/147db7cfc03f.mp3"
+    },
+    "math-kmsi-2025-tk-030": {
+      "prompt": "clips/id-ID/173103b222e1.mp3",
+      "hint": "clips/id-ID/547bb97c70c2.mp3"
+    },
+    "math-kmsi-2025-tk-031": {
+      "prompt": "clips/id-ID/f4bc26657315.mp3",
+      "hint": "clips/id-ID/a8932d547df3.mp3"
+    },
+    "math-kmsi-2025-tk-032": {
+      "prompt": "clips/id-ID/1bf4b79e369b.mp3",
+      "hint": "clips/id-ID/4c30e4e58d3d.mp3"
+    },
+    "math-kmsi-2025-tk-033": {
+      "prompt": "clips/id-ID/e05cc1d142b5.mp3",
+      "hint": "clips/id-ID/0a77b4a60c19.mp3"
+    },
+    "math-kmsi-2025-tk-034": {
+      "prompt": "clips/id-ID/1e2502332c02.mp3",
+      "hint": "clips/id-ID/2ed558ce5eeb.mp3"
+    },
+    "math-kmsi-2025-tk-035": {
+      "prompt": "clips/id-ID/a215447dc1f9.mp3",
+      "hint": "clips/id-ID/6a214b19dbbf.mp3"
+    },
+    "math-kmsi-2025-tk-036": {
+      "prompt": "clips/id-ID/27b2e91fc622.mp3",
+      "hint": "clips/id-ID/0de409ba2d92.mp3"
+    },
+    "math-kmsi-2025-tk-037": {
+      "prompt": "clips/id-ID/27b2e91fc622.mp3",
+      "hint": "clips/id-ID/54f05e671ba5.mp3"
+    },
+    "math-kmsi-2025-tk-038": {
+      "prompt": "clips/id-ID/27fe89b36bdd.mp3",
+      "hint": "clips/id-ID/aed108895332.mp3"
+    },
+    "math-kmsi-2025-tk-039": {
+      "prompt": "clips/id-ID/27b2e91fc622.mp3",
+      "hint": "clips/id-ID/c84a092ce549.mp3"
+    },
+    "math-kmsi-2025-tk-040": {
+      "prompt": "clips/id-ID/27b2e91fc622.mp3",
+      "hint": "clips/id-ID/5d46cbe48fcd.mp3"
+    },
+    "math-koala-m-001": {
+      "prompt": "clips/en-US/0e7e9a673c53.mp3",
+      "hint": "clips/id-ID/95b5886671e6.mp3"
+    },
+    "math-koala-m-002": {
+      "prompt": "clips/en-US/e751556fc60f.mp3",
+      "hint": "clips/id-ID/1d0a45e62775.mp3"
+    },
+    "math-koala-m-003": {
+      "prompt": "clips/en-US/8d2871fec008.mp3",
+      "hint": "clips/id-ID/1220ef91d33c.mp3"
+    },
+    "math-koala-m-004": {
+      "prompt": "clips/en-US/52f8dbe1e572.mp3",
+      "hint": "clips/id-ID/cef4da0854dc.mp3"
+    },
+    "math-koala-m-005": {
+      "prompt": "clips/en-US/ac7e7ceb06d1.mp3",
+      "hint": "clips/id-ID/f2bc94e96adb.mp3"
+    },
+    "math-koala-m-006": {
+      "prompt": "clips/en-US/bd4319e0bb0e.mp3",
+      "hint": "clips/id-ID/c072dae05862.mp3"
+    },
+    "math-koala-m-007": {
+      "prompt": "clips/en-US/2603812d2087.mp3",
+      "hint": "clips/id-ID/4e98509a4840.mp3"
+    },
+    "math-koala-m-008": {
+      "prompt": "clips/en-US/a7a842c5d12c.mp3",
+      "hint": "clips/id-ID/27a663659c19.mp3"
+    },
+    "math-koala-m-009": {
+      "prompt": "clips/en-US/1eb8c84556d1.mp3",
+      "hint": "clips/id-ID/16814078259c.mp3"
+    },
+    "math-koala-m-010": {
+      "prompt": "clips/en-US/aa69cdb9be11.mp3",
+      "hint": "clips/id-ID/46cc51aa86e6.mp3"
+    },
+    "math-koala-m-011": {
+      "prompt": "clips/en-US/7ed62b8b20d3.mp3",
+      "hint": "clips/id-ID/9c3bc5c039cd.mp3"
+    },
+    "math-koala-m-012": {
+      "prompt": "clips/en-US/35225aeab1ae.mp3",
+      "hint": "clips/id-ID/e7c6d8de9bee.mp3"
+    },
+    "math-koala-m-013": {
+      "prompt": "clips/en-US/52a83112829c.mp3",
+      "hint": "clips/id-ID/850766988948.mp3"
+    },
+    "math-koala-m-014": {
+      "prompt": "clips/en-US/c97dfc4f13e4.mp3",
+      "hint": "clips/id-ID/074865eabd2a.mp3"
+    },
+    "math-koala-m-015": {
+      "prompt": "clips/en-US/386088662511.mp3",
+      "hint": "clips/id-ID/5c3b0814135e.mp3"
+    },
+    "math-koala-m-016": {
+      "prompt": "clips/en-US/47363cb98085.mp3",
+      "hint": "clips/id-ID/74478dcdd41b.mp3"
+    },
+    "math-koala-m-017": {
+      "prompt": "clips/en-US/124b38e3d40f.mp3",
+      "hint": "clips/id-ID/3cd8daa98e3b.mp3"
+    },
+    "math-koala-m-018": {
+      "prompt": "clips/en-US/0d0350ba5275.mp3",
+      "hint": "clips/id-ID/49489d4cdf43.mp3"
+    },
+    "math-koala-m-019": {
+      "prompt": "clips/en-US/4fe0aedb80c1.mp3",
+      "hint": "clips/id-ID/edadde257c3f.mp3"
+    },
+    "math-koala-m-020": {
+      "prompt": "clips/en-US/349ab7258475.mp3",
+      "hint": "clips/id-ID/9107cf02615a.mp3"
+    },
+    "math-koala-m-021": {
+      "prompt": "clips/en-US/84ba3e4ba6eb.mp3",
+      "hint": "clips/id-ID/9790047321f4.mp3"
+    },
+    "math-koala-m-022": {
+      "prompt": "clips/en-US/29784ea658d0.mp3",
+      "hint": "clips/id-ID/a9baf01d4319.mp3"
+    },
+    "math-koala-m-023": {
+      "prompt": "clips/en-US/b8f2ffdf9529.mp3",
+      "hint": "clips/id-ID/6e04182d772f.mp3"
+    },
+    "math-koala-m-024": {
+      "prompt": "clips/en-US/cc17791da9bc.mp3",
+      "hint": "clips/id-ID/4e98509a4840.mp3"
+    },
+    "math-koala-m-025": {
+      "prompt": "clips/en-US/423e2d6cf05e.mp3",
+      "hint": "clips/id-ID/1f86ec2e95e9.mp3"
+    },
+    "math-koala-p-001": {
+      "prompt": "clips/en-US/cd6ad89b2dae.mp3",
+      "hint": "clips/id-ID/c9be3eed891f.mp3"
+    },
+    "math-koala-p-002": {
+      "prompt": "clips/en-US/39b534ce70f3.mp3",
+      "hint": "clips/id-ID/8b15f0921b2f.mp3"
+    },
+    "math-koala-p-003": {
+      "prompt": "clips/en-US/29784ea658d0.mp3",
+      "hint": "clips/id-ID/f53ad54b13f0.mp3"
+    },
+    "math-koala-p-004": {
+      "prompt": "clips/en-US/8c1518fbdfea.mp3",
+      "hint": "clips/id-ID/29a45c6bdbcb.mp3"
+    },
+    "math-koala-p-005": {
+      "prompt": "clips/en-US/ef0abf45938d.mp3",
+      "hint": "clips/id-ID/df71dff1337d.mp3"
+    },
+    "math-koala-p-006": {
+      "prompt": "clips/en-US/228494ec2694.mp3",
+      "hint": "clips/id-ID/501ef865029d.mp3"
+    },
+    "math-koala-p-007": {
+      "prompt": "clips/en-US/c6f02afba85f.mp3",
+      "hint": "clips/id-ID/8909b4c23529.mp3"
+    },
+    "math-koala-p-008": {
+      "prompt": "clips/en-US/07d749e3e1af.mp3",
+      "hint": "clips/id-ID/81e277afeae3.mp3"
+    },
+    "math-koala-p-009": {
+      "prompt": "clips/en-US/0c999970327d.mp3",
+      "hint": "clips/id-ID/a925a4653a2d.mp3"
+    },
+    "math-koala-p-010": {
+      "prompt": "clips/en-US/00eddf1a96f8.mp3",
+      "hint": "clips/id-ID/99bf67ad0a5a.mp3"
+    },
+    "math-koala-p-011": {
+      "prompt": "clips/en-US/464c319f3bec.mp3",
+      "hint": "clips/id-ID/b12249b897c1.mp3"
+    },
+    "math-koala-p-012": {
+      "prompt": "clips/en-US/9ddb3cfa16cb.mp3",
+      "hint": "clips/id-ID/23768b9e87fc.mp3"
+    },
+    "math-koala-p-013": {
+      "prompt": "clips/en-US/895f7cef46f9.mp3",
+      "hint": "clips/id-ID/f49621934a53.mp3"
+    },
+    "math-koala-p-014": {
+      "prompt": "clips/en-US/0152ad1b9601.mp3",
+      "hint": "clips/id-ID/abec179ecc3b.mp3"
+    },
+    "math-koala-p-015": {
+      "prompt": "clips/en-US/2207ae46055b.mp3",
+      "hint": "clips/id-ID/74478dcdd41b.mp3"
+    },
+    "math-koala-p-016": {
+      "prompt": "clips/en-US/b27328364023.mp3",
+      "hint": "clips/id-ID/1dc2c23ae62d.mp3"
+    },
+    "math-koala-p-017": {
+      "prompt": "clips/en-US/9685bb8dd7fa.mp3",
+      "hint": "clips/id-ID/33093a4fd752.mp3"
+    },
+    "math-koala-p-018": {
+      "prompt": "clips/en-US/98ca1e66c53f.mp3",
+      "hint": "clips/id-ID/5a680ca63bfb.mp3"
+    },
+    "math-koala-p-019": {
+      "prompt": "clips/en-US/4682c17e7f4e.mp3",
+      "hint": "clips/id-ID/9d3e5f5ec90b.mp3"
+    },
+    "math-koala-p-020": {
+      "prompt": "clips/en-US/a4704814c8b8.mp3",
+      "hint": "clips/id-ID/01c712a7f398.mp3"
+    },
+    "math-koala-p-021": {
+      "prompt": "clips/en-US/96532c38ec08.mp3",
+      "hint": "clips/id-ID/4e98509a4840.mp3"
+    },
+    "math-koala-p-022": {
+      "prompt": "clips/en-US/284bb77eb7d5.mp3",
+      "hint": "clips/id-ID/9790047321f4.mp3"
+    },
+    "math-koala-p-023": {
+      "prompt": "clips/en-US/3ad6bcb4fe55.mp3",
+      "hint": "clips/id-ID/071df813278d.mp3"
+    },
+    "math-koala-p-024": {
+      "prompt": "clips/en-US/258964dcb7f1.mp3",
+      "hint": "clips/id-ID/1ca196210377.mp3"
+    },
+    "math-koala-p-025": {
+      "prompt": "clips/en-US/69d4d6ab2f5d.mp3",
+      "hint": "clips/id-ID/433c301035d8.mp3"
+    },
+    "math-seamo-a23-001": {
+      "prompt": "clips/id-ID/d40b0ac5c9b1.mp3",
+      "hint": "clips/id-ID/5ada6bf5cfdb.mp3"
+    },
+    "math-seamo-a23-002": {
+      "prompt": "clips/id-ID/b6749b36a49c.mp3",
+      "hint": "clips/id-ID/b95588c30ad1.mp3"
+    },
+    "math-seamo-a23-003": {
+      "prompt": "clips/id-ID/fc82a62e2498.mp3",
+      "hint": "clips/id-ID/a8376966252d.mp3"
+    },
+    "math-seamo-a23-004": {
+      "prompt": "clips/id-ID/e39d410e2d07.mp3",
+      "hint": "clips/id-ID/cd6d75b4be78.mp3"
+    },
+    "math-seamo-a23-005": {
+      "prompt": "clips/id-ID/54a4d659b4dc.mp3",
+      "hint": "clips/id-ID/6a0bd2c9d111.mp3"
+    },
+    "math-seamo-a23-006": {
+      "prompt": "clips/id-ID/ddb365c3a667.mp3",
+      "hint": "clips/id-ID/e46da561ce1c.mp3"
+    },
+    "math-seamo-a23-007": {
+      "prompt": "clips/id-ID/369062d6a7f5.mp3",
+      "hint": "clips/id-ID/949b4efad52c.mp3"
+    },
+    "math-seamo-a23-008": {
+      "prompt": "clips/id-ID/e461e4ac559b.mp3",
+      "hint": "clips/id-ID/10c1c50954df.mp3"
+    },
+    "math-seamo-a23-009": {
+      "prompt": "clips/id-ID/0fc70be09a03.mp3",
+      "hint": "clips/id-ID/1824ac226ef2.mp3"
+    },
+    "math-seamo-a23-010": {
+      "prompt": "clips/id-ID/c848b6dad78c.mp3",
+      "hint": "clips/id-ID/e678ea108260.mp3"
+    },
+    "math-seamo-a23-011": {
+      "prompt": "clips/id-ID/e0d908bc3bf7.mp3",
+      "hint": "clips/id-ID/3cce4224dc08.mp3"
+    },
+    "math-seamo-a23-012": {
+      "prompt": "clips/id-ID/328168bd89cf.mp3",
+      "hint": "clips/id-ID/e41fb66f5161.mp3"
+    },
+    "math-seamo-a23-013": {
+      "prompt": "clips/id-ID/45dfecef1a3a.mp3",
+      "hint": "clips/id-ID/a215c3cb2b96.mp3"
+    },
+    "math-seamo-a23-014": {
+      "prompt": "clips/id-ID/d39dc13f3cd2.mp3",
+      "hint": "clips/id-ID/00a33836189e.mp3"
+    },
+    "math-seamo-a23-015": {
+      "prompt": "clips/id-ID/ab205ffe4b6e.mp3",
+      "hint": "clips/id-ID/a8aa5b4b3f20.mp3"
+    },
+    "math-seamo-a23-016": {
+      "prompt": "clips/id-ID/70e67ceec19e.mp3",
+      "hint": "clips/id-ID/b971fc08675f.mp3"
+    },
+    "math-seamo-a23-017": {
+      "prompt": "clips/id-ID/9deb6893bd17.mp3",
+      "hint": "clips/id-ID/2aeda5cb5f6f.mp3"
+    },
+    "math-seamo-a23-018": {
+      "prompt": "clips/id-ID/2b8a2d79cc72.mp3",
+      "hint": "clips/id-ID/ce5911e4d85c.mp3"
+    },
+    "math-seamo-a23-019": {
+      "prompt": "clips/id-ID/21dcff92fabd.mp3",
+      "hint": "clips/id-ID/99159ae564dc.mp3"
+    },
+    "math-seamo-a23-020": {
+      "prompt": "clips/id-ID/71c6221ebf00.mp3",
+      "hint": "clips/id-ID/36d62b1be5ab.mp3"
+    },
+    "math-seamo-a23-021": {
+      "prompt": "clips/id-ID/b4aa12a47f7d.mp3",
+      "hint": "clips/id-ID/3a6b7bbf1bb2.mp3"
+    },
+    "math-seamo-a23-022": {
+      "prompt": "clips/id-ID/a07ad4c21f37.mp3",
+      "hint": "clips/id-ID/d220a328a1c7.mp3"
+    },
+    "math-seamo-a23-023": {
+      "prompt": "clips/id-ID/4f67b9e50075.mp3",
+      "hint": "clips/id-ID/76287e090036.mp3"
+    },
+    "math-seamo-a23-024": {
+      "prompt": "clips/id-ID/80107ad4a159.mp3",
+      "hint": "clips/id-ID/74329018d2f9.mp3"
+    },
+    "math-seamo-a23-025": {
+      "prompt": "clips/id-ID/c7c2fede3466.mp3",
+      "hint": "clips/id-ID/cd1187277d54.mp3"
+    },
+    "math-seamo-a24-001": {
+      "prompt": "clips/id-ID/6b71b0fa2e9c.mp3",
+      "hint": "clips/id-ID/6289b3872f1a.mp3"
+    },
+    "math-seamo-a24-002": {
+      "prompt": "clips/id-ID/f127e0087c03.mp3",
+      "hint": "clips/id-ID/a5cf0cd30c3c.mp3"
+    },
+    "math-seamo-a24-003": {
+      "prompt": "clips/id-ID/d02b11e3070a.mp3",
+      "hint": "clips/id-ID/f4d021df16af.mp3"
+    },
+    "math-seamo-a24-004": {
+      "prompt": "clips/id-ID/afb1eb51dabc.mp3",
+      "hint": "clips/id-ID/1c2e7760397f.mp3"
+    },
+    "math-seamo-a24-005": {
+      "prompt": "clips/id-ID/07cb27961f46.mp3",
+      "hint": "clips/id-ID/e135e3a807f6.mp3"
+    },
+    "math-seamo-a24-006": {
+      "prompt": "clips/id-ID/7bf21c4dc187.mp3",
+      "hint": "clips/id-ID/6075666c9966.mp3"
+    },
+    "math-seamo-a24-007": {
+      "prompt": "clips/id-ID/f927077e00ee.mp3",
+      "hint": "clips/id-ID/1337472f2eb2.mp3"
+    },
+    "math-seamo-a24-008": {
+      "prompt": "clips/id-ID/2a1f2fed958d.mp3",
+      "hint": "clips/id-ID/11c3508bc602.mp3"
+    },
+    "math-seamo-a24-009": {
+      "prompt": "clips/id-ID/cccc7f434bef.mp3",
+      "hint": "clips/id-ID/59d2f8e0dc93.mp3"
+    },
+    "math-seamo-a24-010": {
+      "prompt": "clips/id-ID/ce0433bec36f.mp3",
+      "hint": "clips/id-ID/cecb04d69977.mp3"
+    },
+    "math-seamo-a24-011": {
+      "prompt": "clips/id-ID/e567e4f034cc.mp3",
+      "hint": "clips/id-ID/19aac91b6f18.mp3"
+    },
+    "math-seamo-a24-012": {
+      "prompt": "clips/id-ID/fef14635ad9b.mp3",
+      "hint": "clips/id-ID/fef09569524f.mp3"
+    },
+    "math-seamo-a24-013": {
+      "prompt": "clips/id-ID/36bc95085e15.mp3",
+      "hint": "clips/id-ID/b4fce4a06fc3.mp3"
+    },
+    "math-seamo-a24-014": {
+      "prompt": "clips/id-ID/07f322b7ec7d.mp3",
+      "hint": "clips/id-ID/98a526ae981e.mp3"
+    },
+    "math-seamo-a24-015": {
+      "prompt": "clips/id-ID/408fe2c1fff3.mp3",
+      "hint": "clips/id-ID/a89120c9954f.mp3"
+    },
+    "math-seamo-a24-016": {
+      "prompt": "clips/id-ID/0cc2e0e6b727.mp3",
+      "hint": "clips/id-ID/12f17db48b66.mp3"
+    },
+    "math-seamo-a24-017": {
+      "prompt": "clips/id-ID/5493808c766a.mp3",
+      "hint": "clips/id-ID/0b63b9b2c916.mp3"
+    },
+    "math-seamo-a24-018": {
+      "prompt": "clips/id-ID/d3b5da7ff4e0.mp3",
+      "hint": "clips/id-ID/47190954dda2.mp3"
+    },
+    "math-seamo-a24-019": {
+      "prompt": "clips/id-ID/3fcc16a73954.mp3",
+      "hint": "clips/id-ID/e207e4220f29.mp3"
+    },
+    "math-seamo-a24-020": {
+      "prompt": "clips/id-ID/3445608f2c12.mp3",
+      "hint": "clips/id-ID/b6a486dc9bef.mp3"
+    },
+    "math-seamo-a24-021": {
+      "prompt": "clips/id-ID/c34102638613.mp3",
+      "hint": "clips/id-ID/f66c0e816cbf.mp3"
+    },
+    "math-seamo-a24-022": {
+      "prompt": "clips/id-ID/f83db4dba576.mp3",
+      "hint": "clips/id-ID/fe075c96377f.mp3"
+    },
+    "math-seamo-a24-023": {
+      "prompt": "clips/id-ID/6512f5f6aca0.mp3",
+      "hint": "clips/id-ID/e9e0a91d93b7.mp3"
+    },
+    "math-seamo-a24-024": {
+      "prompt": "clips/id-ID/fc5f91404715.mp3",
+      "hint": "clips/id-ID/d5b8b6b5cfdc.mp3"
+    },
+    "math-seamo-a24-025": {
+      "prompt": "clips/id-ID/38f33bc99f4b.mp3",
+      "hint": "clips/id-ID/798a56404371.mp3"
+    },
+    "math-seamo-a25-001": {
+      "prompt": "clips/id-ID/431021e471b5.mp3",
+      "hint": "clips/id-ID/96385e96c8c1.mp3"
+    },
+    "math-seamo-a25-002": {
+      "prompt": "clips/id-ID/4786db6bd4d7.mp3",
+      "hint": "clips/id-ID/76541c8b6b78.mp3"
+    },
+    "math-seamo-a25-003": {
+      "prompt": "clips/id-ID/6e6d71296923.mp3",
+      "hint": "clips/id-ID/9401f653413f.mp3"
+    },
+    "math-seamo-a25-004": {
+      "prompt": "clips/id-ID/5e0b6ebfa594.mp3",
+      "hint": "clips/id-ID/ff02c8399d98.mp3"
+    },
+    "math-seamo-a25-005": {
+      "prompt": "clips/id-ID/55b988875ddf.mp3",
+      "hint": "clips/id-ID/4d973dd17837.mp3"
+    },
+    "math-seamo-a25-006": {
+      "prompt": "clips/id-ID/e1313095f276.mp3",
+      "hint": "clips/id-ID/4784feeac1bb.mp3"
+    },
+    "math-seamo-a25-007": {
+      "prompt": "clips/id-ID/85b54bbfca5a.mp3",
+      "hint": "clips/id-ID/cbfb1aa04c74.mp3"
+    },
+    "math-seamo-a25-008": {
+      "prompt": "clips/id-ID/bfba76fcd395.mp3",
+      "hint": "clips/id-ID/c327d7217acc.mp3"
+    },
+    "math-seamo-a25-009": {
+      "prompt": "clips/id-ID/6b044cbc0f2f.mp3",
+      "hint": "clips/id-ID/4e70ed7d6a7b.mp3"
+    },
+    "math-seamo-a25-010": {
+      "prompt": "clips/id-ID/e1a7bb996f34.mp3",
+      "hint": "clips/id-ID/3b7ae99d1d15.mp3"
+    },
+    "math-seamo-a25-011": {
+      "prompt": "clips/id-ID/f6a9de4eb3b1.mp3",
+      "hint": "clips/id-ID/140fc4812a4d.mp3"
+    },
+    "math-seamo-a25-012": {
+      "prompt": "clips/id-ID/e466928cc363.mp3",
+      "hint": "clips/id-ID/39a565f19343.mp3"
+    },
+    "math-seamo-a25-013": {
+      "prompt": "clips/id-ID/b181c5adaa38.mp3",
+      "hint": "clips/id-ID/0cc064cb141e.mp3"
+    },
+    "math-seamo-a25-014": {
+      "prompt": "clips/id-ID/10f8d6bf9cc6.mp3",
+      "hint": "clips/id-ID/18d755a4b2e7.mp3"
+    },
+    "math-seamo-a25-015": {
+      "prompt": "clips/id-ID/36840d06b9b3.mp3",
+      "hint": "clips/id-ID/91f2b6a2ec88.mp3"
+    },
+    "math-seamo-a25-016": {
+      "prompt": "clips/id-ID/4799c7d527c1.mp3",
+      "hint": "clips/id-ID/780da82f2aee.mp3"
+    },
+    "math-seamo-a25-017": {
+      "prompt": "clips/id-ID/cfdb094d7504.mp3",
+      "hint": "clips/id-ID/7b59d9c90f9e.mp3"
+    },
+    "math-seamo-a25-018": {
+      "prompt": "clips/id-ID/5f5cb03a941a.mp3",
+      "hint": "clips/id-ID/5729dfebe12c.mp3"
+    },
+    "math-seamo-a25-019": {
+      "prompt": "clips/id-ID/de8edeed6f5a.mp3",
+      "hint": "clips/id-ID/c1faa3b53778.mp3"
+    },
+    "math-seamo-a25-020": {
+      "prompt": "clips/id-ID/eefb8111ffc0.mp3",
+      "hint": "clips/id-ID/3dc29f97472b.mp3"
+    },
+    "math-seamo-a25-021": {
+      "prompt": "clips/id-ID/305c83f6e9e2.mp3",
+      "hint": "clips/id-ID/e8990f61ac08.mp3"
+    },
+    "math-seamo-a25-022": {
+      "prompt": "clips/id-ID/e43674de1fa8.mp3",
+      "hint": "clips/id-ID/b30c5f4aab05.mp3"
+    },
+    "math-seamo-a25-023": {
+      "prompt": "clips/id-ID/08ef2e7564bf.mp3",
+      "hint": "clips/id-ID/279a9c7f747e.mp3"
+    },
+    "math-seamo-a25-024": {
+      "prompt": "clips/id-ID/d427c2a4f40d.mp3",
+      "hint": "clips/id-ID/0187867ad603.mp3"
+    },
+    "math-seamo-a25-025": {
+      "prompt": "clips/id-ID/8a913b9a6c36.mp3",
+      "hint": "clips/id-ID/d55640300640.mp3"
+    },
+    "math-seamo-k23-001": {
+      "prompt": "clips/id-ID/d9812b35c3b1.mp3",
+      "hint": "clips/id-ID/f4e3a0cfcdfe.mp3"
+    },
+    "math-seamo-k23-002": {
+      "prompt": "clips/id-ID/56bc1d1bd72c.mp3",
+      "hint": "clips/id-ID/40842d41984c.mp3"
+    },
+    "math-seamo-k23-003": {
+      "prompt": "clips/id-ID/f12d62adeeec.mp3",
+      "hint": "clips/id-ID/279a5a4eaf9f.mp3"
+    },
+    "math-seamo-k23-004": {
+      "prompt": "clips/id-ID/d5fd0f110f2d.mp3",
+      "hint": "clips/id-ID/94cf334ba5a7.mp3"
+    },
+    "math-seamo-k23-005": {
+      "prompt": "clips/id-ID/929355da8edb.mp3",
+      "hint": "clips/id-ID/314f52401389.mp3"
+    },
+    "math-seamo-k23-006": {
+      "prompt": "clips/id-ID/28f470751e47.mp3",
+      "hint": "clips/id-ID/3b07d0282012.mp3"
+    },
+    "math-seamo-k23-007": {
+      "prompt": "clips/id-ID/5102a309d445.mp3",
+      "hint": "clips/id-ID/5743a39be4da.mp3"
+    },
+    "math-seamo-k23-008": {
+      "prompt": "clips/id-ID/bd509a57b62d.mp3",
+      "hint": "clips/id-ID/94793c9ccef5.mp3"
+    },
+    "math-seamo-k23-009": {
+      "prompt": "clips/id-ID/de763805e769.mp3",
+      "hint": "clips/id-ID/d5d94759d859.mp3"
+    },
+    "math-seamo-k23-010": {
+      "prompt": "clips/id-ID/4e3c9b782429.mp3",
+      "hint": "clips/id-ID/202805f5105b.mp3"
+    },
+    "math-seamo-k23-011": {
+      "prompt": "clips/id-ID/7970c77851f8.mp3",
+      "hint": "clips/id-ID/66d5034b0f6b.mp3"
+    },
+    "math-seamo-k23-012": {
+      "prompt": "clips/id-ID/c93ab4db276a.mp3",
+      "hint": "clips/id-ID/23718682ec7a.mp3"
+    },
+    "math-seamo-k23-013": {
+      "prompt": "clips/id-ID/c848b6dad78c.mp3",
+      "hint": "clips/id-ID/bab912ea2cc7.mp3"
+    },
+    "math-seamo-k23-014": {
+      "prompt": "clips/id-ID/cc4fed00ad75.mp3",
+      "hint": "clips/id-ID/077ed190483d.mp3"
+    },
+    "math-seamo-k23-015": {
+      "prompt": "clips/id-ID/db7f5f2968e7.mp3",
+      "hint": "clips/id-ID/6f9d8d446ee5.mp3"
+    },
+    "math-seamo-k24-001": {
+      "prompt": "clips/id-ID/93ee09b0e8ec.mp3",
+      "hint": "clips/id-ID/7e256d9221e0.mp3"
+    },
+    "math-seamo-k24-002": {
+      "prompt": "clips/id-ID/1d1c399d81ae.mp3",
+      "hint": "clips/id-ID/a573fca7698a.mp3"
+    },
+    "math-seamo-k24-003": {
+      "prompt": "clips/id-ID/360ddac4ac1d.mp3",
+      "hint": "clips/id-ID/6a329dd9e5c9.mp3"
+    },
+    "math-seamo-k24-004": {
+      "prompt": "clips/id-ID/dafdbdbdd618.mp3",
+      "hint": "clips/id-ID/169a3423c0c8.mp3"
+    },
+    "math-seamo-k24-005": {
+      "prompt": "clips/id-ID/fbc16b9a0def.mp3",
+      "hint": "clips/id-ID/99e20d5083e9.mp3"
+    },
+    "math-seamo-k24-006": {
+      "prompt": "clips/id-ID/7a3f0f174866.mp3",
+      "hint": "clips/id-ID/82222f96350a.mp3"
+    },
+    "math-seamo-k24-007": {
+      "prompt": "clips/id-ID/2622396b228a.mp3",
+      "hint": "clips/id-ID/1096ce58e337.mp3"
+    },
+    "math-seamo-k24-008": {
+      "prompt": "clips/id-ID/a86997a554d4.mp3",
+      "hint": "clips/id-ID/eab29b0b2026.mp3"
+    },
+    "math-seamo-k24-009": {
+      "prompt": "clips/id-ID/829a929a4b2a.mp3",
+      "hint": "clips/id-ID/543d0ba1e3aa.mp3"
+    },
+    "math-seamo-k24-010": {
+      "prompt": "clips/id-ID/294cabd0aa73.mp3",
+      "hint": "clips/id-ID/237a4a1c8b94.mp3"
+    },
+    "math-seamo-k24-011": {
+      "prompt": "clips/id-ID/cd21292bfa05.mp3",
+      "hint": "clips/id-ID/bba8e79df5c8.mp3"
+    },
+    "math-seamo-k24-012": {
+      "prompt": "clips/id-ID/e738302f5e3a.mp3",
+      "hint": "clips/id-ID/e66e0f547504.mp3"
+    },
+    "math-seamo-k24-013": {
+      "prompt": "clips/id-ID/a9fcd73f9d12.mp3",
+      "hint": "clips/id-ID/f1b52ce405d2.mp3"
+    },
+    "math-seamo-k24-014": {
+      "prompt": "clips/id-ID/090f557db618.mp3",
+      "hint": "clips/id-ID/221a4962f12e.mp3"
+    },
+    "math-seamo-k24-015": {
+      "prompt": "clips/id-ID/b8b174c7c6a3.mp3",
+      "hint": "clips/id-ID/57b5ec9e960b.mp3"
+    },
+    "math-seamo-k25-001": {
+      "prompt": "clips/id-ID/82362d89d372.mp3",
+      "hint": "clips/id-ID/15a194e8e26a.mp3"
+    },
+    "math-seamo-k25-002": {
+      "prompt": "clips/id-ID/a642771d2e63.mp3",
+      "hint": "clips/id-ID/ae2785796cd8.mp3"
+    },
+    "math-seamo-k25-003": {
+      "prompt": "clips/id-ID/9bff5e729e8f.mp3",
+      "hint": "clips/id-ID/8dd35233d0b6.mp3"
+    },
+    "math-seamo-k25-004": {
+      "prompt": "clips/id-ID/8e3e58e86ca4.mp3",
+      "hint": "clips/id-ID/b04a25531b9f.mp3"
+    },
+    "math-seamo-k25-005": {
+      "prompt": "clips/id-ID/d74cbe57829c.mp3",
+      "hint": "clips/id-ID/5d0264891abd.mp3"
+    },
+    "math-seamo-k25-006": {
+      "prompt": "clips/id-ID/10d85d56fef2.mp3",
+      "hint": "clips/id-ID/ef8ad3c052e0.mp3"
+    },
+    "math-seamo-k25-007": {
+      "prompt": "clips/id-ID/d6e44b9551dd.mp3",
+      "hint": "clips/id-ID/5c04bc92b3b2.mp3"
+    },
+    "math-seamo-k25-008": {
+      "prompt": "clips/id-ID/5d128640e08d.mp3",
+      "hint": "clips/id-ID/dbf984553a9b.mp3"
+    },
+    "math-seamo-k25-010": {
+      "prompt": "clips/id-ID/875f5bb77cb2.mp3",
+      "hint": "clips/id-ID/ec59f7267797.mp3"
+    },
+    "math-seamo-k25-011": {
+      "prompt": "clips/id-ID/5232a28d2ef5.mp3",
+      "hint": "clips/id-ID/a51449b6fa5a.mp3"
+    },
+    "math-seamo-k25-012": {
+      "prompt": "clips/id-ID/e03c02b8d4f4.mp3",
+      "hint": "clips/id-ID/9079b3a33e26.mp3"
+    },
+    "math-seamo-k25-013": {
+      "prompt": "clips/id-ID/fec4d57ea9ab.mp3",
+      "hint": "clips/id-ID/2970d37bd607.mp3"
+    },
+    "math-seamo-k25-014": {
+      "prompt": "clips/id-ID/c52e5e4f6094.mp3",
+      "hint": "clips/id-ID/266880b4587a.mp3"
+    },
+    "math-seamo-k25-015": {
+      "prompt": "clips/id-ID/09c1c1978320.mp3",
+      "hint": "clips/id-ID/8dc19ee2e55a.mp3"
+    },
+    "math-wmi-2024-final-a03": {
+      "prompt": "clips/id-ID/1607a99a81b7.mp3",
+      "hint": "clips/id-ID/30636ec375d5.mp3"
+    },
+    "math-wmi-2024-final-a04": {
+      "prompt": "clips/id-ID/41ef1422a7db.mp3",
+      "hint": "clips/id-ID/44981f4a5911.mp3"
+    },
+    "math-wmi-2024-final-a05": {
+      "prompt": "clips/id-ID/7bbe413609e8.mp3",
+      "hint": "clips/id-ID/0d14e2ec82af.mp3"
+    },
+    "math-wmi-2024-final-a07": {
+      "prompt": "clips/id-ID/4952a57c2937.mp3",
+      "hint": "clips/id-ID/bfa0840f8b5b.mp3"
+    },
+    "math-wmi-2024-final-a09": {
+      "prompt": "clips/id-ID/7d857f7514fe.mp3",
+      "hint": "clips/id-ID/b34369e0d99d.mp3"
+    },
+    "math-wmi-2024-final-a10": {
+      "prompt": "clips/id-ID/274e055875b4.mp3",
+      "hint": "clips/id-ID/6211719f9160.mp3"
+    },
+    "math-wmi-2024-final-a11": {
+      "prompt": "clips/id-ID/447327ada522.mp3",
+      "hint": "clips/id-ID/b8c732418d6e.mp3"
+    },
+    "math-wmi-2024-final-a12": {
+      "prompt": "clips/id-ID/28b74eab6aba.mp3",
+      "hint": "clips/id-ID/15450554685a.mp3"
+    },
+    "math-wmi-2024-final-b01": {
+      "prompt": "clips/id-ID/6f03b80ca54c.mp3",
+      "hint": "clips/id-ID/ff6c749457dd.mp3"
+    },
+    "math-wmi-2024-final-b02": {
+      "prompt": "clips/id-ID/1d7c887e557d.mp3",
+      "hint": "clips/id-ID/2d6d957f2661.mp3"
+    },
+    "math-wmi-2024-final-b03": {
+      "prompt": "clips/id-ID/25f77b8ec04f.mp3",
+      "hint": "clips/id-ID/2b9487adca78.mp3"
+    },
+    "math-wmi-2024-final-b04": {
+      "prompt": "clips/id-ID/134cc34069a2.mp3",
+      "hint": "clips/id-ID/87e13b05a903.mp3"
+    },
+    "math-wmi-2024-final-b05": {
+      "prompt": "clips/id-ID/a94c66546e67.mp3",
+      "hint": "clips/id-ID/b217792f9106.mp3"
+    },
+    "math-wmi-2024-final-b06": {
+      "prompt": "clips/id-ID/b57e2a3d874f.mp3",
+      "hint": "clips/id-ID/b651ad037355.mp3"
+    },
+    "math-wmi-2024-final-b08": {
+      "prompt": "clips/id-ID/3893676c5bdf.mp3",
+      "hint": "clips/id-ID/259325eaa161.mp3"
+    },
+    "math-wmi-2025-final-a01": {
+      "prompt": "clips/id-ID/0edd6220536a.mp3",
+      "hint": "clips/id-ID/9cda443d9d9a.mp3"
+    },
+    "math-wmi-2025-final-a02": {
+      "prompt": "clips/id-ID/00b29478a5ce.mp3",
+      "hint": "clips/id-ID/2e44f60c20f0.mp3"
+    },
+    "math-wmi-2025-final-a03": {
+      "prompt": "clips/id-ID/eea3ee0e8c81.mp3",
+      "hint": "clips/id-ID/d824b4013dda.mp3"
+    },
+    "math-wmi-2025-final-a04": {
+      "prompt": "clips/id-ID/444e0d523507.mp3",
+      "hint": "clips/id-ID/4ad729c94c1f.mp3"
+    },
+    "math-wmi-2025-final-a05": {
+      "prompt": "clips/id-ID/00c642249de1.mp3",
+      "hint": "clips/id-ID/1a0f7cf57255.mp3"
+    },
+    "math-wmi-2025-final-a06": {
+      "prompt": "clips/id-ID/9ca71876e5e5.mp3",
+      "hint": "clips/id-ID/67be9208261c.mp3"
+    },
+    "math-wmi-2025-final-a07": {
+      "prompt": "clips/id-ID/c7a24ed07235.mp3",
+      "hint": "clips/id-ID/9169763e3841.mp3"
+    },
+    "math-wmi-2025-final-a08": {
+      "prompt": "clips/id-ID/ed9e17be80af.mp3",
+      "hint": "clips/id-ID/2fb567f9c224.mp3"
+    },
+    "math-wmi-2025-final-a09": {
+      "prompt": "clips/id-ID/01d76f9d0cd9.mp3",
+      "hint": "clips/id-ID/f4faef89a519.mp3"
+    },
+    "math-wmi-2025-final-a10": {
+      "prompt": "clips/id-ID/2bf2850b1c75.mp3",
+      "hint": "clips/id-ID/eaeff909bb6d.mp3"
+    },
+    "math-wmi-2025-final-a11": {
+      "prompt": "clips/id-ID/1296128c292e.mp3",
+      "hint": "clips/id-ID/fd1406cde8b8.mp3"
+    },
+    "math-wmi-2025-final-a12": {
+      "prompt": "clips/id-ID/4705c38ed407.mp3",
+      "hint": "clips/id-ID/4b8eff9adc4a.mp3"
+    },
+    "math-wmi-2025-final-a13": {
+      "prompt": "clips/id-ID/bc96fb56824c.mp3",
+      "hint": "clips/id-ID/154ec61e49ca.mp3"
+    },
+    "math-wmi-2025-final-b01": {
+      "prompt": "clips/id-ID/b36d7eb93c29.mp3",
+      "hint": "clips/id-ID/ce7f29746049.mp3"
+    },
+    "math-wmi-2025-final-b02": {
+      "prompt": "clips/id-ID/f7303d42ab21.mp3",
+      "hint": "clips/id-ID/45fb7de6ebfa.mp3"
+    },
+    "math-wmi-2025-final-b04a": {
+      "prompt": "clips/id-ID/cb0c69007fc4.mp3",
+      "hint": "clips/id-ID/79c7669f170d.mp3"
+    },
+    "math-wmi-2025-final-b04b": {
+      "prompt": "clips/id-ID/d7c1584854f7.mp3",
+      "hint": "clips/id-ID/541cfdf478ea.mp3"
+    },
+    "math-wmi-2025-final-b04c": {
+      "prompt": "clips/id-ID/39b6a500a4a0.mp3",
+      "hint": "clips/id-ID/9cba3bf42824.mp3"
+    },
+    "math-wmi-2025-final-b09a": {
+      "prompt": "clips/id-ID/3bc15e786b74.mp3",
+      "hint": "clips/id-ID/f80537fb0d12.mp3"
+    },
+    "math-wmi-2025-final-b09b": {
+      "prompt": "clips/id-ID/3bc15e786b74.mp3",
+      "hint": "clips/id-ID/77b3ba0acf6e.mp3"
+    },
+    "math-wmi-2025-final-b09c": {
+      "prompt": "clips/id-ID/3bc15e786b74.mp3",
+      "hint": "clips/id-ID/c8460cc43311.mp3"
+    },
+    "math-wmi-2025-final-b09d": {
+      "prompt": "clips/id-ID/3bc15e786b74.mp3",
+      "hint": "clips/id-ID/b5b0857b0a0e.mp3"
+    },
+    "math-wmi-2025-prelim-a01": {
+      "prompt": "clips/id-ID/34a2a604c9ba.mp3",
+      "hint": "clips/id-ID/6406e72c31ea.mp3"
+    },
+    "math-wmi-2025-prelim-a02": {
+      "prompt": "clips/id-ID/ef61d8f3980e.mp3",
+      "hint": "clips/id-ID/ef3d542596ea.mp3"
+    },
+    "math-wmi-2025-prelim-a03": {
+      "prompt": "clips/id-ID/fbf5a49c55a7.mp3",
+      "hint": "clips/id-ID/ec9b4145fec5.mp3"
+    },
+    "math-wmi-2025-prelim-a04": {
+      "prompt": "clips/id-ID/99361d59ed64.mp3",
+      "hint": "clips/id-ID/58933ab0025d.mp3"
+    },
+    "math-wmi-2025-prelim-a05": {
+      "prompt": "clips/id-ID/a6824f0921f3.mp3",
+      "hint": "clips/id-ID/7b2c30dd2510.mp3"
+    },
+    "math-wmi-2025-prelim-a06": {
+      "prompt": "clips/id-ID/7b21e6f0f0ff.mp3",
+      "hint": "clips/id-ID/7af57362f0e1.mp3"
+    },
+    "math-wmi-2025-prelim-a07": {
+      "prompt": "clips/id-ID/d83e34846d11.mp3",
+      "hint": "clips/id-ID/fe078fc7da22.mp3"
+    },
+    "math-wmi-2025-prelim-a08": {
+      "prompt": "clips/id-ID/92690602b60f.mp3",
+      "hint": "clips/id-ID/b7d554c7a21d.mp3"
+    },
+    "math-wmi-2025-prelim-a09": {
+      "prompt": "clips/id-ID/f9bd0bea21af.mp3",
+      "hint": "clips/id-ID/8c55a405597a.mp3"
+    },
+    "math-wmi-2025-prelim-a10": {
+      "prompt": "clips/id-ID/b939c691fcf1.mp3",
+      "hint": "clips/id-ID/289ba98c5ce3.mp3"
+    },
+    "math-wmi-2025-prelim-a11": {
+      "prompt": "clips/id-ID/08604ed62567.mp3",
+      "hint": "clips/id-ID/257f76d4e7eb.mp3"
+    },
+    "math-wmi-2025-prelim-a12": {
+      "prompt": "clips/id-ID/acdcd5df8477.mp3",
+      "hint": "clips/id-ID/cd261cde887c.mp3"
+    },
+    "math-wmi-2025-prelim-a13": {
+      "prompt": "clips/id-ID/e70125aaad6a.mp3",
+      "hint": "clips/id-ID/b31f7a26330f.mp3"
+    },
+    "math-wmi-2025-prelim-a14": {
+      "prompt": "clips/id-ID/85c315dd0c4e.mp3",
+      "hint": "clips/id-ID/231f37410424.mp3"
+    },
+    "math-wmi-2025-prelim-a15": {
+      "prompt": "clips/id-ID/a47f19e2cfec.mp3",
+      "hint": "clips/id-ID/6f213c22801e.mp3"
+    },
+    "math-wmi-2025-prelim-b01": {
+      "prompt": "clips/id-ID/cbd4f62a0b19.mp3",
+      "hint": "clips/id-ID/25b1641af7e8.mp3"
+    },
+    "math-wmi-2025-prelim-b02": {
+      "prompt": "clips/id-ID/9a77fdca0cea.mp3",
+      "hint": "clips/id-ID/2d9a7c01fe84.mp3"
+    },
+    "math-wmi-2025-prelim-b03": {
+      "prompt": "clips/id-ID/0e562cbf43b0.mp3",
+      "hint": "clips/id-ID/0946a2defbc4.mp3"
+    },
+    "math-wmi-2025-prelim-b04": {
+      "prompt": "clips/id-ID/707b0c6c797d.mp3",
+      "hint": "clips/id-ID/0bd03cb18b27.mp3"
+    },
+    "math-wmi-2025-prelim-b05": {
+      "prompt": "clips/id-ID/8d356545d429.mp3",
+      "hint": "clips/id-ID/4d367c3430e5.mp3"
+    },
+    "math-wmi-2025-prelim-b06": {
+      "prompt": "clips/id-ID/984255d108ec.mp3",
+      "hint": "clips/id-ID/99fe289f752c.mp3"
+    },
+    "math-wmi-2025-prelim-b07": {
+      "prompt": "clips/id-ID/5e24d058367f.mp3",
+      "hint": "clips/id-ID/0ffa213ac63e.mp3"
+    },
+    "math-wmi-2025-prelim-b08": {
+      "prompt": "clips/id-ID/ce0e389dfe90.mp3",
+      "hint": "clips/id-ID/7ed4d4f6a9c2.mp3"
+    },
+    "math-wmi-2025-prelim-b09": {
+      "prompt": "clips/id-ID/4e396a06fac9.mp3",
+      "hint": "clips/id-ID/4ae6f2496acf.mp3"
+    },
+    "math-wmi-2025-prelim-b10": {
+      "prompt": "clips/id-ID/a057894bd55b.mp3",
+      "hint": "clips/id-ID/39ae8c174654.mp3"
+    },
+    "math-ycm-2026-sd12-001": {
+      "prompt": "clips/id-ID/2798babaa416.mp3",
+      "hint": "clips/id-ID/2de4cbf7e3f3.mp3"
+    },
+    "math-ycm-2026-sd12-002": {
+      "prompt": "clips/id-ID/ab65ecd95c56.mp3",
+      "hint": "clips/id-ID/e2b453fa4212.mp3"
+    },
+    "math-ycm-2026-sd12-003": {
+      "prompt": "clips/id-ID/0565c8f6174a.mp3",
+      "hint": "clips/id-ID/bacbe22c28a4.mp3"
+    },
+    "math-ycm-2026-sd12-004": {
+      "prompt": "clips/id-ID/13a27d2a691b.mp3",
+      "hint": "clips/id-ID/9ea453c38239.mp3"
+    },
+    "math-ycm-2026-sd12-005": {
+      "prompt": "clips/id-ID/884fd372f04e.mp3",
+      "hint": "clips/id-ID/f1f162e49897.mp3"
+    },
+    "math-ycm-2026-sd12-006": {
+      "prompt": "clips/id-ID/d229fda01b59.mp3",
+      "hint": "clips/id-ID/177fe9e2c7de.mp3"
+    },
+    "math-ycm-2026-sd12-007": {
+      "prompt": "clips/id-ID/732180bd9a57.mp3",
+      "hint": "clips/id-ID/faa20bcf6bfa.mp3"
+    },
+    "math-ycm-2026-sd12-008": {
+      "prompt": "clips/id-ID/cf256ce1b2bb.mp3",
+      "hint": "clips/id-ID/7b2ce0cb0356.mp3"
+    },
+    "math-ycm-2026-sd12-009": {
+      "prompt": "clips/id-ID/8d0dea23d58f.mp3",
+      "hint": "clips/id-ID/11beeec1f464.mp3"
+    },
+    "math-ycm-2026-sd12-010": {
+      "prompt": "clips/id-ID/83ac39e0b574.mp3",
+      "hint": "clips/id-ID/4740e9f6a68a.mp3"
+    },
+    "math-ycm-2026-sd12-011": {
+      "prompt": "clips/id-ID/d3523bcdb58f.mp3",
+      "hint": "clips/id-ID/eaa322a5bdee.mp3"
+    },
+    "math-ycm-2026-sd12-012": {
+      "prompt": "clips/id-ID/5ea04231cce3.mp3",
+      "hint": "clips/id-ID/e9564bf64a02.mp3"
+    },
+    "math-ycm-2026-sd12-013": {
+      "prompt": "clips/id-ID/75e076a5a1cf.mp3",
+      "hint": "clips/id-ID/a00212eed720.mp3"
+    },
+    "math-ycm-2026-sd12-014": {
+      "prompt": "clips/id-ID/151b7c76dd7c.mp3",
+      "hint": "clips/id-ID/5053cf62d25c.mp3"
+    },
+    "math-ycm-2026-sd12-015": {
+      "prompt": "clips/id-ID/428ad9b906ff.mp3",
+      "hint": "clips/id-ID/6910170d10ce.mp3"
+    },
+    "math-ycm-2026-sd12-016": {
+      "prompt": "clips/id-ID/13a4e6f18934.mp3",
+      "hint": "clips/id-ID/c9d66ac466b1.mp3"
+    },
+    "math-ycm-2026-sd12-017": {
+      "prompt": "clips/id-ID/b11b548f3ff9.mp3",
+      "hint": "clips/id-ID/d9a31976108f.mp3"
+    },
+    "math-ycm-2026-sd12-018": {
+      "prompt": "clips/id-ID/be95496639c2.mp3",
+      "hint": "clips/id-ID/5e9cf9ad6756.mp3"
+    },
+    "math-ycm-2026-sd12-019": {
+      "prompt": "clips/id-ID/b00bd93ae813.mp3",
+      "hint": "clips/id-ID/37b4457774e8.mp3"
+    },
+    "math-ycm-2026-sd12-020": {
+      "prompt": "clips/id-ID/4507937c2b87.mp3",
+      "hint": "clips/id-ID/7da482b17aa3.mp3"
+    },
+    "math-ycm-2026-sd12-021": {
+      "prompt": "clips/id-ID/3182221d0408.mp3",
+      "hint": "clips/id-ID/ebfd92ca6a5a.mp3"
+    },
+    "math-ycm-2026-sd12-022": {
+      "prompt": "clips/id-ID/70027b353a4c.mp3",
+      "hint": "clips/id-ID/c4d9b1dd13a9.mp3"
+    },
+    "math-ycm-2026-sd12-023": {
+      "prompt": "clips/id-ID/8e03f12a7680.mp3",
+      "hint": "clips/id-ID/aa893d0c2a9d.mp3"
+    },
+    "math-ycm-2026-sd12-024": {
+      "prompt": "clips/id-ID/4e92606de5dd.mp3",
+      "hint": "clips/id-ID/a3d986cc810f.mp3"
+    },
+    "math-ycm-2026-sd12-025": {
+      "prompt": "clips/id-ID/14c84344db2e.mp3",
+      "hint": "clips/id-ID/3cf7f521e27d.mp3"
+    },
+    "math-ycm-2026-sd12-026": {
+      "prompt": "clips/id-ID/e0ae850bc430.mp3",
+      "hint": "clips/id-ID/07e8bb958455.mp3"
+    },
+    "math-ycm-2026-sd12-027": {
+      "prompt": "clips/id-ID/9ded5da283b2.mp3",
+      "hint": "clips/id-ID/f1340c30297c.mp3"
+    },
+    "math-ycm-2026-sd12-028": {
+      "prompt": "clips/id-ID/85c077d72138.mp3",
+      "hint": "clips/id-ID/69025f0106ce.mp3"
+    },
+    "math-ycm-2026-sd12-029": {
+      "prompt": "clips/id-ID/4d4ca87102d8.mp3",
+      "hint": "clips/id-ID/e0cd8d4624ab.mp3"
+    },
+    "math-ycm-2026-sd12-030": {
+      "prompt": "clips/id-ID/b0254ba6b5ac.mp3",
+      "hint": "clips/id-ID/6c36d4d18e38.mp3"
+    },
+    "math-ycm-2026-sd12-031": {
+      "prompt": "clips/id-ID/e0d2c14dc505.mp3",
+      "hint": "clips/id-ID/c77d2f0daef3.mp3"
+    },
+    "math-ycm-2026-sd12-032": {
+      "prompt": "clips/id-ID/bbac1c347dbc.mp3",
+      "hint": "clips/id-ID/bf326b6e98c9.mp3"
+    },
+    "math-ycm-2026-sd12-033": {
+      "prompt": "clips/id-ID/6bf01c57a7e7.mp3",
+      "hint": "clips/id-ID/b901c4759e9d.mp3"
+    },
+    "math-ycm-2026-sd12-034": {
+      "prompt": "clips/id-ID/29d8a98ad6c3.mp3",
+      "hint": "clips/id-ID/df9971f800e2.mp3"
+    },
+    "math-ycm-2026-sd12-035": {
+      "prompt": "clips/id-ID/251ca13e5dc4.mp3",
+      "hint": "clips/id-ID/adedc53874a2.mp3"
+    },
+    "math-ycm-2026-sd12-036": {
+      "prompt": "clips/id-ID/6a1d411938c6.mp3",
+      "hint": "clips/id-ID/10d4570990cc.mp3"
+    },
+    "math-ycm-2026-sd12-037": {
+      "prompt": "clips/id-ID/75095da4e9d5.mp3",
+      "hint": "clips/id-ID/146d9fd9e228.mp3"
+    },
+    "math-ycm-2026-sd12-038": {
+      "prompt": "clips/id-ID/811c5f681f8b.mp3",
+      "hint": "clips/id-ID/2b15ebc72c45.mp3"
+    },
+    "math-ycm-2026-sd12-039": {
+      "prompt": "clips/id-ID/c5a4fb9c1f7e.mp3",
+      "hint": "clips/id-ID/6408da94c693.mp3"
+    },
+    "math-ycm-2026-sd12-040": {
+      "prompt": "clips/id-ID/908483807930.mp3",
+      "hint": "clips/id-ID/2b2ce9693ee0.mp3"
+    },
+    "math-ycm-2026-sd12-041": {
+      "prompt": "clips/id-ID/cac9a62ac60d.mp3",
+      "hint": "clips/id-ID/3aa938a7d6fe.mp3"
+    },
+    "math-ycm-2026-sd12-042": {
+      "prompt": "clips/id-ID/34e87b4e7be6.mp3",
+      "hint": "clips/id-ID/15af8b09fad1.mp3"
+    },
+    "math-ycm-2026-sd12-043": {
+      "prompt": "clips/id-ID/051e5f9febd1.mp3",
+      "hint": "clips/id-ID/96b90849204f.mp3"
+    },
+    "math-ycm-2026-sd12-044": {
+      "prompt": "clips/id-ID/71461d8bcf0c.mp3",
+      "hint": "clips/id-ID/4b899bb685c9.mp3"
+    },
+    "math-ycm-2026-sd12-045": {
+      "prompt": "clips/id-ID/2e80c5ecec19.mp3",
+      "hint": "clips/id-ID/c67bf736e33d.mp3"
+    },
+    "math-ycm-2026-sd12-046": {
+      "prompt": "clips/id-ID/04914df37df4.mp3",
+      "hint": "clips/id-ID/1c473a8d8ac2.mp3"
+    },
+    "math-ycm-2026-sd12-047": {
+      "prompt": "clips/id-ID/04914df37df4.mp3",
+      "hint": "clips/id-ID/00b549f46987.mp3"
+    },
+    "math-ycm-2026-sd12-048": {
+      "prompt": "clips/id-ID/04914df37df4.mp3",
+      "hint": "clips/id-ID/e95b2e035117.mp3"
+    },
+    "math-ycm-2026-sd12-049": {
+      "prompt": "clips/id-ID/44b91278ed8e.mp3",
+      "hint": "clips/id-ID/9092e212eb4d.mp3"
+    },
+    "math-ycm-2026-sd12-050": {
+      "prompt": "clips/id-ID/44b91278ed8e.mp3",
+      "hint": "clips/id-ID/8e74da6512a2.mp3"
+    },
+    "math-ycm-2026-sd12-051": {
+      "prompt": "clips/id-ID/39d123708d02.mp3",
+      "hint": "clips/id-ID/c2fc57104f2c.mp3"
+    },
+    "math-ycm-2026-sd12-052": {
+      "prompt": "clips/id-ID/74760405fc30.mp3",
+      "hint": "clips/id-ID/34a90918894c.mp3"
+    },
+    "math-ycm-2026-sd12-053": {
+      "prompt": "clips/id-ID/f36bc65f7333.mp3",
+      "hint": "clips/id-ID/86e99adbc5dc.mp3"
+    },
+    "math-ycm-2026-sd12-054": {
+      "prompt": "clips/id-ID/e45e48b9082e.mp3",
+      "hint": "clips/id-ID/6e1015b23d11.mp3"
+    },
+    "math-ycm-2026-sd12-055": {
+      "prompt": "clips/id-ID/d5c762563717.mp3",
+      "hint": "clips/id-ID/ab097df2bdc7.mp3"
+    },
+    "math-ycm-2026-sd12-056": {
+      "prompt": "clips/id-ID/af5ec73a60b1.mp3",
+      "hint": "clips/id-ID/ccdea4788d93.mp3"
+    },
+    "math-ycm-2026-sd12-057": {
+      "prompt": "clips/id-ID/338d98c29870.mp3",
+      "hint": "clips/id-ID/faed0f94fda0.mp3"
+    },
+    "math-ycm-2026-sd12-058": {
+      "prompt": "clips/id-ID/72b3ca37be6d.mp3",
+      "hint": "clips/id-ID/1c7e8046ab82.mp3"
+    },
+    "math-ycm-2026-sd12-059": {
+      "prompt": "clips/id-ID/9bd88e4f3ae3.mp3",
+      "hint": "clips/id-ID/4495bd22b79c.mp3"
+    },
+    "math-ycm-2026-sd12-060": {
+      "prompt": "clips/id-ID/ad4e0b229ee3.mp3",
+      "hint": "clips/id-ID/9dff964b3b5d.mp3"
+    },
+    "math-ycm-2026-sd12-061": {
+      "prompt": "clips/id-ID/eb04b64b48c7.mp3",
+      "hint": "clips/id-ID/0ae684e5f022.mp3"
+    },
+    "math-ycm-2026-sd12-062": {
+      "prompt": "clips/id-ID/918c08f1dd02.mp3",
+      "hint": "clips/id-ID/42ded8c0d8df.mp3"
+    },
+    "math-ycm-2026-sd12-063": {
+      "prompt": "clips/id-ID/f1f21ee90e77.mp3",
+      "hint": "clips/id-ID/31285e750019.mp3"
+    },
+    "math-ycm-2026-sd12-064": {
+      "prompt": "clips/id-ID/b055afaadc30.mp3",
+      "hint": "clips/id-ID/0eaad7c63d9e.mp3"
+    },
+    "math-ycm-2026-sd12-065": {
+      "prompt": "clips/id-ID/043e82998bc9.mp3",
+      "hint": "clips/id-ID/17d930a4143a.mp3"
+    },
+    "math-ycm-2026-sd12-066": {
+      "prompt": "clips/id-ID/78467b06b29f.mp3",
+      "hint": "clips/id-ID/cb0692e79eb4.mp3"
+    },
+    "math-ycm-2026-sd12-067": {
+      "prompt": "clips/id-ID/a4522e800ac0.mp3",
+      "hint": "clips/id-ID/6ada9722809e.mp3"
+    },
+    "math-ycm-2026-sd12-068": {
+      "prompt": "clips/id-ID/98678963b7a1.mp3",
+      "hint": "clips/id-ID/6408d5c531e5.mp3"
+    },
+    "math-ycm-2026-sd12-069": {
+      "prompt": "clips/id-ID/b2a98911e628.mp3",
+      "hint": "clips/id-ID/dc3ff8b02a04.mp3"
+    },
+    "math-ycm-2026-sd12-070": {
+      "prompt": "clips/id-ID/11da77375aa6.mp3",
+      "hint": "clips/id-ID/f9079104f222.mp3"
+    },
+    "math-ycm-2026-tk-001": {
+      "prompt": "clips/id-ID/7de57a314add.mp3",
+      "hint": "clips/id-ID/b1dfed2da40c.mp3"
+    },
+    "math-ycm-2026-tk-002": {
+      "prompt": "clips/id-ID/fee38a8d7c54.mp3",
+      "hint": "clips/id-ID/36fcdb97ef69.mp3"
+    },
+    "math-ycm-2026-tk-003": {
+      "prompt": "clips/id-ID/3895a8baea49.mp3",
+      "hint": "clips/id-ID/cc7b3597a9c3.mp3"
+    },
+    "math-ycm-2026-tk-004": {
+      "prompt": "clips/id-ID/ed28e53dcdf5.mp3",
+      "hint": "clips/id-ID/64ad070b866a.mp3"
+    },
+    "math-ycm-2026-tk-005": {
+      "prompt": "clips/id-ID/10b800037662.mp3",
+      "hint": "clips/id-ID/c0d8b46bde24.mp3"
+    },
+    "math-ycm-2026-tk-006": {
+      "prompt": "clips/id-ID/628fa65ffa49.mp3",
+      "hint": "clips/id-ID/2ec5e35ab641.mp3"
+    },
+    "math-ycm-2026-tk-007": {
+      "prompt": "clips/id-ID/62b79ecf6e61.mp3",
+      "hint": "clips/id-ID/a856557fbb62.mp3"
+    },
+    "math-ycm-2026-tk-008": {
+      "prompt": "clips/id-ID/40fe4eb87e75.mp3",
+      "hint": "clips/id-ID/326063444550.mp3"
+    },
+    "math-ycm-2026-tk-009": {
+      "prompt": "clips/id-ID/48dba4c73627.mp3",
+      "hint": "clips/id-ID/b7446a857a25.mp3"
+    },
+    "math-ycm-2026-tk-010": {
+      "prompt": "clips/id-ID/ceee18e4a3a4.mp3",
+      "hint": "clips/id-ID/2d191a857ba2.mp3"
+    },
+    "math-ycm-2026-tk-011": {
+      "prompt": "clips/id-ID/6a1d411938c6.mp3",
+      "hint": "clips/id-ID/09cc6c14d0b4.mp3"
+    },
+    "math-ycm-2026-tk-012": {
+      "prompt": "clips/id-ID/6a1d411938c6.mp3",
+      "hint": "clips/id-ID/402792fb181c.mp3"
+    },
+    "math-ycm-2026-tk-013": {
+      "prompt": "clips/id-ID/2a5945ae6940.mp3",
+      "hint": "clips/id-ID/5207e28bac06.mp3"
+    },
+    "math-ycm-2026-tk-014": {
+      "prompt": "clips/id-ID/2431d4879a6c.mp3",
+      "hint": "clips/id-ID/5c9e84bc1586.mp3"
+    },
+    "math-ycm-2026-tk-015": {
+      "prompt": "clips/id-ID/bf044786fc7d.mp3",
+      "hint": "clips/id-ID/937753c579f5.mp3"
+    },
+    "math-ycm-2026-tk-016": {
+      "prompt": "clips/id-ID/41eaa72cd230.mp3",
+      "hint": "clips/id-ID/97e37a28f692.mp3"
+    },
+    "math-ycm-2026-tk-017": {
+      "prompt": "clips/id-ID/f157d51fb4bf.mp3",
+      "hint": "clips/id-ID/dc1e02c28f50.mp3"
+    },
+    "math-ycm-2026-tk-018": {
+      "prompt": "clips/id-ID/35e1126bf75e.mp3",
+      "hint": "clips/id-ID/661db64bc715.mp3"
+    },
+    "math-ycm-2026-tk-019": {
+      "prompt": "clips/id-ID/3db2ca0606d5.mp3",
+      "hint": "clips/id-ID/ad4ed0595053.mp3"
+    },
+    "math-ycm-2026-tk-020": {
+      "prompt": "clips/id-ID/c14a509c4365.mp3",
+      "hint": "clips/id-ID/b0d3664e12de.mp3"
+    },
+    "math-ycm-2026-tk-021": {
+      "prompt": "clips/id-ID/742a5d43fa94.mp3",
+      "hint": "clips/id-ID/174194f8e55a.mp3"
+    },
+    "math-ycm-2026-tk-022": {
+      "prompt": "clips/id-ID/d4daec4fa73d.mp3",
+      "hint": "clips/id-ID/75fe32b9c528.mp3"
+    },
+    "math-ycm-2026-tk-023": {
+      "prompt": "clips/id-ID/7eaa67ee8c5e.mp3",
+      "hint": "clips/id-ID/fa008dfbbfc3.mp3"
+    },
+    "math-ycm-2026-tk-024": {
+      "prompt": "clips/id-ID/72536b6287a7.mp3",
+      "hint": "clips/id-ID/55c146d42057.mp3"
+    },
+    "math-ycm-2026-tk-025": {
+      "prompt": "clips/id-ID/bf910b3e2a17.mp3",
+      "hint": "clips/id-ID/8dce7a3a5b0d.mp3"
+    },
+    "math-ycm-2026-tk-026": {
+      "prompt": "clips/id-ID/d9d38a176a4d.mp3",
+      "hint": "clips/id-ID/e2c4dfc07a5a.mp3"
+    },
+    "math-ycm-2026-tk-027": {
+      "prompt": "clips/id-ID/e8a76aba5bc0.mp3",
+      "hint": "clips/id-ID/6c07d82ad81c.mp3"
+    },
+    "math-ycm-2026-tk-028": {
+      "prompt": "clips/id-ID/56beb6a60d94.mp3",
+      "hint": "clips/id-ID/1766beaa05e6.mp3"
+    },
+    "math-ycm-2026-tk-029": {
+      "prompt": "clips/id-ID/99481e035aeb.mp3",
+      "hint": "clips/id-ID/9fc518d44cd8.mp3"
+    },
+    "math-ycm-2026-tk-030": {
+      "prompt": "clips/id-ID/7d5a260a7db5.mp3",
+      "hint": "clips/id-ID/5f2a63057bbb.mp3"
+    },
+    "sci-ceo-sd1-001": {
+      "prompt": "clips/id-ID/dc9249ea6aae.mp3",
+      "hint": "clips/id-ID/1793957f0fe9.mp3"
+    },
+    "sci-ceo-sd1-002": {
+      "prompt": "clips/id-ID/dc6a4bdfe126.mp3",
+      "hint": "clips/id-ID/7135a3a7ec59.mp3"
+    },
+    "sci-ceo-sd1-003": {
+      "prompt": "clips/id-ID/b7c397f2a3b6.mp3",
+      "hint": "clips/id-ID/c6d8e306ea74.mp3"
+    },
+    "sci-ceo-sd1-004": {
+      "prompt": "clips/id-ID/21cfa343750b.mp3",
+      "hint": "clips/id-ID/9f139e5c19ee.mp3"
+    },
+    "sci-ceo-sd1-005": {
+      "prompt": "clips/id-ID/175007657520.mp3",
+      "hint": "clips/id-ID/2a86284ccdff.mp3"
+    },
+    "sci-ceo-sd1-006": {
+      "prompt": "clips/id-ID/84b0dcb3b2c2.mp3",
+      "hint": "clips/id-ID/b25855bb8704.mp3"
+    },
+    "sci-ceo-sd1-007": {
+      "prompt": "clips/id-ID/126d2dcb0dba.mp3",
+      "hint": "clips/id-ID/f363e288c47a.mp3"
+    },
+    "sci-ceo-sd1-008": {
+      "prompt": "clips/id-ID/b375e87e6cb8.mp3",
+      "hint": "clips/id-ID/da3d209e91c7.mp3"
+    },
+    "sci-ceo-sd1-009": {
+      "prompt": "clips/id-ID/dec7a4e02bf3.mp3",
+      "hint": "clips/id-ID/86b260e06ee9.mp3"
+    },
+    "sci-ceo-sd1-010": {
+      "prompt": "clips/id-ID/f58f4b0aeff4.mp3",
+      "hint": "clips/id-ID/d30ef3336722.mp3"
+    },
+    "sci-ceo-sd1-011": {
+      "prompt": "clips/id-ID/9040c3fd9945.mp3",
+      "hint": "clips/id-ID/d770be96f490.mp3"
+    },
+    "sci-ceo-sd1-012": {
+      "prompt": "clips/id-ID/79c4a1950108.mp3",
+      "hint": "clips/id-ID/dcc4e63edece.mp3"
+    },
+    "sci-ceo-sd1-013": {
+      "prompt": "clips/id-ID/5813ca0bd39b.mp3",
+      "hint": "clips/id-ID/08d52488595f.mp3"
+    },
+    "sci-ceo-sd1-014": {
+      "prompt": "clips/id-ID/cfdcc3aa5542.mp3",
+      "hint": "clips/id-ID/e2facb75e4e1.mp3"
+    },
+    "sci-ceo-sd1-015": {
+      "prompt": "clips/id-ID/5b3f964ae302.mp3",
+      "hint": "clips/id-ID/d154d7f31d86.mp3"
+    },
+    "sci-ceo-sd1-016": {
+      "prompt": "clips/id-ID/caea2de2e5dd.mp3",
+      "hint": "clips/id-ID/5a91952e309d.mp3"
+    },
+    "sci-ceo-sd1-017": {
+      "prompt": "clips/id-ID/f1566736d84a.mp3",
+      "hint": "clips/id-ID/985921b19106.mp3"
+    },
+    "sci-ceo-sd1-018": {
+      "prompt": "clips/id-ID/ed86a398e857.mp3",
+      "hint": "clips/id-ID/7405e7aae64b.mp3"
+    },
+    "sci-ceo-sd1-019": {
+      "prompt": "clips/id-ID/c0b45397332d.mp3",
+      "hint": "clips/id-ID/361809c44377.mp3"
+    },
+    "sci-ceo-sd1-020": {
+      "prompt": "clips/id-ID/cb4f5472162b.mp3",
+      "hint": "clips/id-ID/f830301575b1.mp3"
+    },
+    "sci-ceo-sd1-021": {
+      "prompt": "clips/id-ID/a1fbc86bb87a.mp3",
+      "hint": "clips/id-ID/2b37011d8a5c.mp3"
+    },
+    "sci-ceo-sd1-022": {
+      "prompt": "clips/id-ID/c978c6e12f27.mp3",
+      "hint": "clips/id-ID/527567728ae0.mp3"
+    },
+    "sci-ceo-sd1-023": {
+      "prompt": "clips/id-ID/28b1e97d6757.mp3",
+      "hint": "clips/id-ID/9265795b7c27.mp3"
+    },
+    "sci-ceo-sd1-024": {
+      "prompt": "clips/id-ID/eb2dba691b00.mp3",
+      "hint": "clips/id-ID/bdb5487fab40.mp3"
+    },
+    "sci-ceo-sd1-025": {
+      "prompt": "clips/id-ID/e260c2bc0e98.mp3",
+      "hint": "clips/id-ID/ae6322b4feda.mp3"
+    },
+    "sci-ceo-sd1-026": {
+      "prompt": "clips/id-ID/1b7b7850f47f.mp3",
+      "hint": "clips/id-ID/fc82dc25322b.mp3"
+    },
+    "sci-ceo-sd1-027": {
+      "prompt": "clips/id-ID/668ea2ea1104.mp3",
+      "hint": "clips/id-ID/99775e878237.mp3"
+    },
+    "sci-ceo-sd1-028": {
+      "prompt": "clips/id-ID/020a686d9dce.mp3",
+      "hint": "clips/id-ID/1be8584c6b6a.mp3"
+    },
+    "sci-ceo-sd1-029": {
+      "prompt": "clips/id-ID/89a359f42bf7.mp3",
+      "hint": "clips/id-ID/4cd89fd107bb.mp3"
+    },
+    "sci-ceo-sd1-030": {
+      "prompt": "clips/id-ID/51cd4ea6c963.mp3",
+      "hint": "clips/id-ID/b4b016ee7760.mp3"
+    },
+    "sci-ceo-sd1-031": {
+      "prompt": "clips/id-ID/9477bea0c3b1.mp3",
+      "hint": "clips/id-ID/d2b02e6ba6dc.mp3"
+    },
+    "sci-ceo-sd1-032": {
+      "prompt": "clips/id-ID/5998685ea283.mp3",
+      "hint": "clips/id-ID/e7567306103e.mp3"
+    },
+    "sci-ceo-sd1-033": {
+      "prompt": "clips/id-ID/956acfc27583.mp3",
+      "hint": "clips/id-ID/b3c5db7738b5.mp3"
+    },
+    "sci-ceo-sd1-034": {
+      "prompt": "clips/id-ID/2348b7d62f5a.mp3",
+      "hint": "clips/id-ID/0e159e02cdb2.mp3"
+    },
+    "sci-ceo-sd1-035": {
+      "prompt": "clips/id-ID/c8fbfaf5e75a.mp3",
+      "hint": "clips/id-ID/f37b0a6cdbcf.mp3"
+    },
+    "sci-ceo-sd1-036": {
+      "prompt": "clips/id-ID/f8cc0ee87c73.mp3",
+      "hint": "clips/id-ID/f5b2736f464e.mp3"
+    },
+    "sci-ceo-tk-001": {
+      "prompt": "clips/id-ID/46fb43b9112a.mp3",
+      "hint": "clips/id-ID/3de56cf163a6.mp3"
+    },
+    "sci-ceo-tk-002": {
+      "prompt": "clips/id-ID/627fadf86f1e.mp3",
+      "hint": "clips/id-ID/39ed9ae560be.mp3"
+    },
+    "sci-ceo-tk-003": {
+      "prompt": "clips/id-ID/c9e6d496d394.mp3",
+      "hint": "clips/id-ID/9fbcd7c99aef.mp3"
+    },
+    "sci-ceo-tk-004": {
+      "prompt": "clips/id-ID/dd7ed23750cc.mp3",
+      "hint": "clips/id-ID/56984e44eb95.mp3"
+    },
+    "sci-ceo-tk-005": {
+      "prompt": "clips/id-ID/5756a11991c1.mp3",
+      "hint": "clips/id-ID/1d265a153c1e.mp3"
+    },
+    "sci-ceo-tk-006": {
+      "prompt": "clips/id-ID/4be8c7e3f7be.mp3",
+      "hint": "clips/id-ID/5ae60d9c078a.mp3"
+    },
+    "sci-ceo-tk-007": {
+      "prompt": "clips/id-ID/35cdc2206f6a.mp3",
+      "hint": "clips/id-ID/9c3a66d6c2bc.mp3"
+    },
+    "sci-ceo-tk-008": {
+      "prompt": "clips/id-ID/9161a40bc714.mp3",
+      "hint": "clips/id-ID/003544b3e949.mp3"
+    },
+    "sci-ceo-tk-009": {
+      "prompt": "clips/id-ID/e14196768bb4.mp3",
+      "hint": "clips/id-ID/ea63543fdb84.mp3"
+    },
+    "sci-ceo-tk-010": {
+      "prompt": "clips/id-ID/a4416ae5a52c.mp3",
+      "hint": "clips/id-ID/f519c6168736.mp3"
+    },
+    "sci-ceo-tk-011": {
+      "prompt": "clips/id-ID/dcafc36b3156.mp3",
+      "hint": "clips/id-ID/5ed08b6d4ccb.mp3"
+    },
+    "sci-ceo-tk-012": {
+      "prompt": "clips/id-ID/7de6b5522c2a.mp3",
+      "hint": "clips/id-ID/a673e0b05e08.mp3"
+    },
+    "sci-ceo-tk-013": {
+      "prompt": "clips/id-ID/77e02ec595ff.mp3",
+      "hint": "clips/id-ID/b2c4b5112dbd.mp3"
+    },
+    "sci-ceo-tk-014": {
+      "prompt": "clips/id-ID/03d28e702eb0.mp3",
+      "hint": "clips/id-ID/7ac24b75b66c.mp3"
+    },
+    "sci-ceo-tk-015": {
+      "prompt": "clips/id-ID/230f98a828cb.mp3",
+      "hint": "clips/id-ID/cb42e9cab18b.mp3"
+    },
+    "sci-ceo-tk-016": {
+      "prompt": "clips/id-ID/348be6a03bfc.mp3",
+      "hint": "clips/id-ID/446c4c6b8bd4.mp3"
+    },
+    "sci-ceo-tk-017": {
+      "prompt": "clips/id-ID/9bde8a3d44c4.mp3",
+      "hint": "clips/id-ID/3a3b0e6f9da1.mp3"
+    },
+    "sci-ceo-tk-018": {
+      "prompt": "clips/id-ID/82280632fbfc.mp3",
+      "hint": "clips/id-ID/6772d6137160.mp3"
+    },
+    "sci-ceo-tk-019": {
+      "prompt": "clips/id-ID/d613643d6ec9.mp3",
+      "hint": "clips/id-ID/00bb2108139e.mp3"
+    },
+    "sci-ceo-tk-020": {
+      "prompt": "clips/id-ID/d50aa1010d62.mp3",
+      "hint": "clips/id-ID/525fbd768fcc.mp3"
+    },
+    "sci-ceo-tk-021": {
+      "prompt": "clips/id-ID/46233bc8cfab.mp3",
+      "hint": "clips/id-ID/343b5251d5aa.mp3"
+    },
+    "sci-ceo-tk-022": {
+      "prompt": "clips/id-ID/c7c9ec5fb8e0.mp3",
+      "hint": "clips/id-ID/5e7ac3af1cd4.mp3"
+    },
+    "sci-ceo-tk-023": {
+      "prompt": "clips/id-ID/b8fa4aef2565.mp3",
+      "hint": "clips/id-ID/fe3bd392d5da.mp3"
+    },
+    "sci-ceo-tk-024": {
+      "prompt": "clips/id-ID/c67f7dca049c.mp3",
+      "hint": "clips/id-ID/ff98d9d4496f.mp3"
+    },
+    "sci-ceo-tk-025": {
+      "prompt": "clips/id-ID/dcafc36b3156.mp3",
+      "hint": "clips/id-ID/c83c2eb3dffe.mp3"
+    },
+    "sci-ceo-tk-026": {
+      "prompt": "clips/id-ID/74368ee66193.mp3",
+      "hint": "clips/id-ID/b0dd1be14b5f.mp3"
+    },
+    "sci-ceo-tk-027": {
+      "prompt": "clips/id-ID/25c8b802bde2.mp3",
+      "hint": "clips/id-ID/d8950a64769c.mp3"
+    },
+    "sci-ceo-tk-028": {
+      "prompt": "clips/id-ID/b7ceeb428428.mp3",
+      "hint": "clips/id-ID/a18168743c53.mp3"
+    },
+    "sci-ceo-tk-029": {
+      "prompt": "clips/id-ID/24460fe5b2b8.mp3",
+      "hint": "clips/id-ID/118637c6d9cb.mp3"
+    },
+    "sci-ceo-tk-030": {
+      "prompt": "clips/id-ID/b8987ef868a0.mp3",
+      "hint": "clips/id-ID/ae8e4d69c803.mp3"
+    },
+    "sci-ceo-tk-031": {
+      "prompt": "clips/id-ID/97b0f44b8220.mp3",
+      "hint": "clips/id-ID/5c6dda4cb907.mp3"
+    },
+    "sci-ceo-tk-032": {
+      "prompt": "clips/id-ID/db841364e630.mp3",
+      "hint": "clips/id-ID/722f1ddf54ea.mp3"
+    },
+    "sci-ceo-tk-033": {
+      "prompt": "clips/id-ID/6b2cf92603dc.mp3",
+      "hint": "clips/id-ID/b686e590b1ba.mp3"
+    },
+    "sci-ceo-tk-034": {
+      "prompt": "clips/id-ID/e43069d267f1.mp3",
+      "hint": "clips/id-ID/9117f0b19d1c.mp3"
+    },
+    "sci-ceo-tk-035": {
+      "prompt": "clips/id-ID/0adb8d12cdaf.mp3",
+      "hint": "clips/id-ID/84df870402a9.mp3"
+    },
+    "sci-ceo-tk-036": {
+      "prompt": "clips/id-ID/e8a592b295ee.mp3",
+      "hint": "clips/id-ID/f0e5a5fafc86.mp3"
+    },
+    "sci-ceo-tk-037": {
+      "prompt": "clips/id-ID/e4341486b547.mp3",
+      "hint": "clips/id-ID/6b0528adedd9.mp3"
+    },
+    "sci-ceo-tk-038": {
+      "prompt": "clips/id-ID/7fabb4054672.mp3",
+      "hint": "clips/id-ID/ddb27891246e.mp3"
+    },
+    "sci-ceo-tk-039": {
+      "prompt": "clips/id-ID/083cddc32e05.mp3",
+      "hint": "clips/id-ID/7418dfb29e9b.mp3"
+    },
+    "sci-ceo-tk-040": {
+      "prompt": "clips/id-ID/6651ece3df64.mp3",
+      "hint": "clips/id-ID/e9c5d4750e52.mp3"
+    },
+    "sci-ceo-tk-041": {
+      "prompt": "clips/id-ID/b8fa4aef2565.mp3",
+      "hint": "clips/id-ID/79ee0a1b7f24.mp3"
+    },
+    "sci-ceo-tk-042": {
+      "prompt": "clips/id-ID/df31ce5b572e.mp3",
+      "hint": "clips/id-ID/cf1844403c2c.mp3"
+    },
+    "sci-ceo-tk-043": {
+      "prompt": "clips/id-ID/85c41e712dbc.mp3",
+      "hint": "clips/id-ID/0271dd5f244d.mp3"
+    },
+    "sci-ceo-tk-044": {
+      "prompt": "clips/id-ID/6a94ed0451d2.mp3",
+      "hint": "clips/id-ID/b499e2e6af37.mp3"
+    },
+    "sci-ceo-tk-045": {
+      "prompt": "clips/id-ID/d87739989ae6.mp3",
+      "hint": "clips/id-ID/44a957722d4a.mp3"
+    },
+    "sci-ceo-tk-046": {
+      "prompt": "clips/id-ID/e030bafce964.mp3",
+      "hint": "clips/id-ID/f6362191fc22.mp3"
+    },
+    "sci-ceo-tk-047": {
+      "prompt": "clips/id-ID/8f2a150346e9.mp3",
+      "hint": "clips/id-ID/80600ff4acf1.mp3"
+    },
+    "sci-ceo-tk-048": {
+      "prompt": "clips/id-ID/f7df29aa3edb.mp3",
+      "hint": "clips/id-ID/108a2842db9b.mp3"
+    },
+    "sci-ceo-tk-049": {
+      "prompt": "clips/id-ID/7d95246b4a8a.mp3",
+      "hint": "clips/id-ID/afcb6d064ad6.mp3"
+    },
+    "sci-ceo-tk-050": {
+      "prompt": "clips/id-ID/6a0e71a15955.mp3",
+      "hint": "clips/id-ID/61c21074eb1a.mp3"
+    },
+    "sci-ceo-tk-051": {
+      "prompt": "clips/id-ID/3ab802c45cec.mp3",
+      "hint": "clips/id-ID/cdf09634cabe.mp3"
+    },
+    "sci-ceo-tk-052": {
+      "prompt": "clips/id-ID/968324f3375f.mp3",
+      "hint": "clips/id-ID/14728ea8bafe.mp3"
+    },
+    "sci-ceo-tk-053": {
+      "prompt": "clips/id-ID/679e9437af9b.mp3",
+      "hint": "clips/id-ID/f051aa6f42b8.mp3"
+    },
+    "sci-ceo-tk-054": {
+      "prompt": "clips/id-ID/edebc5d7e110.mp3",
+      "hint": "clips/id-ID/e14ea9f85749.mp3"
+    },
+    "sci-ceo-tk-055": {
+      "prompt": "clips/id-ID/968324f3375f.mp3",
+      "hint": "clips/id-ID/6ca684f3b371.mp3"
+    },
+    "sci-ceo-tk-056": {
+      "prompt": "clips/id-ID/74e4ea896759.mp3",
+      "hint": "clips/id-ID/826434936195.mp3"
+    },
+    "sci-ceo-tk-057": {
+      "prompt": "clips/id-ID/e40439d5ab63.mp3",
+      "hint": "clips/id-ID/9dec39095206.mp3"
+    },
+    "sci-ceo-tk-058": {
+      "prompt": "clips/id-ID/968324f3375f.mp3",
+      "hint": "clips/id-ID/64781bcb1f8e.mp3"
+    },
+    "sci-ceo-tk-059": {
+      "prompt": "clips/id-ID/567082e502be.mp3",
+      "hint": "clips/id-ID/39cc19df91e3.mp3"
+    },
+    "sci-ceo-tk-060": {
+      "prompt": "clips/id-ID/fd75c72f9401.mp3",
+      "hint": "clips/id-ID/992e7d253d00.mp3"
+    },
+    "sci-ceo-tk-061": {
+      "prompt": "clips/id-ID/90294998a34c.mp3",
+      "hint": "clips/id-ID/1b8b292032ff.mp3"
+    },
+    "sci-ceo-tk-062": {
+      "prompt": "clips/id-ID/57c9f3b3157f.mp3",
+      "hint": "clips/id-ID/b3f343446cdd.mp3"
+    },
+    "sci-ceo-tk-063": {
+      "prompt": "clips/id-ID/5e54751c4404.mp3",
+      "hint": "clips/id-ID/4109949e3f66.mp3"
+    },
+    "sci-ceo-tk-064": {
+      "prompt": "clips/id-ID/623d6dec163b.mp3",
+      "hint": "clips/id-ID/3c9cd343fee0.mp3"
+    },
+    "sci-ceo-tk-065": {
+      "prompt": "clips/id-ID/7fd84596dc42.mp3",
+      "hint": "clips/id-ID/37e68af8451b.mp3"
+    },
+    "sci-ceo-tk-066": {
+      "prompt": "clips/id-ID/08adb44b9fd3.mp3",
+      "hint": "clips/id-ID/79b0460387aa.mp3"
+    },
+    "sci-ceo-tk-067": {
+      "prompt": "clips/id-ID/968324f3375f.mp3",
+      "hint": "clips/id-ID/42daa8bc5a77.mp3"
+    },
+    "sci-ceo-tk-068": {
+      "prompt": "clips/id-ID/b447cd225a65.mp3",
+      "hint": "clips/id-ID/156434c05778.mp3"
+    },
+    "sci-ceo-tk-069": {
+      "prompt": "clips/id-ID/b447cd225a65.mp3",
+      "hint": "clips/id-ID/bdd76d59b2bb.mp3"
+    },
+    "sci-ceo-tk-070": {
+      "prompt": "clips/id-ID/b447cd225a65.mp3",
+      "hint": "clips/id-ID/f14dab189914.mp3"
+    },
+    "sci-ceo-tk-071": {
+      "prompt": "clips/id-ID/b447cd225a65.mp3",
+      "hint": "clips/id-ID/4f8f705c72c6.mp3"
+    },
+    "sci-ceo-tk-072": {
+      "prompt": "clips/id-ID/3073c2b0e78f.mp3",
+      "hint": "clips/id-ID/dd0a071376ac.mp3"
+    },
+    "sci-ceo-tk-073": {
+      "prompt": "clips/id-ID/775f7adc01bf.mp3",
+      "hint": "clips/id-ID/d6e90d40a112.mp3"
+    },
+    "sci-ceo-tk-074": {
+      "prompt": "clips/id-ID/3e16401c703f.mp3",
+      "hint": "clips/id-ID/500d21e7ed57.mp3"
+    },
+    "sci-ceo-tk-075": {
+      "prompt": "clips/id-ID/3e16401c703f.mp3",
+      "hint": "clips/id-ID/a8309131b33c.mp3"
+    },
+    "sci-ceo-tk-076": {
+      "prompt": "clips/id-ID/3e16401c703f.mp3",
+      "hint": "clips/id-ID/1862c2193995.mp3"
+    },
+    "sci-ceo-tk-077": {
+      "prompt": "clips/id-ID/3e16401c703f.mp3",
+      "hint": "clips/id-ID/ce7dac522eb9.mp3"
+    },
+    "sci-ceo-tk-078": {
+      "prompt": "clips/id-ID/3e16401c703f.mp3",
+      "hint": "clips/id-ID/d0ac036686ed.mp3"
+    },
+    "sci-ceo-tk-079": {
+      "prompt": "clips/id-ID/3e16401c703f.mp3",
+      "hint": "clips/id-ID/f9dd556691ad.mp3"
+    },
+    "sci-ceo-tk-080": {
+      "prompt": "clips/id-ID/6f77b760cdcf.mp3",
+      "hint": "clips/id-ID/038f86431c90.mp3"
+    },
+    "sci-ceo-tk-081": {
+      "prompt": "clips/id-ID/b447cd225a65.mp3",
+      "hint": "clips/id-ID/b0153435760a.mp3"
+    },
+    "sci-ceo-tk-082": {
+      "prompt": "clips/id-ID/99681581a697.mp3",
+      "hint": "clips/id-ID/171e8bec5615.mp3"
+    },
+    "sci-ceo-tk-083": {
+      "prompt": "clips/id-ID/047ae6ac43d6.mp3",
+      "hint": "clips/id-ID/8d0d76ff669a.mp3"
+    },
+    "sci-ceo-tk-084": {
+      "prompt": "clips/id-ID/5cee977f08fa.mp3",
+      "hint": "clips/id-ID/8baa3356970e.mp3"
+    },
+    "sci-ceo-tk-085": {
+      "prompt": "clips/id-ID/12c6e4080458.mp3",
+      "hint": "clips/id-ID/1fc52df661dd.mp3"
+    },
+    "sci-ceo-tk-086": {
+      "prompt": "clips/id-ID/cde398b6234a.mp3",
+      "hint": "clips/id-ID/58f4f84acf6b.mp3"
+    },
+    "sci-corexis-2026-tk-001": {
+      "prompt": "clips/id-ID/18b64a24be8a.mp3",
+      "hint": "clips/id-ID/66049df4c37b.mp3"
+    },
+    "sci-corexis-2026-tk-002": {
+      "prompt": "clips/id-ID/9428e3860c02.mp3",
+      "hint": "clips/id-ID/6f44d61873f4.mp3"
+    },
+    "sci-corexis-2026-tk-003": {
+      "prompt": "clips/id-ID/531b4cdd46c3.mp3",
+      "hint": "clips/id-ID/693e13acb5e1.mp3"
+    },
+    "sci-corexis-2026-tk-004": {
+      "prompt": "clips/id-ID/f81151139270.mp3",
+      "hint": "clips/id-ID/6b2ab6485305.mp3"
+    },
+    "sci-corexis-2026-tk-005": {
+      "prompt": "clips/id-ID/6137d149049d.mp3",
+      "hint": "clips/id-ID/d12cf37f4502.mp3"
+    },
+    "sci-corexis-2026-tk-006": {
+      "prompt": "clips/id-ID/508fa663dc6e.mp3",
+      "hint": "clips/id-ID/b49e1c69d3f1.mp3"
+    },
+    "sci-corexis-2026-tk-007": {
+      "prompt": "clips/id-ID/5929528f8a28.mp3",
+      "hint": "clips/id-ID/e0c53978a1e7.mp3"
+    },
+    "sci-corexis-2026-tk-008": {
+      "prompt": "clips/id-ID/a43f4213fa5c.mp3",
+      "hint": "clips/id-ID/71725f4a1c98.mp3"
+    },
+    "sci-corexis-2026-tk-009": {
+      "prompt": "clips/id-ID/cf4a9d1a5554.mp3",
+      "hint": "clips/id-ID/25869ae050b2.mp3"
+    },
+    "sci-corexis-2026-tk-010": {
+      "prompt": "clips/id-ID/35487517bde4.mp3",
+      "hint": "clips/id-ID/fb9dcc4809b5.mp3"
+    },
+    "sci-corexis-2026-tk-011": {
+      "prompt": "clips/id-ID/463ca507c395.mp3",
+      "hint": "clips/id-ID/2e0ca1e80b63.mp3"
+    },
+    "sci-corexis-2026-tk-012": {
+      "prompt": "clips/id-ID/507f4831fc5c.mp3",
+      "hint": "clips/id-ID/c06894c88bf6.mp3"
+    },
+    "sci-corexis-2026-tk-013": {
+      "prompt": "clips/id-ID/21669bbe7893.mp3",
+      "hint": "clips/id-ID/bc01a0c39793.mp3"
+    },
+    "sci-corexis-2026-tk-014": {
+      "prompt": "clips/id-ID/355649d5cde2.mp3",
+      "hint": "clips/id-ID/e3dacc505e57.mp3"
+    },
+    "sci-corexis-2026-tk-015": {
+      "prompt": "clips/id-ID/3915d3090ae1.mp3",
+      "hint": "clips/id-ID/114bdf5301f5.mp3"
+    },
+    "sci-corexis-2026-tk-016": {
+      "prompt": "clips/id-ID/76c3a9672381.mp3",
+      "hint": "clips/id-ID/a071f092fda9.mp3"
+    },
+    "sci-corexis-2026-tk-017": {
+      "prompt": "clips/id-ID/3eefef97face.mp3",
+      "hint": "clips/id-ID/90a8b89e9dab.mp3"
+    },
+    "sci-corexis-2026-tk-018": {
+      "prompt": "clips/id-ID/5c907de6b4cf.mp3",
+      "hint": "clips/id-ID/fec383033bb2.mp3"
+    },
+    "sci-corexis-2026-tk-019": {
+      "prompt": "clips/id-ID/17e36d2e3bac.mp3",
+      "hint": "clips/id-ID/4b523ecf6555.mp3"
+    },
+    "sci-corexis-2026-tk-020": {
+      "prompt": "clips/id-ID/b469e6f5c7b7.mp3",
+      "hint": "clips/id-ID/9908f69a347b.mp3"
+    },
+    "sci-corexis-2026-tk-021": {
+      "prompt": "clips/id-ID/eba2e802f422.mp3",
+      "hint": "clips/id-ID/1b61421b7504.mp3"
+    },
+    "sci-corexis-2026-tk-022": {
+      "prompt": "clips/id-ID/a0f22922249d.mp3",
+      "hint": "clips/id-ID/bf1462a7c4e0.mp3"
+    },
+    "sci-corexis-2026-tk-023": {
+      "prompt": "clips/id-ID/5c005c348884.mp3",
+      "hint": "clips/id-ID/8b9f4f21aede.mp3"
+    },
+    "sci-corexis-2026-tk-024": {
+      "prompt": "clips/id-ID/36588f9a46a4.mp3",
+      "hint": "clips/id-ID/b193dc25bd42.mp3"
+    },
+    "sci-corexis-2026-tk-025": {
+      "prompt": "clips/id-ID/2fd86215bbc9.mp3",
+      "hint": "clips/id-ID/d42afabf790a.mp3"
+    },
+    "sci-corexis-2026-tk-026": {
+      "prompt": "clips/id-ID/5118c6d6b419.mp3",
+      "hint": "clips/id-ID/b17a97094206.mp3"
+    },
+    "sci-kmsi-2025-tk-001": {
+      "prompt": "clips/id-ID/93a3c5af8d73.mp3",
+      "hint": "clips/id-ID/cd0dfa8bd78a.mp3"
+    },
+    "sci-kmsi-2025-tk-002": {
+      "prompt": "clips/id-ID/93a3c5af8d73.mp3",
+      "hint": "clips/id-ID/4b0cec259430.mp3"
+    },
+    "sci-kmsi-2025-tk-003": {
+      "prompt": "clips/id-ID/93a3c5af8d73.mp3",
+      "hint": "clips/id-ID/54208ee1790f.mp3"
+    },
+    "sci-kmsi-2025-tk-004": {
+      "prompt": "clips/id-ID/0eaf614cf38c.mp3",
+      "hint": "clips/id-ID/80da65df8dce.mp3"
+    },
+    "sci-kmsi-2025-tk-005": {
+      "prompt": "clips/id-ID/0eaf614cf38c.mp3",
+      "hint": "clips/id-ID/4e2649002565.mp3"
+    },
+    "sci-kmsi-2025-tk-006": {
+      "prompt": "clips/id-ID/d2ecbd7a3e78.mp3",
+      "hint": "clips/id-ID/2f96678a5ba7.mp3"
+    },
+    "sci-kmsi-2025-tk-007": {
+      "prompt": "clips/id-ID/02801b30a9c7.mp3",
+      "hint": "clips/id-ID/5be895321d98.mp3"
+    },
+    "sci-kmsi-2025-tk-008": {
+      "prompt": "clips/id-ID/b681d2885b3a.mp3",
+      "hint": "clips/id-ID/61faf02eeb81.mp3"
+    },
+    "sci-kmsi-2025-tk-009": {
+      "prompt": "clips/id-ID/4ad0bc3d1ed6.mp3",
+      "hint": "clips/id-ID/9fbfebbc551d.mp3"
+    },
+    "sci-kmsi-2025-tk-010": {
+      "prompt": "clips/id-ID/e5dc052181cc.mp3",
+      "hint": "clips/id-ID/af3f89470dc2.mp3"
+    },
+    "sci-kmsi-2025-tk-011": {
+      "prompt": "clips/id-ID/292f2fb5f05f.mp3",
+      "hint": "clips/id-ID/a1a738121d24.mp3"
+    },
+    "sci-kmsi-2025-tk-012": {
+      "prompt": "clips/id-ID/292f2fb5f05f.mp3",
+      "hint": "clips/id-ID/0f4219138ff8.mp3"
+    },
+    "sci-kmsi-2025-tk-013": {
+      "prompt": "clips/id-ID/292f2fb5f05f.mp3",
+      "hint": "clips/id-ID/68ef785a5b18.mp3"
+    },
+    "sci-kmsi-2025-tk-014": {
+      "prompt": "clips/id-ID/292f2fb5f05f.mp3",
+      "hint": "clips/id-ID/78337f5ca61e.mp3"
+    },
+    "sci-kmsi-2025-tk-015": {
+      "prompt": "clips/id-ID/292f2fb5f05f.mp3",
+      "hint": "clips/id-ID/a042b2ec2d8a.mp3"
+    },
+    "sci-kmsi-2025-tk-016": {
+      "prompt": "clips/id-ID/f9bc54fd28dd.mp3",
+      "hint": "clips/id-ID/ff39f7b7a759.mp3"
+    },
+    "sci-kmsi-2025-tk-017": {
+      "prompt": "clips/id-ID/f9bc54fd28dd.mp3",
+      "hint": "clips/id-ID/2b1270d21b0d.mp3"
+    },
+    "sci-kmsi-2025-tk-018": {
+      "prompt": "clips/id-ID/f9bc54fd28dd.mp3",
+      "hint": "clips/id-ID/8b80539c0ec3.mp3"
+    },
+    "sci-kmsi-2025-tk-019": {
+      "prompt": "clips/id-ID/d5bdcfd4b99f.mp3",
+      "hint": "clips/id-ID/039d8270ba50.mp3"
+    },
+    "sci-kmsi-2025-tk-020": {
+      "prompt": "clips/id-ID/250a3b65af8d.mp3",
+      "hint": "clips/id-ID/645f9c3deab6.mp3"
+    },
+    "sci-kmsi-2025-tk-021": {
+      "prompt": "clips/id-ID/e60e11023d2a.mp3",
+      "hint": "clips/id-ID/73cfbcb337da.mp3"
+    },
+    "sci-kmsi-2025-tk-022": {
+      "prompt": "clips/id-ID/cc6d8c29aad2.mp3",
+      "hint": "clips/id-ID/39d3b976d3d9.mp3"
+    },
+    "sci-kmsi-2025-tk-023": {
+      "prompt": "clips/id-ID/b2b2c6a4c816.mp3",
+      "hint": "clips/id-ID/be2923f8cd72.mp3"
+    },
+    "sci-kmsi-2025-tk-024": {
+      "prompt": "clips/id-ID/3404470b5382.mp3",
+      "hint": "clips/id-ID/9cf5ce650cea.mp3"
+    },
+    "sci-kmsi-2025-tk-025": {
+      "prompt": "clips/id-ID/5eb6b5f49834.mp3",
+      "hint": "clips/id-ID/6f3d7b2a6796.mp3"
+    },
+    "sci-kmsi-2025-tk-026": {
+      "prompt": "clips/id-ID/71fd901f8c89.mp3",
+      "hint": "clips/id-ID/c82b34f56ddf.mp3"
+    },
+    "sci-kmsi-2025-tk-027": {
+      "prompt": "clips/id-ID/3ba22a3f3520.mp3",
+      "hint": "clips/id-ID/fd26a60836eb.mp3"
+    },
+    "sci-kmsi-2025-tk-028": {
+      "prompt": "clips/id-ID/df3fcaab9ff6.mp3",
+      "hint": "clips/id-ID/2d5e10de9c65.mp3"
+    },
+    "sci-kmsi-2025-tk-029": {
+      "prompt": "clips/id-ID/bdcd3cba583a.mp3",
+      "hint": "clips/id-ID/6762426da7e6.mp3"
+    },
+    "sci-kmsi-2025-tk-030": {
+      "prompt": "clips/id-ID/5fb90213e563.mp3",
+      "hint": "clips/id-ID/94572da99639.mp3"
+    },
+    "sci-ycm-2026-tk-001": {
+      "prompt": "clips/id-ID/a56b4fc5eca3.mp3",
+      "hint": "clips/id-ID/1f58451eee04.mp3"
+    },
+    "sci-ycm-2026-tk-002": {
+      "prompt": "clips/id-ID/b182c13197da.mp3",
+      "hint": "clips/id-ID/775f3570be3e.mp3"
+    },
+    "sci-ycm-2026-tk-003": {
+      "prompt": "clips/id-ID/a6c3e0c802a6.mp3",
+      "hint": "clips/id-ID/e2a4f1c98d0b.mp3"
+    },
+    "sci-ycm-2026-tk-004": {
+      "prompt": "clips/id-ID/50ed042d77bd.mp3",
+      "hint": "clips/id-ID/8bd933a1aac2.mp3"
+    },
+    "sci-ycm-2026-tk-005": {
+      "prompt": "clips/id-ID/c75a6045f05a.mp3",
+      "hint": "clips/id-ID/a0bb1472853d.mp3"
+    },
+    "sci-ycm-2026-tk-006": {
+      "prompt": "clips/id-ID/4f75a07e2ae4.mp3",
+      "hint": "clips/id-ID/a5d4426f1f24.mp3"
+    },
+    "sci-ycm-2026-tk-007": {
+      "prompt": "clips/id-ID/4f75a07e2ae4.mp3",
+      "hint": "clips/id-ID/3b7fdb94a76c.mp3"
+    },
+    "sci-ycm-2026-tk-008": {
+      "prompt": "clips/id-ID/bd0d11889231.mp3",
+      "hint": "clips/id-ID/9b97493545af.mp3"
+    },
+    "sci-ycm-2026-tk-009": {
+      "prompt": "clips/id-ID/b5ff01822fd1.mp3",
+      "hint": "clips/id-ID/92efed3a197d.mp3"
+    },
+    "sci-ycm-2026-tk-010": {
+      "prompt": "clips/id-ID/a07254a519a9.mp3",
+      "hint": "clips/id-ID/6bb6a59843a8.mp3"
+    },
+    "sci-ycm-2026-tk-011": {
+      "prompt": "clips/id-ID/91920458e720.mp3",
+      "hint": "clips/id-ID/d726c10ca70c.mp3"
+    },
+    "sci-ycm-2026-tk-012": {
+      "prompt": "clips/id-ID/91920458e720.mp3",
+      "hint": "clips/id-ID/f500027da516.mp3"
+    },
+    "sci-ycm-2026-tk-013": {
+      "prompt": "clips/id-ID/91920458e720.mp3",
+      "hint": "clips/id-ID/6bbc1e535c85.mp3"
+    },
+    "sci-ycm-2026-tk-014": {
+      "prompt": "clips/id-ID/abbc2f4067ca.mp3",
+      "hint": "clips/id-ID/61139a04fbab.mp3"
+    },
+    "sci-ycm-2026-tk-015": {
+      "prompt": "clips/id-ID/97f24501129d.mp3",
+      "hint": "clips/id-ID/e6d7ec6ba111.mp3"
+    },
+    "sci-ycm-2026-tk-016": {
+      "prompt": "clips/id-ID/acd59495baa8.mp3",
+      "hint": "clips/id-ID/129dea1fb12a.mp3"
+    },
+    "sci-ycm-2026-tk-017": {
+      "prompt": "clips/id-ID/69337b8bb592.mp3",
+      "hint": "clips/id-ID/f24c795b5198.mp3"
+    },
+    "sci-ycm-2026-tk-018": {
+      "prompt": "clips/id-ID/346aaa7bed81.mp3",
+      "hint": "clips/id-ID/0223b58190d4.mp3"
+    },
+    "sci-ycm-2026-tk-019": {
+      "prompt": "clips/id-ID/9b4861a721e7.mp3",
+      "hint": "clips/id-ID/b6b9abe3886f.mp3"
+    },
+    "sci-ycm-2026-tk-020": {
+      "prompt": "clips/id-ID/3cdb50c5fe8e.mp3",
+      "hint": "clips/id-ID/18f717aef169.mp3"
+    },
+    "sci-ycm-2026-tk-021": {
+      "prompt": "clips/id-ID/fbc8de7a29c1.mp3",
+      "hint": "clips/id-ID/5f09af8bec5d.mp3"
+    },
+    "sci-ycm-2026-tk-022": {
+      "prompt": "clips/id-ID/0d934240e1f5.mp3",
+      "hint": "clips/id-ID/af0326c469cd.mp3"
+    },
+    "sci-ycm-2026-tk-023": {
+      "prompt": "clips/id-ID/777907d336a2.mp3",
+      "hint": "clips/id-ID/31b844f8831e.mp3"
+    },
+    "sci-ycm-2026-tk-024": {
+      "prompt": "clips/id-ID/bcda836c6a09.mp3",
+      "hint": "clips/id-ID/c8750e6e6e55.mp3"
+    },
+    "sci-ycm-2026-tk-025": {
+      "prompt": "clips/id-ID/6b3a6940a0bb.mp3",
+      "hint": "clips/id-ID/6866df0467cf.mp3"
+    },
+    "sci-ycm-2026-tk-026": {
+      "prompt": "clips/id-ID/59fcfa2b04ed.mp3",
+      "hint": "clips/id-ID/bb154dc26a42.mp3"
+    },
+    "sci-ycm-2026-tk-027": {
+      "prompt": "clips/id-ID/9f6c9c89908f.mp3",
+      "hint": "clips/id-ID/ab15657fb7e1.mp3"
+    },
+    "sci-ycm-2026-tk-028": {
+      "prompt": "clips/id-ID/7121e8c13f04.mp3",
+      "hint": "clips/id-ID/f2bb455e0191.mp3"
+    },
+    "sci-ycm-2026-tk-029": {
+      "prompt": "clips/id-ID/8bb4de858bcb.mp3",
+      "hint": "clips/id-ID/f69e6856376a.mp3"
+    },
+    "sci-ycm-2026-tk-030": {
+      "prompt": "clips/id-ID/019f6d27451f.mp3",
+      "hint": "clips/id-ID/6a06fce25dfc.mp3"
+    },
+    "science-koala-m-001": {
+      "prompt": "clips/en-US/6db4b18dbaa2.mp3",
+      "hint": "clips/id-ID/803326a9926d.mp3"
+    },
+    "science-koala-m-002": {
+      "prompt": "clips/en-US/9a77e3188715.mp3",
+      "hint": "clips/id-ID/674fa4812f09.mp3"
+    },
+    "science-koala-m-003": {
+      "prompt": "clips/en-US/2b0f8d7ba4fc.mp3",
+      "hint": "clips/id-ID/31ba4ccc9ced.mp3"
+    },
+    "science-koala-m-004": {
+      "prompt": "clips/en-US/57fa0de7ced7.mp3",
+      "hint": "clips/id-ID/8aafbeaf75c1.mp3"
+    },
+    "science-koala-m-005": {
+      "prompt": "clips/en-US/31da63118609.mp3",
+      "hint": "clips/id-ID/de5dc5ecaa75.mp3"
+    },
+    "science-koala-m-006": {
+      "prompt": "clips/en-US/d7eed9fedb48.mp3",
+      "hint": "clips/id-ID/277914c7903e.mp3"
+    },
+    "science-koala-m-007": {
+      "prompt": "clips/en-US/15a58edff371.mp3",
+      "hint": "clips/id-ID/90e3a7cb39c1.mp3"
+    },
+    "science-koala-m-008": {
+      "prompt": "clips/en-US/2852d43568de.mp3",
+      "hint": "clips/id-ID/8853dc0a413a.mp3"
+    },
+    "science-koala-m-009": {
+      "prompt": "clips/en-US/845458a1d737.mp3",
+      "hint": "clips/id-ID/354d49dd968b.mp3"
+    },
+    "science-koala-m-010": {
+      "prompt": "clips/en-US/1e7b35fe7ed9.mp3",
+      "hint": "clips/id-ID/d27333b65ef1.mp3"
+    },
+    "science-koala-m-011": {
+      "prompt": "clips/en-US/dd35406cc6d9.mp3",
+      "hint": "clips/id-ID/853b58edc033.mp3"
+    },
+    "science-koala-m-012": {
+      "prompt": "clips/en-US/885d939a1bd7.mp3",
+      "hint": "clips/id-ID/3f0dade0f8d4.mp3"
+    },
+    "science-koala-m-013": {
+      "prompt": "clips/en-US/db904e974a4f.mp3",
+      "hint": "clips/id-ID/82fc7f8f50e2.mp3"
+    },
+    "science-koala-m-014": {
+      "prompt": "clips/en-US/2b3170598efd.mp3",
+      "hint": "clips/id-ID/92ac31ef1fc3.mp3"
+    },
+    "science-koala-m-015": {
+      "prompt": "clips/en-US/3305f8d6c500.mp3",
+      "hint": "clips/id-ID/ce2c4d2a87a6.mp3"
+    },
+    "science-koala-m-016": {
+      "prompt": "clips/en-US/75f39b23e4dd.mp3",
+      "hint": "clips/id-ID/b06a4032797e.mp3"
+    },
+    "science-koala-m-017": {
+      "prompt": "clips/en-US/2c9d6394ac88.mp3",
+      "hint": "clips/id-ID/3210eeafa521.mp3"
+    },
+    "science-koala-m-018": {
+      "prompt": "clips/en-US/6c6384a41031.mp3",
+      "hint": "clips/id-ID/16ed0fe1862b.mp3"
+    },
+    "science-koala-m-019": {
+      "prompt": "clips/en-US/c15bf86a7862.mp3",
+      "hint": "clips/id-ID/7a16d50f5f73.mp3"
+    },
+    "science-koala-m-020": {
+      "prompt": "clips/en-US/2dcf4080ba35.mp3",
+      "hint": "clips/id-ID/5ae7c18f67bb.mp3"
+    },
+    "science-koala-m-021": {
+      "prompt": "clips/en-US/8d94703acc1f.mp3",
+      "hint": "clips/id-ID/1079c33ea2ac.mp3"
+    },
+    "science-koala-m-022": {
+      "prompt": "clips/en-US/a83a6b7c155c.mp3",
+      "hint": "clips/id-ID/dd566317c841.mp3"
+    },
+    "science-koala-m-023": {
+      "prompt": "clips/en-US/299af3518409.mp3",
+      "hint": "clips/id-ID/365aeafbe4e1.mp3"
+    },
+    "science-koala-m-024": {
+      "prompt": "clips/en-US/e9a8188a5253.mp3",
+      "hint": "clips/id-ID/56d359c0d57b.mp3"
+    },
+    "science-koala-m-025": {
+      "prompt": "clips/en-US/6c11058806bb.mp3",
+      "hint": "clips/id-ID/e56a75b97a62.mp3"
+    },
+    "science-koala-p-001": {
+      "prompt": "clips/en-US/a4be86941bc7.mp3",
+      "hint": "clips/id-ID/eeaa4f152408.mp3"
+    },
+    "science-koala-p-002": {
+      "prompt": "clips/en-US/49d509bfa99e.mp3",
+      "hint": "clips/id-ID/20b0cd53732c.mp3"
+    },
+    "science-koala-p-003": {
+      "prompt": "clips/en-US/d784d65223cf.mp3",
+      "hint": "clips/id-ID/c1dad09029d1.mp3"
+    },
+    "science-koala-p-004": {
+      "prompt": "clips/en-US/e439184e101c.mp3",
+      "hint": "clips/id-ID/f817ed8347bd.mp3"
+    },
+    "science-koala-p-005": {
+      "prompt": "clips/en-US/1d63c69733f2.mp3",
+      "hint": "clips/id-ID/20e0914d1d77.mp3"
+    },
+    "science-koala-p-006": {
+      "prompt": "clips/en-US/29fa289182a9.mp3",
+      "hint": "clips/id-ID/ffd320db3255.mp3"
+    },
+    "science-koala-p-007": {
+      "prompt": "clips/en-US/a0773996e802.mp3",
+      "hint": "clips/id-ID/495b99be9685.mp3"
+    },
+    "science-koala-p-008": {
+      "prompt": "clips/en-US/64f4f0bc876a.mp3",
+      "hint": "clips/id-ID/155cbb78944d.mp3"
+    },
+    "science-koala-p-009": {
+      "prompt": "clips/en-US/8f99be2ca387.mp3",
+      "hint": "clips/id-ID/432f0f96da6a.mp3"
+    },
+    "science-koala-p-010": {
+      "prompt": "clips/en-US/8a621ab37662.mp3",
+      "hint": "clips/id-ID/19f9ce9dda27.mp3"
+    },
+    "science-koala-p-011": {
+      "prompt": "clips/en-US/689ffceddc58.mp3",
+      "hint": "clips/id-ID/e8eec5cb602a.mp3"
+    },
+    "science-koala-p-012": {
+      "prompt": "clips/en-US/e15c09eacc98.mp3",
+      "hint": "clips/id-ID/9871d9ab4eaf.mp3"
+    },
+    "science-koala-p-013": {
+      "prompt": "clips/en-US/ccf394478676.mp3",
+      "hint": "clips/id-ID/d3ad9fd8700d.mp3"
+    },
+    "science-koala-p-014": {
+      "prompt": "clips/en-US/73344621c27e.mp3",
+      "hint": "clips/id-ID/67d811f0bec9.mp3"
+    },
+    "science-koala-p-015": {
+      "prompt": "clips/en-US/d3db65b8066b.mp3",
+      "hint": "clips/id-ID/0c40f183591d.mp3"
+    },
+    "science-koala-p-016": {
+      "prompt": "clips/en-US/1cfcddce9151.mp3",
+      "hint": "clips/id-ID/5fb467912a76.mp3"
+    },
+    "science-koala-p-017": {
+      "prompt": "clips/en-US/a33549aa21c9.mp3",
+      "hint": "clips/id-ID/fab99ffb16a6.mp3"
+    },
+    "science-koala-p-018": {
+      "prompt": "clips/en-US/ebf49d164d1f.mp3",
+      "hint": "clips/id-ID/827542c43bf0.mp3"
+    },
+    "science-koala-p-019": {
+      "prompt": "clips/en-US/1ee4f822a133.mp3",
+      "hint": "clips/id-ID/bc39f6acb4a0.mp3"
+    },
+    "science-koala-p-020": {
+      "prompt": "clips/en-US/0a03d31b2588.mp3",
+      "hint": "clips/id-ID/40da77d0243d.mp3"
+    },
+    "science-koala-p-021": {
+      "prompt": "clips/en-US/ccc4d6f16b8c.mp3",
+      "hint": "clips/id-ID/741722df4827.mp3"
+    },
+    "science-koala-p-022": {
+      "prompt": "clips/en-US/5ee74ba06967.mp3",
+      "hint": "clips/id-ID/7a805ee33ed4.mp3"
+    },
+    "science-koala-p-023": {
+      "prompt": "clips/en-US/7c9fddd56604.mp3",
+      "hint": "clips/id-ID/3cc0d7d54a01.mp3"
+    },
+    "science-koala-p-024": {
+      "prompt": "clips/en-US/09fde62a597a.mp3",
+      "hint": "clips/id-ID/3c63de97d613.mp3"
+    },
+    "science-koala-p-025": {
+      "prompt": "clips/en-US/5f53e143fe8c.mp3",
+      "hint": "clips/id-ID/3c31a40dbecb.mp3"
     }
   }
 }

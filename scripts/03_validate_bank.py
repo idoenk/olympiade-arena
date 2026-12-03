@@ -388,20 +388,20 @@ def validate_shard_data(
 def validate_audio_manifest(
     seen_ids: set[str],
     errors: list[str],
-) -> tuple[int, int]:
+) -> tuple[int, int, int]:
     if not AUDIO_MANIFEST_PATH.exists():
-        return 0, 0
+        return 0, 0, 0
 
     label = str(AUDIO_MANIFEST_PATH.relative_to(ROOT))
     try:
         manifest = json.loads(AUDIO_MANIFEST_PATH.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
         errors.append(f"{label}: invalid JSON ({exc})")
-        return 0, 0
+        return 0, 0, 0
 
     if not isinstance(manifest, dict):
         errors.append(f"{label}: top-level JSON must be an object")
-        return 0, 0
+        return 0, 0, 0
 
     if manifest.get("schemaVersion") != "1.0":
         errors.append(f"{label}: schemaVersion must be '1.0'")
@@ -409,10 +409,34 @@ def validate_audio_manifest(
     entries = manifest.get("entries")
     if not isinstance(entries, dict):
         errors.append(f"{label}: 'entries' must be an object")
-        return 0, 0
+        return 0, 0, 0
 
     audio_root_resolved = AUDIO_DIR.resolve()
     checked_clips: set[str] = set()
+
+    def validate_clip_ref(ctx: str, rel_path: Any) -> None:
+        if (
+            not isinstance(rel_path, str)
+            or not rel_path.startswith("clips/")
+            or not rel_path.endswith(".mp3")
+        ):
+            errors.append(f"{ctx}: clip path must match 'clips/*.mp3' (got {rel_path!r})")
+            return
+
+        clip_path = (AUDIO_DIR / rel_path).resolve()
+        try:
+            clip_path.relative_to(audio_root_resolved)
+        except ValueError:
+            errors.append(f"{ctx}: clip path escapes audio dir: {rel_path}")
+            return
+
+        if not clip_path.is_file():
+            errors.append(f"{ctx}: missing audio clip {rel_path}")
+            return
+        if clip_path.stat().st_size == 0:
+            errors.append(f"{ctx}: empty audio clip {rel_path}")
+            return
+        checked_clips.add(rel_path)
 
     for qid, mapping in entries.items():
         if qid not in seen_ids:
@@ -429,41 +453,42 @@ def validate_audio_manifest(
                     f"(expected one of {sorted(VALID_AUDIO_FIELDS)})"
                 )
                 continue
-            if (
-                not isinstance(rel_path, str)
-                or not rel_path.startswith("clips/")
-                or not rel_path.endswith(".mp3")
-            ):
-                errors.append(
-                    f"{label}({qid}).{field_name}: clip path must match 'clips/*.mp3' (got {rel_path!r})"
-                )
-                continue
+            validate_clip_ref(f"{label}({qid}).{field_name}", rel_path)
 
-            clip_path = (AUDIO_DIR / rel_path).resolve()
-            try:
-                clip_path.relative_to(audio_root_resolved)
-            except ValueError:
-                errors.append(f"{label}({qid}).{field_name}: clip path escapes audio dir: {rel_path}")
-                continue
-
-            if not clip_path.is_file():
-                errors.append(f"{label}({qid}).{field_name}: missing audio clip {rel_path}")
-                continue
-            if clip_path.stat().st_size == 0:
-                errors.append(f"{label}({qid}).{field_name}: empty audio clip {rel_path}")
-                continue
-            checked_clips.add(rel_path)
+    feedback_count = 0
+    if "feedback" in manifest and manifest["feedback"] is not None:
+        feedback = manifest["feedback"]
+        if not isinstance(feedback, dict):
+            errors.append(f"{label}: 'feedback' must be an object")
+        else:
+            for lang, mapping in feedback.items():
+                if lang not in VALID_LANGS:
+                    errors.append(f"{label}.feedback: unsupported lang {lang!r}")
+                    continue
+                if not isinstance(mapping, dict) or not mapping:
+                    errors.append(f"{label}.feedback[{lang}]: must be a non-empty object")
+                    continue
+                for text_key, rel_path in mapping.items():
+                    if not isinstance(text_key, str) or not text_key.strip():
+                        errors.append(f"{label}.feedback[{lang}]: preset text key must be non-empty")
+                        continue
+                    feedback_count += 1
+                    validate_clip_ref(f"{label}.feedback[{lang}][{text_key!r}]", rel_path)
 
     if "questionCount" in manifest and manifest["questionCount"] != len(entries):
         errors.append(
             f"{label}: questionCount ({manifest['questionCount']}) does not match entries ({len(entries)})"
+        )
+    if "feedbackCount" in manifest and manifest["feedbackCount"] != feedback_count:
+        errors.append(
+            f"{label}: feedbackCount ({manifest['feedbackCount']}) does not match feedback entries ({feedback_count})"
         )
     if "clipCount" in manifest and manifest["clipCount"] != len(checked_clips):
         errors.append(
             f"{label}: clipCount ({manifest['clipCount']}) does not match unique clips ({len(checked_clips)})"
         )
 
-    return len(entries), len(checked_clips)
+    return len(entries), feedback_count, len(checked_clips)
 
 
 def merge_staging_files(merge_paths: list[Path]) -> None:
@@ -597,7 +622,7 @@ def main() -> int:
         validate_shard_data(data, label, seen_ids, checked_assets, errors, warnings)
         records.append((shard_file, data))
 
-    audio_q_count, audio_clip_count = validate_audio_manifest(seen_ids, errors)
+    audio_q_count, audio_fb_count, audio_clip_count = validate_audio_manifest(seen_ids, errors)
 
     for w in warnings:
         print(f"WARNING: {w}")
@@ -625,11 +650,12 @@ def main() -> int:
     else:
         index_path.write_text(index_text, encoding="utf-8")
 
-    audio_summary = (
-        f", {audio_q_count} audio-enabled question(s) ({audio_clip_count} unique clip(s))"
-        if audio_q_count > 0
-        else ""
-    )
+    audio_summary = ""
+    if audio_q_count > 0 or audio_fb_count > 0:
+        fb_part = f", {audio_fb_count} feedback preset(s)" if audio_fb_count > 0 else ""
+        audio_summary = (
+            f", {audio_q_count} audio-enabled question(s){fb_part} ({audio_clip_count} unique clip(s))"
+        )
     print(
         f"Validation PASSED: {index_obj['totalQuestions']} questions across "
         f"{index_obj['totalShards']} shard(s), {len(checked_assets)} unique diagram(s)"

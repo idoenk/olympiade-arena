@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Stage 5: Generate phased pre-generated Neural TTS MP3 clips and audio manifest.
 
-Synthesizes question prompts (prompt.ttsText), hints (hint), and story passages
-(prompt.passage.ttsText / text) via edge-tts, transcodes to mono 24 kbps CBR MP3
+Synthesizes question prompts (prompt.ttsText), hints (hint), story passages
+(prompt.passage.ttsText / text), and feedback presets (SPEECH_PRESETS in
+public/core/audio-engine.js) via edge-tts, transcodes to mono 24 kbps CBR MP3
 using ffmpeg, deduplicates clips by content hash, and updates
 public/assets/audio/manifest.json incrementally without touching shard JSONs.
 """
@@ -14,6 +15,8 @@ import asyncio
 import hashlib
 import json
 import os
+import random
+import re
 import shutil
 import subprocess
 import sys
@@ -25,15 +28,19 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_DIR = ROOT / "public"
 DATA_DIR = PUBLIC_DIR / "data"
+AUDIO_ENGINE_PATH = PUBLIC_DIR / "core" / "audio-engine.js"
 AUDIO_DIR = PUBLIC_DIR / "assets" / "audio"
 CLIPS_DIR = AUDIO_DIR / "clips"
 MANIFEST_PATH = AUDIO_DIR / "manifest.json"
 
 VALID_SUBJECTS = {"math", "science", "english"}
+VALID_LANGS = {"id-ID", "en-US"}
 VALID_FIELDS = ("prompt", "hint", "passage")
 DEFAULT_TTS_RATE = "+0%"
 DEFAULT_BITRATE = "24k"
 DEFAULT_SAMPLE_RATE = "24000"
+DEFAULT_CONCURRENCY = 2
+DEFAULT_DELAY_SEC = 0.4
 
 VOICES: dict[str, str] = {
     "id-ID": "id-ID-GadisNeural",
@@ -65,6 +72,61 @@ def build_clip_spec(text: str, lang: str, bitrate: str, tts_rate: str) -> ClipSp
     digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:12]
     rel_path = f"clips/{resolved_lang}/{digest}.mp3"
     return ClipSpec(rel_path=rel_path, lang=resolved_lang, voice=voice, text=cleaned)
+
+
+def _extract_balanced_block(source: str, open_idx: int) -> str:
+    depth = 0
+    in_str: str | None = None
+    escaped = False
+    for idx in range(open_idx, len(source)):
+        ch = source[idx]
+        if in_str:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == in_str:
+                in_str = None
+            continue
+        if ch in ('"', "'"):
+            in_str = ch
+        elif ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+            if depth == 0:
+                return source[open_idx : idx + 1]
+    raise ValueError("Unbalanced braces while parsing SPEECH_PRESETS")
+
+
+def extract_feedback_presets(
+    bitrate: str,
+    tts_rate: str,
+    audio_engine_path: Path = AUDIO_ENGINE_PATH,
+) -> dict[str, dict[str, ClipSpec]]:
+    """Parse SPEECH_PRESETS directly from public/core/audio-engine.js as single source of truth."""
+    source = audio_engine_path.read_text(encoding="utf-8")
+    anchor = re.search(r"export\s+const\s+SPEECH_PRESETS\s*=\s*\{", source)
+    if not anchor:
+        raise ValueError(f"Could not locate SPEECH_PRESETS in {audio_engine_path}")
+
+    block = _extract_balanced_block(source, anchor.end() - 1)
+    result: dict[str, dict[str, ClipSpec]] = {}
+
+    for lang_match in re.finditer(r'["\'](id-ID|en-US)["\']\s*:\s*\{', block):
+        lang = lang_match.group(1)
+        lang_block = _extract_balanced_block(block, lang_match.end() - 1)
+        lang_specs: dict[str, ClipSpec] = {}
+        for text_match in re.finditer(r'text\s*:\s*"((?:[^"\\]|\\.)*)"', lang_block):
+            raw_text = json.loads(f'"{text_match.group(1)}"')
+            if isinstance(raw_text, str) and raw_text.strip():
+                lang_specs[raw_text] = build_clip_spec(raw_text, lang, bitrate, tts_rate)
+        if lang_specs:
+            result[lang] = lang_specs
+
+    if not result:
+        raise ValueError(f"No SPEECH_PRESETS entries found in {audio_engine_path}")
+    return result
 
 
 def load_all_shards() -> list[tuple[Path, dict[str, Any]]]:
@@ -136,24 +198,41 @@ def extract_question_clips(
     return specs
 
 
-def load_existing_manifest() -> dict[str, dict[str, str]]:
+def load_existing_manifest() -> tuple[dict[str, dict[str, str]], dict[str, dict[str, str]]]:
     if not MANIFEST_PATH.is_file():
-        return {}
+        return {}, {}
     raw = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+
+    cleaned_entries: dict[str, dict[str, str]] = {}
     entries = raw.get("entries")
-    if not isinstance(entries, dict):
-        return {}
-    cleaned: dict[str, dict[str, str]] = {}
-    for qid, mapping in entries.items():
-        if isinstance(qid, str) and isinstance(mapping, dict):
-            valid_map = {
-                k: v
-                for k, v in mapping.items()
-                if k in VALID_FIELDS and isinstance(v, str) and v.startswith("clips/")
-            }
-            if valid_map:
-                cleaned[qid] = valid_map
-    return cleaned
+    if isinstance(entries, dict):
+        for qid, mapping in entries.items():
+            if isinstance(qid, str) and isinstance(mapping, dict):
+                valid_map = {
+                    k: v
+                    for k, v in mapping.items()
+                    if k in VALID_FIELDS and isinstance(v, str) and v.startswith("clips/")
+                }
+                if valid_map:
+                    cleaned_entries[qid] = valid_map
+
+    cleaned_feedback: dict[str, dict[str, str]] = {}
+    feedback = raw.get("feedback")
+    if isinstance(feedback, dict):
+        for lang, mapping in feedback.items():
+            if lang in VALID_LANGS and isinstance(mapping, dict):
+                valid_map = {
+                    k: v
+                    for k, v in mapping.items()
+                    if isinstance(k, str)
+                    and k.strip()
+                    and isinstance(v, str)
+                    and v.startswith("clips/")
+                }
+                if valid_map:
+                    cleaned_feedback[lang] = valid_map
+
+    return cleaned_entries, cleaned_feedback
 
 
 def transcode_to_mono_mp3(src_path: Path, dst_path: Path, bitrate: str) -> None:
@@ -188,7 +267,8 @@ async def synthesize_clip(
     tts_rate: str,
     sem: asyncio.Semaphore,
     edge_tts_mod: Any,
-    max_retries: int = 3,
+    delay_sec: float = DEFAULT_DELAY_SEC,
+    max_retries: int = 5,
 ) -> Path:
     out_path = AUDIO_DIR / spec.rel_path
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -223,11 +303,19 @@ async def synthesize_clip(
 
                 os.replace(tmp_mp3, out_path)
                 tmp_mp3 = None
+                if delay_sec > 0:
+                    await asyncio.sleep(delay_sec * random.uniform(0.75, 1.35))
                 return out_path
             except Exception as exc:
                 last_err = exc
                 if attempt + 1 < max_retries:
-                    await asyncio.sleep(1.5 * (2**attempt))
+                    backoff = (2.0 * (2**attempt)) * random.uniform(0.85, 1.25)
+                    print(
+                        f"  [retry {attempt + 1}/{max_retries - 1}] {spec.rel_path} "
+                        f"after {backoff:.1f}s ({type(exc).__name__}: {exc})",
+                        flush=True,
+                    )
+                    await asyncio.sleep(backoff)
             finally:
                 for tmp in (tmp_raw, tmp_mp3):
                     if tmp is not None and tmp.exists():
@@ -251,18 +339,32 @@ def prune_orphan_clips(referenced_rel_paths: set[str]) -> int:
     return removed
 
 
-def write_manifest(entries: dict[str, dict[str, str]], bitrate: str) -> dict[str, Any]:
+def write_manifest(
+    entries: dict[str, dict[str, str]],
+    feedback: dict[str, dict[str, str]],
+    bitrate: str,
+) -> dict[str, Any]:
     ordered_entries = {
         qid: {k: entries[qid][k] for k in VALID_FIELDS if k in entries[qid]}
         for qid in sorted(entries)
         if entries[qid]
     }
+    ordered_feedback = {
+        lang: {k: feedback[lang][k] for k in sorted(feedback[lang])}
+        for lang in sorted(feedback)
+        if feedback[lang]
+    }
     unique_clips = {
         rel_path
         for mapping in ordered_entries.values()
         for rel_path in mapping.values()
+    } | {
+        rel_path
+        for mapping in ordered_feedback.values()
+        for rel_path in mapping.values()
     }
-    manifest = {
+    feedback_count = sum(len(mapping) for mapping in ordered_feedback.values())
+    manifest: dict[str, Any] = {
         "schemaVersion": "1.0",
         "format": "mp3",
         "bitrate": bitrate,
@@ -270,6 +372,8 @@ def write_manifest(entries: dict[str, dict[str, str]], bitrate: str) -> dict[str
         "voices": dict(sorted(VOICES.items())),
         "clipCount": len(unique_clips),
         "questionCount": len(ordered_entries),
+        "feedbackCount": feedback_count,
+        "feedback": ordered_feedback,
         "entries": ordered_entries,
     }
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
@@ -285,6 +389,7 @@ async def run_generation(
     bitrate: str,
     tts_rate: str,
     concurrency: int,
+    delay_sec: float,
 ) -> None:
     try:
         import edge_tts  # type: ignore[import-not-found]
@@ -303,10 +408,10 @@ async def run_generation(
 
     async def worker(spec: ClipSpec) -> None:
         nonlocal completed
-        await synthesize_clip(spec, bitrate, tts_rate, sem, edge_tts)
+        await synthesize_clip(spec, bitrate, tts_rate, sem, edge_tts, delay_sec=delay_sec)
         completed += 1
-        if completed == total or completed % 10 == 0:
-            print(f"  [{completed}/{total}] generated {spec.rel_path}")
+        if completed == total or completed % 15 == 0:
+            print(f"  [{completed}/{total}] generated {spec.rel_path}", flush=True)
 
     await asyncio.gather(*(worker(spec) for spec in missing_specs))
 
@@ -335,9 +440,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Filter by subject(s)",
     )
     parser.add_argument(
+        "--feedback",
+        action="store_true",
+        help="Synthesize SPEECH_PRESETS feedback clips from public/core/audio-engine.js",
+    )
+    parser.add_argument(
         "--all",
         action="store_true",
-        help="Process all shards across all subjects",
+        help="Process all shards across all subjects plus SPEECH_PRESETS feedback clips",
     )
     parser.add_argument(
         "--fields",
@@ -359,8 +469,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--concurrency",
         type=int,
-        default=4,
-        help="Maximum concurrent edge-tts synthesis jobs (default: 4)",
+        default=DEFAULT_CONCURRENCY,
+        help=f"Maximum concurrent edge-tts synthesis jobs (default: {DEFAULT_CONCURRENCY})",
+    )
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=DEFAULT_DELAY_SEC,
+        help=f"Base per-worker pacing delay in seconds between clips (default: {DEFAULT_DELAY_SEC})",
     )
     parser.add_argument(
         "--force",
@@ -382,9 +498,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    if not (args.all or args.shard or args.grade_band or args.subject):
+    has_shard_selector = bool(args.all or args.shard or args.grade_band or args.subject)
+    include_feedback = bool(args.feedback or args.all)
+
+    if not has_shard_selector and not include_feedback:
         print(
-            "ERROR: Specify at least one selector (--shard, --grade-band, --subject, or --all).",
+            "ERROR: Specify at least one selector (--shard, --grade-band, --subject, --feedback, or --all).",
             file=sys.stderr,
         )
         return 2
@@ -397,21 +516,25 @@ def main(argv: list[str] | None = None) -> int:
         if isinstance(q.get("id"), str)
     }
 
-    selected = filter_shards(
-        all_records,
-        subjects=set(args.subject),
-        grade_bands=set(args.grade_band),
-        shards=set(args.shard),
-        select_all=args.all,
-    )
-    if not selected:
-        print("ERROR: No shards matched the given filter(s).", file=sys.stderr)
-        return 1
+    selected: list[tuple[Path, dict[str, Any]]] = []
+    if has_shard_selector:
+        selected = filter_shards(
+            all_records,
+            subjects=set(args.subject),
+            grade_bands=set(args.grade_band),
+            shards=set(args.shard),
+            select_all=args.all,
+        )
+        if not selected:
+            print("ERROR: No shards matched the given filter(s).", file=sys.stderr)
+            return 1
 
     fields = set(args.fields)
     unique_specs: dict[str, ClipSpec] = {}
     new_entries: dict[str, dict[str, str]] = {}
+    new_feedback: dict[str, dict[str, str]] = {}
     field_totals = {f: 0 for f in VALID_FIELDS}
+    feedback_total = 0
 
     for _, data in selected:
         for q in data.get("questions", []):
@@ -426,6 +549,16 @@ def main(argv: list[str] | None = None) -> int:
                 q_entry[field_name] = spec.rel_path
             new_entries[qid] = q_entry
 
+    if include_feedback:
+        feedback_specs = extract_feedback_presets(args.bitrate, args.rate)
+        for lang, text_map in feedback_specs.items():
+            lang_out: dict[str, str] = {}
+            for text, spec in text_map.items():
+                feedback_total += 1
+                unique_specs[spec.rel_path] = spec
+                lang_out[text] = spec.rel_path
+            new_feedback[lang] = lang_out
+
     to_generate: list[ClipSpec] = []
     skipped_existing = 0
     for rel_path, spec in sorted(unique_specs.items()):
@@ -435,15 +568,20 @@ def main(argv: list[str] | None = None) -> int:
         else:
             to_generate.append(spec)
 
-    shard_labels = [f"{d['subject']}/{d['shardId']} ({len(d['questions'])})" for _, d in selected]
-    print(f"Selected {len(selected)} shard(s): {', '.join(shard_labels)}")
-    print(
-        f"Questions: {len(new_entries)} | Field refs: prompt={field_totals['prompt']}, "
-        f"hint={field_totals['hint']}, passage={field_totals['passage']}"
-    )
+    if selected:
+        shard_labels = [f"{d['subject']}/{d['shardId']} ({len(d['questions'])})" for _, d in selected]
+        print(f"Selected {len(selected)} shard(s): {', '.join(shard_labels)}")
+        print(
+            f"Questions: {len(new_entries)} | Field refs: prompt={field_totals['prompt']}, "
+            f"hint={field_totals['hint']}, passage={field_totals['passage']}"
+        )
+    if include_feedback:
+        print(f"Feedback presets: {feedback_total} across {len(new_feedback)} locale(s)")
     print(
         f"Unique clips: {len(unique_specs)} (to generate: {len(to_generate)}, "
-        f"already cached: {skipped_existing}) @ mono {args.bitrate} MP3"
+        f"already cached: {skipped_existing}) @ mono {args.bitrate} MP3 "
+        f"[concurrency={args.concurrency}, delay={args.delay}s]",
+        flush=True,
     )
 
     if args.dry_run:
@@ -452,14 +590,17 @@ def main(argv: list[str] | None = None) -> int:
 
     if to_generate:
         try:
-            asyncio.run(run_generation(to_generate, args.bitrate, args.rate, args.concurrency))
+            asyncio.run(
+                run_generation(to_generate, args.bitrate, args.rate, args.concurrency, args.delay)
+            )
         except Exception as exc:
             print(f"ERROR: {exc}", file=sys.stderr)
             return 1
 
+    existing_entries, existing_feedback = load_existing_manifest()
     merged_entries = {
         qid: mapping
-        for qid, mapping in load_existing_manifest().items()
+        for qid, mapping in existing_entries.items()
         if qid in all_question_ids
     }
     for qid, mapping in new_entries.items():
@@ -467,7 +608,11 @@ def main(argv: list[str] | None = None) -> int:
         current.update(mapping)
         merged_entries[qid] = current
 
-    manifest = write_manifest(merged_entries, args.bitrate)
+    merged_feedback = {lang: dict(mapping) for lang, mapping in existing_feedback.items()}
+    for lang, mapping in new_feedback.items():
+        merged_feedback[lang] = dict(mapping)
+
+    manifest = write_manifest(merged_entries, merged_feedback, args.bitrate)
 
     pruned = 0
     if args.prune:
@@ -475,14 +620,20 @@ def main(argv: list[str] | None = None) -> int:
             rel_path
             for mapping in manifest["entries"].values()
             for rel_path in mapping.values()
+        } | {
+            rel_path
+            for mapping in manifest["feedback"].values()
+            for rel_path in mapping.values()
         }
         pruned = prune_orphan_clips(referenced)
 
     print(
         f"Done! Manifest updated: {manifest['questionCount']} question(s), "
+        f"{manifest['feedbackCount']} feedback preset(s), "
         f"{manifest['clipCount']} unique clip(s)"
         + (f", pruned {pruned} orphan clip(s)" if args.prune else "")
-        + f" -> {MANIFEST_PATH.relative_to(ROOT)}"
+        + f" -> {MANIFEST_PATH.relative_to(ROOT)}",
+        flush=True,
     )
     return 0
 
