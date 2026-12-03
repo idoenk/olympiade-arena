@@ -175,7 +175,6 @@ dialog.oa-dialog::backdrop {
 }
 
 dialog.oa-dialog h3 {
-  margin: 0 0 20px;
   font-size: clamp(22px, 4vw, 28px);
   color: var(--oa-gold);
   text-align: center;
@@ -189,6 +188,11 @@ dialog.oa-dialog .oa-gh {
   background: rgba(255, 255, 255, 0.15);
   color: #ffffff;
   border-color: rgba(255, 255, 255, 0.22);
+}
+
+dialog.oa-dialog .oa-gh:disabled {
+  opacity: .4;
+  pointer-events: none;
 }
 
 dialog.oa-dialog .oa-alt.oa-alt-gh {
@@ -489,6 +493,11 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   opacity: 0.65;
 }
 
+.speed-modes.is-muted .speed-pill-select,
+.speed-modes.is-muted .speed-pill-test {
+  pointer-events: none;
+}
+
 @media (max-width: 420px) {
   .speed-modes {
     grid-template-columns: 1fr;
@@ -595,7 +604,6 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 .speed-pill-test:disabled {
   opacity: 0.4;
-  cursor: not-allowed;
 }
 
 .settings-actions {
