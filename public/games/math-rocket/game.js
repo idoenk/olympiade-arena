@@ -2,7 +2,7 @@ import { ProgressStore } from "../../core/progress-store.js";
 import { AudioEngine } from "../../core/audio-engine.js";
 import { mountAudioMenu } from "../../core/audio-menu.js";
 import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
-import { QuizSession, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
+import { QuizSession, TimerPool, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
 import { mountResultDialog } from "../../core/result-dialog.js";
 import { mountSettingsDialog } from "../../core/settings-dialog.js";
@@ -19,6 +19,38 @@ let mathShards = [];
 let currentShardMeta = null;
 let session = null;
 let navToken = 0;
+const fxTimers = new TimerPool();
+let bubbleTimerId = null;
+
+function clearStageFx() {
+  fxTimers.clear();
+  bubbleTimerId = null;
+  $("foeSay")?.classList.remove("on");
+  $("heroSprite")?.classList.remove("hop");
+  $("foeSprite")?.classList.remove("hit");
+  $("beamFx")?.classList.remove("fire");
+}
+
+function showMapError(message) {
+  const grid = $("shardGrid");
+  if (!grid) return;
+  let notice = grid.parentElement?.querySelector(".oa-map-error");
+  if (!notice) {
+    notice = document.createElement("p");
+    notice.className = "oa-map-error";
+    notice.setAttribute("role", "alert");
+    notice.style.cssText =
+      "margin:0;padding:10px 16px;border-radius:14px;background:rgba(225,29,72,0.22);border:1.5px solid #fb7185;color:#ffe4e6;font-weight:700;text-align:center;";
+    grid.insertAdjacentElement("beforebegin", notice);
+  }
+  notice.textContent = message;
+  notice.hidden = false;
+}
+
+function clearMapError() {
+  const notice = $("shardGrid")?.parentElement?.querySelector(".oa-map-error");
+  if (notice) notice.hidden = true;
+}
 
 function applyStageVisibility() {
   const showStage = store.getSettings().showStage !== false;
@@ -44,7 +76,8 @@ function renderMap() {
   grid.innerHTML = "";
   mathShards.forEach((s) => {
     const prog = store.getShardProgress(s.id);
-    const stars = "⭐".repeat(prog.stars) + "☆".repeat(3 - prog.stars);
+    const safeStars = Math.max(0, Math.min(3, Number(prog.stars) || 0));
+    const stars = "⭐".repeat(safeStars) + "☆".repeat(3 - safeStars);
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "shard-tile";
@@ -63,25 +96,28 @@ function renderMap() {
 
 function renderDots(index, total, results) {
   const bar = $("dotsBar");
-  bar.innerHTML = "";
+  if (!bar) return;
+  if (bar.children.length !== total) {
+    const frag = document.createDocumentFragment();
+    for (let i = 0; i < total; i++) {
+      const stone = document.createElement("span");
+      stone.className = "stone";
+      frag.appendChild(stone);
+    }
+    bar.replaceChildren(frag);
+  }
   for (let i = 0; i < total; i++) {
-    const stone = document.createElement("span");
-    stone.className = "stone";
+    const stone = bar.children[i];
     if (results[i]) {
-      if (results[i].correct) {
-        stone.classList.add(results[i].retried ? "retry" : "ok");
-        stone.textContent = "✓";
-      } else {
-        stone.classList.add("no");
-        stone.textContent = "×";
-      }
+      stone.className = `stone ${results[i].correct ? (results[i].retried ? "retry" : "ok") : "no"}`;
+      stone.textContent = results[i].correct ? "✓" : "×";
     } else if (i === index) {
-      stone.classList.add("cur");
+      stone.className = "stone cur";
       stone.textContent = String(i + 1);
     } else {
+      stone.className = "stone";
       stone.textContent = String(i + 1);
     }
-    bar.appendChild(stone);
   }
 }
 
@@ -100,9 +136,18 @@ function renderHearts(hearts, maxHearts, practiceMode) {
 function sayBubble(text) {
   if (store.getSettings().showStage === false) return;
   const el = $("foeSay");
+  if (!el) return;
+  if (bubbleTimerId) {
+    clearTimeout(bubbleTimerId);
+    fxTimers.timeouts.delete(bubbleTimerId);
+    bubbleTimerId = null;
+  }
   el.textContent = text;
   el.classList.add("on");
-  setTimeout(() => el.classList.remove("on"), 1300);
+  bubbleTimerId = fxTimers.set(() => {
+    bubbleTimerId = null;
+    el.classList.remove("on");
+  }, 1300);
 }
 
 function triggerHitFx() {
@@ -116,7 +161,7 @@ function triggerHitFx() {
     void beam.offsetWidth;
     hero.classList.add("hop");
     beam.classList.add("fire");
-    setTimeout(() => foe.classList.add("hit"), 250);
+    fxTimers.set(() => foe.classList.add("hit"), 250);
   }
   audio.playSfx("zap");
 }
@@ -135,6 +180,7 @@ function renderTimerHud(formatted = "", urgent = false, visible = false, paused 
 
 function returnToMap({ historyMode = "push" } = {}) {
   navToken += 1;
+  clearStageFx();
   resultModal.close();
   session?.destroy();
   session = null;
@@ -151,6 +197,9 @@ function returnToMap({ historyMode = "push" } = {}) {
 }
 
 async function startShard(shardMeta, { historyMode = "push" } = {}) {
+  audio.unlock();
+  clearStageFx();
+  clearMapError();
   const token = ++navToken;
   resultModal.close();
   currentShardMeta = shardMeta;
@@ -165,23 +214,43 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
     syncShardUrl(shardMeta.shardId, { replace: true });
   }
 
-  const data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
+  let data;
+  try {
+    data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
+  } catch (err) {
+    if (token !== navToken) return;
+    currentShardMeta = null;
+    syncShardUrl(null, { replace: true });
+    renderMap();
+    showScreen("mapScreen");
+    showMapError(`Gagal memuat paket soal: ${err?.message || "Periksa koneksi internet."}`);
+    return;
+  }
   if (token !== navToken) return;
 
   store.reload();
-  document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const player = store.getCurrentPlayer();
   const settings = store.getSettings();
+  const queue = buildMissionQueue(data.questions, {
+    count: settings.questionsPerSession,
+    mastery: player.mastery || {}
+  });
+  if (queue.length === 0) {
+    currentShardMeta = null;
+    syncShardUrl(null, { replace: true });
+    renderMap();
+    showScreen("mapScreen");
+    showMapError("Paket soal ini belum memiliki pertanyaan yang dapat dimainkan.");
+    return;
+  }
+
+  document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const maxHearts = settings.maxHearts;
   const practiceMode = maxHearts === 0;
   const showHint = settings.showHint !== false;
   const autoSpeak = settings.autoSpeak !== false;
   applyStageVisibility();
 
-  const queue = buildMissionQueue(data.questions, {
-    count: settings.questionsPerSession,
-    mastery: player.mastery || {}
-  });
   const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
   renderTimerHud("", false, timeLimitMs > 0);
 
@@ -330,16 +399,23 @@ window.addEventListener("popstate", () => {
 });
 
 async function boot() {
-  const catalog = await loadCatalog("../../");
-  mathShards = catalog.shards.filter((s) => s.subject === SUBJECT);
-  renderMap();
+  try {
+    const catalog = await loadCatalog("../../");
+    mathShards = catalog.shards.filter((s) => s.subject === SUBJECT);
+    renderMap();
 
-  const { shard } = getQueryParams();
-  const match = shard ? mathShards.find((s) => s.shardId === shard) : null;
-  if (match) {
-    startShard(match, { historyMode: "replace" });
-  } else {
-    syncShardUrl(null, { replace: true });
+    const { shard } = getQueryParams();
+    const match = shard ? mathShards.find((s) => s.shardId === shard) : null;
+    if (match) {
+      startShard(match, { historyMode: "replace" });
+    } else {
+      syncShardUrl(null, { replace: true });
+    }
+  } catch (err) {
+    const grid = $("shardGrid");
+    if (grid) {
+      grid.innerHTML = `<p style="color:#ffe4e6;font-weight:700;text-align:center">Gagal memuat katalog Matematika: ${escapeHtml(err?.message || "Periksa koneksi internet.")}</p>`;
+    }
   }
 }
 

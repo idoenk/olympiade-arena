@@ -11,51 +11,148 @@ export function detectBasePath() {
 }
 
 function normalizeAssetUrl(src, basePath) {
-  if (!src) return src;
-  if (src.startsWith("./")) {
-    return `${basePath}${src.slice(2)}`;
+  if (typeof src !== "string" || !src.trim()) return "";
+  const clean = src.trim();
+  if (clean.startsWith("./")) {
+    return `${basePath}${clean.slice(2)}`;
   }
-  return src;
+  return clean;
+}
+
+function normalizeMedia(media, basePath) {
+  if (!media || typeof media !== "object") return null;
+  const src = normalizeAssetUrl(media.src, basePath);
+  if (!src) return null;
+  return {
+    ...media,
+    src,
+    alt: typeof media.alt === "string" ? media.alt : ""
+  };
 }
 
 function normalizeQuestion(q, basePath) {
+  if (!q || typeof q !== "object") return null;
+  const rawPrompt = q.prompt && typeof q.prompt === "object" ? q.prompt : {};
+  const rawPassage =
+    rawPrompt.passage && typeof rawPrompt.passage === "object" && typeof rawPrompt.passage.text === "string"
+      ? rawPrompt.passage
+      : null;
+  const rawOptions = Array.isArray(q.options) ? q.options : [];
+  const options = rawOptions
+    .filter((opt) => opt && typeof opt === "object" && typeof opt.id === "string" && opt.id.trim())
+    .map((opt) => ({
+      ...opt,
+      id: opt.id.trim(),
+      text: opt.text != null ? String(opt.text) : "",
+      media: normalizeMedia(opt.media, basePath)
+    }));
+
   return {
     ...q,
     prompt: {
-      ...q.prompt,
-      media: q.prompt?.media
-        ? { ...q.prompt.media, src: normalizeAssetUrl(q.prompt.media.src, basePath) }
-        : null
+      ...rawPrompt,
+      text: rawPrompt.text != null ? String(rawPrompt.text) : "",
+      html: typeof rawPrompt.html === "string" ? rawPrompt.html : undefined,
+      ttsText: typeof rawPrompt.ttsText === "string" ? rawPrompt.ttsText : undefined,
+      passage: rawPassage,
+      media: normalizeMedia(rawPrompt.media, basePath)
     },
-    options: (q.options || []).map((opt) => ({
-      ...opt,
-      media: opt.media ? { ...opt.media, src: normalizeAssetUrl(opt.media.src, basePath) } : null
-    }))
+    options,
+    hint: typeof q.hint === "string" ? q.hint : "",
+    explanation: typeof q.explanation === "string" ? q.explanation : ""
   };
+}
+
+export function isValidQuestion(q) {
+  if (!q || typeof q !== "object" || !q.prompt) return false;
+  const hasPromptContent = Boolean(
+    q.prompt.text.trim() ||
+    (typeof q.prompt.html === "string" && q.prompt.html.trim()) ||
+    q.prompt.media?.src
+  );
+  if (!hasPromptContent) return false;
+
+  if (q.type === "sequence") {
+    return Boolean(
+      q.sequence &&
+      typeof q.sequence === "object" &&
+      Array.isArray(q.sequence.tokens) &&
+      q.sequence.tokens.length > 0 &&
+      Array.isArray(q.sequence.bank) &&
+      q.sequence.bank.length > 0
+    );
+  }
+
+  if (q.type === "multi-select") {
+    return Boolean(
+      Array.isArray(q.options) &&
+      q.options.length >= 2 &&
+      Array.isArray(q.answerIds) &&
+      q.answerIds.length > 0
+    );
+  }
+
+  return Boolean(
+    Array.isArray(q.options) &&
+    q.options.length >= 2 &&
+    typeof q.answerId === "string" &&
+    q.options.some((opt) => opt.id === q.answerId)
+  );
 }
 
 export async function loadCatalog(basePath = detectBasePath()) {
   const url = `${basePath}data/index.json`;
   if (memoryCache.has(url)) return memoryCache.get(url);
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Gagal memuat katalog soal (${res.status})`);
-  const data = await res.json();
-  memoryCache.set(url, data);
-  return data;
+  const pending = fetch(url)
+    .then(async (res) => {
+      if (!res.ok) throw new Error(`Gagal memuat katalog soal (${res.status})`);
+      const data = await res.json();
+      if (!data || typeof data !== "object" || !Array.isArray(data.shards)) {
+        throw new Error("Format katalog soal tidak valid.");
+      }
+      memoryCache.set(url, data);
+      return data;
+    })
+    .catch((err) => {
+      memoryCache.delete(url);
+      throw err;
+    });
+  memoryCache.set(url, pending);
+  return pending;
 }
 
 export async function loadShard(subject, shardId, basePath = detectBasePath()) {
   const url = `${basePath}data/${subject}/${shardId}.json`;
   if (memoryCache.has(url)) return memoryCache.get(url);
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Gagal memuat paket soal ${subject}/${shardId} (${res.status})`);
-  const raw = await res.json();
-  const normalized = {
-    ...raw,
-    questions: (raw.questions || []).map((q) => normalizeQuestion(q, basePath))
-  };
-  memoryCache.set(url, normalized);
-  return normalized;
+  const pending = fetch(url)
+    .then(async (res) => {
+      if (!res.ok) throw new Error(`Gagal memuat paket soal ${subject}/${shardId} (${res.status})`);
+      const raw = await res.json();
+      if (!raw || typeof raw !== "object") {
+        throw new Error(`Format paket soal ${subject}/${shardId} tidak valid.`);
+      }
+      const rawQuestions = Array.isArray(raw.questions) ? raw.questions : [];
+      const normalizedQuestions = rawQuestions
+        .map((q) => normalizeQuestion(q, basePath))
+        .filter(isValidQuestion);
+      if (normalizedQuestions.length < rawQuestions.length) {
+        console.warn(
+          `[data-loader] Skipped ${rawQuestions.length - normalizedQuestions.length} malformed question(s) in ${subject}/${shardId}`
+        );
+      }
+      const normalized = {
+        ...raw,
+        questions: normalizedQuestions
+      };
+      memoryCache.set(url, normalized);
+      return normalized;
+    })
+    .catch((err) => {
+      memoryCache.delete(url);
+      throw err;
+    });
+  memoryCache.set(url, pending);
+  return pending;
 }
 
 /**

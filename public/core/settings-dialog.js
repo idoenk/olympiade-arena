@@ -87,9 +87,13 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
   ).join("");
 
   return `
-    <h3 id="settingsTitle" tabindex="-1" autofocus>⚙️ Pengaturan</h3>
+    <div class="settings-header">
+      <h3 id="settingsTitle" tabindex="-1" autofocus>⚙️ Pengaturan</h3>
+      <button type="button" class="oa-gh settings-close-btn" data-close-dialog aria-label="Tutup pengaturan" title="Tutup">✕</button>
+    </div>
     <form class="settings-form" id="settingsForm">
-      <div class="setting-item">
+      <div class="settings-body">
+        <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
             <label class="setting-title" for="setMaxHearts">❤️ Jumlah Nyawa</label>
@@ -220,6 +224,8 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
           Khusus Matematika &amp; Sains.
         </div>
       </div>
+      ${installFooter}
+      </div>
 
       <div class="settings-actions">
         <button type="button" class="oa-gh" id="settingsResetBtn">↺ Default</button>
@@ -229,7 +235,6 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
         </div>
       </div>
     </form>
-    ${installFooter}
   `;
 }
 
@@ -416,6 +421,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
       audio?.stopSpeech();
     } else {
       stopDialogPreview();
+      audio?.syncPlaybackRate?.();
       audio?.playSfx("click");
     }
     dialog.close();
@@ -481,6 +487,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
       if (hasUpdater) syncUpdateUi(pwaUpdater.getState());
       dialog.showModal();
       dialog.scrollTop = 0;
+      const bodyEl = dialog.querySelector(".settings-body");
+      if (bodyEl) bodyEl.scrollTop = 0;
     },
     close() {
       if (dialog.open) dialog.close();

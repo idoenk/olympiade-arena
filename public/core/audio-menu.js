@@ -288,8 +288,13 @@ export function mountAudioMenu({ store, audio, triggers = [], lang = "id-ID", on
   }
 
   if (!supportsAnchor) {
+    let rafId = 0;
     const reposition = () => {
-      if (isPopoverOpen()) positionPopoverFallback();
+      if (!isPopoverOpen() || rafId) return;
+      rafId = requestAnimationFrame(() => {
+        rafId = 0;
+        if (isPopoverOpen()) positionPopoverFallback();
+      });
     };
     window.addEventListener("resize", reposition, { passive: true });
     window.addEventListener("scroll", reposition, { passive: true, capture: true });
@@ -312,6 +317,7 @@ export function mountAudioMenu({ store, audio, triggers = [], lang = "id-ID", on
       if (!radio.checked) return;
       const nextIdx = Number.parseInt(radio.value, 10);
       const updated = store.updateSettings({ speedIdx: nextIdx });
+      audio?.syncPlaybackRate?.();
       audio?.playSfx("click");
       sync();
       onChange?.(updated);

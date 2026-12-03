@@ -200,6 +200,7 @@ export class QuizSession {
     this._timerLastTick = 0;
     this._lastEmittedSec = -1;
     this._lastEmittedPaused = null;
+    this._preloadedUrls = new Set();
   }
 
   start() {
@@ -207,6 +208,7 @@ export class QuizSession {
     this._unbindSeqKeyboard();
     this._unbindVisibility();
     this._unbindSpeech();
+    this._preloadedUrls.clear();
     this.index = 0;
     this.score = 0;
     this.streak = 0;
@@ -226,6 +228,13 @@ export class QuizSession {
     this._bindControls();
     this._ensureActionControls();
     this._hideActionControls();
+
+    if (!Array.isArray(this.questions) || this.questions.length === 0) {
+      this.finished = true;
+      this.callbacks.onEmpty?.();
+      return;
+    }
+
     this._unsubSpeech =
       this.audio?.onSpeechStateChange?.((state) => this._syncSpeechButtons(state)) || null;
     this._startSessionTimer();
@@ -408,19 +417,24 @@ export class QuizSession {
     return this.questions[this.index] || null;
   }
 
-  _syncSpeechButtons(state = { speaking: false, source: null }) {
+  _syncSpeechButtons(state = { speaking: false, source: null, blockedSource: null }) {
     const q = this.currentQuestion();
     const isEnglish = q?.lang === "en-US";
     const isSpeaking = Boolean(state?.speaking);
     const source = state?.source || null;
+    const blockedSource = state?.blockedSource || null;
 
     if (this.dom.speakBtn) {
       const active = isSpeaking && source === "question";
+      const blocked = !isSpeaking && blockedSource === "question";
       this.dom.speakBtn.classList.toggle("is-speaking", active);
+      this.dom.speakBtn.classList.toggle("is-autoplay-blocked", blocked);
       this.dom.speakBtn.setAttribute("aria-pressed", String(active));
       const label = active
         ? (isEnglish ? "Stop speaking" : "Hentikan suara")
-        : (isEnglish ? "Listen to question" : "Bacakan soal");
+        : blocked
+          ? (isEnglish ? "Tap to listen to question" : "Ketuk untuk mendengarkan soal")
+          : (isEnglish ? "Listen to question" : "Bacakan soal");
       this.dom.speakBtn.setAttribute("aria-label", label);
       this.dom.speakBtn.setAttribute("title", label);
     }
@@ -512,10 +526,12 @@ export class QuizSession {
 
     if (this.dom.qMedia) {
       if (q.prompt.media?.src) {
-        this.dom.qMedia.innerHTML = `<img src="${escapeHtml(q.prompt.media.src)}" alt="${escapeHtml(q.prompt.media.alt)}" decoding="async">`;
+        this.dom.qMedia.replaceChildren(
+          this._createDiagramImg(q.prompt.media, { highPriority: true })
+        );
         this.dom.qMedia.classList.add("on");
       } else {
-        this.dom.qMedia.innerHTML = "";
+        this.dom.qMedia.replaceChildren();
         this.dom.qMedia.classList.remove("on");
       }
     }
@@ -559,10 +575,57 @@ export class QuizSession {
     });
 
     this._syncSpeechButtons(this.audio?.getSpeechState?.());
+    this._preloadNextMedia();
 
     if (this.autoSpeak) {
       // Auto-read prompt shortly after question appears
       this.timers.set(() => this.speakCurrent(), 260);
+    }
+  }
+
+  _createDiagramImg(media, { highPriority = false } = {}) {
+    const frag = document.createDocumentFragment();
+    const img = document.createElement("img");
+    img.src = media.src;
+    img.alt = media.alt || "";
+    img.decoding = "async";
+    if (highPriority) {
+      img.fetchPriority = "high";
+    }
+    img.addEventListener(
+      "error",
+      () => {
+        img.hidden = true;
+        const parent = img.parentElement;
+        if (!parent || parent.querySelector(".oa-img-fallback")) return;
+        const fallback = document.createElement("span");
+        fallback.className = "oa-img-fallback";
+        fallback.textContent = `🖼️ ${media.alt || "Gambar tidak tersedia"}`;
+        img.insertAdjacentElement("afterend", fallback);
+      },
+      { once: true }
+    );
+    frag.appendChild(img);
+    return frag;
+  }
+
+  _preloadNextMedia() {
+    if (typeof Image === "undefined") return;
+    const nextQ = this.questions[this.index + 1];
+    if (!nextQ) return;
+    const urls = [];
+    if (nextQ.prompt?.media?.src) urls.push(nextQ.prompt.media.src);
+    if (Array.isArray(nextQ.options)) {
+      for (const opt of nextQ.options) {
+        if (opt?.media?.src) urls.push(opt.media.src);
+      }
+    }
+    for (const url of urls.slice(0, 5)) {
+      if (this._preloadedUrls.has(url)) continue;
+      this._preloadedUrls.add(url);
+      const img = new Image();
+      img.decoding = "async";
+      img.src = url;
     }
   }
 
@@ -633,11 +696,7 @@ export class QuizSession {
     btn.appendChild(badge);
 
     if (opt.media?.src) {
-      const img = document.createElement("img");
-      img.src = opt.media.src;
-      img.alt = opt.media.alt || "";
-      img.decoding = "async";
-      btn.appendChild(img);
+      btn.appendChild(this._createDiagramImg(opt.media));
     }
 
     if (typeof opt.html === "string" && opt.html.trim()) {
@@ -655,7 +714,13 @@ export class QuizSession {
 
   _renderMcq(q) {
     const count = q.options.length;
-    this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}`;
+    const hasOptionImages = q.options.some((o) => Boolean(o.media?.src));
+    const maxLabelLen = Math.max(
+      0,
+      ...q.options.map((o) => String(o.text || "").trim().length)
+    );
+    const stackMobile = count === 3 && !hasOptionImages && maxLabelLen > 7;
+    this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}${stackMobile ? " stack-mobile" : ""}`;
     this.dom.optsBox.innerHTML = "";
 
     const optBtns = q.options.map((opt) => {
@@ -1070,6 +1135,7 @@ export class QuizSession {
 
     this._seqKeyHandler = (e) => {
       if (this.locked || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (document.querySelector("dialog[open]")) return;
       const tag = e.target?.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
 

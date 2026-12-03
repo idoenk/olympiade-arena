@@ -86,11 +86,12 @@ img {
   align-items: center;
   justify-content: center;
   gap: 7px;
+  min-height: 44px;
   background: var(--oa-gold);
   color: var(--oa-ink);
   font-size: clamp(17px, 2.7vw, 22px);
   font-weight: 800;
-  padding: 11px 28px;
+  padding: 10px 28px;
   border-radius: 999px;
   box-shadow: 0 5px 0 var(--oa-gold-dark), 0 10px 22px rgba(255, 216, 77, 0.28);
   transition: transform 0.1s ease, box-shadow 0.1s ease;
@@ -126,9 +127,10 @@ img {
   align-items: center;
   justify-content: center;
   gap: 6px;
+  min-height: 44px;
   background: rgba(255, 255, 255, 0.15);
   color: #ffffff;
-  padding: 8px 15px;
+  padding: 8px 14px;
   border-radius: 999px;
   font-size: 14px;
   font-weight: 700;
@@ -212,11 +214,67 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 }
 
 /* Shared Settings Dialog Controls */
+#settingsDialog.oa-dialog {
+  max-height: min(88dvh, 720px);
+  padding: 0;
+  overflow: hidden;
+}
+
+#settingsDialog.oa-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-header {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 56px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.settings-header h3 {
+  margin: 0;
+}
+
+.settings-close-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
 .settings-form {
   display: flex;
   flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  gap: 0;
+  margin-top: 0;
+}
+
+.settings-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 18px 14px;
+  display: flex;
+  flex-direction: column;
   gap: 11px;
-  margin-top: 6px;
+  --scrollbar-thumb: #9d86d6;
+  --scrollbar-thumb-hover: #bdb0ea;
+  --scrollbar-track: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  overscroll-behavior: contain;
 }
 
 .setting-item {
@@ -541,12 +599,16 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 }
 
 .settings-actions {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
-  margin-top: 6px;
+  padding: 12px 18px 14px;
+  margin-top: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1f1754;
 }
 
 .settings-actions-right {
@@ -962,6 +1024,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 }
 
 .oa-tbtn.spk {
+  position: relative;
   background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);
 }
 
@@ -970,11 +1033,29 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   mask-image: var(--icon-speaker);
 }
 
+.oa-tbtn.spk::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: inherit;
+  border: 3px solid transparent;
+  opacity: 0;
+  pointer-events: none;
+}
+
 .oa-tbtn.spk.is-speaking,
 .oa-tbtn.spk[aria-pressed="true"] {
   background: linear-gradient(180deg, #fb7185 0%, #e11d48 100%);
   box-shadow: 0 0 0 3px rgba(244, 63, 94, 0.28);
-  animation: oa-spk-pulse 1.3s ease-in-out infinite;
+}
+
+.oa-tbtn.spk.is-speaking::after,
+.oa-tbtn.spk[aria-pressed="true"]::after {
+  border-color: rgba(244, 63, 94, 0.55);
+  opacity: 0.7;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: oa-spk-ring 1.3s ease-out infinite;
+  }
 }
 
 .oa-tbtn.spk.is-speaking::before,
@@ -983,9 +1064,22 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   mask-image: var(--icon-stop);
 }
 
-@keyframes oa-spk-pulse {
-  0%, 100% { box-shadow: 0 0 0 2px rgba(244, 63, 94, 0.25); }
-  50% { box-shadow: 0 0 0 6px rgba(244, 63, 94, 0.14); }
+.oa-tbtn.spk.is-autoplay-blocked {
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.38);
+}
+
+.oa-tbtn.spk.is-autoplay-blocked::after {
+  border-color: rgba(56, 189, 248, 0.65);
+  opacity: 0.75;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: oa-spk-ring 1.5s ease-out infinite;
+  }
+}
+
+@keyframes oa-spk-ring {
+  0% { transform: scale(0.96); opacity: 0.85; }
+  70% { transform: scale(1.16); opacity: 0; }
+  100% { transform: scale(1.16); opacity: 0; }
 }
 
 .oa-tbtn.hint {
@@ -1059,10 +1153,10 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   color: #361d8f;
   border: 1px solid #cbb8f8;
   border-radius: 999px;
-  padding: 3px 11px;
-  font-size: 12px;
+  padding: 5px 12px;
+  font-size: 13px;
   font-weight: 800;
-  min-block-size: 28px;
+  min-block-size: 38px;
   transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
 }
 
@@ -1231,12 +1325,35 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   }
 }
 
+@media (max-width: 560px) {
+  .oa-opts.cols-3.stack-mobile {
+    grid-template-columns: 1fr;
+  }
+
+  .oa-opts.cols-3.stack-mobile .oa-opt {
+    min-height: 58px;
+    padding: 12px 14px 12px 46px;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .oa-opts.cols-3.stack-mobile .oa-opt .opt-badge {
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+  }
+
+  .oa-opts.cols-3.stack-mobile .oa-opt .opt-label {
+    padding-inline: 0;
+  }
+}
+
 .oa-opt {
   position: relative;
   background: #ffffff;
   color: var(--oa-ink);
   border-radius: 20px;
-  padding: 12px 10px;
+  padding: 34px 10px 12px;
   min-height: 82px;
   display: flex;
   flex-direction: column;
@@ -1279,6 +1396,20 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   object-fit: contain;
   border-radius: 10px;
   background: #ffffff;
+}
+
+.oa-img-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #f3eeff;
+  border: 1.5px dashed #9d86d6;
+  color: var(--oa-ink);
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
 }
 
 .oa-opt .opt-label {
@@ -1517,7 +1648,8 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 /* High-contrast and legacy WebKit scrollbar fallbacks (dialogs & passages only) */
 @media (prefers-contrast: more) {
-  dialog.oa-dialog {
+  dialog.oa-dialog,
+  .settings-body {
     --scrollbar-thumb: #ffd84d;
     --scrollbar-thumb-hover: #fff1a8;
     --scrollbar-track: #0d0829;
@@ -1532,17 +1664,20 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 @supports not (scrollbar-color: auto) {
   dialog.oa-dialog,
+  .settings-body,
   .oa-passage {
     scrollbar-width: auto;
   }
 
   dialog.oa-dialog::-webkit-scrollbar,
+  .settings-body::-webkit-scrollbar,
   .oa-passage::-webkit-scrollbar {
     width: 10px;
     height: 10px;
   }
 
   dialog.oa-dialog::-webkit-scrollbar-button,
+  .settings-body::-webkit-scrollbar-button,
   .oa-passage::-webkit-scrollbar-button {
     width: 0;
     height: 0;
@@ -1550,16 +1685,19 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   }
 
   dialog.oa-dialog::-webkit-scrollbar-corner,
+  .settings-body::-webkit-scrollbar-corner,
   .oa-passage::-webkit-scrollbar-corner {
     background: transparent;
   }
 
   dialog.oa-dialog::-webkit-scrollbar-track,
+  .settings-body::-webkit-scrollbar-track,
   .oa-passage::-webkit-scrollbar-track {
     background: var(--scrollbar-track);
   }
 
   dialog.oa-dialog::-webkit-scrollbar-thumb,
+  .settings-body::-webkit-scrollbar-thumb,
   .oa-passage::-webkit-scrollbar-thumb {
     background-color: var(--scrollbar-thumb);
     background-clip: padding-box;
@@ -1569,6 +1707,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   }
 
   dialog.oa-dialog::-webkit-scrollbar-thumb:hover,
+  .settings-body::-webkit-scrollbar-thumb:hover,
   .oa-passage::-webkit-scrollbar-thumb:hover {
     background-color: var(--scrollbar-thumb-hover);
   }
@@ -1899,11 +2038,20 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .timer-badge.warn,
+  .oa-retry-shake,
+  .oa-tbtn.spk::after {
+    animation: none !important;
+  }
+
+  .oa-update-toast,
+  .oa-audio-popover[popover],
+  .oa-btn,
+  .oa-alt,
+  .oa-opt,
+  .oa-seq-slot,
+  .oa-seq-tile {
+    transition-property: opacity, background-color, border-color, color;
+    transition-duration: 0.12s;
   }
 }

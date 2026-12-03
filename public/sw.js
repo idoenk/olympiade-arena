@@ -50,6 +50,7 @@ const SHELL_ASSETS = [
   "./games/english-quest/game.js",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
+  "./assets/icons/icon-maskable-512.png",
   "./assets/icons/apple-touch-icon-180.png"
 ];
 
@@ -107,9 +108,14 @@ async function serveCachedAudio(request) {
   const cacheKey = new Request(request.url, { method: "GET" });
   let fullResponse = await cache.match(cacheKey, { ignoreSearch: true });
   if (!fullResponse) {
-    const networkResponse = await fetch(request.url, { credentials: "same-origin" });
+    let networkResponse;
+    try {
+      networkResponse = await fetch(request.url, { credentials: "same-origin" });
+    } catch {
+      return new Response("", { status: 503, statusText: "Offline" });
+    }
     if (!networkResponse || !networkResponse.ok) {
-      return networkResponse;
+      return networkResponse || new Response("", { status: 503, statusText: "Offline" });
     }
     if (networkResponse.status === 200) {
       await cache.put(cacheKey, networkResponse.clone());
@@ -211,18 +217,19 @@ self.addEventListener("fetch", (event) => {
   ) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
-        const cached = await cache.match(request);
+        const cached = await cache.match(request, { ignoreSearch: true });
         const networkPromise = fetch(request.url, {
           cache: "no-cache",
           credentials: "same-origin"
         })
           .then((response) => {
-            if (response && response.ok) {
+            if (response && response.ok && response.status === 200) {
               cache.put(request, response.clone());
             }
             return response;
           })
           .catch(() => null);
+        event.waitUntil(networkPromise);
         return cached || (await networkPromise) || new Response("{}", { status: 503 });
       })
     );
@@ -242,8 +249,8 @@ self.addEventListener("fetch", (event) => {
         const cached = await cache.match(request, { ignoreSearch: true });
         if (cached) return cached;
         const response = await fetch(request);
-        if (response && response.ok) {
-          cache.put(request, response.clone());
+        if (response && response.ok && response.status === 200) {
+          event.waitUntil(cache.put(request, response.clone()));
         }
         return response;
       })
@@ -258,8 +265,8 @@ self.addEventListener("fetch", (event) => {
       if (cached) return cached;
       try {
         const response = await fetch(request);
-        if (response && response.ok) {
-          cache.put(request, response.clone());
+        if (response && response.ok && response.status === 200) {
+          event.waitUntil(cache.put(request, response.clone()));
         }
         return response;
       } catch (err) {

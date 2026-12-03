@@ -6,6 +6,13 @@
 
 import { detectBasePath, loadAudioManifest } from "./data-loader.js";
 
+const SILENT_WAV_DATA_URI =
+  "data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA";
+
+const INTERACTIVE_SELECTOR =
+  "button, a, input, select, textarea, label, [role='button']";
+const SPEECH_TRIGGER_SELECTOR = "#spkBtn, .oa-passage-spk, [data-speed-test]";
+
 export const SPEED_PRESETS = [
   { idx: 0, id: "normal", mult: 1.0, name: "Normal", shortLabel: "1.0x", label: "⚡ 1.0x" },
   { idx: 1, id: "fast", mult: 1.18, name: "Cepat", shortLabel: "1.2x", label: "🚀 1.2x" },
@@ -59,13 +66,16 @@ export class AudioEngine {
     this._speechToken = 0;
     this._activeUtterance = null;
     this._clipPlayer = null;
+    this._clipUnlocked = false;
+    this._pendingBlockedPlay = null;
     this._manifest = null;
     this._manifestPromise = null;
-    this._speechState = { speaking: false, source: null };
+    this._speechState = { speaking: false, source: null, blockedSource: null };
     this._speechListeners = new Set();
     this._speechWatchdog = null;
     this._initVoices();
     this._initManifest();
+    this._bindGestureUnlock();
   }
 
   _initVoices() {
@@ -85,6 +95,97 @@ export class AudioEngine {
         return manifest;
       })
       .catch(() => ({ entries: {} }));
+  }
+
+  _bindGestureUnlock() {
+    if (typeof window === "undefined" || typeof window.addEventListener !== "function") return;
+    const onGesture = (ev) => {
+      if (this._clipUnlocked && !this._pendingBlockedPlay) return;
+      const target = ev?.target;
+      const hasClosest = Boolean(target && typeof target.closest === "function");
+
+      if (this._pendingBlockedPlay) {
+        const isInteractive = hasClosest && Boolean(target.closest(INTERACTIVE_SELECTOR));
+        if (!isInteractive) {
+          const pending = this._pendingBlockedPlay;
+          this._pendingBlockedPlay = null;
+          if (pending.token === this._speechToken && !this.isMuted()) {
+            this._playClipUrl(pending.url, pending);
+            return;
+          }
+        }
+      }
+
+      if (!this._clipUnlocked) {
+        const isSpeechBtn = hasClosest && Boolean(target.closest(SPEECH_TRIGGER_SELECTOR));
+        if (!isSpeechBtn || !this._manifest) {
+          this.unlock();
+        }
+      }
+    };
+
+    window.addEventListener("pointerdown", onGesture, { capture: true, passive: true });
+    window.addEventListener("keydown", onGesture, { capture: true, passive: true });
+    window.addEventListener("pagehide", () => this.stopSpeech());
+  }
+
+  /**
+   * Synchronously unlock Web Audio and HTMLAudioElement inside a user gesture
+   * so subsequent async auto-speak playback succeeds on Safari/iOS and mobile browsers.
+   */
+  unlock() {
+    if (!this.isMuted()) {
+      this._ensureCtx();
+    } else if (this.ctx && this.ctx.state === "suspended") {
+      this.ctx.resume().catch(() => {});
+    }
+    if (this._clipUnlocked || this._speechState.speaking || this.isMuted()) return;
+    const player = this._ensureClipPlayer();
+    if (!player) return;
+
+    const unlockToken = this._speechToken;
+    player.onended = null;
+    player.onerror = null;
+    player.muted = true;
+    player.src = SILENT_WAV_DATA_URI;
+
+    let playPromise;
+    try {
+      playPromise = player.play();
+    } catch {
+      if (this._speechToken === unlockToken) player.muted = false;
+      return;
+    }
+
+    if (playPromise && typeof playPromise.then === "function") {
+      playPromise
+        .then(() => {
+          this._clipUnlocked = true;
+          if (this._speechToken === unlockToken) {
+            try {
+              player.pause();
+            } catch {
+              // Ignore pause errors during silent unlock cleanup
+            }
+            player.muted = false;
+          }
+        })
+        .catch(() => {
+          if (this._speechToken === unlockToken) {
+            player.muted = false;
+          }
+        });
+    } else {
+      this._clipUnlocked = true;
+      if (this._speechToken === unlockToken) {
+        try {
+          player.pause();
+        } catch {
+          // Ignore pause errors during silent unlock cleanup
+        }
+        player.muted = false;
+      }
+    }
   }
 
   _ensureClipPlayer() {
@@ -138,6 +239,18 @@ export class AudioEngine {
   getSpeedPreset() {
     const idx = this.store?.getSettings().speedIdx ?? 0;
     return SPEED_PRESETS[idx % SPEED_PRESETS.length];
+  }
+
+  syncPlaybackRate() {
+    const player = this._clipPlayer;
+    if (!player || player.paused) return;
+    const source = this._speechState?.source || "";
+    if (source.startsWith("popover-test:") || source.startsWith("dialog-test:") || source.startsWith("speed-test:")) {
+      return;
+    }
+    const clampedRate = Math.min(1.6, Math.max(0.6, this.getSpeedPreset().mult));
+    player.defaultPlaybackRate = clampedRate;
+    player.playbackRate = clampedRate;
   }
 
   playSfx(kind = "click") {
@@ -211,16 +324,22 @@ export class AudioEngine {
     }
   }
 
-  _emitSpeechState(speaking, source = null) {
+  _emitSpeechState(speaking, source = null, blockedSource = null) {
     const nextSpeaking = Boolean(speaking);
     const nextSource = nextSpeaking ? source || "generic" : null;
+    const nextBlocked = nextSpeaking ? null : blockedSource || null;
     if (
       this._speechState.speaking === nextSpeaking &&
-      this._speechState.source === nextSource
+      this._speechState.source === nextSource &&
+      this._speechState.blockedSource === nextBlocked
     ) {
       return;
     }
-    this._speechState = { speaking: nextSpeaking, source: nextSource };
+    this._speechState = {
+      speaking: nextSpeaking,
+      source: nextSource,
+      blockedSource: nextBlocked
+    };
     const snapshot = { ...this._speechState };
     for (const listener of Array.from(this._speechListeners)) {
       try {
@@ -248,13 +367,14 @@ export class AudioEngine {
 
   stopSpeech() {
     this._speechToken += 1;
+    this._pendingBlockedPlay = null;
     this._clearSpeechWatchdog();
     this._stopClipPlayer();
     this._activeUtterance = null;
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
-    this._emitSpeechState(false, null);
+    this._emitSpeechState(false, null, null);
   }
 
   _speakWebSpeech(
@@ -330,12 +450,14 @@ export class AudioEngine {
 
     player.onended = finish;
     player.onerror = fallback;
+    player.muted = false;
+    player.defaultPlaybackRate = clampedRate;
     player.src = url;
     player.playbackRate = clampedRate;
     if ("preservesPitch" in player) player.preservesPitch = true;
     if ("webkitPreservesPitch" in player) player.webkitPreservesPitch = true;
 
-    this._emitSpeechState(true, source);
+    this._emitSpeechState(true, source, null);
     let playPromise;
     try {
       playPromise = player.play();
@@ -344,16 +466,34 @@ export class AudioEngine {
       return true;
     }
 
-    if (playPromise && typeof playPromise.catch === "function") {
-      playPromise.catch((err) => {
-        if (token !== this._speechToken) return;
-        if (err && err.name === "NotAllowedError") {
-          this._stopClipPlayer();
-          this._emitSpeechState(false, null);
-          return;
-        }
-        fallback();
-      });
+    if (playPromise && typeof playPromise.then === "function") {
+      playPromise
+        .then(() => {
+          this._clipUnlocked = true;
+        })
+        .catch((err) => {
+          if (token !== this._speechToken) return;
+          if (err && err.name === "NotAllowedError") {
+            this._stopClipPlayer();
+            if (source === "question") {
+              this._pendingBlockedPlay = {
+                token,
+                url,
+                source,
+                speedMult,
+                fallbackText,
+                fallbackOpts
+              };
+              this._emitSpeechState(false, null, source);
+            } else {
+              this._emitSpeechState(false, null, null);
+            }
+            return;
+          }
+          fallback();
+        });
+    } else {
+      this._clipUnlocked = true;
     }
     return true;
   }
@@ -373,6 +513,7 @@ export class AudioEngine {
     if ((!ignoreMute && this.isMuted()) || (!text && !audioKey)) return false;
 
     const token = ++this._speechToken;
+    this._pendingBlockedPlay = null;
     this._clearSpeechWatchdog();
     this._stopClipPlayer();
     this._activeUtterance = null;

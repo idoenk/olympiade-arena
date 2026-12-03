@@ -149,10 +149,6 @@ export function initPwaUpdater({
       });
     }
 
-    toastEl.addEventListener("focusin", () => {
-      // Captured on pointerdown/keydown below when focus moves into toast
-    });
-
     reloadBtn.addEventListener("click", () => {
       applyUpdate();
     });

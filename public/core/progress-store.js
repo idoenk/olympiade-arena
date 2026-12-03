@@ -26,6 +26,50 @@ function clampInt(value, min, max, fallback) {
   return Math.min(max, Math.max(min, num));
 }
 
+function isPlainObject(value) {
+  return Boolean(value && typeof value === "object" && !Array.isArray(value));
+}
+
+function sanitizeScoreMap(raw, maxVal = Number.MAX_SAFE_INTEGER) {
+  const out = {};
+  if (!isPlainObject(raw)) return out;
+  for (const [key, val] of Object.entries(raw)) {
+    if (!key || typeof key !== "string") continue;
+    const num = Number(val);
+    if (!Number.isFinite(num)) continue;
+    out[key] = Math.min(maxVal, Math.max(0, Math.round(num)));
+  }
+  return out;
+}
+
+function sanitizeMastery(raw) {
+  const out = {};
+  if (!isPlainObject(raw)) return out;
+  for (const [key, val] of Object.entries(raw)) {
+    if (!key || typeof key !== "string" || !isPlainObject(val)) continue;
+    out[key] = {
+      ok: clampInt(val.ok, 0, Number.MAX_SAFE_INTEGER, 0),
+      miss: clampInt(val.miss, 0, Number.MAX_SAFE_INTEGER, 0)
+    };
+  }
+  return out;
+}
+
+function sanitizePlayer(raw, fallbackId) {
+  const safeId = typeof raw?.id === "string" && raw.id.trim() ? raw.id.trim() : fallbackId;
+  const rawName = typeof raw?.name === "string" ? raw.name.trim().slice(0, 16) : "";
+  const createdAt = Number(raw?.createdAt);
+  return {
+    id: safeId,
+    name: rawName || "Juara Cilik",
+    avatar: AVATARS.includes(raw?.avatar) ? raw.avatar : AVATARS[0],
+    bestByShard: sanitizeScoreMap(raw?.bestByShard),
+    starsByShard: sanitizeScoreMap(raw?.starsByShard, 3),
+    mastery: sanitizeMastery(raw?.mastery),
+    createdAt: Number.isFinite(createdAt) && createdAt > 0 ? createdAt : Date.now()
+  };
+}
+
 function sanitizeSettings(raw = {}) {
   const fallbackHearts =
     raw.maxHearts === undefined && raw.practiceMode === true
@@ -92,21 +136,33 @@ export class ProgressStore {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return createDefaultState();
       const parsed = JSON.parse(raw);
-      if (!parsed || typeof parsed !== "object" || !parsed.players) {
+      if (!isPlainObject(parsed) || !isPlainObject(parsed.players)) {
         return createDefaultState();
       }
       const def = createDefaultState();
-      const merged = {
-        ...def,
-        ...parsed,
-        settings: sanitizeSettings(parsed.settings || {})
-      };
-      if (!merged.players[merged.currentPlayerId]) {
-        const firstId = Object.keys(merged.players)[0];
-        merged.currentPlayerId = firstId || def.currentPlayerId;
-        if (!firstId) merged.players = def.players;
+      const players = {};
+      for (const [key, rawPlayer] of Object.entries(parsed.players)) {
+        if (!key || !isPlainObject(rawPlayer)) continue;
+        const clean = sanitizePlayer(rawPlayer, key);
+        players[clean.id] = clean;
       }
-      return merged;
+      const playerIds = Object.keys(players);
+      if (playerIds.length === 0) {
+        return {
+          ...def,
+          settings: sanitizeSettings(isPlainObject(parsed.settings) ? parsed.settings : {})
+        };
+      }
+      const currentPlayerId =
+        typeof parsed.currentPlayerId === "string" && players[parsed.currentPlayerId]
+          ? parsed.currentPlayerId
+          : playerIds[0];
+      return {
+        version: 1,
+        currentPlayerId,
+        settings: sanitizeSettings(isPlainObject(parsed.settings) ? parsed.settings : {}),
+        players
+      };
     } catch {
       return createDefaultState();
     }
@@ -130,18 +186,21 @@ export class ProgressStore {
   }
 
   toggleMute() {
+    this.reload();
     this.state.settings.mute = !this.state.settings.mute;
     this._save();
     return this.state.settings.mute;
   }
 
   cycleSpeed(totalPresets = 3) {
+    this.reload();
     this.state.settings.speedIdx = (this.state.settings.speedIdx + 1) % totalPresets;
     this._save();
     return this.state.settings.speedIdx;
   }
 
   togglePractice() {
+    this.reload();
     const nextUnlimited = this.state.settings.maxHearts !== 0;
     this.state.settings.maxHearts = nextUnlimited ? 0 : DEFAULT_QUIZ_SETTINGS.maxHearts;
     this.state.settings.practiceMode = nextUnlimited;
@@ -150,6 +209,7 @@ export class ProgressStore {
   }
 
   updateSettings(patch = {}) {
+    this.reload();
     this.state.settings = sanitizeSettings({
       ...this.state.settings,
       ...patch
@@ -159,6 +219,7 @@ export class ProgressStore {
   }
 
   resetQuizSettings() {
+    this.reload();
     this.state.settings = sanitizeSettings({
       ...this.state.settings,
       ...DEFAULT_QUIZ_SETTINGS
@@ -176,7 +237,8 @@ export class ProgressStore {
   }
 
   selectPlayer(id) {
-    if (this.state.players[id]) {
+    this.reload();
+    if (typeof id === "string" && this.state.players[id]) {
       this.state.currentPlayerId = id;
       this._save();
     }
@@ -184,6 +246,7 @@ export class ProgressStore {
   }
 
   createPlayer(name, avatar = AVATARS[0]) {
+    this.reload();
     const clean = String(name || "").trim().slice(0, 16);
     if (!clean) return this.getCurrentPlayer();
     const id = `p-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
@@ -202,13 +265,25 @@ export class ProgressStore {
   }
 
   recordMission(shardKey, { score = 0, stars = 0, results = [] } = {}) {
+    if (!shardKey || typeof shardKey !== "string") return;
+    this.reload();
     const p = this.getCurrentPlayer();
     if (!p) return;
 
-    p.bestByShard[shardKey] = Math.max(p.bestByShard[shardKey] || 0, score);
-    p.starsByShard[shardKey] = Math.max(p.starsByShard[shardKey] || 0, stars);
+    if (!isPlainObject(p.bestByShard)) p.bestByShard = {};
+    if (!isPlainObject(p.starsByShard)) p.starsByShard = {};
+    if (!isPlainObject(p.mastery)) p.mastery = {};
 
-    for (const r of results) {
+    const numScore = Number(score);
+    const safeScore = Math.max(0, Number.isFinite(numScore) ? Math.round(numScore) : 0);
+    const safeStars = clampInt(stars, 0, 3, 0);
+
+    p.bestByShard[shardKey] = Math.max(p.bestByShard[shardKey] || 0, safeScore);
+    p.starsByShard[shardKey] = Math.max(p.starsByShard[shardKey] || 0, safeStars);
+
+    const safeResults = Array.isArray(results) ? results : [];
+    for (const r of safeResults) {
+      if (!r || typeof r.id !== "string" || !r.id) continue;
       const entry = p.mastery[r.id] || { ok: 0, miss: 0 };
       const passedMastery = r.masteryOk !== undefined ? Boolean(r.masteryOk) : Boolean(r.correct);
       if (passedMastery) entry.ok += 1;
@@ -220,9 +295,11 @@ export class ProgressStore {
 
   getShardProgress(shardKey) {
     const p = this.getCurrentPlayer();
+    const rawBest = Number(p?.bestByShard?.[shardKey] || 0);
+    const rawStars = Number(p?.starsByShard?.[shardKey] || 0);
     return {
-      bestScore: p?.bestByShard?.[shardKey] || 0,
-      stars: p?.starsByShard?.[shardKey] || 0
+      bestScore: Number.isFinite(rawBest) ? Math.max(0, rawBest) : 0,
+      stars: Number.isFinite(rawStars) ? Math.min(3, Math.max(0, Math.round(rawStars))) : 0
     };
   }
 

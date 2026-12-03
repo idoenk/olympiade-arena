@@ -20,6 +20,27 @@ let currentShardMeta = null;
 let session = null;
 let navToken = 0;
 
+function showMapError(message) {
+  const grid = $("shardGrid");
+  if (!grid) return;
+  let notice = grid.parentElement?.querySelector(".oa-map-error");
+  if (!notice) {
+    notice = document.createElement("p");
+    notice.className = "oa-map-error";
+    notice.setAttribute("role", "alert");
+    notice.style.cssText =
+      "margin:0;padding:10px 16px;border-radius:14px;background:rgba(153,27,27,0.85);border:1.5px solid #fda4af;color:#fff1f2;font-weight:700;text-align:center;";
+    grid.insertAdjacentElement("beforebegin", notice);
+  }
+  notice.textContent = message;
+  notice.hidden = false;
+}
+
+function clearMapError() {
+  const notice = $("shardGrid")?.parentElement?.querySelector(".oa-map-error");
+  if (notice) notice.hidden = true;
+}
+
 function showScreen(id) {
   audioMenu?.close();
   ["mapScreen", "gameScreen"].forEach((s) => $(s).classList.toggle("on", s === id));
@@ -38,7 +59,8 @@ function renderMap() {
   grid.innerHTML = "";
   englishShards.forEach((s) => {
     const prog = store.getShardProgress(s.id);
-    const stars = "⭐".repeat(prog.stars) + "☆".repeat(3 - prog.stars);
+    const safeStars = Math.max(0, Math.min(3, Number(prog.stars) || 0));
+    const stars = "⭐".repeat(safeStars) + "☆".repeat(3 - safeStars);
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "shard-tile";
@@ -58,25 +80,28 @@ function renderMap() {
 function renderTrail(index, total, results) {
   $("trailText").textContent = `Batu Langkah ${Math.min(index + 1, total)} dari ${total}`;
   const bar = $("stonesBar");
-  bar.innerHTML = "";
+  if (!bar) return;
+  if (bar.children.length !== total) {
+    const frag = document.createDocumentFragment();
+    for (let i = 0; i < total; i++) {
+      const stone = document.createElement("span");
+      stone.className = "stone";
+      frag.appendChild(stone);
+    }
+    bar.replaceChildren(frag);
+  }
   for (let i = 0; i < total; i++) {
-    const stone = document.createElement("span");
-    stone.className = "stone";
+    const stone = bar.children[i];
     if (results[i]) {
-      if (results[i].correct) {
-        stone.classList.add(results[i].retried ? "retry" : "ok");
-        stone.textContent = "✓";
-      } else {
-        stone.classList.add("no");
-        stone.textContent = "×";
-      }
+      stone.className = `stone ${results[i].correct ? (results[i].retried ? "retry" : "ok") : "no"}`;
+      stone.textContent = results[i].correct ? "✓" : "×";
     } else if (i === index) {
-      stone.classList.add("cur");
+      stone.className = "stone cur";
       stone.textContent = String(i + 1);
     } else {
+      stone.className = "stone";
       stone.textContent = String(i + 1);
     }
-    bar.appendChild(stone);
   }
 }
 
@@ -118,6 +143,8 @@ function returnToMap({ historyMode = "push" } = {}) {
 }
 
 async function startShard(shardMeta, { historyMode = "push" } = {}) {
+  audio.unlock();
+  clearMapError();
   const token = ++navToken;
   resultModal.close();
   currentShardMeta = shardMeta;
@@ -132,21 +159,41 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
     syncShardUrl(shardMeta.shardId, { replace: true });
   }
 
-  const data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
+  let data;
+  try {
+    data = await loadShard(SUBJECT, shardMeta.shardId, "../../");
+  } catch (err) {
+    if (token !== navToken) return;
+    currentShardMeta = null;
+    syncShardUrl(null, { replace: true });
+    renderMap();
+    showScreen("mapScreen");
+    showMapError(`Failed to load quest: ${err?.message || "Check internet connection."}`);
+    return;
+  }
   if (token !== navToken) return;
 
   store.reload();
-  document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const player = store.getCurrentPlayer();
   const settings = store.getSettings();
-  const maxHearts = settings.maxHearts;
-  const practiceMode = maxHearts === 0;
-  const showHint = settings.showHint !== false;
-  const autoSpeak = settings.autoSpeak !== false;
   const queue = buildMissionQueue(data.questions, {
     count: settings.questionsPerSession,
     mastery: player.mastery || {}
   });
+  if (queue.length === 0) {
+    currentShardMeta = null;
+    syncShardUrl(null, { replace: true });
+    renderMap();
+    showScreen("mapScreen");
+    showMapError("No playable questions found in this quest.");
+    return;
+  }
+
+  document.title = `${shardMeta.title} — ${BASE_TITLE}`;
+  const maxHearts = settings.maxHearts;
+  const practiceMode = maxHearts === 0;
+  const showHint = settings.showHint !== false;
+  const autoSpeak = settings.autoSpeak !== false;
   const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
   renderTimerHud("", false, timeLimitMs > 0);
 
@@ -284,16 +331,23 @@ window.addEventListener("popstate", () => {
 });
 
 async function boot() {
-  const catalog = await loadCatalog("../../");
-  englishShards = catalog.shards.filter((s) => s.subject === SUBJECT);
-  renderMap();
+  try {
+    const catalog = await loadCatalog("../../");
+    englishShards = catalog.shards.filter((s) => s.subject === SUBJECT);
+    renderMap();
 
-  const { shard } = getQueryParams();
-  const match = shard ? englishShards.find((s) => s.shardId === shard) : null;
-  if (match) {
-    startShard(match, { historyMode: "replace" });
-  } else {
-    syncShardUrl(null, { replace: true });
+    const { shard } = getQueryParams();
+    const match = shard ? englishShards.find((s) => s.shardId === shard) : null;
+    if (match) {
+      startShard(match, { historyMode: "replace" });
+    } else {
+      syncShardUrl(null, { replace: true });
+    }
+  } catch (err) {
+    const grid = $("shardGrid");
+    if (grid) {
+      grid.innerHTML = `<p style="color:#fff1f2;font-weight:800;text-align:center">Failed to load English quests: ${escapeHtml(err?.message || "Check internet connection.")}</p>`;
+    }
   }
 }
 

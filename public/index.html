@@ -6,6 +6,7 @@
   <title>Olympiad Arena — Arena Olimpiade Anak</title>
   <meta name="description" content="Arena game latihan Olimpiade Matematika, Sains, dan Bahasa Inggris offline untuk anak TK dan SD.">
   <meta name="theme-color" content="#14103a">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Olympiad Arena">
@@ -97,6 +98,19 @@
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
+    }
+
+    @media (max-width: 520px) {
+      .stats-strip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+      }
+
+      .stat-pill {
+        min-width: 0;
+        padding: 8px 6px;
+      }
     }
 
     .stat-pill {
@@ -602,6 +616,7 @@
 
       const gWrap = $("gradeFilters");
       gWrap.innerHTML = `<span class="filter-label">Jenjang:</span>`;
+      const gFrag = document.createDocumentFragment();
       grades.forEach((g) => {
         const btn = document.createElement("button");
         btn.type = "button";
@@ -613,11 +628,13 @@
           renderFilters();
           renderCards();
         };
-        gWrap.appendChild(btn);
+        gFrag.appendChild(btn);
       });
+      gWrap.appendChild(gFrag);
 
       const cWrap = $("compFilters");
       cWrap.innerHTML = `<span class="filter-label">Sumber:</span>`;
+      const cFrag = document.createDocumentFragment();
       comps.forEach((c) => {
         const btn = document.createElement("button");
         btn.type = "button";
@@ -629,14 +646,16 @@
           renderFilters();
           renderCards();
         };
-        cWrap.appendChild(btn);
+        cFrag.appendChild(btn);
       });
+      cWrap.appendChild(cFrag);
     }
 
     function renderCards() {
       if (!catalog) return;
       const wrap = $("subjectCards");
       wrap.innerHTML = "";
+      const cardsFrag = document.createDocumentFragment();
 
       for (const subj of ["math", "science", "english"]) {
         const meta = SUBJECT_META[subj];
@@ -656,7 +675,8 @@
           ? shards
               .map((s) => {
                 const prog = store.getShardProgress(s.id);
-                const starTxt = "⭐".repeat(prog.stars) + "☆".repeat(3 - prog.stars);
+                const safeStars = Math.max(0, Math.min(3, Number(prog.stars) || 0));
+                const starTxt = "⭐".repeat(safeStars) + "☆".repeat(3 - safeStars);
                 return `
                   <a class="shard-link" href="${meta.href}?shard=${encodeURIComponent(s.shardId)}">
                     <div>
@@ -692,8 +712,9 @@
             }
           </div>
         `;
-        wrap.appendChild(card);
+        cardsFrag.appendChild(card);
       }
+      wrap.appendChild(cardsFrag);
     }
 
     function renderProfileDialog() {
