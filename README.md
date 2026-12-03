@@ -13,7 +13,7 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
   - **Roket Matematika (`public/games/math-rocket/`):** Cosmic rocket battle with Boss HP bar and beam FX.
   - **Lab Sains (`public/games/science-lab/`):** Junior science lab adventure against Dr. Kacau.
   - **English Island Quest (`public/games/english-quest/`):** Storybook island stepping-stone trail with bilingual audio controls (`en-US` question narration + `id-ID` hints).
-- **Kid-Friendly Audio & Accessibility:** Web Audio API synthesized sound effects (no audio assets required), Web Speech API narration (`id-ID` and `en-US`) with voice speed presets (`0.85x`, `1.0x`, `1.2x`), Practice Mode (unlimited hearts), and high-contrast focus states.
+- **Kid-Friendly Audio & Accessibility:** Web Audio API synthesized sound effects, hybrid narration supporting pre-generated Neural TTS MP3 clips (`public/assets/audio/manifest.json`) with automatic Web Speech API fallback (`id-ID` and `en-US`), voice speed presets (`0.85x`, `1.0x`, `1.2x`), Practice Mode (unlimited hearts), and high-contrast focus states.
 - **Sharded Question Bank Architecture:** Questions are split by subject and grade band under `public/data/<subject>/<shard>.json` and indexed automatically via `public/data/index.json` so loading stays fast on tablets even as the bank grows to hundreds of questions.
 
 ## Current Question Bank
@@ -58,10 +58,13 @@ olympiade-area/
 │   └── deploy.yml             # Validates bank & deploys public/ to GitHub Pages
 ├── raw-pdfs/                  # [LOCAL ONLY, gitignored] Pilot source PDFs
 ├── staging/                   # [LOCAL ONLY, gitignored] Raw text, page PNGs, crops & drafts
-├── scripts/                   # Local extraction, cropping, icon & validation pipeline
+├── scripts/                   # Local extraction, cropping, audio, icon & validation pipeline
 │   ├── 01_extract_raw.py      # Extract text & render PNG pages (+ optional --embedded images)
 │   ├── 02_crop_diagrams.py    # Crop/trim diagrams and export <= 600px .webp assets
-│   ├── 03_validate_bank.py    # Schema/asset validator, staging merger & index.json generator
+│   ├── 03_validate_bank.py    # Schema/asset/audio validator, staging merger & index.json generator
+│   ├── 04_generate_audio.py   # Phased Neural TTS MP3 generator (edge-tts + ffmpeg) & audio manifest
+│   ├── requirements-audio.txt # Local-only Python deps for 04_generate_audio.py (edge-tts)
+│   ├── stamp_sw.py            # Stamps deterministic SHELL_VERSION & DATA_VERSION into public/sw.js
 │   └── generate_pwa_icons.py  # Generates offline PNG icons for PWA & iOS Home Screen
 └── public/                    # Static PWA root deployed to GitHub Pages
     ├── index.html             # Single Hub Launcher
@@ -70,7 +73,7 @@ olympiade-area/
     ├── core/                  # Shared ES modules (audio, data-loader, progress, quiz, styles)
     ├── games/                 # Subject game wrappers (math-rocket, science-lab, english-quest)
     ├── data/                  # Auto-indexed sharded JSON question bank
-    └── assets/                # PWA icons & compressed WebP question diagrams
+    └── assets/                # PWA icons, WebP diagrams & pre-generated MP3 audio + manifest
 ```
 
 ## Local Preview
@@ -112,6 +115,50 @@ Open `http://localhost:8080/` in your browser.
    python3 scripts/03_validate_bank.py --strict --merge staging/<slug>/parsed.json
    ```
    The Hub launcher, grade/competition filters, and subject games automatically discover new shards from `public/data/index.json`.
+
+## Pre-Generated TTS Audio Pipeline
+
+`scripts/04_generate_audio.py` generates phased, content-addressed **mono 24 kbps MP3** speech clips for question prompts (`prompt.ttsText`), hints (`hint`), and story passages (`prompt.passage.ttsText` / `text`), and maps them in `public/assets/audio/manifest.json` without modifying shard JSON files. Questions without an entry in `manifest.json` (or uncached while offline) automatically fall back to the browser Web Speech API.
+
+### Audio Generation Requirements
+- **System binary:** `ffmpeg` with `libmp3lame` support (for mono 24 kHz / 24 kbps CBR MP3 transcoding).
+- **Python package:** `edge-tts>=7.0.0` defined in `scripts/requirements-audio.txt` (local-only; CI validation in `03_validate_bank.py` remains 100% Python stdlib).
+- **Network access:** Required only while running `04_generate_audio.py` to synthesize voices via Microsoft Edge Neural TTS (`id-ID-GadisNeural` for Indonesian prompts and all hints; `en-US-AnaNeural` for English prompts/passages).
+
+Install the Python dependency into a gitignored local virtualenv:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r scripts/requirements-audio.txt
+```
+
+> On Debian/Ubuntu systems without `python3-venv` (`ensurepip`), create the environment without pip and install via system `pip3`:
+> ```bash
+> python3 -m venv --without-pip .venv
+> pip3 --python .venv/bin/python install -r scripts/requirements-audio.txt
+> ```
+
+### Generating Audio in Batches
+
+```bash
+# Preview matching shards and deduplicated clip counts without generating files
+.venv/bin/python scripts/04_generate_audio.py --shard tk-jso-final --dry-run
+
+# Generate for a shard across all subjects (merges incrementally into manifest.json)
+.venv/bin/python scripts/04_generate_audio.py --shard tk-jso-final
+
+# Target a single subject/shard or an entire grade band
+.venv/bin/python scripts/04_generate_audio.py --shard english/sd-1-2-koala
+.venv/bin/python scripts/04_generate_audio.py --grade-band sd-1
+
+# Optional flags: --subject, --all, --fields prompt hint passage, --force, --prune
+```
+
+After generating or pruning clips, verify manifest and clip integrity using system Python:
+
+```bash
+python3 scripts/03_validate_bank.py --strict --check-index
+```
 
 ## Deployment (GitHub Pages via GitHub Actions)
 
