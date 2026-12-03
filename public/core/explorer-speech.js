@@ -119,10 +119,31 @@ const ID_POOLS = {
       () => "Super! Ramuan sainsmu menyala terang!"
     ]
   },
+  feedbackCorrectRetry: [
+    () => "Bagus! Akhirnya ketemu jawaban yang tepat!",
+    () => "Mantap, pantang menyerah! Jawabanmu sekarang benar!",
+    () => "Hebat! Kamu berhasil belajar dan menemukan jawaban yang pas!"
+  ],
+  feedbackRetry: [
+    () => "Belum tepat, ayo coba lagi! Perhatikan baik-baik ya.",
+    () => "Ups, belum pas! Pelan-pelan ya, coba pikirkan sekali lagi.",
+    () => "Hampir ketemu! Ayo cek soalnya baik-baik dan coba lagi.",
+    () => "Jangan menyerah! Baca soalnya pelan-pelan, kamu pasti bisa!",
+    () => "Kurang pas sedikit! Yuk perhatikan detailnya dan coba lagi."
+  ],
+  feedbackGiveUp: [
+    () => "Tidak apa-apa! Lihat kunci jawaban dan penjelasannya di kartu, lalu tekan Selanjutnya.",
+    () => "Santai saja, belajar itu butuh proses! Baca penjelasannya dulu ya, lalu klik Selanjutnya.",
+    () => "Bagus sudah berani mencoba! Pelajari penjelasan di bawah, lalu lanjut dengan Selanjutnya."
+  ],
+  feedbackOutOfHearts: [
+    () => "Nyawamu sudah habis! Yuk baca penjelasan di kartu dulu, lalu tekan Lihat Hasil.",
+    () => "Kesempatan nyawa habis untuk sesi ini. Baca penjelasannya dulu ya, lalu klik Lihat Hasil!"
+  ],
   feedbackWrong: [
-    () => "Belum tepat! Lihat penjelasan di kartu untuk belajar bersama ya.",
-    () => "Ups, belum pas! Yuk baca penjelasan di kartu dulu ya.",
-    () => "Hampir benar! Intip penjelasan di bawah biar makin paham ya."
+    () => "Belum tepat! Baca penjelasan di kartu supaya makin paham, lalu tekan Selanjutnya ya.",
+    () => "Ups, belum pas! Yuk pelajari penjelasan di kartu dulu, kalau sudah klik Selanjutnya.",
+    () => "Hampir benar! Intip penjelasan di bawah biar makin paham, lalu tekan Selanjutnya."
   ]
 };
 
@@ -207,10 +228,31 @@ const EN_POOLS = {
       () => "Super smart! You nailed that one!"
     ]
   },
+  feedbackCorrectRetry: [
+    () => "Nice persistence! You stuck with it and found the right answer!",
+    () => "Awesome comeback! You figured out the right answer!",
+    () => "Way to keep trying! That's the right one!"
+  ],
+  feedbackRetry: [
+    () => "Not quite — try again! Look closely and think carefully.",
+    () => "Oops, not that one! Take your time and give it another try.",
+    () => "Almost! Read the question carefully and try again.",
+    () => "Don't give up! Look closely — you've got another shot!",
+    () => "Hmm, try once more! Check the details carefully."
+  ],
+  feedbackGiveUp: [
+    () => "That's okay! Check the answer and explanation on the card, then tap Next.",
+    () => "No worries — learning takes practice! Read the explanation below, then hit Next.",
+    () => "Good effort trying! Review the answer below, then press Next when you're ready."
+  ],
+  feedbackOutOfHearts: [
+    () => "Out of hearts! Read the explanation on the card first, then tap See Results.",
+    () => "No hearts left for this round. Check the explanation below, then press See Results!"
+  ],
   feedbackWrong: [
-    () => "Good try! Check the explanation on the card to learn together.",
-    () => "Not quite! Peek at the card explanation below to see why.",
-    () => "Nice effort! Read the explanation below and keep going!"
+    () => "Good try! Read the explanation on the card to learn why, then tap Next.",
+    () => "Not quite! Check the explanation below, and press Next when you're ready.",
+    () => "Nice effort! Review the explanation on the card, then continue with Next."
   ]
 };
 
@@ -324,10 +366,28 @@ export class ExplorerSpeech {
     return this._pick("readySequence", pools.readySequence, { btn });
   }
 
-  forAnswerFeedback({ correct = true } = {}) {
+  forAnswerFeedback({
+    correct = true,
+    retried = false,
+    retryable = false,
+    surrendered = false,
+    outOfHearts = false
+  } = {}) {
     const pools = this._pools();
     if (!correct) {
+      if (retryable && pools.feedbackRetry) {
+        return this._pick("feedbackRetry", pools.feedbackRetry);
+      }
+      if (surrendered && pools.feedbackGiveUp) {
+        return this._pick("feedbackGiveUp", pools.feedbackGiveUp);
+      }
+      if (outOfHearts && pools.feedbackOutOfHearts) {
+        return this._pick("feedbackOutOfHearts", pools.feedbackOutOfHearts);
+      }
       return this._pick("feedbackWrong", pools.feedbackWrong);
+    }
+    if (retried && pools.feedbackCorrectRetry) {
+      return this._pick("feedbackCorrectRetry", pools.feedbackCorrectRetry);
     }
     const subjectPool = pools.feedbackCorrect[this.subject];
     const candidates = subjectPool && subjectPool.length

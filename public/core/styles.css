@@ -827,6 +827,13 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   animation: oa-timer-pulse 0.9s ease-in-out infinite;
 }
 
+.timer-badge.paused {
+  background: #fef3c7;
+  color: #78350f;
+  border-color: #f59e0b;
+  animation: none;
+}
+
 @keyframes oa-timer-pulse {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.05); }
@@ -918,6 +925,12 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   background: #4ade80;
   border-color: #16a34a;
   color: #052e16;
+}
+
+.step-bar .stone.retry {
+  background: #f59e0b;
+  border-color: #b45309;
+  color: #451a03;
 }
 
 .step-bar .stone.no {
@@ -1138,6 +1151,59 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 .oa-hint.on,
 .oa-explain.on {
   display: block;
+}
+
+.oa-explain-actions {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.oa-explain-actions[hidden],
+.oa-qactions[hidden] {
+  display: none;
+}
+
+.oa-next-btn {
+  min-block-size: 44px;
+  padding: 10px 28px;
+}
+
+.oa-qactions {
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.oa-giveup-btn {
+  min-block-size: 44px;
+  padding: 9px 20px;
+  font-size: 15px;
+  font-weight: 800;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+
+.oa-giveup-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.oa-giveup-btn:active {
+  transform: translateY(2px);
+}
+
+.oa-retry-shake {
+  animation: oa-retry-shake 0.35s ease;
+}
+
+@keyframes oa-retry-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
 }
 
 .oa-opts {

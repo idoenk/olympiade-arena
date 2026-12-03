@@ -63,8 +63,13 @@ function renderTrail(index, total, results) {
     const stone = document.createElement("span");
     stone.className = "stone";
     if (results[i]) {
-      stone.classList.add(results[i].correct ? "ok" : "no");
-      stone.textContent = results[i].correct ? "✓" : "×";
+      if (results[i].correct) {
+        stone.classList.add(results[i].retried ? "retry" : "ok");
+        stone.textContent = "✓";
+      } else {
+        stone.classList.add("no");
+        stone.textContent = "×";
+      }
     } else if (i === index) {
       stone.classList.add("cur");
       stone.textContent = String(i + 1);
@@ -83,12 +88,16 @@ function renderHearts(hearts, maxHearts, practiceMode) {
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));
 }
 
-function renderTimerHud(formatted = "", urgent = false, visible = false) {
+function renderTimerHud(formatted = "", urgent = false, visible = false, paused = false) {
   const el = $("timerHud");
   if (!el) return;
   el.hidden = !visible;
-  el.classList.toggle("warn", Boolean(visible && urgent));
-  if (visible) el.textContent = `⏱️ ${formatted}`;
+  el.classList.toggle("paused", Boolean(visible && paused));
+  el.classList.toggle("warn", Boolean(visible && urgent && !paused));
+  if (visible) {
+    el.textContent = `${paused ? "⏸️" : "⏱️"} ${formatted}`;
+    el.setAttribute("aria-label", paused ? `Waktu dijeda ${formatted}` : `Sisa waktu ${formatted}`);
+  }
 }
 
 function returnToMap({ historyMode = "push" } = {}) {
@@ -185,18 +194,27 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
           ? speech.forReadyToCheck({ type, lang: question.lang || "en-US" })
           : currentQuestionSpeech;
       },
-      onTimerTick({ formatted, urgent }) {
-        renderTimerHud(formatted, urgent, true);
+      onTimerTick({ formatted, urgent, paused }) {
+        renderTimerHud(formatted, urgent, true, paused);
       },
-      onCorrect({ index, total, score }) {
+      onCorrect({ index, total, score, retried }) {
         renderTrail(index, total, session.results);
         $("scoreHud").textContent = `Skor ${score}`;
-        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true });
+        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true, retried });
       },
-      onWrong({ index, total, hearts }) {
+      onWrong({ index, total, hearts, retryable, outOfHearts }) {
         renderTrail(index, total, session.results);
         renderHearts(hearts, maxHearts, practiceMode);
-        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: false });
+        const feedback = speech.forAnswerFeedback({ correct: false, retryable, outOfHearts });
+        if (retryable) currentQuestionSpeech = feedback;
+        $("explorerSpeech").textContent = feedback;
+      },
+      onGiveUp({ index, total }) {
+        renderTrail(index, total, session.results);
+        $("explorerSpeech").textContent = speech.forAnswerFeedback({
+          correct: false,
+          surrendered: true
+        });
       },
       onFinish(result) {
         resultModal.open(result);

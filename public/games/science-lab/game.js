@@ -68,8 +68,13 @@ function renderDots(index, total, results) {
     const stone = document.createElement("span");
     stone.className = "stone";
     if (results[i]) {
-      stone.classList.add(results[i].correct ? "ok" : "no");
-      stone.textContent = results[i].correct ? "✓" : "×";
+      if (results[i].correct) {
+        stone.classList.add(results[i].retried ? "retry" : "ok");
+        stone.textContent = "✓";
+      } else {
+        stone.classList.add("no");
+        stone.textContent = "×";
+      }
     } else if (i === index) {
       stone.classList.add("cur");
       stone.textContent = String(i + 1);
@@ -116,12 +121,16 @@ function triggerLabFx() {
   audio.playSfx("chirp");
 }
 
-function renderTimerHud(formatted = "", urgent = false, visible = false) {
+function renderTimerHud(formatted = "", urgent = false, visible = false, paused = false) {
   const el = $("timerHud");
   if (!el) return;
   el.hidden = !visible;
-  el.classList.toggle("warn", Boolean(visible && urgent));
-  if (visible) el.textContent = `⏱️ ${formatted}`;
+  el.classList.toggle("paused", Boolean(visible && paused));
+  el.classList.toggle("warn", Boolean(visible && urgent && !paused));
+  if (visible) {
+    el.textContent = `${paused ? "⏸️" : "⏱️"} ${formatted}`;
+    el.setAttribute("aria-label", paused ? `Waktu dijeda ${formatted}` : `Sisa waktu ${formatted}`);
+  }
 }
 
 function returnToMap({ historyMode = "push" } = {}) {
@@ -223,23 +232,36 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
           ? speech.forReadyToCheck({ type, lang: question.lang })
           : currentQuestionSpeech;
       },
-      onTimerTick({ formatted, urgent }) {
-        renderTimerHud(formatted, urgent, true);
+      onTimerTick({ formatted, urgent, paused }) {
+        renderTimerHud(formatted, urgent, true, paused);
       },
-      onCorrect({ index, total, score, correctCount }) {
+      onCorrect({ index, total, score, correctCount, retried }) {
         triggerLabFx();
         const hpPct = Math.max(0, Math.round(((total - correctCount) / total) * 100));
         $("hpFill").style.width = `${hpPct}%`;
         $("scoreHud").textContent = `Skor ${score}`;
         renderDots(index, total, session.results);
         sayBubble("Wah! Ilmu sainsmu super tepat!");
-        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true });
+        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true, retried });
       },
-      onWrong({ index, total, hearts }) {
+      onWrong({ index, total, hearts, retryable, outOfHearts }) {
         renderHearts(hearts, maxHearts, practiceMode);
         renderDots(index, total, session.results);
-        sayBubble("Ayo amati gambar dan petunjuknya lagi!");
-        $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: false });
+        sayBubble(
+          retryable
+            ? "Ayo amati gambar dan petunjuknya lagi!"
+            : "Yuk baca penjelasannya biar makin paham!"
+        );
+        const feedback = speech.forAnswerFeedback({ correct: false, retryable, outOfHearts });
+        if (retryable) currentQuestionSpeech = feedback;
+        $("explorerSpeech").textContent = feedback;
+      },
+      onGiveUp({ index, total }) {
+        renderDots(index, total, session.results);
+        $("explorerSpeech").textContent = speech.forAnswerFeedback({
+          correct: false,
+          surrendered: true
+        });
       },
       onFinish(result) {
         resultModal.open(result);

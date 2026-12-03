@@ -183,6 +183,15 @@ export class QuizSession {
     this.locked = false;
     this.finished = false;
     this.hintShown = false;
+    this.wrongAttempts = 0;
+    this._wrongOptionIds = new Set();
+    this._awaitingAdvance = false;
+    this._pendingFinish = false;
+    this._currentRevealFn = null;
+    this._explainActionsRow = null;
+    this._nextBtn = null;
+    this._qActionsRow = null;
+    this._giveUpBtn = null;
     this.results = [];
     this._seqKeyHandler = null;
     this._visHandler = null;
@@ -190,6 +199,7 @@ export class QuizSession {
     this._passageBtn = null;
     this._timerLastTick = 0;
     this._lastEmittedSec = -1;
+    this._lastEmittedPaused = null;
   }
 
   start() {
@@ -204,9 +214,18 @@ export class QuizSession {
     this.hearts = this.maxHearts;
     this.results = [];
     this.finished = false;
+    this.locked = false;
+    this.wrongAttempts = 0;
+    this._wrongOptionIds.clear();
+    this._awaitingAdvance = false;
+    this._pendingFinish = false;
+    this._currentRevealFn = null;
     this.remainingMs = this.timeLimitMs;
     this._lastEmittedSec = -1;
+    this._lastEmittedPaused = null;
     this._bindControls();
+    this._ensureActionControls();
+    this._hideActionControls();
     this._unsubSpeech =
       this.audio?.onSpeechStateChange?.((state) => this._syncSpeechButtons(state)) || null;
     this._startSessionTimer();
@@ -215,10 +234,16 @@ export class QuizSession {
 
   destroy() {
     this.finished = true;
+    this._awaitingAdvance = false;
+    this._pendingFinish = false;
+    this._currentRevealFn = null;
     this.timers.clear();
     this._unbindSeqKeyboard();
     this._unbindVisibility();
     this._unbindSpeech();
+    this._hideActionControls();
+    if (this._nextBtn) this._nextBtn.onclick = null;
+    if (this._giveUpBtn) this._giveUpBtn.onclick = null;
     this.audio?.stopSpeech();
   }
 
@@ -247,14 +272,19 @@ export class QuizSession {
   _emitTimerTick(force = false) {
     if (this.timeLimitMs <= 0) return;
     const displaySec = Math.max(0, Math.ceil(this.remainingMs / 1000));
-    if (!force && displaySec === this._lastEmittedSec) return;
+    const paused = Boolean(this.locked);
+    if (!force && displaySec === this._lastEmittedSec && paused === this._lastEmittedPaused) {
+      return;
+    }
     this._lastEmittedSec = displaySec;
+    this._lastEmittedPaused = paused;
     const warnThresholdMs = Math.min(30000, Math.max(10000, Math.round(this.timeLimitMs * 0.2)));
     this.callbacks.onTimerTick?.({
       remainingMs: this.remainingMs,
       totalMs: this.timeLimitMs,
       formatted: formatClock(this.remainingMs),
-      urgent: this.remainingMs > 0 && this.remainingMs <= warnThresholdMs
+      urgent: this.remainingMs > 0 && this.remainingMs <= warnThresholdMs,
+      paused
     });
   }
 
@@ -297,6 +327,81 @@ export class QuizSession {
       this.dom.hintBtn.hidden = !this.showHint;
       this.dom.hintBtn.onclick = () => this.toggleHint();
     }
+  }
+
+  _ensureActionControls() {
+    if (this.dom.explainBox) {
+      if (!this.dom.explainBox.hasAttribute("aria-live")) {
+        this.dom.explainBox.setAttribute("aria-live", "polite");
+      }
+      const parent = this.dom.explainBox.parentElement;
+      if (parent) {
+        let row = parent.querySelector(".oa-explain-actions");
+        if (!row) {
+          row = document.createElement("div");
+          row.className = "oa-explain-actions";
+          row.hidden = true;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "oa-btn oa-next-btn";
+          row.appendChild(btn);
+          this.dom.explainBox.insertAdjacentElement("afterend", row);
+        }
+        this._explainActionsRow = row;
+        this._nextBtn = row.querySelector(".oa-next-btn");
+        if (this._nextBtn) {
+          this._nextBtn.onclick = () => this._advanceFromManual();
+        }
+      }
+    }
+
+    if (this.dom.optsBox?.parentElement) {
+      const parent = this.dom.optsBox.parentElement;
+      let row = parent.querySelector(".oa-qactions");
+      if (!row) {
+        row = document.createElement("div");
+        row.className = "oa-qactions";
+        row.hidden = true;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "oa-gh oa-giveup-btn";
+        row.appendChild(btn);
+        this.dom.optsBox.insertAdjacentElement("afterend", row);
+      }
+      this._qActionsRow = row;
+      this._giveUpBtn = row.querySelector(".oa-giveup-btn");
+      if (this._giveUpBtn) {
+        this._giveUpBtn.onclick = () => this._handleGiveUp();
+      }
+    }
+  }
+
+  _hideActionControls() {
+    if (this._explainActionsRow) this._explainActionsRow.hidden = true;
+    if (this._qActionsRow) this._qActionsRow.hidden = true;
+  }
+
+  _showGiveUpButton(q) {
+    if (!this._qActionsRow || !this._giveUpBtn) return;
+    const isEnglish = q?.lang === "en-US";
+    this._giveUpBtn.textContent = isEnglish ? "🏳️ Give Up" : "🏳️ Menyerah";
+    this._qActionsRow.hidden = false;
+  }
+
+  _hideGiveUpButton() {
+    if (this._qActionsRow) this._qActionsRow.hidden = true;
+  }
+
+  _triggerRetryShake(el) {
+    if (!el) return;
+    el.classList.remove("oa-retry-shake");
+    if (typeof el.offsetWidth === "number") {
+      void el.offsetWidth;
+    }
+    el.classList.add("oa-retry-shake");
+    this.timers.set(() => {
+      el.classList.remove("oa-retry-shake");
+    }, 380);
   }
 
   currentQuestion() {
@@ -377,7 +482,14 @@ export class QuizSession {
 
     this.locked = false;
     this.hintShown = false;
+    this.wrongAttempts = 0;
+    this._wrongOptionIds.clear();
+    this._awaitingAdvance = false;
+    this._pendingFinish = false;
+    this._currentRevealFn = null;
     this._unbindSeqKeyboard();
+    this._hideActionControls();
+    this._emitTimerTick(true);
 
     if (this.dom.qText) {
       if (typeof q.prompt.html === "string" && q.prompt.html.trim()) {
@@ -538,7 +650,7 @@ export class QuizSession {
     this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}`;
     this.dom.optsBox.innerHTML = "";
 
-    q.options.forEach((opt) => {
+    const optBtns = q.options.map((opt) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "oa-opt";
@@ -546,7 +658,22 @@ export class QuizSession {
       this._buildOptionContent(btn, opt);
       btn.addEventListener("click", () => this._handleAnswer(opt.id, btn));
       this.dom.optsBox.appendChild(btn);
+      return btn;
     });
+
+    this._currentRevealFn = () => {
+      optBtns.forEach((btn) => {
+        btn.disabled = true;
+        const id = btn.dataset.optId;
+        if (id === q.answerId) {
+          btn.classList.add("ok");
+        } else if (this._wrongOptionIds.has(id)) {
+          btn.classList.add("no");
+        } else {
+          btn.classList.add("dim");
+        }
+      });
+    };
   }
 
   _renderMultiSelect(q) {
@@ -638,13 +765,8 @@ export class QuizSession {
       }
     };
 
-    const submitMulti = () => {
-      this.locked = true;
+    const revealMulti = ({ fillExpected = false } = {}) => {
       const expected = new Set(q.answerIds || []);
-      const isCorrect =
-        selected.size === expected.size &&
-        [...expected].every((id) => selected.has(id));
-
       optBtns.forEach((btn) => {
         const oid = btn.dataset.optId;
         const wasPicked = selected.has(oid);
@@ -653,8 +775,8 @@ export class QuizSession {
         btn.classList.remove("selected");
         if (shouldPick) {
           btn.classList.add("ok");
-          if (!wasPicked) btn.classList.add("missed");
-        } else if (wasPicked) {
+          if (!wasPicked && !fillExpected) btn.classList.add("missed");
+        } else if (!fillExpected && wasPicked) {
           btn.classList.add("no");
         } else {
           btn.classList.add("dim");
@@ -662,8 +784,30 @@ export class QuizSession {
       });
       resetBtn.disabled = true;
       checkBtn.disabled = true;
+    };
+    this._currentRevealFn = revealMulti;
 
-      this._recordOutcome(q, isCorrect);
+    const submitMulti = () => {
+      if (this.locked || this.finished || selected.size === 0) return;
+      const expected = new Set(q.answerIds || []);
+      const isCorrect =
+        selected.size === expected.size &&
+        [...expected].every((id) => selected.has(id));
+
+      if (isCorrect) {
+        this._handleCorrect(q, { scoreMode: "flat" });
+        return;
+      }
+
+      this.wrongAttempts += 1;
+      const outOfHearts = !this.practiceMode && this.hearts - 1 <= 0;
+      if (outOfHearts) {
+        this._handleTerminalWrong(q, { exhausted: false, outOfHearts: true });
+        return;
+      }
+
+      this._triggerRetryShake(grid);
+      this._handleRetryableWrong(q);
     };
   }
 
@@ -868,20 +1012,18 @@ export class QuizSession {
       }
     };
 
-    const submitSequence = () => {
-      if (this.locked || !isComplete()) return;
-      this.locked = true;
+    const revealSequence = ({ fillExpected = false } = {}) => {
       this._unbindSeqKeyboard();
-
-      const assembled = slots.map((s) => s.token.trim()).join(joiner);
-      const expected = tokens.map((t) => t.trim()).join(joiner);
-      const isCorrect = assembled.toUpperCase() === expected.toUpperCase();
-
       slots.forEach((slot, idx) => {
         const el = slotEls[idx];
-        const match = slot.token.trim().toUpperCase() === tokens[idx].trim().toUpperCase();
         el.classList.remove("next");
-        el.classList.add(isCorrect || match ? "ok" : "no");
+        if (fillExpected) {
+          el.textContent = tokens[idx];
+          el.className = "oa-seq-slot ok";
+        } else {
+          const match = slot.token.trim().toUpperCase() === tokens[idx].trim().toUpperCase();
+          el.classList.add(match ? "ok" : "no");
+        }
         if (!slot.locked) el.disabled = true;
       });
       tileEls.forEach((el) => {
@@ -889,8 +1031,33 @@ export class QuizSession {
       });
       resetBtn.disabled = true;
       checkBtn.disabled = true;
+    };
+    this._currentRevealFn = revealSequence;
 
-      this._recordOutcome(q, isCorrect);
+    const submitSequence = () => {
+      if (this.locked || this.finished || !isComplete()) return;
+
+      const assembled = slots.map((s) => s.token.trim()).join(joiner);
+      const expected = tokens.map((t) => t.trim()).join(joiner);
+      const isCorrect = assembled.toUpperCase() === expected.toUpperCase();
+
+      if (isCorrect) {
+        this._handleCorrect(q, { scoreMode: "flat" });
+        return;
+      }
+
+      this.wrongAttempts += 1;
+      const outOfHearts = !this.practiceMode && this.hearts - 1 <= 0;
+      if (outOfHearts) {
+        this._handleTerminalWrong(q, { exhausted: false, outOfHearts: true });
+        return;
+      }
+
+      this._triggerRetryShake(slotsRow);
+      liveRegion.textContent = isEnglish
+        ? "Not quite right, try again"
+        : "Belum tepat, ayo coba lagi";
+      this._handleRetryableWrong(q);
     };
 
     this._seqKeyHandler = (e) => {
@@ -937,85 +1104,241 @@ export class QuizSession {
   }
 
   _handleAnswer(optionId, clickedBtn) {
-    if (this.locked) return;
+    if (this.locked || this.finished || this._wrongOptionIds.has(optionId)) return;
     const q = this.currentQuestion();
     if (!q) return;
 
-    this.locked = true;
     const isCorrect = optionId === q.answerId;
-    const buttons = Array.from(this.dom.optsBox?.querySelectorAll(".oa-opt") || []);
+    if (isCorrect) {
+      this._handleCorrect(q, { scoreMode: "mcq" });
+      return;
+    }
 
-    buttons.forEach((btn) => {
-      btn.disabled = true;
-      const id = btn.dataset.optId;
-      if (id === q.answerId) btn.classList.add("ok");
-      else if (btn === clickedBtn && !isCorrect) btn.classList.add("no");
-      else btn.classList.add("dim");
-    });
+    this.wrongAttempts += 1;
+    this._wrongOptionIds.add(optionId);
+    if (clickedBtn) {
+      clickedBtn.disabled = true;
+      clickedBtn.classList.add("no");
+    }
 
-    this._recordOutcome(q, isCorrect);
+    const totalOptions = Array.isArray(q.options) ? q.options.length : 2;
+    const remainingChoices = totalOptions - this.wrongAttempts;
+    const outOfHearts = !this.practiceMode && this.hearts - 1 <= 0;
+
+    if (totalOptions <= 2 || remainingChoices <= 1 || outOfHearts) {
+      this._handleTerminalWrong(q, {
+        exhausted: totalOptions > 2 && remainingChoices <= 1,
+        outOfHearts
+      });
+      return;
+    }
+
+    this._handleRetryableWrong(q, { remainingChoices });
   }
 
-  _recordOutcome(q, isCorrect) {
-    this.results.push({ id: q.id, correct: isCorrect });
+  _showExplanation(q, { isCorrect = false } = {}) {
+    if (!this.dom.explainBox) return;
+    const isEnglish = q?.lang === "en-US";
+    const fallback = isEnglish
+      ? "The correct answer is highlighted below."
+      : "Kunci jawaban yang benar sudah ditandai.";
+    const body = q?.explanation || (!isCorrect ? fallback : "");
+    if (!body) return;
+    this.dom.explainBox.textContent = `${isCorrect ? "✅" : "📘"} ${body}`;
+    this.dom.explainBox.classList.add("on");
+  }
 
-    if (isCorrect) {
-      this.correctCount += 1;
+  _handleCorrect(q, { scoreMode = "mcq" } = {}) {
+    this.locked = true;
+    this._hideGiveUpButton();
+    this._currentRevealFn?.({ fillExpected: false });
+    this._emitTimerTick(true);
+
+    const retried = this.wrongAttempts > 0;
+    let gain = 0;
+    if (!retried) {
       this.streak += 1;
-      const gain = 100 + Math.min(50, (this.streak - 1) * 15);
-      this.score += gain;
-      this.audio?.feedback("correct", { lang: q.lang });
-      this.callbacks.onCorrect?.({
-        question: q,
-        index: this.index,
-        total: this.questions.length,
-        gain,
-        score: this.score,
-        streak: this.streak,
-        correctCount: this.correctCount
-      });
+      gain = 100 + Math.min(50, (this.streak - 1) * 15);
+    } else if (scoreMode === "mcq" && Array.isArray(q.options) && q.options.length > 0) {
+      this.streak = 0;
+      const n = q.options.length;
+      gain = Math.max(0, Math.round(((n - this.wrongAttempts) / n) * 100));
     } else {
       this.streak = 0;
-      if (!this.practiceMode) {
-        this.hearts = Math.max(0, this.hearts - 1);
-      }
-      this.audio?.feedback("wrong", { lang: q.lang });
-      this.callbacks.onWrong?.({
-        question: q,
-        index: this.index,
-        total: this.questions.length,
-        hearts: this.hearts,
-        score: this.score
-      });
+      gain = 50;
     }
 
-    if (this.dom.explainBox && q.explanation) {
-      this.dom.explainBox.textContent = `${isCorrect ? "✅" : "📘"} ${q.explanation}`;
-      this.dom.explainBox.classList.add("on");
-    }
+    this.results.push({
+      id: q.id,
+      correct: true,
+      retried,
+      surrendered: false,
+      masteryOk: !retried
+    });
+    this.correctCount += 1;
+    this.score += gain;
+    this.audio?.feedback("correct", { lang: q.lang });
+    this.callbacks.onCorrect?.({
+      question: q,
+      index: this.index,
+      total: this.questions.length,
+      gain,
+      score: this.score,
+      streak: this.streak,
+      correctCount: this.correctCount,
+      retried,
+      wrongAttempts: this.wrongAttempts
+    });
 
-    const delayMs = isCorrect ? 1450 : 2250;
+    this._showExplanation(q, { isCorrect: true });
+
     this.timers.set(() => {
-      if (!this.practiceMode && this.hearts <= 0) {
-        this._finish(false);
-        return;
-      }
+      if (this.finished) return;
       this.index += 1;
       if (this.index >= this.questions.length) {
         this._finish(true);
       } else {
         this._renderCurrent();
       }
-    }, delayMs);
+    }, 1450);
+  }
+
+  _handleRetryableWrong(q, extra = {}) {
+    this.streak = 0;
+    if (!this.practiceMode) {
+      this.hearts = Math.max(0, this.hearts - 1);
+    }
+    this._showGiveUpButton(q);
+    this.audio?.feedback("wrong", { lang: q.lang });
+    this.callbacks.onWrong?.({
+      question: q,
+      index: this.index,
+      total: this.questions.length,
+      hearts: this.hearts,
+      score: this.score,
+      retryable: true,
+      exhausted: false,
+      outOfHearts: false,
+      wrongAttempts: this.wrongAttempts,
+      ...extra
+    });
+  }
+
+  _handleTerminalWrong(q, { exhausted = false, outOfHearts = false } = {}) {
+    this.locked = true;
+    this.streak = 0;
+    if (!this.practiceMode) {
+      this.hearts = Math.max(0, this.hearts - 1);
+    }
+    const finalOutOfHearts = outOfHearts || (!this.practiceMode && this.hearts <= 0);
+    this._hideGiveUpButton();
+    this._currentRevealFn?.({ fillExpected: false });
+    this._emitTimerTick(true);
+
+    this.results.push({
+      id: q.id,
+      correct: false,
+      retried: this.wrongAttempts > 1,
+      surrendered: false,
+      masteryOk: false
+    });
+    this.audio?.feedback("wrong", { lang: q.lang });
+    this.callbacks.onWrong?.({
+      question: q,
+      index: this.index,
+      total: this.questions.length,
+      hearts: this.hearts,
+      score: this.score,
+      retryable: false,
+      exhausted,
+      outOfHearts: finalOutOfHearts,
+      wrongAttempts: this.wrongAttempts
+    });
+
+    this._showExplanation(q, { isCorrect: false });
+    this._enterManualAdvance(q, { pendingFinish: finalOutOfHearts });
+  }
+
+  _handleGiveUp() {
+    if (this.locked || this.finished || this.wrongAttempts <= 0) return;
+    const q = this.currentQuestion();
+    if (!q) return;
+
+    this.locked = true;
+    this.streak = 0;
+    this._hideGiveUpButton();
+    this._currentRevealFn?.({ fillExpected: true });
+    this._emitTimerTick(true);
+
+    this.audio?.stopSpeech();
+    this.audio?.playSfx("click");
+
+    this.results.push({
+      id: q.id,
+      correct: false,
+      retried: true,
+      surrendered: true,
+      masteryOk: false
+    });
+    this.callbacks.onGiveUp?.({
+      question: q,
+      index: this.index,
+      total: this.questions.length,
+      hearts: this.hearts,
+      score: this.score,
+      wrongAttempts: this.wrongAttempts
+    });
+
+    this._showExplanation(q, { isCorrect: false });
+    this._enterManualAdvance(q, { pendingFinish: false });
+  }
+
+  _enterManualAdvance(q, { pendingFinish = false } = {}) {
+    this._awaitingAdvance = true;
+    this._pendingFinish = Boolean(pendingFinish);
+    if (!this._explainActionsRow || !this._nextBtn) return;
+
+    const isEnglish = q?.lang === "en-US";
+    if (this._pendingFinish) {
+      this._nextBtn.textContent = isEnglish ? "See Results →" : "Lihat Hasil →";
+    } else {
+      this._nextBtn.textContent = isEnglish ? "Next →" : "Selanjutnya →";
+    }
+    this._explainActionsRow.hidden = false;
+  }
+
+  _advanceFromManual() {
+    if (!this._awaitingAdvance || this.finished) return;
+    const shouldFinish = this._pendingFinish;
+    this._awaitingAdvance = false;
+    this._pendingFinish = false;
+    this._hideActionControls();
+    this.audio?.stopSpeech();
+    this.audio?.playSfx("click");
+
+    if (shouldFinish) {
+      this._finish(false);
+      return;
+    }
+
+    this.index += 1;
+    if (this.index >= this.questions.length) {
+      this._finish(true);
+    } else {
+      this._renderCurrent();
+    }
   }
 
   _finish(completed, { timedOut = false } = {}) {
     if (this.finished) return;
     this.finished = true;
+    this._awaitingAdvance = false;
+    this._pendingFinish = false;
     this.timers.clear();
     this._unbindSeqKeyboard();
     this._unbindVisibility();
     this._unbindSpeech();
+    this._hideActionControls();
 
     const total = this.questions.length || 1;
     const ratio = this.correctCount / total;

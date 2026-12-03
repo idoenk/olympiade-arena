@@ -210,7 +210,8 @@ export class ProgressStore {
 
     for (const r of results) {
       const entry = p.mastery[r.id] || { ok: 0, miss: 0 };
-      if (r.correct) entry.ok += 1;
+      const passedMastery = r.masteryOk !== undefined ? Boolean(r.masteryOk) : Boolean(r.correct);
+      if (passedMastery) entry.ok += 1;
       else entry.miss += 1;
       p.mastery[r.id] = entry;
     }
