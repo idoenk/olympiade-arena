@@ -34,6 +34,7 @@ const SHELL_ASSETS = [
   "./core/audio-menu.js",
   "./core/data-loader.js",
   "./core/explorer-speech.js",
+  "./core/map-filters.js",
   "./core/progress-store.js",
   "./core/pwa-updater.js",
   "./core/quiz-engine.js",
@@ -242,8 +243,31 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stable cache-first tier for compressed WebP question diagrams
+  // Vector SVG diagrams use stale-while-revalidate in DATA_CACHE so visual revisions refresh cleanly
+  // while keeping compressed WebP diagrams in cache-first MEDIA_CACHE.
   if (url.pathname.includes("/assets/diagrams/")) {
+    if (url.pathname.endsWith(".svg")) {
+      event.respondWith(
+        caches.open(DATA_CACHE).then(async (cache) => {
+          const cached = await cache.match(request, { ignoreSearch: true });
+          const networkPromise = fetch(request.url, {
+            cache: "no-cache",
+            credentials: "same-origin"
+          })
+            .then((response) => {
+              if (response && response.ok && response.status === 200) {
+                cache.put(request, response.clone());
+              }
+              return response;
+            })
+            .catch(() => null);
+          event.waitUntil(networkPromise);
+          return cached || (await networkPromise) || new Response("", { status: 503 });
+        })
+      );
+      return;
+    }
+
     event.respondWith(
       caches.open(MEDIA_CACHE).then(async (cache) => {
         const cached = await cache.match(request, { ignoreSearch: true });

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 124" width="360" height="124" role="img">
+<rect x="20" y="16" width="320" height="40" rx="20.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="180.0" y="37.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#0c4a6e">1 Anjing  =  2 Kucing</text>
+<rect x="20" y="68" width="320" height="40" rx="20.0" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="180.0" y="89.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#92400e">2 Anjing  =  ? Kucing</text>
+</svg>

@@ -1,0 +1,1583 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-soal-cerita-sd1",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Soal Cerita (SD Kelas 1)",
+  "subtitle": "Memodelkan cerita penjumlahan, pengurangan, selisih, nilai awal & soal 2 langkah",
+  "questions": [
+    {
+      "id": "math-topic-sd1-story-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di rak ada 9 buku cerita. Ibu menaruh 6 buku lagi. Berapa jumlah semua buku di rak sekarang?",
+        "ttsText": "Di rak ada sembilan buku cerita. Ibu menaruh enam buku lagi. Berapa jumlah semua buku di rak sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q01.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 1"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "9 + 1 = 10, lalu tambah 5 lagi.",
+      "explanation": "9 + 6 = 15 buku."
+    },
+    {
+      "id": "math-topic-sd1-story-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Andi punya 8 kelereng merah dan 9 kelereng biru. Berapa jumlah semua kelereng Andi?",
+        "ttsText": "Andi punya delapan kelereng merah dan sembilan kelereng biru. Berapa jumlah semua kelereng Andi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q02.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 2"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jadikan 9 menjadi 10 dengan meminjam 1 dari 8, sehingga menjadi 7 + 10.",
+      "explanation": "8 + 9 = 17 kelereng."
+    },
+    {
+      "id": "math-topic-sd1-story-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di kelas 1A ada 12 siswa laki-laki dan 11 siswa perempuan. Berapa jumlah seluruh siswa di kelas 1A?",
+        "ttsText": "Di kelas satu A ada dua belas siswa laki-laki dan sebelas siswa perempuan. Berapa jumlah seluruh siswa di kelas satu A?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q03.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 3"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "21",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tambahkan puluhan (10 + 10) dan satuan (2 + 1).",
+      "explanation": "12 + 11 = 23 siswa."
+    },
+    {
+      "id": "math-topic-sd1-story-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Paman memetik 14 mangga di pagi hari dan 8 mangga di sore hari. Berapa semua mangga yang dipetik Paman?",
+        "ttsText": "Paman memetik empat belas mangga di pagi hari dan delapan mangga di sore hari. Berapa semua mangga yang dipetik Paman?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q04.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "22",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "14 + 6 = 20, lalu tambah 2 lagi.",
+      "explanation": "14 + 8 = 22 mangga."
+    },
+    {
+      "id": "math-topic-sd1-story-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lina mengumpulkan 15 stiker bintang. Kakak memberinya 10 stiker lagi. Berapa stiker Lina sekarang?",
+        "ttsText": "Lina mengumpulkan lima belas stiker bintang. Kakak memberinya sepuluh stiker lagi. Berapa stiker Lina sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q05.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Menambah 10 artinya angka puluhannya naik 1.",
+      "explanation": "15 + 10 = 25 stiker."
+    },
+    {
+      "id": "math-topic-sd1-story-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di halaman parkir ada 16 motor dan 7 mobil. Berapa jumlah semua kendaraan di halaman parkir?",
+        "ttsText": "Di halaman parkir ada enam belas motor dan tujuh mobil. Berapa jumlah semua kendaraan di halaman parkir?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q06.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "21",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "16 + 4 = 20, lalu tambah 3 lagi.",
+      "explanation": "16 + 7 = 23 kendaraan."
+    },
+    {
+      "id": "math-topic-sd1-story-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ayah membeli 20 donat cokelat dan 15 donat keju. Berapa jumlah semua donat yang dibeli Ayah?",
+        "ttsText": "Ayah membeli dua puluh donat cokelat dan lima belas donat keju. Berapa jumlah semua donat yang dibeli Ayah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q07.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 7"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "20 + 10 = 30, lalu ditambah 5.",
+      "explanation": "20 + 15 = 35 donat."
+    },
+    {
+      "id": "math-topic-sd1-story-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Raka menabung 18 koin minggu lalu dan 14 koin minggu ini. Berapa jumlah semua koin Raka?",
+        "ttsText": "Raka menabung delapan belas koin minggu lalu dan empat belas koin minggu ini. Berapa jumlah semua koin Raka?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q08.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 8"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "32",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "18 + 2 = 20, lalu tambah sisa 12.",
+      "explanation": "18 + 14 = 32 koin."
+    },
+    {
+      "id": "math-topic-sd1-story-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di atas meja ada 15 kue. Sebanyak 7 kue sudah dimakan. Berapa sisa kue di atas meja?",
+        "ttsText": "Di atas meja ada lima belas kue. Sebanyak tujuh kue sudah dimakan. Berapa sisa kue di atas meja?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q09.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 9"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "15 - 5 = 10, lalu kurangi 2 lagi.",
+      "explanation": "15 - 7 = 8 kue."
+    },
+    {
+      "id": "math-topic-sd1-story-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu membeli 18 butir telur. Saat memasak, Ibu memakai 9 butir telur. Berapa sisa telur Ibu?",
+        "ttsText": "Ibu membeli delapan belas butir telur. Saat memasak, Ibu memakai sembilan butir telur. Berapa sisa telur Ibu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q10.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 10"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat pasangan ganda: 9 + 9 = 18.",
+      "explanation": "18 - 9 = 9 butir telur."
+    },
+    {
+      "id": "math-topic-sd1-story-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pak Tani punya 24 ekor ayam. Ia menjual 10 ekor ayam ke pasar. Berapa sisa ayam Pak Tani?",
+        "ttsText": "Pak Tani punya dua puluh empat ekor ayam. Ia menjual sepuluh ekor ayam ke pasar. Berapa sisa ayam Pak Tani?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q11.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 11"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kurangi 1 puluhan dari 24.",
+      "explanation": "24 - 10 = 14 ekor ayam."
+    },
+    {
+      "id": "math-topic-sd1-story-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bima punya 20 pensil warna. Sebanyak 6 pensil dipinjam temannya. Berapa pensil yang masih ada pada Bima?",
+        "ttsText": "Bima punya dua puluh pensil warna. Sebanyak enam pensil dipinjam temannya. Berapa pensil yang masih ada pada Bima?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q12.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "10 - 6 = 4, lalu gabungkan dengan 10 yang tersisa.",
+      "explanation": "20 - 6 = 14 pensil."
+    },
+    {
+      "id": "math-topic-sd1-story-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 28 balon di ruang pesta. Lalu 13 balon meletus. Berapa balon yang masih utuh?",
+        "ttsText": "Ada dua puluh delapan balon di ruang pesta. Lalu tiga belas balon meletus. Berapa balon yang masih utuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q13.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 13"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kurangi puluhannya (2 - 1 = 1) dan satuannya (8 - 3 = 5).",
+      "explanation": "28 - 13 = 15 balon utuh."
+    },
+    {
+      "id": "math-topic-sd1-story-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buku cerita Sinta memiliki 30 halaman. Ia sudah membaca 12 halaman. Berapa halaman yang belum dibaca?",
+        "ttsText": "Buku cerita Sinta memiliki tiga puluh halaman. Ia sudah membaca dua belas halaman. Berapa halaman yang belum dibaca?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q14.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 14"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "22",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "30 - 10 = 20, lalu 20 - 2.",
+      "explanation": "30 - 12 = 18 halaman."
+    },
+    {
+      "id": "math-topic-sd1-story-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di kebun ada 25 bunga mawar. Ibu memetik 8 bunga untuk vas. Berapa bunga mawar yang masih di kebun?",
+        "ttsText": "Di kebun ada dua puluh lima bunga mawar. Ibu memetik delapan bunga untuk vas. Berapa bunga mawar yang masih di kebun?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q15.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 15"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "19",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "25 - 5 = 20, lalu kurangi 3 lagi.",
+      "explanation": "25 - 8 = 17 bunga mawar."
+    },
+    {
+      "id": "math-topic-sd1-story-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Toko mainan punya 36 robot. Hari ini terjual 14 robot. Berapa sisa robot di toko?",
+        "ttsText": "Toko mainan punya tiga puluh enam robot. Hari ini terjual empat belas robot. Berapa sisa robot di toko?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q16.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 16"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "22",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Puluhan: 3 - 1 = 2; Satuan: 6 - 4 = 2.",
+      "explanation": "36 - 14 = 22 robot."
+    },
+    {
+      "id": "math-topic-sd1-story-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tinggi menara balok Edo 16 cm, sedangkan menara Tino 9 cm. Berapa cm lebih tinggi menara Edo dibanding Tino?",
+        "ttsText": "Tinggi menara balok Edo enam belas sentimeter, sedangkan menara Tino sembilan sentimeter. Berapa sentimeter lebih tinggi menara Edo dibanding Tino?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q17.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 17"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari selisih tinggi: 16 - 9.",
+      "explanation": "16 - 9 = 7 cm lebih tinggi."
+    },
+    {
+      "id": "math-topic-sd1-story-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Maya punya 14 pita. Adik punya 6 pita lebih sedikit dari Maya. Berapa pita milik Adik?",
+        "ttsText": "Maya punya empat belas pita. Adik punya enam pita lebih sedikit dari Maya. Berapa pita milik Adik?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q18.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 18"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Karena lebih sedikit, berarti dikurangi: 14 - 6.",
+      "explanation": "14 - 6 = 8 pita."
+    },
+    {
+      "id": "math-topic-sd1-story-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "comparison",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berat seekor kucing adalah 4 kg. Seekor anjing 7 kg lebih berat dari kucing itu. Berapa berat anjing tersebut?",
+        "ttsText": "Berat seekor kucing adalah empat kilogram. Seekor anjing tujuh kilogram lebih berat dari kucing itu. Berapa berat anjing tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q19.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 19"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lebih berat artinya ditambah: 4 + 7.",
+      "explanation": "4 + 7 = 11 kg."
+    },
+    {
+      "id": "math-topic-sd1-story-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di kotak ada 12 cokelat. Nisa ingin membagikannya kepada 19 teman. Berapa cokelat lagi yang kurang?",
+        "ttsText": "Di kotak ada dua belas cokelat. Nisa ingin membagikannya kepada sembilan belas teman. Berapa cokelat lagi yang kurang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q20.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 20"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung 19 - 12 untuk mengetahui kekurangannya.",
+      "explanation": "19 - 12 = 7 cokelat lagi."
+    },
+    {
+      "id": "math-topic-sd1-story-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "algebra",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dito punya 9 kartu. Paman memberinya beberapa kartu lagi sehingga sekarang menjadi 17 kartu. Berapa kartu dari Paman?",
+        "ttsText": "Dito punya sembilan kartu. Paman memberinya beberapa kartu lagi sehingga sekarang menjadi tujuh belas kartu. Berapa kartu dari Paman?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q21.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 21"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "9 ditambah berapa sama dengan 17? Atau hitung 17 - 9.",
+      "explanation": "9 + 8 = 17, jadi Paman memberi 8 kartu."
+    },
+    {
+      "id": "math-topic-sd1-story-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "algebra",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam toples ada beberapa permen. Setelah dimakan 5 permen, sisanya tinggal 11 permen. Berapa permen mula-mula?",
+        "ttsText": "Di dalam toples ada beberapa permen. Setelah dimakan lima permen, sisanya tinggal sebelas permen. Berapa permen mula-mula?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q22.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 22"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gabungkan kembali permen yang dimakan (5) dan yang tersisa (11).",
+      "explanation": "11 + 5 = 16 permen mula-mula."
+    },
+    {
+      "id": "math-topic-sd1-story-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Umur Rara sekarang 7 tahun. Umur Kakaknya 5 tahun lebih tua dari Rara. Berapa umur Kakak Rara?",
+        "ttsText": "Umur Rara sekarang tujuh tahun. Umur kakaknya lima tahun lebih tua dari Rara. Berapa umur kakak Rara?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q23.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 23"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lebih tua 5 tahun artinya umur Rara ditambah 5.",
+      "explanation": "7 + 5 = 12 tahun."
+    },
+    {
+      "id": "math-topic-sd1-story-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam bus ada 12 penumpang. Di halte, 4 orang turun lalu 6 orang naik. Berapa penumpang di dalam bus sekarang?",
+        "ttsText": "Di dalam bus ada dua belas penumpang. Di halte, empat orang turun lalu enam orang naik. Berapa penumpang di dalam bus sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q24.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 24"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung bertahap: 12 - 4 = 8, lalu 8 + 6.",
+      "explanation": "12 - 4 = 8 penumpang, lalu 8 + 6 = 14 penumpang."
+    },
+    {
+      "id": "math-topic-sd1-story-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu membeli 10 apel dan 8 jeruk. Sampai di rumah, 5 buah dimakan bersama. Berapa sisa buah sekarang?",
+        "ttsText": "Ibu membeli sepuluh apel dan delapan jeruk. Sampai di rumah, lima buah dimakan bersama. Berapa sisa buah sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q25.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 25"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jumlahkan semua buah (10 + 8 = 18), lalu kurangi 5 buah yang dimakan.",
+      "explanation": "10 + 8 = 18 buah, lalu 18 - 5 = 13 buah tersisa."
+    },
+    {
+      "id": "math-topic-sd1-story-026",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Rani punya 20 koin. Ia membeli pensil seharga 6 koin dan penghapus seharga 4 koin. Berapa sisa koin Rani?",
+        "ttsText": "Rani punya dua puluh koin. Ia membeli pensil seharga enam koin dan penghapus seharga empat koin. Berapa sisa koin Rani?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q26.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 26"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Total belanja adalah 6 + 4 = 10 koin. Kurangkan dari 20 koin.",
+      "explanation": "20 - (6 + 4) = 20 - 10 = 10 koin."
+    },
+    {
+      "id": "math-topic-sd1-story-027",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 3 keranjang buah. Setiap keranjang berisi 5 jeruk. Berapa jumlah semua jeruk itu?",
+        "ttsText": "Ada tiga keranjang buah. Setiap keranjang berisi lima jeruk. Berapa jumlah semua jeruk itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q27.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 27"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung penjumlahan berulang: 5 + 5 + 5.",
+      "explanation": "5 + 5 + 5 = 15 jeruk."
+    },
+    {
+      "id": "math-topic-sd1-story-028",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "algebra",
+        "logic",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Doni punya 14 permen, lalu ia memberi 3 permen kepada Adik. Sekarang jumlah permen mereka sama banyak. Berapa permen Adik mula-mula?",
+        "ttsText": "Doni punya empat belas permen, lalu ia memberi tiga permen kepada adik. Sekarang jumlah permen mereka sama banyak. Berapa permen adik mula-mula?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q28.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 28"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Setelah memberi 3, sisa permen Doni adalah 14 - 3 = 11. Jadi Adik sekarang punya 11 setelah menerima 3!",
+      "explanation": "Doni tersisa 14 - 3 = 11 permen. Karena jumlah permen Adik sekarang juga 11 setelah diberi 3, maka mula-mula Adik punya 11 - 3 = 8 permen."
+    },
+    {
+      "id": "math-topic-sd1-story-029",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "counting",
+        "logic",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dalam antrean, Rio berada di urutan ke-5 dari depan dan ke-4 dari belakang. Berapa jumlah semua anak dalam antrean?",
+        "ttsText": "Dalam antrean, Rio berada di urutan kelima dari depan dan keempat dari belakang. Berapa jumlah semua anak dalam antrean?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q29.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 29"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di depan Rio ada 4 anak, lalu Rio (1), lalu di belakang Rio ada 3 anak. Jangan hitung Rio dua kali!",
+      "explanation": "4 + 1 + 3 = 8 anak (atau 5 + 4 - 1 = 8)."
+    },
+    {
+      "id": "math-topic-sd1-story-030",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di sebuah halaman ada 2 ekor ayam dan 2 ekor kucing. Berapa jumlah semua kaki hewan di halaman itu?",
+        "ttsText": "Di sebuah halaman ada dua ekor ayam dan dua ekor kucing. Berapa jumlah semua kaki hewan di halaman itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-sd1/q30.svg",
+          "alt": "Ilustrasi soal cerita SD kelas 1 nomor 30"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "2 ayam = 2 + 2 = 4 kaki. 2 kucing = 4 + 4 = 8 kaki.",
+      "explanation": "4 kaki ayam + 8 kaki kucing = 12 kaki."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 484 104" width="484" height="104" role="img">
+<rect x="10" y="14" width="178" height="76" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<rect x="14" y="18" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="48" y="18" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="82" y="18" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="116" y="18" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="150" y="18" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="14" y="52" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="48" y="52" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="82" y="52" width="34" height="34" rx="4" fill="#38bdf8" stroke="#64748b" stroke-width="1.8"/>
+<rect x="116" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="150" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="210" y="52" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="32" font-weight="900" fill="#1e293b">−</text>
+<rect x="234" y="14" width="178" height="76" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+<rect x="238" y="18" width="34" height="34" rx="4" fill="#fb7185" stroke="#64748b" stroke-width="1.8"/>
+<rect x="272" y="18" width="34" height="34" rx="4" fill="#fb7185" stroke="#64748b" stroke-width="1.8"/>
+<rect x="306" y="18" width="34" height="34" rx="4" fill="#fb7185" stroke="#64748b" stroke-width="1.8"/>
+<rect x="340" y="18" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="374" y="18" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="238" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="272" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="306" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="340" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<rect x="374" y="52" width="34" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.8"/>
+<text x="442" y="52" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="30" font-weight="900" fill="#1e293b">= ?</text>
+</svg>

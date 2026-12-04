@@ -1,0 +1,1415 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-hewan-tumbuhan-habitat-sd1",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Hewan, Tumbuhan & Habitat (SD Kelas 1)",
+  "subtitle": "Klasifikasi hewan, adaptasi & habitat, metamorfosis, fotosintesis & rantai makanan",
+  "questions": [
+    {
+      "id": "sci-topic-sd1-eco-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "classification"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan pemakan tumbuhan saja (seperti sapi, kambing, dan kelinci) disebut...",
+        "ttsText": "Hewan pemakan tumbuhan saja, seperti sapi, kambing, dan kelinci, disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q01.svg",
+          "alt": "Sapi dan kelinci sedang makan rumput hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karnivora",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Herbivora",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Omnivora",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Serangga",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat awalan Herbi yang berarti tumbuhan.",
+      "explanation": "Hewan pemakan tumbuhan disebut herbivora."
+    },
+    {
+      "id": "sci-topic-sd1-eco-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "classification"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Singa dan harimau memiliki gigi taring tajam karena makanannya adalah daging. Mereka termasuk kelompok...",
+        "ttsText": "Singa dan harimau memiliki gigi taring tajam karena makanannya adalah daging. Mereka termasuk kelompok apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q02.svg",
+          "alt": "Kepala singa memperlihatkan gigi taring tajam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karnivora",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Herbivora",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tumbuhan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Amfibi",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hewan pemakan daging memiliki taring tajam untuk merobek mangsa.",
+      "explanation": "Hewan pemakan daging seperti singa dan harimau disebut karnivora."
+    },
+    {
+      "id": "sci-topic-sd1-eco-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "classification"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Beruang dan ayam bisa memakan tumbuhan (biji/buah) sekaligus hewan kecil (ikan/cacing). Hewan pemakan segala ini disebut...",
+        "ttsText": "Beruang dan ayam bisa memakan tumbuhan seperti biji dan buah sekaligus hewan kecil seperti ikan dan cacing. Hewan pemakan segala ini disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q03.svg",
+          "alt": "Ayam di antara biji jagung dan cacing kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Herbivora",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karnivora",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Omnivora",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Reptil",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Awalan Omni berarti segala atau semua jenis makanan.",
+      "explanation": "Hewan pemakan tumbuhan sekaligus daging disebut omnivora."
+    },
+    {
+      "id": "sci-topic-sd1-eco-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "reproduction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang berkembang biak dengan cara BERTELUR?",
+        "ttsText": "Hewan manakah yang berkembang biak dengan cara bertelur?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cat.svg",
+            "alt": "Kucing"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cow.svg",
+            "alt": "Sapi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-rabbit.svg",
+            "alt": "Kelinci"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-turtle.svg",
+            "alt": "Penyu atau kura-kura"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kucing, sapi, dan kelinci melahirkan dan menyusui anaknya; pilih hewan bertempurung.",
+      "explanation": "Kura-kura dan penyu adalah reptil yang berkembang biak dengan cara bertelur."
+    },
+    {
+      "id": "sci-topic-sd1-eco-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "reproduction",
+        "mammals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang berkembang biak dengan cara MELAHIRKAN dan menyusui anaknya?",
+        "ttsText": "Hewan manakah yang berkembang biak dengan cara melahirkan dan menyusui anaknya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cat.svg",
+            "alt": "Kucing"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-duck.svg",
+            "alt": "Bebek"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-crocodile.svg",
+            "alt": "Buaya"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-fish.svg",
+            "alt": "Ikan mas"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bebek, buaya, dan ikan bertelur; pilih hewan mamalia berbulu.",
+      "explanation": "Kucing termasuk mamalia yang berkembang biak dengan melahirkan dan menyusui anaknya."
+    },
+    {
+      "id": "sci-topic-sd1-eco-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "biology"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ikan bernapas di dalam air bukan dengan paru-paru, melainkan menggunakan...",
+        "ttsText": "Ikan bernapas di dalam air bukan dengan paru-paru, melainkan menggunakan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q06.svg",
+          "alt": "Ikan berenang dengan panah merah menunjuk celah insang di belakang kepala"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sirip",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Insang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ekor",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sisik",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sirip untuk berenang, sedangkan celah di belakang kepala yang ditunjuk panah untuk bernapas.",
+      "explanation": "Ikan bernapas di dalam air menggunakan insang yang menyaring oksigen dari air."
+    },
+    {
+      "id": "sci-topic-sd1-eco-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan yang bisa hidup di dua alam, yaitu di air saat masih kecil dan di darat saat dewasa, adalah...",
+        "ttsText": "Hewan yang bisa hidup di dua alam, yaitu di air saat masih kecil dan di darat saat dewasa, adalah yang mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q07.svg",
+          "alt": "Kolam air berdampingan dengan tanah berumput"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-chicken.svg",
+            "alt": "Ayam"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-lion.svg",
+            "alt": "Singa"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-frog.svg",
+            "alt": "Katak"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-shark.svg",
+            "alt": "Ikan hiu"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hewan amfibi ini saat kecil berupa kecebong di air lalu melompat di darat.",
+      "explanation": "Katak adalah hewan amfibi yang dapat hidup di air maupun di darat."
+    },
+    {
+      "id": "sci-topic-sd1-eco-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan kaki bebek! Mengapa di antara jari kaki bebek terdapat selaput kulit?",
+        "ttsText": "Perhatikan kaki bebek! Mengapa di antara jari kaki bebek terdapat selaput kulit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q08.svg",
+          "alt": "Kaki bebek berselaput tampak dekat di permukaan air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk memanjat pohon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Untuk menggali lubang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Untuk mencengkeram mangsa",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Untuk membantu berenang di air",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Selaput di kaki bebek bekerja seperti dayung saat berada di kolam.",
+      "explanation": "Kaki berselaput pada bebek berfungsi seperti dayung untuk memudahkan berenang di air."
+    },
+    {
+      "id": "sci-topic-sd1-eco-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "plants",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kaktus hidup di gurun pasir yang sangat panas dan jarang hujan. Mengapa daun kaktus berbentuk DURI?",
+        "ttsText": "Kaktus hidup di gurun pasir yang sangat panas dan jarang hujan. Mengapa daun kaktus berbentuk duri?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q09.svg",
+          "alt": "Tanaman kaktus berduri di gurun pasir terik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Untuk mengurangi penguapan air",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Agar bisa terbang tertiup angin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Agar mudah dimakan unta",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Untuk menyerap salju",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di gurun yang kering, kaktus harus menghemat air di dalam batangnya.",
+      "explanation": "Daun kaktus berbentuk duri kecil untuk mengurangi penguapan air di gurun yang panas."
+    },
+    {
+      "id": "sci-topic-sd1-eco-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Beruang kutub tinggal di Kutub Utara yang tertutup es dan bersuhu sangat dingin. Bagian tubuh apa yang membuatnya tetap hangat?",
+        "ttsText": "Beruang kutub tinggal di Kutub Utara yang tertutup es dan bersuhu sangat dingin. Bagian tubuh apa yang membuatnya tetap hangat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q10.svg",
+          "alt": "Beruang kutub putih di atas hamparan es"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sayap yang lebar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bulu tebal dan lapisan lemak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sisik yang keras",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kaki berselaput",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Seperti memakai jaket tebal, apa yang menyelimuti tubuh beruang kutub?",
+      "explanation": "Beruang kutub memiliki bulu sangat tebal dan lapisan lemak di bawah kulit untuk menahan dingin."
+    },
+    {
+      "id": "sci-topic-sd1-eco-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Unta sanggup berjalan jauh di padang pasir tanpa minum berhari-hari karena menyimpan cadangan lemak di bagian...",
+        "ttsText": "Unta sanggup berjalan jauh di padang pasir tanpa minum berhari-hari karena menyimpan cadangan lemak di bagian apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q11.svg",
+          "alt": "Unta di gurun dengan panah merah menunjuk ke punuk di punggungnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ekor",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Telinga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Punuk",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kuku",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat tonjolan besar di punggung unta yang ditunjuk panah merah.",
+      "explanation": "Unta menyimpan cadangan energi lemak di dalam punuk pada punggungnya."
+    },
+    {
+      "id": "sci-topic-sd1-eco-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "plants",
+        "habitat"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tanaman teratai tumbuh mengapung di atas air kolam. Mengapa daun teratai berbentuk sangat LEBAR dan tipis?",
+        "ttsText": "Tanaman teratai tumbuh mengapung di atas air kolam. Mengapa daun teratai berbentuk sangat lebar dan tipis?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q12.svg",
+          "alt": "Daun teratai bundar lebar mengapung di permukaan kolam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar bisa tenggelam ke dasar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Agar tidak terkena matahari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Untuk menangkap ikan besar",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Agar mudah mengapung dan mempercepat penguapan",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Teratai hidup di tempat berlimpah air, kebalikan dari kaktus di gurun.",
+      "explanation": "Daun teratai yang lebar dan tipis membantunya mengapung di air serta mempercepat penguapan."
+    },
+    {
+      "id": "sci-topic-sd1-eco-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "birds"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Burung elang memiliki paruh melengkung tajam dan cakar yang kuat. Ciri ini berguna untuk...",
+        "ttsText": "Burung elang memiliki paruh melengkung tajam dan cakar yang kuat. Ciri ini berguna untuk apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q13.svg",
+          "alt": "Ilustrasi paruh melengkung tajam dan cakar kuat burung elang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencengkeram dan merobek daging mangsa",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menghisap madu bunga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berenang di dasar laut",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mengunyah rumput",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Elang adalah burung pemburu yang memakan ikan atau tikus.",
+      "explanation": "Cakar kuat berguna mencengkeram mangsa, dan paruh tajam melengkung untuk merobek dagingnya."
+    },
+    {
+      "id": "sci-topic-sd1-eco-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bunglon dapat mengubah warna kulitnya menyerupai warna daun atau batang pohon di sekitarnya. Tujuan kemampuan ini adalah...",
+        "ttsText": "Bunglon dapat mengubah warna kulitnya menyerupai warna daun atau batang pohon di sekitarnya. Tujuan kemampuan ini adalah untuk apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q14.svg",
+          "alt": "Bunglon berwarna hijau menyamar di atas ranting berdaun hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar terlihat mencolok",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Untuk bersembunyi dari musuh",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Untuk menjaga suhu tetap dingin",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Agar bisa berenang",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jika warnanya sama dengan daun, pemangsa jadi sulit menemukannya.",
+      "explanation": "Bunglon mengubah warna kulit (mimikri) untuk menyamar dan bersembunyi dari musuh."
+    },
+    {
+      "id": "sci-topic-sd1-eco-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "life-cycle"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan daur hidup kupu-kupu berikut: Telur → Ulat → [ ? ] → Kupu-kupu. Tahap apa yang mengisi tanda tanya?",
+        "ttsText": "Perhatikan urutan daur hidup kupu-kupu berikut: telur, lalu ulat, lalu apa, lalu kupu-kupu? Tahap apa yang mengisi tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q15.svg",
+          "alt": "Siklus daur hidup kupu-kupu: telur, ulat, kotak tanda tanya, lalu kupu-kupu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-tadpole.svg",
+            "alt": "Kecebong"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-egg.svg",
+            "alt": "Telur ayam"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pupa.svg",
+            "alt": "Kepompong menggantung di ranting"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-fish.svg",
+            "alt": "Ikan kecil"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sebelum keluar sebagai kupu-kupu, ulat membungkus dirinya menggantung di ranting.",
+      "explanation": "Urutan metamorfosis kupu-kupu adalah Telur, Ulat, Kepompong (Pupa), lalu Kupu-kupu."
+    },
+    {
+      "id": "sci-topic-sd1-eco-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "life-cycle"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebelum menjadi katak dewasa yang berkaki empat, telur katak di air akan menetas menjadi...",
+        "ttsText": "Sebelum menjadi katak dewasa yang berkaki empat, telur katak di air akan menetas menjadi apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q16.svg",
+          "alt": "Telur katak di air menuju tanda tanya lalu menjadi katak dewasa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-tadpole.svg",
+            "alt": "Kecebong berekor"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-caterpillar.svg",
+            "alt": "Ulat hijau"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pupa.svg",
+            "alt": "Kepompong"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-chick.svg",
+            "alt": "Anak ayam"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bentuknya bulat kecil berwarna gelap dengan ekor panjang untuk berenang di air.",
+      "explanation": "Telur katak menetas menjadi kecebong (berudu) yang berekor dan hidup di air."
+    },
+    {
+      "id": "sci-topic-sd1-eco-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "life-cycle"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada tahap kecebong, anak katak hidup sepenuhnya di dalam air. Alat pernapasan apa yang dipakai kecebong?",
+        "ttsText": "Pada tahap kecebong, anak katak hidup sepenuhnya di dalam air. Alat pernapasan apa yang dipakai kecebong?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q17.svg",
+          "alt": "Kecebong berenang di dalam kolam air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paru-paru",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Insang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hidung",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Telinga",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sama seperti ikan yang hidup di dalam air, alat pernapasannya adalah...",
+      "explanation": "Kecebong bernapas di dalam air menggunakan insang sebelum tumbuh menjadi katak dewasa."
+    },
+    {
+      "id": "sci-topic-sd1-eco-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "plants",
+        "life-cycle"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ketika biji kacang hijau ditaruh di atas kapas basah selama beberapa hari, bagian tumbuhan apa yang pertama kali muncul keluar dari biji?",
+        "ttsText": "Ketika biji kacang hijau ditaruh di atas kapas basah selama beberapa hari, bagian tumbuhan apa yang pertama kali muncul keluar dari biji?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q18.svg",
+          "alt": "Biji kacang hijau di atas kapas lembap mulai retak tumbuh tunas akar kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bunga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Buah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Daun tua",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Akar kecambah",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tumbuhan perlu menyerap air terlebih dahulu sebelum menumbuhkan batang dan daun.",
+      "explanation": "Saat biji berkecambah, bagian yang pertama kali keluar adalah akar kecambah untuk menyerap air."
+    },
+    {
+      "id": "sci-topic-sd1-eco-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "animals",
+        "life-cycle",
+        "classification"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang bentuk anaknya saat baru lahir SUDAH MIRIP dengan induknya (tidak mengalami metamorfosis)?",
+        "ttsText": "Hewan manakah yang bentuk anaknya saat baru lahir sudah mirip dengan induknya dan tidak mengalami metamorfosis?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-butterfly.svg",
+            "alt": "Kupu-kupu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-frog.svg",
+            "alt": "Katak"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cat.svg",
+            "alt": "Kucing"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-mosquito.svg",
+            "alt": "Nyamuk"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kupu-kupu, katak, dan nyamuk berubah bentuk drastis dari kecil ke dewasa; pilih mamalia.",
+      "explanation": "Anak kucing saat lahir sudah berbentuk seperti kucing kecil, sehingga tidak mengalami metamorfosis."
+    },
+    {
+      "id": "sci-topic-sd1-eco-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "plants",
+        "biology"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang berfungsi sebagai \"dapur\" untuk memasak makanan sendiri menggunakan bantuan cahaya matahari adalah...",
+        "ttsText": "Bagian tumbuhan yang berfungsi sebagai dapur untuk memasak makanan sendiri menggunakan bantuan cahaya matahari adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q20.svg",
+          "alt": "Daun hijau menerima sinar matahari dan air dari batang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Daun",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Akar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Biji",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Duri",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian berwarna hijau ini menangkap sinar matahari untuk berfotosintesis.",
+      "explanation": "Daun hijau adalah tempat terjadinya fotosintesis untuk memasak makanan tumbuhan."
+    },
+    {
+      "id": "sci-topic-sd1-eco-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "plants",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Rina menaruh Pot A di dekat jendela yang terang, dan Pot B di dalam lemari gelap tertutup. Keduanya disiram air rutin. Setelah 2 minggu, bagaimana kondisi tanaman di Pot B?",
+        "ttsText": "Rina menaruh Pot A di dekat jendela yang terang, dan Pot B di dalam lemari gelap tertutup. Keduanya disiram air rutin. Setelah dua minggu, bagaimana kondisi tanaman di Pot B?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q21.svg",
+          "alt": "Pot A di dekat jendela terang dibandingkan Pot B di lemari gelap tertutup"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tumbuh lebih hijau dan berbunga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Daunnya menguning, pucat, dan layu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berubah menjadi kaktus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sama segarnya dengan Pot A",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tanpa cahaya matahari di lemari gelap, tumbuhan tidak bisa membuat makanannya.",
+      "explanation": "Tanaman di Pot B kekurangan cahaya matahari sehingga tidak bisa berfotosintesis; daunnya menguning, pucat, dan layu."
+    },
+    {
+      "id": "sci-topic-sd1-eco-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "plants",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Budi mengoleskan minyak tebal ke seluruh permukaan daun sebuah tanaman sehingga pori-pori daunnya tertutup rapat. Apa yang akan terjadi pada tanaman itu?",
+        "ttsText": "Budi mengoleskan minyak tebal ke seluruh permukaan daun sebuah tanaman sehingga pori-pori daunnya tertutup rapat. Apa yang akan terjadi pada tanaman itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q22.svg",
+          "alt": "Daun dilapisi minyak tebal dengan tanda silang pada aliran udara"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tanaman makin cepat berbuah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Daun menjadi tahan api",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tanaman tidak bisa bernapas dan lama-lama layu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Akar akan tumbuh di atas daun",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pori-pori daun (stomata) digunakan tumbuhan untuk keluar masuknya udara.",
+      "explanation": "Jika pori-pori daun tertutup minyak, tumbuhan tidak bisa bernapas sehingga lama-kelamaan layu."
+    },
+    {
+      "id": "sci-topic-sd1-eco-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "food-chain",
+        "ecology"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan rantai makanan di sawah: Padi → Tikus → [ ? ] → Elang. Hewan manakah yang tepat mengisi kotak kosong?",
+        "ttsText": "Perhatikan rantai makanan di sawah: padi dimakan tikus, lalu tikus dimakan apa, lalu dimakan elang? Hewan manakah yang tepat mengisi kotak kosong?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q23.svg",
+          "alt": "Diagram rantai makanan: Padi ke Tikus ke tanda tanya ke Elang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cow.svg",
+            "alt": "Sapi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-rabbit.svg",
+            "alt": "Kelinci"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-butterfly.svg",
+            "alt": "Kupu-kupu"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/opt-snake.svg",
+            "alt": "Ular"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari hewan pemangsa tikus yang juga menjadi mangsa burung elang.",
+      "explanation": "Di sawah, ular memakan tikus, lalu ular dapat dimangsa oleh burung elang."
+    },
+    {
+      "id": "sci-topic-sd1-eco-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "food-chain",
+        "ecology"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dalam rantai makanan Rumput → Belalang → Katak → Ular, apa yang terjadi pada jumlah BELALANG jika semua KATAK di sawah menghilang?",
+        "ttsText": "Dalam rantai makanan rumput dimakan belalang, belalang dimakan katak, katak dimakan ular, apa yang terjadi pada jumlah belalang jika semua katak di sawah menghilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q24.svg",
+          "alt": "Rantai makanan rumput belalang katak ular dengan tanda silang merah di atas katak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Jumlah belalang meningkat pesat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Belalang ikut menghilang seketika",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rumput tumbuh makin tinggi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Belalang berubah menjadi ular",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Katak adalah pemangsa belalang; jika pemangsanya hilang, belalang bisa berkembang bebas.",
+      "explanation": "Tanpa katak yang memangsanya, jumlah belalang akan meningkat pesat."
+    },
+    {
+      "id": "sci-topic-sd1-eco-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Hewan, Tumbuhan & Habitat (SD Kelas 1)"
+      },
+      "topics": [
+        "food-chain",
+        "plants"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa tumbuhan hijau selalu berada di urutan PERTAMA dalam sebuah rantai makanan?",
+        "ttsText": "Mengapa tumbuhan hijau selalu berada di urutan pertama dalam sebuah rantai makanan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-hewan-tumbuhan-habitat-sd1/q25.svg",
+          "alt": "Tumbuhan hijau bersinar matahari berada di awal panah rantai makanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena tumbuhan paling besar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena tumbuhan bisa membuat makanannya sendiri",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena tumbuhan bisa berlari cepat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena tumbuhan makan daging",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tumbuhan disebut produsen karena menghasilkan makanan sendiri lewat fotosintesis.",
+      "explanation": "Tumbuhan hijau selalu di urutan pertama karena mampu membuat makanannya sendiri dari sinar matahari."
+    }
+  ]
+}

@@ -1,0 +1,1378 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-bumi-cuaca-tata-surya-sd1",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Bumi, Cuaca & Tata Surya (SD Kelas 1)",
+  "subtitle": "Siang-malam, Matahari & Bulan, siklus air & cuaca, serta pengenalan planet Tata Surya",
+  "questions": [
+    {
+      "id": "sci-topic-sd1-earth-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "astronomy"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa di Bumi bisa terjadi pergantian SIANG dan MALAM secara teratur setiap hari?",
+        "ttsText": "Mengapa di Bumi bisa terjadi pergantian siang dan malam secara teratur setiap hari?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q01.svg",
+          "alt": "Matahari menyinari separuh bola Bumi yang berputar pada porosnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena Matahari padam tiap malam",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena Bumi berputar pada porosnya (rotasi)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena awan menutupi langit",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena Bulan mendorong Matahari",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan panah melengkung yang menunjukkan Bumi berputar seperti gasing.",
+      "explanation": "Pergantian siang dan malam terjadi karena Bumi terus berputar pada porosnya (rotasi Bumi)."
+    },
+    {
+      "id": "sci-topic-sd1-earth-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada gambar Bumi berikut, bagian Bumi yang sedang menghadap langsung ke arah Matahari mengalami waktu...",
+        "ttsText": "Pada gambar Bumi berikut, bagian Bumi yang sedang menghadap langsung ke arah Matahari mengalami waktu apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q02.svg",
+          "alt": "Bola Bumi dengan sisi terang menghadap Matahari berlabel X dan sisi gelap berlabel Y"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Siang hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Malam hari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tengah malam",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gerhana",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sisi yang terkena sinar matahari langsung tampak terang benderang.",
+      "explanation": "Bagian Bumi yang menghadap langsung ke Matahari menerima cahaya sehingga mengalami siang hari."
+    },
+    {
+      "id": "sci-topic-sd1-earth-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di arah mata angin manakah Matahari selalu terlihat TERBIT setiap pagi?",
+        "ttsText": "Di arah mata angin manakah Matahari selalu terlihat terbit setiap pagi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q03.svg",
+          "alt": "Matahari mulai naik di cakrawala pagi dengan kompas mini"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Barat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Utara",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Timur",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Selatan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat: pagi hari matahari terbit di Timur, sore hari terbenam di Barat.",
+      "explanation": "Matahari selalu terbit di sebelah Timur setiap pagi."
+    },
+    {
+      "id": "sci-topic-sd1-earth-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di arah mata angin manakah Matahari terlihat TERBENAM saat sore menjelang malam?",
+        "ttsText": "Di arah mata angin manakah Matahari terlihat terbenam saat sore menjelang malam?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q04.svg",
+          "alt": "Langit jingga sore hari saat matahari turun di balik bukit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Timur",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Utara",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Selatan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Barat",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Arah terbenamnya matahari berlawanan dengan arah terbitnya di Timur.",
+      "explanation": "Pada sore hari, Matahari terlihat terbenam di sebelah Barat."
+    },
+    {
+      "id": "sci-topic-sd1-earth-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "energy",
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Matahari adalah sumber energi terbesar bagi kehidupan di Bumi. Dua energi utama yang diberikan Matahari adalah...",
+        "ttsText": "Matahari adalah sumber energi terbesar bagi kehidupan di Bumi. Dua energi utama yang diberikan Matahari adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q05.svg",
+          "alt": "Matahari bersinar cerah dengan panah menuju tanaman, panel surya, dan pakaian dijemur"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cahaya dan panas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Angin dan hujan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bunyi dan magnet",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Es dan salju",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Matahari membuat bumi terang benderang sekaligus mengeringkan baju basah.",
+      "explanation": "Matahari memancarkan energi cahaya dan energi panas bagi seluruh makhluk hidup di Bumi."
+    },
+    {
+      "id": "sci-topic-sd1-earth-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "light"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan terlihat bercahaya terang di langit malam. Apakah Bulan menghasilkan cahaya sendiri seperti Matahari?",
+        "ttsText": "Bulan terlihat bercahaya terang di langit malam. Apakah Bulan menghasilkan cahaya sendiri seperti Matahari?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q06.svg",
+          "alt": "Matahari memancarkan sinar ke Bulan lalu memantul ke arah Bumi di malam hari"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ya, Bulan sangat panas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tidak, Bulan memantulkan cahaya Matahari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ya, di Bulan ada lampu raksasa",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bulan menyala karena petir",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ikuti arah panah sinar kuning dari Matahari menuju Bulan lalu ke Bumi.",
+      "explanation": "Bulan tidak menghasilkan cahaya sendiri; Bulan terlihat terang karena memantulkan cahaya Matahari."
+    },
+    {
+      "id": "sci-topic-sd1-earth-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit yang selalu bergerak mengelilingi (mengorbit) Planet Bumi disebut...",
+        "ttsText": "Benda langit yang selalu bergerak mengelilingi atau mengorbit Planet Bumi disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q07.svg",
+          "alt": "Planet Bumi di tengah dengan garis orbit melingkar dan tanda tanya mengitarinya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-sun.svg",
+            "alt": "Matahari"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-planet-saturn.svg",
+            "alt": "Planet Saturnus"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-moon-crescent.svg",
+            "alt": "Bulan"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/opt-rain-cloud.svg",
+            "alt": "Awan hujan"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Satelit alami Bumi ini sering kita lihat bercahaya di malam hari.",
+      "explanation": "Bulan adalah satelit alami yang selalu bergerak mengelilingi Planet Bumi."
+    },
+    {
+      "id": "sci-topic-sd1-earth-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "earth-and-sky"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk Bulan yang terlihat dari Bumi tampak berubah-ubah setiap malam. Bentuk Bulan yang melengkung tipis seperti pisang disebut...",
+        "ttsText": "Bentuk Bulan yang terlihat dari Bumi tampak berubah-ubah setiap malam. Bentuk Bulan yang melengkung tipis seperti pisang disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q08.svg",
+          "alt": "Langit malam menampilkan bentuk bulan melengkung tipis seperti pisang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bulan purnama",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bulan separuh",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bulan baru",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bulan sabit",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bentuknya melengkung tipis seperti celurit atau pisang.",
+      "explanation": "Bulan yang tampak melengkung tipis disebut bulan sabit."
+    },
+    {
+      "id": "sci-topic-sd1-earth-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "light"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa bintang-bintang di langit malam tidak terlihat saat siang hari yang cerah?",
+        "ttsText": "Mengapa bintang-bintang di langit malam tidak terlihat saat siang hari yang cerah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q09.svg",
+          "alt": "Langit siang biru terang dengan matahari bersinar sangat silau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena cahaya Matahari di siang hari jauh lebih terang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena bintang pulang ke rumah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena bintang padam tiap pagi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena bintang jatuh ke laut",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bintang sebenarnya tetap ada di langit, tetapi tertutup oleh sinar yang jauh lebih silau.",
+      "explanation": "Cahaya Matahari di siang hari jauh lebih terang sehingga cahaya bintang yang jauh tidak tampak."
+    },
+    {
+      "id": "sci-topic-sd1-earth-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "water-cycle",
+        "weather"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Air laut dan sungai terkena panas matahari lalu naik ke langit berubah menjadi uap air. Proses ini adalah awal terbentuknya...",
+        "ttsText": "Air laut dan sungai terkena panas matahari lalu naik ke langit berubah menjadi uap air. Proses ini adalah awal terbentuknya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q10.svg",
+          "alt": "Siklus air sederhana: air laut menguap naik menuju tanda tanya lalu turun hujan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pelangi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Awan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bintang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gunung",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Uap air yang naik ke langit dingin akan berkumpul membentuk gumpalan putih atau abu-abu.",
+      "explanation": "Uap air yang naik ke atas dan mendingin akan berkumpul membentuk awan di langit."
+    },
+    {
+      "id": "sci-topic-sd1-earth-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "water-cycle",
+        "weather"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ketika titik-titik air di dalam awan berkumpul semakin banyak dan berat hingga tidak kuat lagi ditahan udara, maka turunlah...",
+        "ttsText": "Ketika titik-titik air di dalam awan berkumpul semakin banyak dan berat hingga tidak kuat lagi ditahan udara, maka turunlah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q11.svg",
+          "alt": "Awan abu-abu tebal penuh titik air dengan panah turun ke daratan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Angin ribut",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sinar matahari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hujan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Asap",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Titik-titik air dari awan mendung jatuh membasahi bumi.",
+      "explanation": "Ketika butiran air di awan sudah terlalu berat, air jatuh ke bumi sebagai hujan."
+    },
+    {
+      "id": "sci-topic-sd1-earth-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "water-cycle",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setelah hujan turun membasahi daratan, ke manakah sebagian besar air hujan mengalir kembali?",
+        "ttsText": "Setelah hujan turun membasahi daratan, ke manakah sebagian besar air hujan mengalir kembali?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q12.svg",
+          "alt": "Air dari gunung mengalir melalui sungai berkelok menuju lautan luas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ke dalam Matahari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ke Planet Mars",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hilang tak berbekas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Meresap ke tanah dan mengalir lewat sungai kembali ke laut",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Air selalu mengalir dari tempat tinggi ke tempat yang paling rendah.",
+      "explanation": "Sebagian air hujan meresap ke tanah dan sisanya mengalir lewat sungai kembali ke laut."
+    },
+    {
+      "id": "sci-topic-sd1-earth-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Permukaan Planet Bumi sebagian besar (lebih dari separuhnya) ditutupi oleh...",
+        "ttsText": "Permukaan Planet Bumi sebagian besar, lebih dari separuhnya, ditutupi oleh apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q13.svg",
+          "alt": "Bola Bumi yang didominasi warna biru luas dibandingkan daratan hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air (lautan)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pasir gurun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hutan saja",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Aspal jalan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat warna biru yang paling luas menutupi bola Bumi pada gambar.",
+      "explanation": "Sekitar dua pertiga permukaan Bumi ditutupi oleh air lautan sehingga tampak biru dari angkasa."
+    },
+    {
+      "id": "sci-topic-sd1-earth-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "weather",
+        "forces"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Angin sebenarnya adalah...",
+        "ttsText": "Angin sebenarnya adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q14.svg",
+          "alt": "Pohon kelapa melengkung dengan garis aliran udara biru bergerak ke kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air yang jatuh",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Udara yang bergerak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Awan yang mencair",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cahaya yang memantul",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kita tidak bisa melihatnya, tetapi merasakan hembusannya yang menggerakkan daun kelapa.",
+      "explanation": "Angin adalah udara yang bergerak dari satu tempat ke tempat lain."
+    },
+    {
+      "id": "sci-topic-sd1-earth-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "seasons",
+        "weather",
+        "earth-and-sky"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa di negara kita (Indonesia) tidak pernah turun salju, melainkan hanya ada musim hujan dan musim kemarau?",
+        "ttsText": "Mengapa di negara kita Indonesia tidak pernah turun salju, melainkan hanya ada musim hujan dan musim kemarau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q15.svg",
+          "alt": "Bola Bumi dengan garis Khatulistiwa melewati Indonesia terkena sinar matahari"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena tidak ada awan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena tidak ada laut",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena letaknya di daerah tropis yang hangat sepanjang tahun",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena suhunya di bawah nol",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Indonesia berada di garis Khatulistiwa yang selalu mendapat sinar matahari sepanjang tahun.",
+      "explanation": "Indonesia terletak di wilayah tropis sekitar Khatulistiwa sehingga udaranya hangat sepanjang tahun."
+    },
+    {
+      "id": "sci-topic-sd1-earth-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "weather",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat hujan deras disertai petir dan kilat, tempat manakah yang PALING AMAN untuk berteduh?",
+        "ttsText": "Saat hujan deras disertai petir dan kilat, tempat manakah yang paling aman untuk berteduh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q16.svg",
+          "alt": "Hujan deras dengan kilat petir menyambar di langit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Di bawah pohon tinggi di lapangan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Di tengah lapangan terbuka",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sambil berenang di kolam",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Di dalam bangunan rumah yang tertutup",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Petir mudah menyambar pohon tinggi, tempat terbuka, dan air.",
+      "explanation": "Tempat paling aman saat hujan petir adalah berlindung di dalam bangunan rumah yang tertutup."
+    },
+    {
+      "id": "sci-topic-sd1-earth-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "environment",
+        "weather"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sampah plastik dibuang sembarangan ke selokan hingga tersumbat. Saat musim hujan tiba, bencana apa yang mudah terjadi?",
+        "ttsText": "Sampah plastik dibuang sembarangan ke selokan hingga tersumbat. Saat musim hujan tiba, bencana apa yang mudah terjadi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q17.svg",
+          "alt": "Selokan tersumbat botol plastik sehingga air hujan meluap ke jalan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Banjir",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kekeringan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gempa bumi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Salju tebal",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jika selokan tersumbat, air hujan tidak bisa mengalir lancar lalu meluap ke jalan.",
+      "explanation": "Selokan yang tersumbat sampah menghambat aliran air hujan sehingga mudah menyebabkan banjir."
+    },
+    {
+      "id": "sci-topic-sd1-earth-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di Tata Surya kita, semua planet (termasuk Bumi) bergerak mengelilingi satu pusat. Benda langit apakah yang menjadi pusat Tata Surya?",
+        "ttsText": "Di Tata Surya kita, semua planet termasuk Bumi bergerak mengelilingi satu pusat. Benda langit apakah yang menjadi pusat Tata Surya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q18.svg",
+          "alt": "Diagram Tata Surya dengan pusat bersinar bertanda tanya dikelilingi lintasan planet"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-moon-crescent.svg",
+            "alt": "Bulan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-sun.svg",
+            "alt": "Matahari"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-planet-earth.svg",
+            "alt": "Planet Bumi"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-rocket.svg",
+            "alt": "Roket"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pusat Tata Surya berupa bintang raksasa yang bersinar terang dan sangat panas.",
+      "explanation": "Matahari berada di pusat Tata Surya dan dikelilingi oleh seluruh planet termasuk Bumi."
+    },
+    {
+      "id": "sci-topic-sd1-earth-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Matahari sebenarnya adalah sebuah bintang raksasa yang sangat panas. Mengapa Matahari tampak jauh lebih besar dari bintang lain di langit malam?",
+        "ttsText": "Matahari sebenarnya adalah sebuah bintang raksasa yang sangat panas. Mengapa Matahari tampak jauh lebih besar dari bintang lain di langit malam?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q19.svg",
+          "alt": "Matahari besar dekat dengan Bumi dibandingkan bintang kecil sangat jauh di angkasa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena bintang lain itu es batu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena Matahari adalah planet",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena jarak Matahari paling dekat dengan Bumi",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena Matahari terbuat dari air",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Benda yang jaraknya dekat selalu tampak lebih besar daripada benda yang sangat jauh.",
+      "explanation": "Matahari tampak jauh lebih besar karena jaraknya adalah bintang yang paling dekat dengan Bumi."
+    },
+    {
+      "id": "sci-topic-sd1-earth-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Planet manakah di Tata Surya kita yang terkenal memiliki CINCIN lebar dan indah mengelilinginya?",
+        "ttsText": "Planet manakah di Tata Surya kita yang terkenal memiliki cincin lebar dan indah mengelilinginya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q20.svg",
+          "alt": "Empat planet di angkasa, salah satunya memiliki cincin melingkar sangat jelas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/opt-planet-mercury.svg",
+            "alt": "Merkurius"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/opt-planet-mars.svg",
+            "alt": "Mars"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-planet-earth.svg",
+            "alt": "Bumi"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-planet-saturn.svg",
+            "alt": "Saturnus bercincin"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari gambar planet berwarna kekuningan yang dilingkari cincin lebar.",
+      "explanation": "Saturnus terkenal dengan cincin lebar dan indah yang terbuat dari es dan batuan."
+    },
+    {
+      "id": "sci-topic-sd1-earth-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Planet manakah yang dikenal sebagai \"Planet Merah\" karena permukaannya tertutup debu dan batuan berwarna kemerahan?",
+        "ttsText": "Planet manakah yang dikenal sebagai Planet Merah karena permukaannya tertutup debu dan batuan berwarna kemerahan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q21.svg",
+          "alt": "Bola planet berwarna merah karat di ruang angkasa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mars",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bumi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Neptunus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Saturnus",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Planet tetangga Bumi ini berwarna merah seperti besi berkarat.",
+      "explanation": "Planet Mars dijuluki Planet Merah karena permukaannya dipenuhi debu besi oksida berwarna merah."
+    },
+    {
+      "id": "sci-topic-sd1-earth-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Planet manakah yang ukurannya PALING BESAR di antara semua planet di Tata Surya kita?",
+        "ttsText": "Planet manakah yang ukurannya paling besar di antara semua planet di Tata Surya kita?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q22.svg",
+          "alt": "Perbandingan planet raksasa bergaris oranye cokelat jauh lebih besar dari Bumi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merkurius",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jupiter",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mars",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Venus",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Planet gas raksasa ini memiliki garis-garis awan cokelat oranye dan bintik merah.",
+      "explanation": "Jupiter adalah planet terbesar di Tata Surya kita."
+    },
+    {
+      "id": "sci-topic-sd1-earth-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Planet manakah yang letaknya PALING DEKAT dengan Matahari?",
+        "ttsText": "Planet manakah yang letaknya paling dekat dengan Matahari?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q23.svg",
+          "alt": "Matahari di kiri diikuti empat planet pertama: tanda tanya, Venus, Bumi, dan Mars"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bumi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Saturnus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Merkurius",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jupiter",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat urutan empat planet pertama dari Matahari: ..., Venus, Bumi, Mars.",
+      "explanation": "Merkurius adalah planet pertama yang letaknya paling dekat dengan Matahari."
+    },
+    {
+      "id": "sci-topic-sd1-earth-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "astronomy",
+        "earth-and-sky"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sejauh yang diketahui ilmuwan, planet manakah di Tata Surya yang memiliki air cair, udara oksigen, dan menjadi tempat tinggal makhluk hidup?",
+        "ttsText": "Sejauh yang diketahui ilmuwan, planet manakah di Tata Surya yang memiliki air cair, udara oksigen, dan menjadi tempat tinggal makhluk hidup?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q24.svg",
+          "alt": "Deretan planet dengan tanda hati di atas planet berwarna biru dan hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merkurius",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Venus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Saturnus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bumi",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Planet biru dan hijau ini adalah rumah kita semua.",
+      "explanation": "Planet Bumi memiliki air cair, atmosfer oksigen, dan suhu yang cocok untuk makhluk hidup."
+    },
+    {
+      "id": "sci-topic-sd1-earth-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bumi, Cuaca & Tata Surya (SD Kelas 1)"
+      },
+      "topics": [
+        "space",
+        "vehicles"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kendaraan khusus apa yang digunakan manusia dan astronaut untuk terbang menembus atmosfer menuju luar angkasa?",
+        "ttsText": "Kendaraan khusus apa yang digunakan manusia dan astronaut untuk terbang menembus atmosfer menuju luar angkasa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/q25.svg",
+          "alt": "Bumi di bawah dan bintang-bintang di atas dengan jalur luncur menuju angkasa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-rocket.svg",
+            "alt": "Roket luar angkasa"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/opt-train.svg",
+            "alt": "Kereta api"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/opt-submarine.svg",
+            "alt": "Kapal selam"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-bumi-cuaca-tata-surya-sd1/opt-bicycle.svg",
+            "alt": "Sepeda"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kendaraan ini meluncur lurus ke atas dengan semburan api yang sangat kuat.",
+      "explanation": "Roket luar angkasa digunakan untuk membawa astronaut dan satelit keluar dari atmosfer Bumi."
+    }
+  ]
+}

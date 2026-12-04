@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 116" width="380" height="116" role="img">
+<rect x="14" y="34" width="96" height="48" rx="24.0" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="62.0" y="59.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#92400e">20 koin</text>
+<text x="124" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#1e293b">−</text>
+<rect x="138" y="16" width="98" height="36" rx="18.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="187.0" y="35.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0c4a6e">Pensil: 6</text>
+<rect x="138" y="64" width="116" height="36" rx="18.0" fill="#f3e8ff" stroke="#9333ea" stroke-width="2"/>
+<text x="196.0" y="83.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#581c87">Penghapus: 4</text>
+<text x="276" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#1e293b">=</text>
+<rect x="296" y="34" width="52" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="322.0" y="59.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#b45309">?</text>
+</svg>

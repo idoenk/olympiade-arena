@@ -218,6 +218,8 @@ export function buildMissionQueue(questions, { count = 10, topic = "all", master
   return ordered.slice(0, limit);
 }
 
+const VALID_CATEGORY_HASHES = new Set(["olympiad", "topic"]);
+
 export function getQueryParams() {
   const params = new URLSearchParams(window.location.search);
   return {
@@ -228,10 +230,23 @@ export function getQueryParams() {
 }
 
 /**
- * Synchronize the ?shard= query parameter with browser History without
- * duplicating identical entries or losing unrelated query parameters.
+ * Parse and validate the map category tab hash (#olympiad or #topic).
+ * Returns null if absent or invalid.
  */
-export function syncShardUrl(shardId, { replace = false } = {}) {
+export function getCategoryHash() {
+  const raw = window.location.hash.replace(/^#/, "").trim().toLowerCase();
+  return VALID_CATEGORY_HASHES.has(raw) ? raw : null;
+}
+
+export function hasRawHash() {
+  return Boolean(window.location.hash && window.location.hash !== "#");
+}
+
+/**
+ * Synchronize the ?shard= query parameter (and optional hash) with browser History
+ * without duplicating identical entries or losing unrelated query parameters.
+ */
+export function syncShardUrl(shardId, { replace = false, hash } = {}) {
   const url = new URL(window.location.href);
   if (shardId) {
     url.searchParams.set("shard", shardId);
@@ -239,11 +254,38 @@ export function syncShardUrl(shardId, { replace = false } = {}) {
     url.searchParams.delete("shard");
   }
 
+  if (hash === "" || hash === null) {
+    url.hash = "";
+  } else if (typeof hash === "string" && hash.trim()) {
+    const cleanHash = hash.trim();
+    url.hash = cleanHash.startsWith("#") ? cleanHash : `#${cleanHash}`;
+  }
+
   const nextRelative = `${url.pathname}${url.search}${url.hash}`;
   const currentRelative = `${window.location.pathname}${window.location.search}${window.location.hash}`;
   const state = { shard: shardId || null };
 
   if (replace || nextRelative === currentRelative) {
+    window.history.replaceState(state, "", nextRelative);
+  } else {
+    window.history.pushState(state, "", nextRelative);
+  }
+}
+
+/**
+ * Synchronize only the URL hash (#olympiad / #topic or cleared "") on map screens.
+ */
+export function syncCategoryHash(category, { replace = true } = {}) {
+  const url = new URL(window.location.href);
+  url.searchParams.delete("shard");
+  url.hash = category && VALID_CATEGORY_HASHES.has(category) ? `#${category}` : "";
+
+  const nextRelative = `${url.pathname}${url.search}${url.hash}`;
+  const currentRelative = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  if (nextRelative === currentRelative) return;
+
+  const state = { shard: null };
+  if (replace) {
     window.history.replaceState(state, "", nextRelative);
   } else {
     window.history.pushState(state, "", nextRelative);

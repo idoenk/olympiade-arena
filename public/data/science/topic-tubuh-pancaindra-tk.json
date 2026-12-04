@@ -1,0 +1,1084 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-tubuh-pancaindra-tk",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Tubuh & Pancaindra (TK)",
+  "subtitle": "Bagian tubuh luar, fungsi 5 pancaindra, dan kebiasaan merawat tubuh sehari-hari",
+  "questions": [
+    {
+      "id": "sci-topic-tk-body-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tubuh mana yang kita gunakan untuk berjalan dan menendang bola?",
+        "ttsText": "Bagian tubuh mana yang kita gunakan untuk berjalan dan menendang bola?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q01.svg",
+          "alt": "Anak bersiap menendang bola sepak di rumput"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-hand.svg",
+            "alt": "Tangan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-foot.svg",
+            "alt": "Kaki"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-ear.svg",
+            "alt": "Telinga"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian tubuh yang menyentuh tanah dan mengayun ke arah bola.",
+      "explanation": "Kita menggunakan kaki untuk berjalan, berlari, dan menendang bola."
+    },
+    {
+      "id": "sci-topic-tk-body-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tubuh mana yang kita gunakan untuk memegang pensil dan melambai?",
+        "ttsText": "Bagian tubuh mana yang kita gunakan untuk memegang pensil dan melambai?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q02.svg",
+          "alt": "Pensil warna dan buku gambar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-hand.svg",
+            "alt": "Tangan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-foot.svg",
+            "alt": "Kaki"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-nose.svg",
+            "alt": "Hidung"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian tubuh ini memiliki jari-jari yang bisa menggenggam benda.",
+      "explanation": "Tangan dan jari kita digunakan untuk memegang pensil, menggambar, dan melambai."
+    },
+    {
+      "id": "sci-topic-tk-body-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam mulut ada bagian berwarna putih keras untuk mengunyah makanan. Apakah itu?",
+        "ttsText": "Di dalam mulut ada bagian berwarna putih keras untuk mengunyah makanan. Apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q03.svg",
+          "alt": "Anak sedang menggigit buah apel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lidah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bibir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gigi",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian ini berwarna putih dan digunakan saat menggigit buah apel.",
+      "explanation": "Gigi berwarna putih dan keras untuk menggigit serta mengunyah makanan."
+    },
+    {
+      "id": "sci-topic-tk-body-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "human-body"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan tanda panah pada gambar! Bagian tubuh yang menghubungkan kepala dan badan disebut...",
+        "ttsText": "Perhatikan tanda panah pada gambar! Bagian tubuh yang menghubungkan kepala dan badan disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q04.svg",
+          "alt": "Ilustrasi anak dengan panah merah menunjuk tepat ke leher"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bahu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Leher",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Perut",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat panah merah tepat di bawah dagu dan di atas baju.",
+      "explanation": "Leher adalah bagian tubuh yang menghubungkan kepala dengan badan."
+    },
+    {
+      "id": "sci-topic-tk-body-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa jumlah jari pada SATU tangan kita?",
+        "ttsText": "Ada berapa jumlah jari pada satu tangan kita?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q05.svg",
+          "alt": "Satu telapak tangan terbuka menghadap depan dengan 5 jari jelas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Coba hitung jari pada gambar satu per satu dari jempol sampai kelingking.",
+      "explanation": "Pada satu tangan manusia terdapat 5 jari."
+    },
+    {
+      "id": "sci-topic-tk-body-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tubuh yang tumbuh di atas kepala dan kita rapikan memakai sisir adalah...",
+        "ttsText": "Bagian tubuh yang tumbuh di atas kepala dan kita rapikan memakai sisir adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q06.svg",
+          "alt": "Sisir dan kepala anak tampak dari samping"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Alis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Telinga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rambut",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian ini tumbuh lebat di bagian atas kepala kita.",
+      "explanation": "Rambut tumbuh di kepala dan dirapikan dengan sisir agar tetap rapi."
+    },
+    {
+      "id": "sci-topic-tk-body-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indra mana yang kita gunakan untuk melihat indahnya warna pelangi?",
+        "ttsText": "Indra mana yang kita gunakan untuk melihat indahnya warna pelangi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q07.svg",
+          "alt": "Pelangi berwarna cerah di antara dua awan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-ear.svg",
+            "alt": "Telinga"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-eye.svg",
+            "alt": "Mata"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-nose.svg",
+            "alt": "Hidung"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Untuk melihat warna dan bentuk, kita menggunakan indra penglihatan.",
+      "explanation": "Mata adalah indra penglihatan untuk melihat warna pelangi dan benda di sekitar kita."
+    },
+    {
+      "id": "sci-topic-tk-body-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses",
+        "sound"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indra mana yang kita gunakan untuk mendengar suara musik dan bel sekolah?",
+        "ttsText": "Indra mana yang kita gunakan untuk mendengar suara musik dan bel sekolah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q08.svg",
+          "alt": "Lonceng kuning berdering dengan garis gelombang bunyi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-ear.svg",
+            "alt": "Telinga"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-eye.svg",
+            "alt": "Mata"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-tongue.svg",
+            "alt": "Lidah"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian tubuh di kanan dan kiri kepala ini menangkap bunyi.",
+      "explanation": "Telinga adalah indra pendengaran untuk mendengar suara musik dan bel."
+    },
+    {
+      "id": "sci-topic-tk-body-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indra mana yang kita gunakan untuk mencium wangi bunga mawar?",
+        "ttsText": "Indra mana yang kita gunakan untuk mencium wangi bunga mawar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q09.svg",
+          "alt": "Bunga mawar merah dengan garis lengkung aroma wangi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-eye.svg",
+            "alt": "Mata"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-hand.svg",
+            "alt": "Tangan"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-nose.svg",
+            "alt": "Hidung"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kita menghirup bau wangi lewat bagian di tengah wajah.",
+      "explanation": "Hidung adalah indra penciuman untuk mencium aroma wangi bunga."
+    },
+    {
+      "id": "sci-topic-tk-body-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Indra mana yang kita gunakan untuk merasakan manisnya es krim?",
+        "ttsText": "Indra mana yang kita gunakan untuk merasakan manisnya es krim?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q10.svg",
+          "alt": "Es krim kerucut rasa stroberi dan vanila"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-nose.svg",
+            "alt": "Hidung"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-tongue.svg",
+            "alt": "Lidah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-ear.svg",
+            "alt": "Telinga"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Indra pengecap ini berada di dalam mulut kita.",
+      "explanation": "Lidah adalah indra pengecap untuk merasakan manis, asin, asam, dan pahit."
+    },
+    {
+      "id": "sci-topic-tk-body-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat mengelus bulu kucing, kita tahu bulunya halus dan lembut karena disentuh oleh...",
+        "ttsText": "Saat mengelus bulu kucing, kita tahu bulunya halus dan lembut karena disentuh oleh apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q11.svg",
+          "alt": "Tangan mengelus punggung kucing kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kulit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mata",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hidung",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Indra peraba melapisi seluruh tubuh termasuk telapak tangan kita.",
+      "explanation": "Kulit adalah indra peraba yang membuat kita bisa merasakan tekstur halus atau kasar."
+    },
+    {
+      "id": "sci-topic-tk-body-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ketika kita makan potongan jeruk yang asam, bagian tubuh mana yang merasakannya?",
+        "ttsText": "Ketika kita makan potongan jeruk yang asam, bagian tubuh mana yang merasakannya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q12.svg",
+          "alt": "Potongan jeruk kuning dengan tetesan air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gigi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hidung",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lidah",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gigi hanya mengunyah, sedangkan rasa asam dirasakan oleh indra pengecap.",
+      "explanation": "Lidah adalah bagian tubuh di dalam mulut yang mengecap rasa asam pada jeruk."
+    },
+    {
+      "id": "sci-topic-tk-body-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "senses",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dika menutup mata, tetapi ia tahu Ibu sedang memanggang kue karena baunya harum. Indra apa yang Dika pakai?",
+        "ttsText": "Dika menutup mata, tetapi ia tahu Ibu sedang memanggang kue karena baunya harum. Indra apa yang Dika pakai?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q13.svg",
+          "alt": "Anak menutup mata dengan kedua tangan, ada garis asap wangi dari kue"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mata",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hidung",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Telinga",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dika mengetahuinya dari bau harum kue yang tercium.",
+      "explanation": "Meskipun mata tertutup, hidung tetap bisa mencium bau harum kue."
+    },
+    {
+      "id": "sci-topic-tk-body-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "five-senses",
+        "properties"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang terasa KASAR jika diraba dengan kulit tangan?",
+        "ttsText": "Benda manakah yang terasa kasar jika diraba dengan kulit tangan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-pineapple.svg",
+            "alt": "Kulit nanas kasar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-cotton.svg",
+            "alt": "Kapas putih"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pillow.svg",
+            "alt": "Bantal empuk"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kapas dan bantal terasa lembut, sedangkan satu benda punya permukaan bergerigi.",
+      "explanation": "Kulit nanas bertekstur kasar dan bergerigi, berbeda dengan kapas dan bantal yang lembut."
+    },
+    {
+      "id": "sci-topic-tk-body-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "health",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda mana yang kita gunakan untuk membersihkan gigi setelah makan dan sebelum tidur?",
+        "ttsText": "Benda mana yang kita gunakan untuk membersihkan gigi setelah makan dan sebelum tidur?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q15.svg",
+          "alt": "Ikon gigi putih berkilau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-comb.svg",
+            "alt": "Sisir"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-towel.svg",
+            "alt": "Handuk"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-toothbrush.svg",
+            "alt": "Sikat gigi"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Benda ini diberi pasta gigi untuk menyikat gigi agar bersih.",
+      "explanation": "Sikat gigi digunakan untuk membersihkan sisa makanan pada gigi."
+    },
+    {
+      "id": "sci-topic-tk-body-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "health",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Agar kuman tidak ikut masuk ke perut, kapan kita wajib mencuci tangan dengan sabun?",
+        "ttsText": "Agar kuman tidak ikut masuk ke perut, kapan kita wajib mencuci tangan dengan sabun?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q16.svg",
+          "alt": "Tangan berbusa sabun di bawah keran air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sebelum makan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Saat sedang tidur",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Saat menonton TV",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kita memakai tangan untuk menyentuh makanan yang masuk ke mulut.",
+      "explanation": "Mencuci tangan dengan sabun sebelum makan membersihkan kuman agar perut tetap sehat."
+    },
+    {
+      "id": "sci-topic-tk-body-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "health",
+        "senses",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Agar mata tetap sehat, di tempat seperti apa sebaiknya kita membaca buku?",
+        "ttsText": "Agar mata tetap sehat, di tempat seperti apa sebaiknya kita membaca buku?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q17.svg",
+          "alt": "Anak duduk membaca buku"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ruangan gelap",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-room-dark.svg",
+            "alt": "Ruangan gelap gulita",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "Ruangan terang",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-room-bright.svg",
+            "alt": "Ruangan terang dengan lampu",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "Tiduran gelap",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-lying-dark.svg",
+            "alt": "Sambil tiduran di tempat gelap",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Mata tidak cepat lelah jika cahaya cukup dan posisi duduk tegak.",
+      "explanation": "Membaca di ruangan yang terang dengan lampu dan duduk rapi menjaga kesehatan mata."
+    },
+    {
+      "id": "sci-topic-tk-body-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "health",
+        "food"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Makanan manakah yang paling menyehatkan agar tubuh kita kuat dan tidak mudah sakit?",
+        "ttsText": "Makanan manakah yang paling menyehatkan agar tubuh kita kuat dan tidak mudah sakit?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-lollipop.svg",
+            "alt": "Permen lolipop"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-chips.svg",
+            "alt": "Keripik asin"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-healthy-plate.svg",
+            "alt": "Piring sayur dan buah"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pilih makanan yang kaya vitamin dari alam, bukan camilan manis atau asin.",
+      "explanation": "Sayur dan buah mengandung banyak vitamin yang membuat tubuh kuat dan sehat."
+    },
+    {
+      "id": "sci-topic-tk-body-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "health",
+        "weather",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat di luar sedang turun hujan deras, benda apa yang melindungi tubuh agar tidak basah?",
+        "ttsText": "Saat di luar sedang turun hujan deras, benda apa yang melindungi tubuh agar tidak basah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q19.svg",
+          "alt": "Awan mendung dengan titik-titik hujan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-umbrella.svg",
+            "alt": "Payung"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-sunglasses.svg",
+            "alt": "Kacamata hitam"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/opt-fan.svg",
+            "alt": "Kipas angin"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Benda ini dibuka di atas kepala untuk menahan tetesan air hujan.",
+      "explanation": "Payung melindungi tubuh kita dari air hujan agar tidak basah dan kedinginan."
+    },
+    {
+      "id": "sci-topic-tk-body-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Pancaindra (TK)"
+      },
+      "topics": [
+        "health",
+        "daily-life"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kita tidur terlalu malam dan kurang istirahat, tubuh kita di pagi hari akan terasa...",
+        "ttsText": "Jika kita tidur terlalu malam dan kurang istirahat, tubuh kita di pagi hari akan terasa bagaimana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-pancaindra-tk/q20.svg",
+          "alt": "Anak menguap dengan mata setengah tertutup"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sangat segar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mengantuk dan lemas",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ingin berlari cepat",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat ekspresi anak yang menguap pada gambar saat kurang tidur.",
+      "explanation": "Kurang tidur membuat tubuh lelah, sehingga di pagi hari kita merasa mengantuk dan lemas."
+    }
+  ]
+}

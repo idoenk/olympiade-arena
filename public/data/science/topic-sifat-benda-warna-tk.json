@@ -1,0 +1,1135 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-sifat-benda-warna-tk",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Sifat Benda & Warna (TK)",
+  "subtitle": "Campuran warna dasar, wujud es/air/udara, tenggelam vs mengapung, bahan & magnet",
+  "questions": [
+    {
+      "id": "sci-topic-tk-matter-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "colors",
+        "mixtures"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika cat warna MERAH dicampur dengan warna KUNING, warna baru apa yang muncul?",
+        "ttsText": "Jika cat warna merah dicampur dengan warna kuning, warna baru apa yang muncul?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q01.svg",
+          "alt": "Tetes cat merah ditambah tetes cat kuning sama dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-green.svg",
+            "alt": "Lingkaran Hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-orange.svg",
+            "alt": "Lingkaran Oranye"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-purple.svg",
+            "alt": "Lingkaran Ungu"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangkan warna buah jeruk yang cerah dari campuran merah dan kuning.",
+      "explanation": "Campuran cat warna merah dan kuning menghasilkan warna oranye."
+    },
+    {
+      "id": "sci-topic-tk-matter-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "colors",
+        "mixtures"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika cat warna BIRU dicampur dengan warna KUNING, warna apa yang dihasilkan?",
+        "ttsText": "Jika cat warna biru dicampur dengan warna kuning, warna apa yang dihasilkan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q02.svg",
+          "alt": "Tetes cat biru ditambah tetes cat kuning sama dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-green.svg",
+            "alt": "Lingkaran Hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-red.svg",
+            "alt": "Lingkaran Merah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-brown.svg",
+            "alt": "Lingkaran Cokelat"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Warna hasilnya sama seperti warna daun segar di pohon.",
+      "explanation": "Campuran cat warna biru dan kuning menghasilkan warna hijau."
+    },
+    {
+      "id": "sci-topic-tk-matter-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "colors",
+        "mixtures"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika cat warna MERAH dicampur dengan warna BIRU, hasilnya adalah warna...",
+        "ttsText": "Jika cat warna merah dicampur dengan warna biru, hasilnya adalah warna apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q03.svg",
+          "alt": "Tetes cat merah ditambah tetes cat biru sama dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-yellow.svg",
+            "alt": "Lingkaran Kuning"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-green.svg",
+            "alt": "Lingkaran Hijau"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-purple.svg",
+            "alt": "Lingkaran Ungu"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Warna hasilnya seperti warna buah anggur atau terong.",
+      "explanation": "Campuran cat warna merah dan biru menghasilkan warna ungu."
+    },
+    {
+      "id": "sci-topic-tk-matter-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "colors",
+        "mixtures"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika cat warna MERAH dicampur dengan warna PUTIH, warnanya menjadi lebih muda, yaitu...",
+        "ttsText": "Jika cat warna merah dicampur dengan warna putih, warnanya menjadi lebih muda, yaitu warna apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q04.svg",
+          "alt": "Tetes cat merah ditambah tetes cat putih sama dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-black.svg",
+            "alt": "Lingkaran Hitam"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-pink.svg",
+            "alt": "Lingkaran Merah Muda"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-darkblue.svg",
+            "alt": "Lingkaran Biru Tua"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Warna putih membuat merah berubah menjadi lebih lembut dan terang.",
+      "explanation": "Campuran warna merah dan putih menghasilkan warna merah muda atau pink."
+    },
+    {
+      "id": "sci-topic-tk-matter-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "colors",
+        "mixtures"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika cat warna HITAM dicampur dengan warna PUTIH, warna apa yang muncul?",
+        "ttsText": "Jika cat warna hitam dicampur dengan warna putih, warna apa yang muncul?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q05.svg",
+          "alt": "Tetes cat hitam ditambah tetes cat putih sama dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-gray.svg",
+            "alt": "Lingkaran Abu-abu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-orange.svg",
+            "alt": "Lingkaran Oranye"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-color-yellow.svg",
+            "alt": "Lingkaran Kuning"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Warna hasilnya tidak gelap sekali dan tidak putih sekali, seperti awan mendung.",
+      "explanation": "Campuran warna hitam dan putih menghasilkan warna abu-abu."
+    },
+    {
+      "id": "sci-topic-tk-matter-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "states-of-matter",
+        "heat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Es batu yang diletakkan di bawah sinar matahari lama-lama akan mencair berubah menjadi...",
+        "ttsText": "Es batu yang diletakkan di bawah sinar matahari lama-lama akan mencair berubah menjadi apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q06.svg",
+          "alt": "Es batu di piring di bawah matahari dengan panah menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-pebbles.svg",
+            "alt": "Batu kerikil"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-black-smoke.svg",
+            "alt": "Asap hitam"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-water-puddle.svg",
+            "alt": "Genangan air"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Es batu terbuat dari air beku; jika kena panas matahari, ia kembali cair.",
+      "explanation": "Sinar matahari yang hangat membuat es batu mencair kembali menjadi air."
+    },
+    {
+      "id": "sci-topic-tk-matter-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika air di dalam cetakan dimasukkan ke dalam freezer kulkas yang sangat dingin, air akan berubah menjadi...",
+        "ttsText": "Jika air di dalam cetakan dimasukkan ke dalam freezer kulkas yang sangat dingin, air akan berubah menjadi apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q07.svg",
+          "alt": "Cetakan air menuju ikon salju kulkas lalu tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-ice-cube.svg",
+            "alt": "Es batu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-sand.svg",
+            "alt": "Pasir"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-hot-steam.svg",
+            "alt": "Uap panas"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Suhu yang sangat dingin membuat air membeku dan mengeras.",
+      "explanation": "Di dalam freezer yang sangat dingin, air membeku dan berubah menjadi es batu."
+    },
+    {
+      "id": "sci-topic-tk-matter-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang berbentuk CAIR dan bisa mengalir saat dituang?",
+        "ttsText": "Benda manakah yang berbentuk cair dan bisa mengalir saat dituang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pencil.svg",
+            "alt": "Pensil kayu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-milk-pour.svg",
+            "alt": "Susu dituang dari teko"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-basketball.svg",
+            "alt": "Bola basket"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pensil dan bola adalah benda padat yang keras, cari minuman yang bisa dituang.",
+      "explanation": "Susu adalah benda cair sehingga dapat mengalir saat dituang ke dalam gelas."
+    },
+    {
+      "id": "sci-topic-tk-matter-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita meniup balon hingga mengembang besar, benda apa yang masuk ke dalam balon?",
+        "ttsText": "Saat kita meniup balon hingga mengembang besar, benda apa yang masuk ke dalam balon?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q09.svg",
+          "alt": "Anak meniup balon merah yang mengembang besar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pasir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Udara",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat kita meniup dengan mulut, kita menghembuskan gas yang tak terlihat.",
+      "explanation": "Balon mengembang karena terisi oleh udara yang kita tiupkan ke dalamnya."
+    },
+    {
+      "id": "sci-topic-tk-matter-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "states-of-matter",
+        "properties"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang bentuknya TETAP keras dan tidak berubah meski dipindahkan ke dalam mangkuk?",
+        "ttsText": "Benda manakah yang bentuknya tetap keras dan tidak berubah meski dipindahkan ke dalam mangkuk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q10.svg",
+          "alt": "Mangkuk kosong dengan tanda panah di atasnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-wood-block.svg",
+            "alt": "Balok kayu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-water-glass.svg",
+            "alt": "Air minum"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-orange-juice.svg",
+            "alt": "Jus jeruk"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Air dan jus mengikuti bentuk wadah, sedangkan benda padat bentuknya tetap.",
+      "explanation": "Balok kayu adalah benda padat sehingga bentuknya tetap dan tidak mengikuti bentuk mangkuk."
+    },
+    {
+      "id": "sci-topic-tk-matter-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "floating-sinking",
+        "properties"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika dimasukkan ke dalam bak berisi air, benda manakah yang akan MENGAPUNG di permukaan?",
+        "ttsText": "Jika dimasukkan ke dalam bak berisi air, benda manakah yang akan mengapung di permukaan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q11.svg",
+          "alt": "Bak air biru bening dengan panah menunjuk ke permukaan air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-stone.svg",
+            "alt": "Batu besar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-rubber-duck.svg",
+            "alt": "Bebek karet"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-key-metal.svg",
+            "alt": "Kunci besi"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Batu dan kunci besi berat sehingga tenggelam; pilih mainan ringan berisi udara.",
+      "explanation": "Bebek karet ringan dan berisi udara sehingga dapat mengapung di atas permukaan air."
+    },
+    {
+      "id": "sci-topic-tk-matter-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "floating-sinking",
+        "properties"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika dimasukkan ke dalam ember berisi air, benda manakah yang akan TENGGELAM ke dasar?",
+        "ttsText": "Jika dimasukkan ke dalam ember berisi air, benda manakah yang akan tenggelam ke dasar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q12.svg",
+          "alt": "Ember berisi air dengan panah menunjuk ke dasar ember"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-pebbles.svg",
+            "alt": "Batu kerikil"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-dry-leaf.svg",
+            "alt": "Daun kering"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-beach-ball.svg",
+            "alt": "Bola plastik ringan"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Daun kering dan bola plastik ringan akan mengapung; cari benda yang padat dan berat.",
+      "explanation": "Batu kerikil padat dan berat sehingga akan tenggelam ke dasar ember."
+    },
+    {
+      "id": "sci-topic-tk-matter-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "properties",
+        "materials"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang terasa KERAS jika kita tekan dengan jari?",
+        "ttsText": "Benda manakah yang terasa keras jika kita tekan dengan jari?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-sponge.svg",
+            "alt": "Spons cuci"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pillow.svg",
+            "alt": "Bantal bulu"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-brick.svg",
+            "alt": "Batu bata"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Spons dan bantal empuk saat ditekan; pilih benda untuk membangun dinding rumah.",
+      "explanation": "Batu bata bersifat sangat keras dan kaku, berbeda dengan spons dan bantal yang empuk."
+    },
+    {
+      "id": "sci-topic-tk-matter-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "properties",
+        "materials"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang bersifat LENTUR dan bisa ditarik memanjang?",
+        "ttsText": "Benda manakah yang bersifat lentur dan bisa ditarik memanjang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-wood-ruler.svg",
+            "alt": "Penggaris kayu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-rubber-band.svg",
+            "alt": "Karet gelang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-glass-plate.svg",
+            "alt": "Piring kaca"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Penggaris kayu dan piring kaca kaku; cari benda yang bisa melar saat ditarik.",
+      "explanation": "Karet gelang bersifat elastis dan lentur sehingga dapat ditarik memanjang lalu kembali semula."
+    },
+    {
+      "id": "sci-topic-tk-matter-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "properties",
+        "materials",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Air tumpah di atas meja. Benda manakah yang paling bagus untuk MENYERAP air tumpah itu?",
+        "ttsText": "Air tumpah di atas meja. Benda manakah yang paling bagus untuk menyerap air tumpah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q15.svg",
+          "alt": "Meja dengan genangan air biru yang tumpah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-towel.svg",
+            "alt": "Handuk kain"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plastic-spoon.svg",
+            "alt": "Sendok plastik"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-marble.svg",
+            "alt": "Kelereng kaca"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Plastik dan kaca menolak air, sedangkan kain lembut bisa menyerap air.",
+      "explanation": "Handuk terbuat dari kain yang memiliki pori-pori sehingga cepat menyerap tumpahan air."
+    },
+    {
+      "id": "sci-topic-tk-matter-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "materials",
+        "light",
+        "properties"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa jendela rumah dibuat dari bahan KACA?",
+        "ttsText": "Mengapa jendela rumah dibuat dari bahan kaca?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q16.svg",
+          "alt": "Jendela kaca bening yang memperlihatkan pohon di luar rumah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena kaca empuk",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena kaca bisa dimakan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena kaca bening dan tembus cahaya",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat melalui jendela pada gambar, kita bisa melihat pohon dan cahaya matahari masuk.",
+      "explanation": "Kaca bersifat bening dan tembus cahaya sehingga sinar matahari dapat masuk ke dalam rumah."
+    },
+    {
+      "id": "sci-topic-tk-matter-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "magnetism",
+        "materials"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika magnet didekatkan, benda manakah yang akan TERTARIK dan menempel pada magnet?",
+        "ttsText": "Jika magnet didekatkan, benda manakah yang akan tertarik dan menempel pada magnet?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q17.svg",
+          "alt": "Magnet ladam warna merah dan biru dengan garis tarik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-eraser.svg",
+            "alt": "Penghapus karet"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-iron-nail.svg",
+            "alt": "Paku besi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pencil.svg",
+            "alt": "Pensil kayu"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Magnet hanya menarik benda yang terbuat dari besi atau baja.",
+      "explanation": "Paku terbuat dari besi sehingga akan langsung tertarik dan menempel pada magnet."
+    },
+    {
+      "id": "sci-topic-tk-matter-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "magnetism",
+        "materials"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang TIDAK bisa ditarik oleh magnet?",
+        "ttsText": "Benda manakah yang tidak bisa ditarik oleh magnet?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q18.svg",
+          "alt": "Magnet ladam dengan tanda silang merah di dekatnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plastic-spoon.svg",
+            "alt": "Sendok plastik"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/opt-paperclip.svg",
+            "alt": "Penjepit kertas besi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-key-metal.svg",
+            "alt": "Kunci logam"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Penjepit kertas dan kunci terbuat dari logam, cari benda dari plastik.",
+      "explanation": "Sendok plastik tidak terbuat dari logam besi sehingga tidak bisa ditarik oleh magnet."
+    },
+    {
+      "id": "sci-topic-tk-matter-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "magnetism",
+        "observation"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di atas meja ada penjepit kertas besi, kancing plastik, dan penghapus. Benda mana yang menempel saat didekati magnet?",
+        "ttsText": "Di atas meja ada penjepit kertas besi, kancing plastik, dan penghapus. Benda mana yang menempel saat didekati magnet?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q19.svg",
+          "alt": "Magnet di atas penjepit kertas besi, kancing plastik, dan penghapus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kancing plastik",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Penghapus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Penjepit kertas besi",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari satu-satunya benda di atas meja yang terbuat dari besi.",
+      "explanation": "Hanya penjepit kertas besi yang menempel pada magnet, sedangkan plastik dan karet tidak."
+    },
+    {
+      "id": "sci-topic-tk-matter-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Sifat Benda & Warna (TK)"
+      },
+      "topics": [
+        "magnetism",
+        "materials"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bahan apakah yang bisa ditarik dengan kuat oleh magnet?",
+        "ttsText": "Bahan apakah yang bisa ditarik dengan kuat oleh magnet?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-sifat-benda-warna-tk/q20.svg",
+          "alt": "Magnet menarik sekrup dan paku besi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kayu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Besi atau logam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kertas",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Paku dan sekrup pada gambar terbuat dari bahan yang keras dan mengilap.",
+      "explanation": "Magnet dapat menarik benda yang terbuat dari bahan besi atau logam tertentu dengan kuat."
+    }
+  ]
+}

@@ -1,0 +1,1332 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-tubuh-organ-dalam-sd1",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Tubuh & Organ Dalam (SD Kelas 1)",
+  "subtitle": "Fungsi organ dalam utama, pancaindra lanjutan, rangka & otot, gizi, serta kesehatan",
+  "questions": [
+    {
+      "id": "sci-topic-sd1-organ-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Organ di dalam dada yang bekerja terus-menerus memompa darah ke seluruh tubuh adalah...",
+        "ttsText": "Organ di dalam dada yang bekerja terus-menerus memompa darah ke seluruh tubuh adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q01.svg",
+          "alt": "Siluet tubuh anak dengan sorotan merah pada jantung di dada kiri"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paru-paru",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jantung",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lambung",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Otak",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Organ ini berdetak tanpa henti di dada sebelah kiri kita.",
+      "explanation": "Jantung berfungsi memompa darah yang kaya oksigen ke seluruh tubuh."
+    },
+    {
+      "id": "sci-topic-sd1-organ-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Organ manakah yang digunakan tubuh untuk bernapas menghirup oksigen?",
+        "ttsText": "Organ manakah yang digunakan tubuh untuk bernapas menghirup oksigen?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q02.svg",
+          "alt": "Siluet dada dengan panah udara masuk melalui hidung menuju sepasang organ di dada"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/opt-lungs.svg",
+            "alt": "Paru-paru"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/opt-stomach.svg",
+            "alt": "Lambung"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/opt-skull.svg",
+            "alt": "Tulang tengkorak"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/opt-heart.svg",
+            "alt": "Jantung"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Organ pernapasan berbentuk sepasang kantong lunak di kanan dan kiri dada.",
+      "explanation": "Paru-paru adalah sepasang organ pernapasan untuk menghirup oksigen dan mengeluarkan karbon dioksida."
+    },
+    {
+      "id": "sci-topic-sd1-organ-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Makanan yang kita telan akan turun ke dalam kantong di perut untuk dicerna. Organ apakah itu?",
+        "ttsText": "Makanan yang kita telan akan turun ke dalam kantong di perut untuk dicerna. Organ apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q03.svg",
+          "alt": "Jalur makanan dari mulut melalui kerongkongan dengan panah menunjuk lambung"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paru-paru",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Otak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jantung",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lambung",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Organ pencernaan ini berada di dalam perut dan menampung makanan yang baru ditelan.",
+      "explanation": "Lambung adalah organ berbentuk kantong di perut yang mencerna makanan menjadi halus."
+    },
+    {
+      "id": "sci-topic-sd1-organ-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pusat kendali yang membantu kita berpikir, mengingat, dan memerintahkan tangan bergerak adalah...",
+        "ttsText": "Pusat kendali yang membantu kita berpikir, mengingat, dan memerintahkan tangan bergerak adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q04.svg",
+          "alt": "Siluet kepala anak dengan ikon lampu menyala di dalam otak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Jantung",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lambung",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Otak",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Otot",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Organ ini terletak di dalam kepala kita dan mengatur semua pikiran.",
+      "explanation": "Otak berada di dalam kepala sebagai pusat berpikir, mengingat, dan mengendalikan gerak tubuh."
+    },
+    {
+      "id": "sci-topic-sd1-organ-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "human-body",
+        "body-parts"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian keras di dalam tubuh yang membuat kita bisa berdiri tegak dan melindungi organ lunak disebut...",
+        "ttsText": "Bagian keras di dalam tubuh yang membuat kita bisa berdiri tegak dan melindungi organ lunak disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q05.svg",
+          "alt": "Gambar rangka tulang manusia sederhana"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tulang (Rangka)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kulit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Darah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Rambut",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Susunan bagian keras berwarna putih di dalam tubuh menopang bentuk tubuh kita.",
+      "explanation": "Tulang membentuk rangka tubuh yang menopang kita berdiri tegak dan melindungi organ penting."
+    },
+    {
+      "id": "sci-topic-sd1-organ-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tulang tengkorak di kepala kita berbentuk sangat keras. Organ penting apa yang dilindunginya?",
+        "ttsText": "Tulang tengkorak di kepala kita berbentuk sangat keras. Organ penting apa yang dilindunginya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q06.svg",
+          "alt": "Gambar tulang tengkorak kepala dengan tanda tanya di bagian dalamnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lambung",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Otak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Paru-paru",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jantung",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat organ lunak yang berada tepat di dalam kepala kita.",
+      "explanation": "Tulang tengkorak yang keras berfungsi seperti helm alami untuk melindungi otak dari benturan."
+    },
+    {
+      "id": "sci-topic-sd1-organ-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tulang rusuk di dada berbentuk seperti sangkar pelindung. Organ apa yang ada di dalam sangkar tulang rusuk?",
+        "ttsText": "Tulang rusuk di dada berbentuk seperti sangkar pelindung. Organ apa yang ada di dalam sangkar tulang rusuk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q07.svg",
+          "alt": "Gambar tulang rusuk dada memeluk organ jantung dan paru-paru di dalamnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Otak dan mata",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gigi dan lidah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lambung dan usus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jantung dan paru-paru",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pikirkan dua organ utama yang letaknya di dalam rongga dada.",
+      "explanation": "Sangkar tulang rusuk melindungi organ vital di dada, yaitu jantung dan paru-paru."
+    },
+    {
+      "id": "sci-topic-sd1-organ-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "human-body",
+        "movement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tulang tidak bisa bergerak sendiri tanpa bantuan bagian kenyal yang menempel padanya. Bagian apakah itu?",
+        "ttsText": "Tulang tidak bisa bergerak sendiri tanpa bantuan bagian kenyal yang menempel padanya. Bagian apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q08.svg",
+          "alt": "Lengan anak ditekuk memperlihatkan otot bisep yang mengencang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kuku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rambut",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Otot",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gigi",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat lengan ditekuk, bagian kenyal di lengan atas ikut mengencang dan menarik tulang.",
+      "explanation": "Otot menempel pada tulang dan berkontraksi untuk menggerakkan tulang dan tubuh kita."
+    },
+    {
+      "id": "sci-topic-sd1-organ-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "human-body"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita mengambil napas panjang, dada kita terasa membesar. Apa yang memenuhi paru-paru saat itu?",
+        "ttsText": "Saat kita mengambil napas panjang, dada kita terasa membesar. Apa yang memenuhi paru-paru saat itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q09.svg",
+          "alt": "Paru-paru mengembang dengan panah udara masuk berwarna biru muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Udara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Air minum",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Makanan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tulang",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Paru-paru mengembang seperti balon saat kita menghirup napas.",
+      "explanation": "Saat menarik napas, udara yang mengandung oksigen masuk memenuhi paru-paru sehingga dada membesar."
+    },
+    {
+      "id": "sci-topic-sd1-organ-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "five-senses",
+        "senses",
+        "light"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ketika kita masuk ke ruangan yang sangat terang, bagian hitam di tengah mata (pupil) akan...",
+        "ttsText": "Ketika kita masuk ke ruangan yang sangat terang, bagian hitam di tengah mata atau pupil akan bagaimana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q10.svg",
+          "alt": "Mata di ruang gelap dengan pupil besar menuju panah matahari terang dan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghilang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mengecil agar tidak silau",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berubah warna jadi merah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Membesar selebar mata",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di tempat terang, mata hanya butuh sedikit cahaya agar tidak silau.",
+      "explanation": "Pupil mengecil di tempat terang untuk mengurangi cahaya berlebih yang masuk ke mata."
+    },
+    {
+      "id": "sci-topic-sd1-organ-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "five-senses",
+        "health",
+        "sound"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa kita tidak boleh mendengarkan musik terlalu keras memakai headphone dalam waktu lama?",
+        "ttsText": "Mengapa kita tidak boleh mendengarkan musik terlalu keras memakai headphone dalam waktu lama?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q11.svg",
+          "alt": "Anak memakai headphone dengan gelombang suara merah sangat besar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bisa merusak pendengaran telinga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Membuat rambut cepat rontok",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Membuat gigi berlubang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Membuat mata rabun",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Headphone menempel langsung di telinga kita.",
+      "explanation": "Suara yang terlalu keras langsung ke telinga dapat merusak gendang telinga dan pendengaran."
+    },
+    {
+      "id": "sci-topic-sd1-organ-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita sedang pilek dan hidung tersumbat, makanan enak sering terasa hambar. Mengapa begitu?",
+        "ttsText": "Saat kita sedang pilek dan hidung tersumbat, makanan enak sering terasa hambar. Mengapa begitu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q12.svg",
+          "alt": "Anak pilek dengan hidung tersumbat memegang mangkuk sup hangat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena gigi ikut sakit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena lidah hilang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena indra penciuman membantu kita mengecap rasa",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena mata berair",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Aroma makanan yang dicium hidung bekerja sama dengan lidah saat kita makan.",
+      "explanation": "Indra penciuman dan pengecap bekerja sama; saat hidung tersumbat, aroma makanan tidak tercium sehingga terasa hambar."
+    },
+    {
+      "id": "sci-topic-sd1-organ-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "five-senses",
+        "senses"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selain meraba kasar dan halus, kulit kita juga bisa merasakan suhu benda. Jika menyentuh es batu, kulit merasakan...",
+        "ttsText": "Selain meraba kasar dan halus, kulit kita juga bisa merasakan suhu benda. Jika menyentuh es batu, kulit merasakan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q13.svg",
+          "alt": "Jari tangan menyentuh kubus es batu dengan ikon kepingan salju"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Panas",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pedas",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Manis",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Dingin",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Es batu berasal dari freezer yang bersuhu sangat rendah.",
+      "explanation": "Kulit adalah indra peraba yang peka terhadap suhu, sehingga dapat merasakan dinginnya es batu."
+    },
+    {
+      "id": "sci-topic-sd1-organ-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "five-senses",
+        "human-body"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian lidah yang membantu kita membedakan rasa manis, asin, asam, dan pahit adalah...",
+        "ttsText": "Bagian lidah yang membantu kita membedakan rasa manis, asin, asam, dan pahit adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q14.svg",
+          "alt": "Ilustrasi lidah dengan kuncup pengecap diperbesar kaca pembesar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kuncup pengecap",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gusi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gigi geraham",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bibir",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat titik-titik kecil di permukaan lidah yang diperbesar kaca pembesar.",
+      "explanation": "Di permukaan lidah terdapat kuncup pengecap (papila) yang mengenali berbagai rasa makanan."
+    },
+    {
+      "id": "sci-topic-sd1-organ-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "body-parts",
+        "senses"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian mata yang berfungsi melindungi mata dari debu dan keringat yang menetes dari dahi adalah...",
+        "ttsText": "Bagian mata yang berfungsi melindungi mata dari debu dan keringat yang menetes dari dahi adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q15.svg",
+          "alt": "Ilustrasi mata tampak dekat dengan panah menunjuk ke alis dan bulu mata"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pipi dan dagu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Alis dan bulu mata",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hidung dan mulut",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Telinga",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat rambut halus di atas mata dan di tepi kelopak yang ditunjuk panah merah.",
+      "explanation": "Alis menahan keringat dari dahi, sedangkan bulu mata menyaring debu agar tidak masuk ke mata."
+    },
+    {
+      "id": "sci-topic-sd1-organ-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "food",
+        "health",
+        "energy"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Nasi, roti, dan kentang adalah makanan sumber tenaga (karbohidrat). Manfaat utamanya bagi tubuh adalah...",
+        "ttsText": "Nasi, roti, dan kentang adalah makanan sumber tenaga atau karbohidrat. Manfaat utamanya bagi tubuh adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q16.svg",
+          "alt": "Piring berisi nasi, potongan roti, dan kentang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat kita cepat mengantuk",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mengubah warna kulit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Memberi energi untuk bermain dan belajar",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Menggantikan air minum",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kata kuncinya ada di soal: sumber tenaga.",
+      "explanation": "Karbohidrat seperti nasi, roti, dan kentang memberi energi bagi tubuh untuk beraktivitas."
+    },
+    {
+      "id": "sci-topic-sd1-organ-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "food",
+        "health"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Minuman dan makanan yang kaya kalsium seperti susu sangat baik untuk membantu pertumbuhan...",
+        "ttsText": "Minuman dan makanan yang kaya kalsium seperti susu sangat baik untuk membantu pertumbuhan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q17.svg",
+          "alt": "Segelas susu putih di samping ikon tulang dan gigi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rambut dan kuku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tulang dan gigi agar kuat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Baju dan sepatu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Suara agar keras",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan dua ikon putih yang berada di sebelah segelas susu.",
+      "explanation": "Kalsium dalam susu membantu tulang dan gigi tumbuh kuat serta sehat."
+    },
+    {
+      "id": "sci-topic-sd1-organ-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "food",
+        "health"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sayuran hijau dan buah-buahan mengandung banyak vitamin. Apa manfaat vitamin bagi tubuh kita?",
+        "ttsText": "Sayuran hijau dan buah-buahan mengandung banyak vitamin. Apa manfaat vitamin bagi tubuh kita?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q18.svg",
+          "alt": "Keranjang penuh wortel, brokoli, jeruk, dan apel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjaga daya tahan tubuh agar tidak mudah sakit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Membuat perut jadi sakit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Membuat gigi berlubang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Membuat kita tidak perlu tidur",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Vitamin membantu tubuh melawan kuman penyakit.",
+      "explanation": "Vitamin dari sayur dan buah menjaga daya tahan tubuh agar tetap bugar dan tidak mudah sakit."
+    },
+    {
+      "id": "sci-topic-sd1-organ-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "food",
+        "health"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Telur, ikan, dan tempe kaya akan protein. Zat ini dibutuhkan anak-anak untuk...",
+        "ttsText": "Telur, ikan, dan tempe kaya akan protein. Zat ini dibutuhkan anak-anak untuk apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q19.svg",
+          "alt": "Piring berisi ikan, telur mata sapi, dan tempe"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat tulang melunak",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menghilangkan rasa haus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Membuat tubuh mengecil",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Membantu tubuh tumbuh tinggi dan memperbaiki sel",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Protein adalah zat pembangun untuk anak-anak yang sedang dalam masa pertumbuhan.",
+      "explanation": "Protein berfungsi sebagai zat pembangun yang membantu tubuh tumbuh tinggi dan memperbaiki sel tubuh."
+    },
+    {
+      "id": "sci-topic-sd1-organ-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "health"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setelah berlari kencang mengelilingi lapangan, Raka memegang dadanya. Bagaimana perubahan detak jantung Raka?",
+        "ttsText": "Setelah berlari kencang mengelilingi lapangan, Raka memegang dadanya. Bagaimana perubahan detak jantung Raka?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q20.svg",
+          "alt": "Anak habis berlari berkeringat dengan ikon detak jantung cepat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Berhenti berdetak",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Berdetak jauh lebih cepat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berdetak lebih pelan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak berubah sama sekali",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat berlari, otot butuh lebih banyak darah dan oksigen dengan cepat.",
+      "explanation": "Saat berolahraga, jantung memompa darah lebih keras dan berdetak lebih cepat."
+    },
+    {
+      "id": "sci-topic-sd1-organ-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "organs",
+        "health"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa napas kita menjadi lebih cepat (terengah-engah) setelah berolahraga?",
+        "ttsText": "Mengapa napas kita menjadi lebih cepat atau terengah-engah setelah berolahraga?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q21.svg",
+          "alt": "Anak sedang melompat tali dengan garis napas keluar masuk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena tubuh butuh lebih banyak oksigen",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena paru-paru mengecil",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena kita sedang lapar",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena telinga kedinginan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat tubuh bergerak aktif, otot memerlukan pasokan udara segar lebih banyak.",
+      "explanation": "Napas menjadi lebih cepat agar paru-paru bisa mengambil lebih banyak oksigen untuk menghasilkan energi."
+    },
+    {
+      "id": "sci-topic-sd1-organ-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "health",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Edo suka makan permen manis setiap malam tetapi jarang menyikat gigi. Apa yang kemungkinan besar terjadi pada giginya?",
+        "ttsText": "Edo suka makan permen manis setiap malam tetapi jarang menyikat gigi. Apa yang kemungkinan besar terjadi pada giginya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q22.svg",
+          "alt": "Permen manis di dekat gambar gigi dengan ikon kuman kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gigi menjadi makin putih",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gigi tumbuh makin banyak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gigi berlubang dan sakit",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gigi berubah menjadi tulang",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sisa gula dari permen disukai kuman yang merusak lapisan gigi.",
+      "explanation": "Sisa makanan manis yang tidak disikat mengundang kuman sehingga membuat gigi berlubang dan sakit."
+    },
+    {
+      "id": "sci-topic-sd1-organ-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "health",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat cuaca panas dan kita banyak berkeringat, tubuh kehilangan banyak cairan. Apa yang harus segera dilakukan?",
+        "ttsText": "Saat cuaca panas dan kita banyak berkeringat, tubuh kehilangan banyak cairan. Apa yang harus segera dilakukan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q23.svg",
+          "alt": "Anak berkeringat di bawah matahari terik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Makan keripik asin",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Berlari lebih kencang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tidur tanpa selimut",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Minum air putih yang cukup",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cairan yang hilang lewat keringat harus segera diganti.",
+      "explanation": "Minum air putih yang cukup menggantikan cairan tubuh yang hilang akibat berkeringat."
+    },
+    {
+      "id": "sci-topic-sd1-organ-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "health",
+        "human-body"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat duduk belajar terlalu membungkuk setiap hari, bagian tubuh mana yang bisa terganggu bentuk pertumbuhannya?",
+        "ttsText": "Saat duduk belajar terlalu membungkuk setiap hari, bagian tubuh mana yang bisa terganggu bentuk pertumbuhannya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q24.svg",
+          "alt": "Perbandingan anak duduk tegak dan anak duduk membungkuk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tulang belakang (punggung)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tulang jari kaki",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Daun telinga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hidung",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian tubuh yang melengkung merah pada posisi duduk yang salah.",
+      "explanation": "Kebiasaan duduk membungkuk dapat mengganggu pertumbuhan tulang belakang atau punggung."
+    },
+    {
+      "id": "sci-topic-sd1-organ-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tubuh & Organ Dalam (SD Kelas 1)"
+      },
+      "topics": [
+        "health",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dinda baru saja bermain tanah di taman, lalu langsung makan roti tanpa mencuci tangan. Penyakit apa yang paling mudah menyerangnya?",
+        "ttsText": "Dinda baru saja bermain tanah di taman, lalu langsung makan roti tanpa mencuci tangan. Penyakit apa yang paling mudah menyerangnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-tubuh-organ-dalam-sd1/q25.svg",
+          "alt": "Tangan kotor penuh kuman kecil memegang roti"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sakit telinga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sakit perut atau diare",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mata rabun",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Patah tulang",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kuman dari tangan kotor ikut tertelan bersama roti masuk ke dalam perut.",
+      "explanation": "Kuman yang masuk ke saluran pencernaan bersama makanan dapat menyebabkan sakit perut atau diare."
+    }
+  ]
+}

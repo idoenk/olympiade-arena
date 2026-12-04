@@ -1,0 +1,1115 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-makhluk-hidup-alam-tk",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Makhluk Hidup & Alam (TK)",
+  "subtitle": "Makhluk hidup vs benda mati, ciri & habitat hewan, serta bagian dasar tumbuhan",
+  "questions": [
+    {
+      "id": "sci-topic-tk-living-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "living-things",
+        "classification"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah yang termasuk MAKHLUK HIDUP karena bisa bernapas, makan, dan tumbuh?",
+        "ttsText": "Manakah yang termasuk makhluk hidup karena bisa bernapas, makan, dan tumbuh?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-soccer-ball.svg",
+            "alt": "Bola sepak"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cat.svg",
+            "alt": "Kucing"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-chair.svg",
+            "alt": "Kursi kayu"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari gambar yang bisa bergerak sendiri, makan, dan bernapas.",
+      "explanation": "Kucing adalah hewan yang termasuk makhluk hidup karena bisa bernapas, makan, dan tumbuh."
+    },
+    {
+      "id": "sci-topic-tk-living-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "living-things",
+        "classification"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah yang termasuk BENDA MATI karena tidak membutuhkan air dan makanan?",
+        "ttsText": "Manakah yang termasuk benda mati karena tidak membutuhkan air dan makanan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-shoe.svg",
+            "alt": "Sepatu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-fish.svg",
+            "alt": "Ikan"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-flower-pot.svg",
+            "alt": "Tanaman bunga"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ikan dan tanaman bunga butuh air untuk hidup, sedangkan satu benda tidak.",
+      "explanation": "Sepatu adalah benda mati karena tidak bernapas, tidak makan, dan tidak tumbuh."
+    },
+    {
+      "id": "sci-topic-tk-living-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "living-things",
+        "plants"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tanaman di dalam pot yang disiram setiap hari lama-lama bertambah tinggi. Mengapa bisa begitu?",
+        "ttsText": "Tanaman di dalam pot yang disiram setiap hari lama-lama bertambah tinggi. Mengapa bisa begitu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q03.svg",
+          "alt": "Dua pot bersebelahan: tunas kecil tumbuh menjadi tanaman tinggi berbunga"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena ditiup angin",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena potnya besar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena tanaman adalah makhluk hidup",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hanya makhluk hidup yang bisa tumbuh semakin besar dan tinggi.",
+      "explanation": "Tanaman bertambah tinggi karena tanaman adalah makhluk hidup yang mengalami pertumbuhan."
+    },
+    {
+      "id": "sci-topic-tk-living-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "living-things",
+        "classification"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Robot mainan bisa berjalan jika diberi baterai. Apakah robot mainan termasuk makhluk hidup?",
+        "ttsText": "Robot mainan bisa berjalan jika diberi baterai. Apakah robot mainan termasuk makhluk hidup?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q04.svg",
+          "alt": "Robot mainan lucu dengan ikon baterai di sampingnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ya, makhluk hidup",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bukan, benda mati",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sama seperti hewan",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Apakah robot bisa bernapas, makan, dan tumbuh besar seperti kucing?",
+      "explanation": "Robot mainan adalah benda mati; ia hanya bergerak karena baterai, bukan karena hidup."
+    },
+    {
+      "id": "sci-topic-tk-living-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "living-things",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Semua makhluk hidup, baik manusia, hewan, maupun tumbuhan, sangat membutuhkan apa agar tetap hidup?",
+        "ttsText": "Semua makhluk hidup, baik manusia, hewan, maupun tumbuhan, sangat membutuhkan apa agar tetap hidup?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q05.svg",
+          "alt": "Kucing minum dari mangkuk dan tanaman sedang disiram air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Air",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mainan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Baterai",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat apa yang diminum kucing dan disiramkan ke tanaman pada gambar.",
+      "explanation": "Air sangat dibutuhkan oleh semua makhluk hidup untuk minum dan tumbuh."
+    },
+    {
+      "id": "sci-topic-tk-living-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "food"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kelinci sangat suka makan sayuran berwarna oranye. Makanan mana yang dipilih kelinci?",
+        "ttsText": "Kelinci sangat suka makan sayuran berwarna oranye. Makanan mana yang dipilih kelinci?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q06.svg",
+          "alt": "Kelinci putih lucu sedang tersenyum"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-bone.svg",
+            "alt": "Tulang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-fish.svg",
+            "alt": "Ikan"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-carrot.svg",
+            "alt": "Wortel"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pilih gambar sayuran panjang berwarna oranye.",
+      "explanation": "Kelinci adalah hewan pemakan tumbuhan yang sangat menyukai wortel."
+    },
+    {
+      "id": "sci-topic-tk-living-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "habitat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang hidup di dalam AIR dan berenang memakai sirip?",
+        "ttsText": "Hewan manakah yang hidup di dalam air dan berenang memakai sirip?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q07.svg",
+          "alt": "Pemandangan air biru bergelombang dengan gelembung"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-fish.svg",
+            "alt": "Ikan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-chicken.svg",
+            "alt": "Ayam"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-rabbit.svg",
+            "alt": "Kelinci"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hewan ini tidak punya kaki, melainkan sirip dan ekor untuk berenang.",
+      "explanation": "Ikan hidup di dalam air dan menggunakan sirip serta ekornya untuk berenang."
+    },
+    {
+      "id": "sci-topic-tk-living-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "birds",
+        "habitat"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang memiliki sayap dan bisa TERBANG tinggi di langit?",
+        "ttsText": "Hewan manakah yang memiliki sayap dan bisa terbang tinggi di langit?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q08.svg",
+          "alt": "Langit biru dengan awan putih"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-turtle.svg",
+            "alt": "Kura-kura"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-bird.svg",
+            "alt": "Burung"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-elephant.svg",
+            "alt": "Gajah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari hewan yang mengepakkan sayap di udara.",
+      "explanation": "Burung memiliki sepasang sayap sehingga bisa terbang tinggi di langit."
+    },
+    {
+      "id": "sci-topic-tk-living-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan jumlah kakinya! Hewan manakah yang memiliki 4 KAKI?",
+        "ttsText": "Perhatikan jumlah kakinya! Hewan manakah yang memiliki empat kaki?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-chicken.svg",
+            "alt": "Ayam berkaki 2"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-snake.svg",
+            "alt": "Ular tanpa kaki"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cow.svg",
+            "alt": "Sapi berkaki 4"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung kaki pada setiap hewan: ayam 2 kaki, ular tidak berkaki.",
+      "explanation": "Sapi memiliki 4 kaki, sedangkan ayam berkaki 2 dan ular tidak memiliki kaki."
+    },
+    {
+      "id": "sci-topic-tk-living-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "life-cycle"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dari manakah anak ayam keluar saat baru menetas?",
+        "ttsText": "Dari manakah anak ayam keluar saat baru menetas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q10.svg",
+          "alt": "Anak ayam kuning kecil yang baru lahir"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-cracked-egg.svg",
+            "alt": "Telur retak"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-bean-seed.svg",
+            "alt": "Biji kacang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-stone.svg",
+            "alt": "Batu"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Induk ayam mengerami benda lonjong ini sebelum anak ayam menetas.",
+      "explanation": "Ayam berkembang biak dengan bertelur, sehingga anak ayam menetas dari telur."
+    },
+    {
+      "id": "sci-topic-tk-living-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "mammals"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang berbunyi \"Mooo!\" dan menghasilkan susu?",
+        "ttsText": "Hewan manakah yang berbunyi \"Mooo!\" dan menghasilkan susu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q11.svg",
+          "alt": "Gelembung suara bertuliskan \"Mooo!\""
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-duck.svg",
+            "alt": "Bebek"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cow.svg",
+            "alt": "Sapi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-cat.svg",
+            "alt": "Kucing"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bebek berbunyi kwek-kwek, kucing mengeong, siapa yang berbunyi mooo?",
+      "explanation": "Sapi berbunyi \"Mooo!\" dan menghasilkan susu yang bergizi."
+    },
+    {
+      "id": "sci-topic-tk-living-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "birds",
+        "habitat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan manakah yang suka membuat sarang dari ranting di atas dahan pohon?",
+        "ttsText": "Hewan manakah yang suka membuat sarang dari ranting di atas dahan pohon?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q12.svg",
+          "alt": "Sarang ranting di atas cabang pohon"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-fish.svg",
+            "alt": "Ikan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-whale.svg",
+            "alt": "Paus"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-bird.svg",
+            "alt": "Burung"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ikan dan paus hidup di air, sedangkan hewan ini bisa hinggap di dahan pohon.",
+      "explanation": "Burung mengumpulkan ranting untuk membuat sarang di atas dahan pohon."
+    },
+    {
+      "id": "sci-topic-tk-living-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "animals",
+        "life-cycle"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ulat yang suka makan daun suatu hari akan berubah menjadi hewan bersayap indah. Hewan apakah itu?",
+        "ttsText": "Ulat yang suka makan daun suatu hari akan berubah menjadi hewan bersayap indah. Hewan apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q13.svg",
+          "alt": "Ulat hijau di atas daun dengan panah menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-butterfly.svg",
+            "alt": "Kupu-kupu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-frog.svg",
+            "alt": "Katak"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-ant.svg",
+            "alt": "Semut"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari hewan yang memiliki sayap lebar berwarna-warni.",
+      "explanation": "Ulat akan berubah menjadi kepompong lalu menetas menjadi kupu-kupu bersayap indah."
+    },
+    {
+      "id": "sci-topic-tk-living-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "biology"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang berada di DALAM TANAH untuk menyerap air adalah...",
+        "ttsText": "Bagian tumbuhan yang berada di dalam tanah untuk menyerap air adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q14.svg",
+          "alt": "Tumbuhan lengkap dengan panah merah menunjuk ke akar di dalam tanah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plant-leaf.svg",
+            "alt": "Daun"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plant-root.svg",
+            "alt": "Akar di dalam tanah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plant-flower.svg",
+            "alt": "Bunga"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian paling bawah yang ditunjuk panah merah di dalam tanah.",
+      "explanation": "Akar tumbuh di dalam tanah untuk menyerap air dan menguatkan tumbuhan."
+    },
+    {
+      "id": "sci-topic-tk-living-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "biology"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang biasanya berwarna HIJAU dan tumbuh di ranting adalah...",
+        "ttsText": "Bagian tumbuhan yang biasanya berwarna hijau dan tumbuh di ranting adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q15.svg",
+          "alt": "Tumbuhan lengkap dengan panah merah menunjuk ke daun hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Daun",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Akar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Biji",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian pipih berwarna hijau yang ditunjuk panah merah.",
+      "explanation": "Daun umumnya berwarna hijau dan tumbuh di batang atau ranting tumbuhan."
+    },
+    {
+      "id": "sci-topic-tk-living-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang berwarna cerah indah dan sering dihinggapi kupu-kupu adalah...",
+        "ttsText": "Bagian tumbuhan yang berwarna cerah indah dan sering dihinggapi kupu-kupu adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q16.svg",
+          "alt": "Tumbuhan lengkap dengan kupu-kupu mendekati bunga"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plant-root.svg",
+            "alt": "Akar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plant-stem.svg",
+            "alt": "Batang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-plant-flower.svg",
+            "alt": "Bunga warna-warni"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian atas tumbuhan yang berwarna cerah didekati kupu-kupu.",
+      "explanation": "Bunga memiliki kelopak berwarna cerah yang menarik kupu-kupu dan lebah."
+    },
+    {
+      "id": "sci-topic-tk-living-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "biology"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian tumbuhan yang berdiri tegak menopang daun dan bunga adalah...",
+        "ttsText": "Bagian tumbuhan yang berdiri tegak menopang daun dan bunga adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q17.svg",
+          "alt": "Tumbuhan lengkap dengan panah merah menunjuk ke batang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Akar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Batang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Buah",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian lurus di tengah yang menghubungkan akar dengan daun dan bunga.",
+      "explanation": "Batang berdiri tegak untuk menopang daun serta bunga dan mengalirkan air."
+    },
+    {
+      "id": "sci-topic-tk-living-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "fruits"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam buah semangka ada bagian kecil berwarna hitam yang bisa ditanam menjadi tanaman baru. Apakah itu?",
+        "ttsText": "Di dalam buah semangka ada bagian kecil berwarna hitam yang bisa ditanam menjadi tanaman baru. Apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q18.svg",
+          "alt": "Potongan buah semangka merah dengan panah menunjuk ke biji hitam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Biji",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Daun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Akar",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian kecil berwarna hitam ini berada di dalam daging buah semangka.",
+      "explanation": "Biji berada di dalam buah dan dapat ditanam untuk menumbuhkan tanaman baru."
+    },
+    {
+      "id": "sci-topic-tk-living-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "living-things"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa yang akan terjadi jika tanaman di pot tidak pernah disiram air sama sekali?",
+        "ttsText": "Apa yang akan terjadi jika tanaman di pot tidak pernah disiram air sama sekali?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q19.svg",
+          "alt": "Pot tanaman di bawah matahari dengan tanda silang pada gembor air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tumbuh raksasa",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-plant-giant.svg",
+            "alt": "Tanaman tumbuh raksasa",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "Berbunga lebat",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-plant-bloom.svg",
+            "alt": "Tanaman berbunga lebat",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "Layu dan kering",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/opt-plant-wilted.svg",
+            "alt": "Tanaman layu dan kering",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tanaman adalah makhluk hidup yang sangat membutuhkan air.",
+      "explanation": "Tanpa disiram air, tanaman akan kekurangan cairan lalu menjadi layu dan kering."
+    },
+    {
+      "id": "sci-topic-tk-living-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Makhluk Hidup & Alam (TK)"
+      },
+      "topics": [
+        "plants",
+        "light",
+        "nature"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selain air, tumbuhan membutuhkan cahaya alami agar bisa tumbuh subur. Dari mana cahaya itu berasal?",
+        "ttsText": "Selain air, tumbuhan membutuhkan cahaya alami agar bisa tumbuh subur. Dari mana cahaya itu berasal?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-makhluk-hidup-alam-tk/q20.svg",
+          "alt": "Tanaman hijau menghadap ke langit dengan panah menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-moon-crescent.svg",
+            "alt": "Bulan sabit"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-sun.svg",
+            "alt": "Matahari cerah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-flashlight.svg",
+            "alt": "Lampu senter"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cahaya alami yang terang dan hangat muncul di langit pada siang hari.",
+      "explanation": "Tumbuhan membutuhkan cahaya alami dari matahari untuk membuat makanan dan tumbuh subur."
+    }
+  ]
+}

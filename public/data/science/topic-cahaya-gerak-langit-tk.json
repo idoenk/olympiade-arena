@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-cahaya-gerak-langit-tk",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Cahaya, Gerak & Langit (TK)",
+  "subtitle": "Bayangan sederhana, dorong & tarik, gravitasi dasar, cuaca, serta siang-malam & langit",
+  "questions": [
+    {
+      "id": "sci-topic-tk-sky-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "shadows",
+        "light",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bayangan hitam yang cocok dengan gambar PAYUNG ini!",
+        "ttsText": "Pilih bayangan hitam yang cocok dengan gambar payung ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q01.svg",
+          "alt": "Payung warna-warni terbuka tegak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-sil-umbrella.svg",
+            "alt": "Siluet payung terbuka"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-sil-hat.svg",
+            "alt": "Siluet topi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-sil-tree.svg",
+            "alt": "Siluet pohon"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan bentuk atap melengkung dan gagang melengkung di bagian bawahnya.",
+      "explanation": "Bayangan benda selalu mengikuti bentuk luar benda aslinya, jadi cocok dengan pilihan A."
+    },
+    {
+      "id": "sci-topic-tk-sky-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "shadows",
+        "light",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bayangan hitam yang cocok dengan gambar KUCING ini!",
+        "ttsText": "Pilih bayangan hitam yang cocok dengan gambar kucing ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q02.svg",
+          "alt": "Kucing oranye duduk dengan ekor melengkung ke atas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-sil-duck.svg",
+            "alt": "Siluet bebek"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-sil-cat.svg",
+            "alt": "Siluet kucing duduk berekor melengkung"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-sil-fish.svg",
+            "alt": "Siluet ikan"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari bayangan yang memiliki dua telinga runcing dan ekor melengkung ke atas.",
+      "explanation": "Pilihan B adalah siluet kucing duduk yang sama persis dengan bentuk kucing pada gambar."
+    },
+    {
+      "id": "sci-topic-tk-sky-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "sources-of-light",
+        "light"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang menghasilkan CAHAYA sendiri untuk menerangi ruangan gelap?",
+        "ttsText": "Benda manakah yang menghasilkan cahaya sendiri untuk menerangi ruangan gelap?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q03.svg",
+          "alt": "Ruangan gelap dengan tanda tanya di tengah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-book.svg",
+            "alt": "Buku"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pillow.svg",
+            "alt": "Bantal"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-flashlight.svg",
+            "alt": "Lampu senter menyala"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Buku dan bantal tidak bersinar; pilih benda yang memancarkan sinar terang.",
+      "explanation": "Lampu senter adalah sumber cahaya yang dapat menerangi ruangan gelap."
+    },
+    {
+      "id": "sci-topic-tk-sky-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "shadows",
+        "light"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat lampu di kamar dimatikan hingga gelap gulita, apakah kita masih bisa melihat bayangan tangan di dinding?",
+        "ttsText": "Saat lampu di kamar dimatikan hingga gelap gulita, apakah kita masih bisa melihat bayangan tangan di dinding?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q04.svg",
+          "alt": "Kamar gelap tanpa cahaya lampu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak bisa, butuh cahaya",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bisa, bayangan jadi berwarna",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bayangan tetap menyala",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat, bayangan hanya muncul jika ada cahaya yang terhalang benda.",
+      "explanation": "Tanpa cahaya lampu atau matahari, bayangan tidak dapat terbentuk sehingga kita tidak bisa melihatnya."
+    },
+    {
+      "id": "sci-topic-tk-sky-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "shadows",
+        "light"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bayangan selalu muncul di belakang benda yang menghalangi cahaya. Warna bayangan biasanya terlihat...",
+        "ttsText": "Bayangan selalu muncul di belakang benda yang menghalangi cahaya. Warna bayangan biasanya terlihat seperti apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q05.svg",
+          "alt": "Senter menyinari balok kayu sehingga muncul bayangan gelap di belakangnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merah terang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gelap atau hitam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kuning berkilau",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat area di belakang balok kayu yang tidak terkena cahaya senter.",
+      "explanation": "Karena cahaya terhalang oleh benda, bayangan selalu tampak gelap atau hitam."
+    },
+    {
+      "id": "sci-topic-tk-sky-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "forces",
+        "push-pull"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lihat gambar anak bermain kereta belanja! Gerakan yang dilakukan anak itu adalah...",
+        "ttsText": "Lihat gambar anak bermain kereta belanja! Gerakan yang dilakukan anak itu adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q06.svg",
+          "alt": "Anak mendorong troli belanja ke depan menjauh dari tubuhnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menarik",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mengangkat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mendorong",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan panah bergerak maju menjauh dari tubuh anak.",
+      "explanation": "Menggerakkan benda menjauh dari tubuh kita disebut gerakan mendorong."
+    },
+    {
+      "id": "sci-topic-tk-sky-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "forces",
+        "push-pull"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat bermain tarik tambang atau membuka laci meja ke arah kita, gerakan yang kita lakukan adalah...",
+        "ttsText": "Saat bermain tarik tambang atau membuka laci meja ke arah kita, gerakan yang kita lakukan adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q07.svg",
+          "alt": "Tangan menarik gagang laci mendekat ke arah tubuh"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menarik",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Mendorong",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Memutar",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan panah bergerak mendekat ke arah tangan kita.",
+      "explanation": "Menggerakkan benda mendekat ke arah tubuh kita disebut gerakan menarik."
+    },
+    {
+      "id": "sci-topic-tk-sky-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "gravity",
+        "forces"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buah apel yang matang lepas dari tangkai pohon. Ke arah mana buah apel itu akan jatuh?",
+        "ttsText": "Buah apel yang matang lepas dari tangkai pohon. Ke arah mana buah apel itu akan jatuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q08.svg",
+          "alt": "Pohon apel dengan satu buah apel lepas di udara"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Terbang ke atas langit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jatuh ke bawah ke tanah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Diam melayang di udara",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bumi menarik semua benda agar turun ke bawah.",
+      "explanation": "Karena gaya tarik Bumi atau gravitasi, buah apel yang lepas akan jatuh ke bawah ke tanah."
+    },
+    {
+      "id": "sci-topic-tk-sky-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "gravity",
+        "forces"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kita melempar bola ke atas, apa yang akan terjadi setelah bola mencapai titik tertinggi?",
+        "ttsText": "Jika kita melempar bola ke atas, apa yang akan terjadi setelah bola mencapai titik tertinggi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q09.svg",
+          "alt": "Anak melempar bola ke atas dengan lintasan garis putus-putus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bola menghilang ke awan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bola terus naik selamanya",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bola jatuh kembali ke bawah",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sama seperti buah apel di pohon, bola juga ditarik oleh Bumi.",
+      "explanation": "Setelah mencapai titik tertinggi, gravitasi menarik bola sehingga jatuh kembali ke bawah."
+    },
+    {
+      "id": "sci-topic-tk-sky-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "movement",
+        "shapes",
+        "forces"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang paling mudah MENGGELINDING saat didorong di lantai?",
+        "ttsText": "Benda manakah yang paling mudah menggelinding saat didorong di lantai?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-soccer-ball.svg",
+            "alt": "Bola sepak bulat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-cardboard-box.svg",
+            "alt": "Kotak kardus"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-thick-book.svg",
+            "alt": "Buku tebal"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari benda yang berbentuk bulat tanpa sudut tajam.",
+      "explanation": "Bola berbentuk bulat sehingga paling mudah menggelinding saat didorong di lantai."
+    },
+    {
+      "id": "sci-topic-tk-sky-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "forces",
+        "movement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Agar mobil-mobilan di lantai bisa bergerak lebih CEPAT, kita harus mendorongnya dengan...",
+        "ttsText": "Agar mobil-mobilan di lantai bisa bergerak lebih cepat, kita harus mendorongnya dengan cara apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q11.svg",
+          "alt": "Mobil mainan di atas lantai"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sangat pelan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lebih kuat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tidak disentuh",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dorongan yang kecil membuat mobil jalan lambat; bagaimana agar melaju cepat?",
+      "explanation": "Mendorong dengan tenaga lebih kuat membuat mobil mainan bergerak lebih cepat."
+    },
+    {
+      "id": "sci-topic-tk-sky-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit manakah yang bersinar terang dan membuat SIANG HARI terasa hangat?",
+        "ttsText": "Benda langit manakah yang bersinar terang dan membuat siang hari terasa hangat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q12.svg",
+          "alt": "Pemandangan siang hari cerah dengan tanda tanya di langit"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-moon-crescent.svg",
+            "alt": "Bulan sabit"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-small-star.svg",
+            "alt": "Bintang kecil"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-sun.svg",
+            "alt": "Matahari cerah"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Benda langit ini terbit di pagi hari dan memancarkan panas.",
+      "explanation": "Matahari bersinar terang pada siang hari sehingga langit cerah dan udara terasa hangat."
+    },
+    {
+      "id": "sci-topic-tk-sky-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "astronomy"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda langit manakah yang biasa kita lihat berkelap-kelip di langit pada MALAM HARI?",
+        "ttsText": "Benda langit manakah yang biasa kita lihat berkelap-kelip di langit pada malam hari?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q13.svg",
+          "alt": "Langit malam biru gelap di atas atap rumah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-moon-stars.svg",
+            "alt": "Bulan dan bintang"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-sun.svg",
+            "alt": "Matahari"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-rainbow.svg",
+            "alt": "Pelangi"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat hari gelap, matahari sudah terbenam dan benda kecil bercahaya muncul di langit.",
+      "explanation": "Pada malam hari yang cerah, kita dapat melihat bulan dan bintang berkelap-kelip di langit."
+    },
+    {
+      "id": "sci-topic-tk-sky-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "weather",
+        "earth-and-sky"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar langit yang penuh awan abu-abu gelap! Cuaca seperti ini menandakan sebentar lagi akan...",
+        "ttsText": "Perhatikan gambar langit yang penuh awan abu-abu gelap! Cuaca seperti ini menandakan sebentar lagi akan terjadi apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q14.svg",
+          "alt": "Awan mendung tebal berwarna abu-abu gelap"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Panas terik",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Turun hujan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berbintang cerah",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Awan gelap dan tebal berisi banyak titik-titik air.",
+      "explanation": "Langit yang dipenuhi awan mendung abu-abu gelap menandakan sebentar lagi akan turun hujan."
+    },
+    {
+      "id": "sci-topic-tk-sky-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "weather",
+        "forces"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mainan kincir kertas ini bisa berputar kencang saat dibawa keluar rumah. Apa yang membuatnya berputar?",
+        "ttsText": "Mainan kincir kertas ini bisa berputar kencang saat dibawa keluar rumah. Apa yang membuatnya berputar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q15.svg",
+          "alt": "Kincir angin kertas warna-warni berputar dengan garis hembusan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cahaya bulan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bayangan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Angin",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ada udara bergerak yang meniup baling-baling kertas pada gambar.",
+      "explanation": "Angin adalah udara yang bergerak sehingga dapat mendorong baling-baling kincir hingga berputar."
+    },
+    {
+      "id": "sci-topic-tk-sky-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "weather",
+        "light"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di langit terlihat garis melengkung warna-warni setelah hujan reda dan matahari muncul. Apakah itu?",
+        "ttsText": "Di langit terlihat garis melengkung warna-warni setelah hujan reda dan matahari muncul. Apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q16.svg",
+          "alt": "Awan putih, hujan tipis, matahari, dan lengkungan warna-warni"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pelangi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Petir",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bintang jatuh",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lengkungan ini punya banyak warna indah seperti merah, kuning, hijau, dan biru.",
+      "explanation": "Pelangi muncul di langit saat cahaya matahari menyinari titik-titik air hujan."
+    },
+    {
+      "id": "sci-topic-tk-sky-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "earth-and-sky",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kegiatan manakah yang biasa kita lakukan pada MALAM HARI saat langit sudah gelap?",
+        "ttsText": "Kegiatan manakah yang biasa kita lakukan pada malam hari saat langit sudah gelap?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q17.svg",
+          "alt": "Jendela kamar memperlihatkan langit malam berbulan dan berbintang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Main bola siang",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-act-soccer.svg",
+            "alt": "Bermain bola di lapangan cerah",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "Tidur di kasur",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-act-sleep.svg",
+            "alt": "Tidur di kasur",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "Menjemur baju",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-act-laundry.svg",
+            "alt": "Menjemur baju di bawah matahari",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat malam gelap, tubuh kita waktunya beristirahat di dalam kamar.",
+      "explanation": "Tidur di kasur adalah kegiatan yang kita lakukan pada malam hari untuk mengistirahatkan tubuh."
+    },
+    {
+      "id": "sci-topic-tk-sky-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "weather",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat cuaca sedang PANAS TERIK di siang hari, benda apa yang nyaman kita pakai di kepala agar tidak silau?",
+        "ttsText": "Saat cuaca sedang panas terik di siang hari, benda apa yang nyaman kita pakai di kepala agar tidak silau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q18.svg",
+          "alt": "Matahari bersinar sangat terik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-raincoat.svg",
+            "alt": "Jas hujan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-rainboots.svg",
+            "alt": "Sepatu bot hujan"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/opt-cap.svg",
+            "alt": "Topi"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jas hujan dan sepatu bot dipakai saat hujan; pilih pelindung kepala dari terik matahari.",
+      "explanation": "Topi melindungi kepala dan mata kita dari teriknya sinar matahari di siang hari."
+    },
+    {
+      "id": "sci-topic-tk-sky-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "astronomy",
+        "earth-and-sky"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan bentuk bulan yang bulat penuh seperti bola terang di malam hari! Bentuk bulan ini disebut...",
+        "ttsText": "Perhatikan bentuk bulan yang bulat penuh seperti bola terang di malam hari! Bentuk bulan ini disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q19.svg",
+          "alt": "Bulan bulat penuh berwarna kuning terang di langit malam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bulan purnama",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bulan sabit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Matahari",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bulan sabit berbentuk melengkung seperti pisang, sedangkan ini bulat penuh.",
+      "explanation": "Bulan yang tampak bulat penuh dan terang di malam hari disebut bulan purnama."
+    },
+    {
+      "id": "sci-topic-tk-sky-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Cahaya, Gerak & Langit (TK)"
+      },
+      "topics": [
+        "astronomy",
+        "earth-and-sky"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di manakah tempat tinggal kita semua, manusia, hewan, dan tumbuhan?",
+        "ttsText": "Di manakah tempat tinggal kita semua, manusia, hewan, dan tumbuhan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-cahaya-gerak-langit-tk/q20.svg",
+          "alt": "Bola planet berwarna biru lautan dan hijau daratan di angkasa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Di Matahari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Di Planet Bumi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Di atas awan",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Planet pada gambar memiliki lautan biru dan daratan hijau tempat kita hidup.",
+      "explanation": "Planet Bumi adalah rumah bagi semua manusia, hewan, dan tumbuhan."
+    }
+  ]
+}

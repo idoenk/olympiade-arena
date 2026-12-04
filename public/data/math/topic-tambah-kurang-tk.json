@@ -1,0 +1,1582 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-tambah-kurang-tk",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Tambah & Kurang (TK)",
+  "subtitle": "Berhitung visual, dadu, papan 10-kotak (ten-frame), dan kotak misteri",
+  "questions": [
+    {
+      "id": "math-topic-tk-addsub-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah semua apel ini?",
+        "ttsText": "Berapa jumlah semua apel ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q01-apples-2-plus-1.svg",
+          "alt": "2 apel merah ditambah 1 apel merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung apel di sebelah kiri, lalu lanjutkan menghitung apel di sebelah kanan.",
+      "explanation": "Ada 2 apel di kiri dan 1 apel di kanan. Jadi 2 + 1 = 3 apel."
+    },
+    {
+      "id": "math-topic-tk-addsub-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung semua titik dadu berikut!",
+        "ttsText": "Hitung semua titik dadu berikut!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q02-dice-3-plus-2.svg",
+          "alt": "Dadu 3 titik ditambah dadu 2 titik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dadu kiri ada 3 titik. Lanjutkan hitung titik di dadu kanan: empat, lima!",
+      "explanation": "3 titik dadu ditambah 2 titik dadu sama dengan 5 titik."
+    },
+    {
+      "id": "math-topic-tk-addsub-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 5 bintang, lalu 2 bintang dicoret. Berapa sisanya?",
+        "ttsText": "Ada lima bintang, lalu dua bintang dicoret. Berapa sisanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q03-stars-5-minus-2.svg",
+          "alt": "5 bintang kuning dengan 2 bintang terakhir dicoret"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung bintang kuning yang tidak terkena tanda silang merah.",
+      "explanation": "Dari 5 bintang, 2 dicoret sehingga tersisa 3 bintang (5 - 2 = 3)."
+    },
+    {
+      "id": "math-topic-tk-addsub-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "4 + 3 = ?",
+        "ttsText": "Empat ditambah tiga sama dengan berapa? Pilih kartu titik yang sesuai!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q04-hands-4-plus-3.svg",
+          "alt": "Jari tangan menunjukkan 4 ditambah 3"
+        },
+        "html": "<span class=\"math-eq\">4 + 3 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/dots-6.svg",
+            "alt": "Kartu bergambar 6 titik"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/dots-7.svg",
+            "alt": "Kartu bergambar 7 titik"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/dots-8.svg",
+            "alt": "Kartu bergambar 8 titik"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung seluruh jari yang terangkat di kedua tangan, lalu cari kartu dengan jumlah titik yang sama.",
+      "explanation": "4 jari ditambah 3 jari sama dengan 7 jari, cocok dengan kartu berisi 7 titik."
+    },
+    {
+      "id": "math-topic-tk-addsub-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa sisa balon setelah 3 balon meletus?",
+        "ttsText": "Berapa sisa balon setelah tiga balon meletus?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q05-balloons-6-minus-3.svg",
+          "alt": "6 balon dengan 3 balon meletus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung balon berwarna yang masih utuh dan bertali.",
+      "explanation": "Ada 6 balon lalu 3 meletus, jadi sisanya tinggal 3 balon (6 - 3 = 3)."
+    },
+    {
+      "id": "math-topic-tk-addsub-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "counting",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah kotak yang terisi pada gambar?",
+        "ttsText": "Berapa jumlah kotak yang terisi pada gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+          "alt": "Papan sepuluh berisi 6 lingkaran biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Baris atas yang penuh selalu berisi 5. Tambahkan 1 lingkaran di baris bawah.",
+      "explanation": "Baris atas penuh (5) ditambah 1 di baris bawah sama dengan 6."
+    },
+    {
+      "id": "math-topic-tk-addsub-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa hasil penjumlahan dua papan berikut?",
+        "ttsText": "Berapa hasil penjumlahan dua papan berikut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q07-tf-4-plus-2.svg",
+          "alt": "Papan sepuluh 4 titik biru ditambah papan sepuluh 2 titik hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Papan kiri punya 4 titik biru, papan kanan punya 2 titik hijau. Hitung semuanya!",
+      "explanation": "4 titik ditambah 2 titik sama dengan 6 titik."
+    },
+    {
+      "id": "math-topic-tk-addsub-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa hasil pengurangan dua papan berikut?",
+        "ttsText": "Berapa hasil pengurangan dua papan berikut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q08-tf-8-minus-3.svg",
+          "alt": "Papan sepuluh 8 kotak biru dikurangi papan sepuluh 3 kotak merah muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di papan kiri ada 8 kotak terisi. Bayangkan 3 kotak di baris bawah dihapus.",
+      "explanation": "8 dikurangi 3 sama dengan 5, yaitu tepat satu baris atas yang penuh."
+    },
+    {
+      "id": "math-topic-tk-addsub-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih papan yang menunjukkan hasil dari 8 − 3!",
+        "ttsText": "Pilih papan yang menunjukkan hasil dari delapan dikurangi tiga!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q09-tf-8-minus-3-eq.svg",
+          "alt": "Papan sepuluh 8 kotak dikurangi 3 kotak sama dengan berapa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-04.svg",
+            "alt": "Papan sepuluh dengan 4 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "8 - 3 = 5. Cari papan yang hanya baris atasnya terisi penuh 5 kotak.",
+      "explanation": "8 dikurangi 3 hasilnya 5, yaitu papan dengan tepat 5 kotak terisi di baris atas."
+    },
+    {
+      "id": "math-topic-tk-addsub-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih papan yang menunjukkan hasil dari 5 + 4!",
+        "ttsText": "Pilih papan yang menunjukkan hasil dari lima ditambah empat!",
+        "media": null,
+        "html": "<span class=\"math-eq\">5 + 4 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-09.svg",
+            "alt": "Papan sepuluh dengan 9 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-08.svg",
+            "alt": "Papan sepuluh dengan 8 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-10.svg",
+            "alt": "Papan sepuluh dengan 10 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "5 memenuhi 1 baris atas, lalu tambah 4 kotak di baris bawah sehingga hanya 1 kotak tersisa kosong.",
+      "explanation": "5 + 4 = 9. Papan sepuluh yang berisi 9 memiliki 1 kotak kosong di pojok kanan bawah."
+    },
+    {
+      "id": "math-topic-tk-addsub-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gabungkan titik biru dan titik merah ini!",
+        "ttsText": "Gabungkan titik biru dan titik merah ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q11-tf-5b-plus-3r.svg",
+          "alt": "Satu papan sepuluh berisi 5 titik biru dan 3 titik merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Baris atas ada 5 titik biru, baris bawah ada 3 titik merah. Hitung maju dari 5!",
+      "explanation": "5 titik biru + 3 titik merah = 8 titik seluruhnya."
+    },
+    {
+      "id": "math-topic-tk-addsub-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa hasil pengurangan papan berikut?",
+        "ttsText": "Berapa hasil pengurangan papan berikut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q12-tf-10-minus-4.svg",
+          "alt": "Papan sepuluh penuh 10 kotak dikurangi 4 kotak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-07.svg",
+            "alt": "Papan sepuluh dengan 7 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Papan kiri penuh berisi 10. Jika dikurangi 4, sisanya adalah 6.",
+      "explanation": "10 dikurangi 4 sama dengan 6 (5 di baris atas + 1 di baris bawah)."
+    },
+    {
+      "id": "math-topic-tk-addsub-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Papan kiri dikurangi papan kanan hasilnya berapa?",
+        "ttsText": "Papan kiri dikurangi papan kanan hasilnya berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q13-tf-7-minus-2.svg",
+          "alt": "Papan sepuluh 7 titik biru dikurangi 2 titik merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Papan kiri punya 5 titik di atas dan 2 titik di bawah. Hilangkan 2 titik di bawah!",
+      "explanation": "7 dikurangi 2 sama dengan 5."
+    },
+    {
+      "id": "math-topic-tk-addsub-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mana papan yang jumlahnya sama dengan 3 + 3?",
+        "ttsText": "Mana papan yang jumlahnya sama dengan tiga ditambah tiga?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q14-dice-3-plus-3.svg",
+          "alt": "Dua dadu masing-masing bernilai 3 titik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-07.svg",
+            "alt": "Papan sepuluh dengan 7 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung dulu 3 + 3 = 6, lalu cari papan yang berisi 6 titik.",
+      "explanation": "3 + 3 = 6, cocok dengan papan berisi 5 titik di baris atas dan 1 titik di baris bawah."
+    },
+    {
+      "id": "math-topic-tk-addsub-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "ten-frame"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "2 + □ = 7. Berapa angka di dalam kotak?",
+        "ttsText": "Dua ditambah berapa sama dengan tujuh? Berapa angka di dalam kotak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q15-tf-2-plus-box-7.svg",
+          "alt": "Papan sepuluh dengan 2 titik biru dan 5 lingkaran tanda tanya hingga berjumlah 7"
+        },
+        "html": "<span class=\"math-eq\">2 + <span class=\"math-box\">?</span> = 7</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung berapa banyak lingkaran kuning bertanda tanya agar total titik menjadi 7.",
+      "explanation": "Sudah ada 2 titik biru. Tambah 5 titik lagi agar menjadi 7 (2 + 5 = 7)."
+    },
+    {
+      "id": "math-topic-tk-addsub-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa titik lagi agar papan ini penuh jadi 10?",
+        "ttsText": "Berapa titik lagi agar papan ini penuh jadi sepuluh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q16-tf-7-to-10.svg",
+          "alt": "Papan sepuluh berisi 7 titik biru dengan 3 kotak kosong bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung kotak kosong bertanda tanya di baris bawah.",
+      "explanation": "Ada 7 titik terisi dan tersisa 3 kotak kosong agar penuh 10 (7 + 3 = 10)."
+    },
+    {
+      "id": "math-topic-tk-addsub-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "ten-frame"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "4 + □ = 9. Pilih papan untuk mengisi kotak!",
+        "ttsText": "Empat ditambah berapa sama dengan sembilan? Pilih papan untuk mengisi kotak!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q17-tf-4-plus-box-9.svg",
+          "alt": "Papan 4 ditambah kotak tanda tanya sama dengan papan 9"
+        },
+        "html": "<span class=\"math-eq\">4 + <span class=\"math-box\">?</span> = 9</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-04.svg",
+            "alt": "Papan sepuluh dengan 4 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dari 4 supaya menjadi 9, kita perlu melompat maju 5 langkah: 5, 6, 7, 8, 9.",
+      "explanation": "4 + 5 = 9. Jadi papan yang tepat untuk mengisi kotak adalah papan berisi 5 titik."
+    },
+    {
+      "id": "math-topic-tk-addsub-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 3 = 6. Berapa angka yang hilang?",
+        "ttsText": "Berapa ditambah tiga sama dengan enam? Berapa angka yang hilang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q18-box-plus-3-eq-6.svg",
+          "alt": "Kotak tanda tanya ditambah 3 kubus hijau sama dengan 6 kubus hijau"
+        },
+        "html": "<span class=\"math-eq\"><span class=\"math-box\">?</span> + 3 = 6</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di kanan ada 6 kubus (3 di atas dan 3 di bawah). Jika sudah ada 3 kubus, berapa lagi pasangannya?",
+      "explanation": "3 kubus ditambah 3 kubus sama dengan 6 kubus (3 + 3 = 6)."
+    },
+    {
+      "id": "math-topic-tk-addsub-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "algebra",
+        "ten-frame"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "9 − □ = 5. Berapa titik yang harus diambil?",
+        "ttsText": "Sembilan dikurangi berapa sama dengan lima? Berapa titik yang harus diambil?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q19-tf-9-minus-box-5.svg",
+          "alt": "Papan 9 titik dengan 5 titik baris atas dibingkai hijau dan 4 tanda tanya di baris bawah"
+        },
+        "html": "<span class=\"math-eq\">9 &minus; <span class=\"math-box\">?</span> = 5</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat titik yang berada di luar bingkai hijau (baris bawah). Hitung ada berapa tanda tanya!",
+      "explanation": "Baris atas berisi 5 titik. Agar 9 menjadi 5, kita harus mengambil 4 titik di baris bawah (9 - 4 = 5)."
+    },
+    {
+      "id": "math-topic-tk-addsub-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "10 − 5 = ?",
+        "ttsText": "Sepuluh dikurangi lima sama dengan berapa? Pilih papan hasilnya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q20-tf-10-minus-5.svg",
+          "alt": "Papan sepuluh penuh dengan seluruh 5 titik di baris bawah dicoret"
+        },
+        "html": "<span class=\"math-eq\">10 &minus; 5 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-04.svg",
+            "alt": "Papan sepuluh dengan 4 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Satu baris penuh yang tersisa di bagian atas berisi tepat 5 titik.",
+      "explanation": "10 dikurangi 5 (satu baris bawah dicoret) menyisakan 5 titik di baris atas."
+    },
+    {
+      "id": "math-topic-tk-addsub-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah semua ikan di gambar?",
+        "ttsText": "Berapa jumlah semua ikan di gambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q21-fish-3-plus-4.svg",
+          "alt": "3 ikan oranye ditambah 4 ikan biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung 3 ikan oranye di kiri, lalu tambah 4 ikan biru di kanan.",
+      "explanation": "3 ikan + 4 ikan = 7 ikan seluruhnya."
+    },
+    {
+      "id": "math-topic-tk-addsub-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 8 donat, lalu 4 donat dicoret. Berapa sisanya?",
+        "ttsText": "Ada delapan donat, lalu empat donat dicoret. Berapa sisanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q22-donuts-8-minus-4.svg",
+          "alt": "8 donat dengan 4 donat di baris bawah dicoret"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung donat di baris atas yang tidak dicoret merah.",
+      "explanation": "Dari 8 donat, 4 dicoret sehingga tersisa 4 donat (8 - 4 = 4)."
+    },
+    {
+      "id": "math-topic-tk-addsub-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah semua titik pada dua dadu ini?",
+        "ttsText": "Berapa jumlah semua titik pada dua dadu ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q23-dice-5-plus-4.svg",
+          "alt": "Dadu 5 titik ditambah dadu 4 titik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dadu kiri bernilai 5. Lanjutkan hitung 4 titik di dadu kanan.",
+      "explanation": "5 titik + 4 titik = 9 titik."
+    },
+    {
+      "id": "math-topic-tk-addsub-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "counting",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa titik biru pada papan sepuluh ini?",
+        "ttsText": "Ada berapa titik biru pada papan sepuluh ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/shared/tf-val-09.svg",
+          "alt": "Papan sepuluh dengan 9 titik biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat baris bawah: hanya ada 1 kotak kosong dari total 10 kotak.",
+      "explanation": "10 kotak dikurangi 1 kotak kosong sama dengan 9 titik biru."
+    },
+    {
+      "id": "math-topic-tk-addsub-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih papan yang menunjukkan hasil dari 5 + 5!",
+        "ttsText": "Pilih papan yang menunjukkan hasil dari lima ditambah lima!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q25-tf-5-plus-5.svg",
+          "alt": "Papan 5 titik biru ditambah papan 5 titik hijau"
+        },
+        "html": "<span class=\"math-eq\">5 + 5 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-08.svg",
+            "alt": "Papan sepuluh dengan 8 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-10.svg",
+            "alt": "Papan sepuluh dengan 10 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-09.svg",
+            "alt": "Papan sepuluh dengan 9 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "5 + 5 berarti dua baris penuh. Cari papan yang semua kotaknya terisi!",
+      "explanation": "5 + 5 = 10, yaitu papan sepuluh yang terisi penuh."
+    },
+    {
+      "id": "math-topic-tk-addsub-026",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih papan hasil pengurangan 9 − 6!",
+        "ttsText": "Pilih papan hasil pengurangan sembilan dikurangi enam!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q26-tf-9-minus-6.svg",
+          "alt": "Papan 9 kotak terisi dikurangi papan 6 kotak terisi"
+        },
+        "html": "<span class=\"math-eq\">9 &minus; 6 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-03.svg",
+            "alt": "Papan sepuluh dengan 3 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-02.svg",
+            "alt": "Papan sepuluh dengan 2 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-04.svg",
+            "alt": "Papan sepuluh dengan 4 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "9 dikurangi 6 hasilnya 3. Cari papan yang hanya berisi 3 titik.",
+      "explanation": "9 - 6 = 3, ditunjukkan oleh papan dengan 3 titik biru."
+    },
+    {
+      "id": "math-topic-tk-addsub-027",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa titik lagi agar papan ini penuh menjadi 10?",
+        "ttsText": "Berapa titik lagi agar papan ini penuh menjadi sepuluh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q27-tf-6-to-10.svg",
+          "alt": "Papan sepuluh berisi 6 titik biru dengan 4 kotak kosong bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung jumlah kotak kosong bertanda tanya di baris bawah.",
+      "explanation": "Sudah ada 6 titik dan masih ada 4 kotak kosong agar genap 10 (6 + 4 = 10)."
+    },
+    {
+      "id": "math-topic-tk-addsub-028",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gabungkan titik biru dan titik merah pada papan ini!",
+        "ttsText": "Gabungkan titik biru dan titik merah pada papan ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q28-tf-4b-plus-4r.svg",
+          "alt": "Papan sepuluh berisi 4 titik biru dan 4 titik merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ada 4 titik biru dan 4 titik merah. Coba hitung semuanya atau lihat 2 kotak kosong di akhir!",
+      "explanation": "4 titik biru + 4 titik merah = 8 titik seluruhnya."
+    },
+    {
+      "id": "math-topic-tk-addsub-029",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "ten-frame"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "5 + □ = 8. Berapa angka di dalam kotak?",
+        "ttsText": "Lima ditambah berapa sama dengan delapan? Berapa angka di dalam kotak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q29-tf-5-plus-box-8.svg",
+          "alt": "Papan sepuluh berisi 5 titik biru di atas dan 3 tanda tanya di bawah"
+        },
+        "html": "<span class=\"math-eq\">5 + <span class=\"math-box\">?</span> = 8</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Baris atas sudah penuh 5. Hitung lingkaran tanda tanya di baris bawah!",
+      "explanation": "5 + 3 = 8, jadi angka di dalam kotak adalah 3."
+    },
+    {
+      "id": "math-topic-tk-addsub-030",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "algebra",
+        "ten-frame"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "10 − □ = 6. Pilih papan untuk angka di dalam kotak!",
+        "ttsText": "Sepuluh dikurangi berapa sama dengan enam? Pilih papan untuk angka di dalam kotak!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-tk/q30-tf-10-minus-box-6.svg",
+          "alt": "Papan sepuluh dengan 6 titik biru dan 4 tanda tanya"
+        },
+        "html": "<span class=\"math-eq\">10 &minus; <span class=\"math-box\">?</span> = 6</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-03.svg",
+            "alt": "Papan sepuluh dengan 3 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-04.svg",
+            "alt": "Papan sepuluh dengan 4 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dari 10 agar tersisa 6, ada 4 lingkaran tanda tanya yang harus diambil.",
+      "explanation": "10 - 4 = 6, jadi papan untuk mengisi kotak adalah papan berisi 4 titik."
+    }
+  ]
+}

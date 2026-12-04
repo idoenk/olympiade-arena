@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 116" width="380" height="116" role="img">
+<rect x="16" y="34" width="86" height="48" rx="24.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="59.0" y="59.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#991b1b">10 apel</text>
+<text x="114" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#1e293b">+</text>
+<rect x="128" y="34" width="90" height="48" rx="24.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text x="173.0" y="59.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#7c2d12">8 jeruk</text>
+<text x="232" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#1e293b">−</text>
+<rect x="246" y="34" width="62" height="48" rx="24.0" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="277.0" y="59.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#1e293b">5</text>
+<text x="320" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#1e293b">=</text>
+<rect x="334" y="34" width="38" height="48" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="353.0" y="59.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#b45309">?</text>
+</svg>

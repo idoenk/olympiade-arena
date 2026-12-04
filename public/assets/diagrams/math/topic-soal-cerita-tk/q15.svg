@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" width="360" height="130" role="img">
+<rect x="30" y="24" width="220" height="76" rx="16" fill="#facc15" stroke="#b45309" stroke-width="3"/>
+<rect x="46" y="38" width="28" height="26" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+<rect x="84" y="38" width="28" height="26" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+<rect x="122" y="38" width="28" height="26" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+<rect x="160" y="38" width="28" height="26" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+<rect x="198" y="38" width="28" height="26" rx="5" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+<circle cx="78" cy="102" r="14" fill="#1e293b"/><circle cx="202" cy="102" r="14" fill="#1e293b"/>
+<rect x="262" y="26" width="82" height="32" rx="16.0" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="303.0" y="43.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#991b1b">− 2 turun</text>
+<rect x="262" y="70" width="82" height="32" rx="16.0" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="303.0" y="87.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#14532d">+ 1 naik</text>
+</svg>

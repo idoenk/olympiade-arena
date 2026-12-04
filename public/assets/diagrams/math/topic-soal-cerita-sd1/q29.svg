@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 116" width="420" height="116" role="img">
+<g transform="translate(30,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<g transform="translate(78,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<g transform="translate(126,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<g transform="translate(174,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<g transform="translate(222,48) scale(0.78)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-14 -4 C-14 -18,14 -18,14 -4 Z" fill="#ef4444" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="-16" y="-6" width="32" height="4" rx="2" fill="#ef4444" stroke="#1e293b" stroke-width="1.5"/>
+</g>
+<text x="222" y="86" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#dc2626">Rio (ke-5)</text>
+<g transform="translate(270,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<g transform="translate(318,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<g transform="translate(366,48) scale(0.72)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<text x="96" y="86" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#475569">4 di depan</text>
+<text x="318" y="86" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#475569">3 di belakang</text>
+</svg>

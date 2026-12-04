@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 126" width="360" height="126" role="img">
+<rect x="20" y="18" width="110" height="44" rx="22.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="75.0" y="41.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#1e3a8a">Doni: 14</text>
+<line x1="136" y1="40" x2="220" y2="40" stroke="#16a34a" stroke-width="3"/>
+<polygon points="228,40 216,33 216,47" fill="#16a34a"/>
+<text x="178" y="24" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#14532d">beri 3</text>
+<rect x="234" y="18" width="106" height="44" rx="22.0" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="287.0" y="41.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#92400e">Adik: ?</text>
+<rect x="76" y="76" width="208" height="34" rx="17.0" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="180.0" y="94.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#14532d">Sesudah diberi → Sama Banyak (=)</text>
+</svg>

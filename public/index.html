@@ -135,28 +135,6 @@
       font-weight: 700;
     }
 
-    .filters {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 15px;
-      flex-wrap: wrap;
-    }
-
-    .filter-group {
-      display: flex;
-      gap: 7px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .filter-label {
-      font-size: 13px;
-      font-weight: 800;
-      color: #c7bef0;
-      margin-right: 4px;
-    }
-
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -174,6 +152,7 @@
       overflow: visible;
       border: 2px solid rgba(255, 255, 255, 0.16);
       box-shadow: 0 12px 26px rgba(0, 0, 0, 0.38);
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
     }
 
     .subj-card.math {
@@ -189,6 +168,27 @@
     .subj-card.english {
       background: linear-gradient(155deg, #1b6959 0%, #183a61 60%, #122142 100%);
       border-color: rgba(124, 255, 107, 0.38);
+    }
+
+    .subj-card:hover,
+    .subj-card:has(.subj-head-link:hover) {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.46);
+    }
+
+    .subj-card:has(.subj-head-link:active) {
+      transform: translateY(0);
+    }
+
+    .subj-card:has(.subj-head-link:focus-visible) {
+      outline: 4px solid var(--oa-gold);
+      outline-offset: 3px;
+    }
+
+    @supports selector(:has(*)) {
+      .subj-head-link:focus-visible {
+        outline: none;
+      }
     }
 
     .subj-head {
@@ -209,6 +209,14 @@
       transition: color 0.14s ease, filter 0.14s ease;
     }
 
+    .subj-head-link::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+    }
+
+    .subj-card:hover .subj-title-text,
     .subj-head-link:hover .subj-title-text,
     .subj-head-link:focus-visible .subj-title-text {
       text-decoration: underline;
@@ -216,6 +224,7 @@
       filter: brightness(1.08);
     }
 
+    .subj-card:hover .subj-icon,
     .subj-head-link:hover .subj-icon,
     .subj-head-link:focus-visible .subj-icon {
       transform: translateX(-50%) scale(1.08);
@@ -226,6 +235,18 @@
       font-size: 14px;
       color: #e2dbff;
       font-weight: 700;
+    }
+
+    .subj-head .subj-olympiads {
+      margin: 8px 0 0;
+      font-size: 13px;
+      color: #cfc5f5;
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .subj-head .subj-olympiads strong {
+      color: #ffffff;
     }
 
     .subj-icon {
@@ -239,58 +260,26 @@
       transition: transform 0.14s ease;
     }
 
-    .shard-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      flex: 1;
-    }
+    @media (prefers-reduced-motion: reduce) {
+      .subj-card,
+      .subj-icon {
+        transition: none;
+      }
 
-    .shard-link {
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      gap: 6px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: 16px;
-      padding: 11px 14px;
-      transition: transform 0.12s ease, background 0.15s ease;
-    }
+      .subj-card:hover,
+      .subj-card:has(.subj-head-link:hover),
+      .subj-card:has(.subj-head-link:active),
+      .subj-card:hover .subj-icon,
+      .subj-head-link:hover .subj-icon,
+      .subj-head-link:focus-visible .subj-icon {
+        transform: none;
+      }
 
-    .shard-link:hover {
-      background: rgba(255, 255, 255, 0.2);
-      transform: translateY(-2px);
-    }
-
-    .shard-link strong {
-      display: block;
-      font-size: 15px;
-      color: #ffffff;
-    }
-
-    .shard-link small {
-      display: block;
-      font-size: 12px;
-      color: #d7ceff;
-      font-weight: 700;
-    }
-
-    .shard-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      padding-top: 2px;
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--oa-gold);
-    }
-
-    .shard-meta small {
-      color: var(--oa-gold);
-      font-size: 13px;
-      font-weight: 800;
+      .subj-card:hover .subj-icon,
+      .subj-head-link:hover .subj-icon,
+      .subj-head-link:focus-visible .subj-icon {
+        transform: translateX(-50%);
+      }
     }
 
     .subj-foot {
@@ -299,7 +288,8 @@
       align-items: center;
       gap: 10px;
       margin-top: auto;
-      padding-top: 4px;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
     }
 
     .subj-count {
@@ -438,7 +428,7 @@
     <section class="hero" aria-label="Ringkasan Pemain">
       <div class="hero-left">
         <h2 id="heroGreeting">Halo, Juara Cilik! Siap berpetualang?</h2>
-        <p id="heroSub">Pilih bidang Olimpiade atau jenjang soal untuk langsung bermain.</p>
+        <p id="heroSub">Pilih bidang Olimpiade untuk memilih paket soal dan mulai bermain.</p>
       </div>
       <div class="stats-strip">
         <div class="stat-pill">
@@ -453,15 +443,6 @@
           <strong id="statScore">0</strong>
           <span>Skor Terbaik</span>
         </div>
-      </div>
-    </section>
-
-    <section class="filters" aria-label="Filter Jenjang dan Kompetisi">
-      <div class="filter-group" id="gradeFilters">
-        <span class="filter-label">Jenjang:</span>
-      </div>
-      <div class="filter-group" id="compFilters">
-        <span class="filter-label">Sumber:</span>
       </div>
     </section>
 
@@ -541,8 +522,6 @@
     const audio = new AudioEngine(store);
     const pwaUpdater = initPwaUpdater({ basePath: "./" });
     let catalog = null;
-    let activeGrade = "all";
-    let activeComp = "all";
     let selectedAvatar = AVATARS[0];
     let deferredInstallPrompt = null;
 
@@ -587,13 +566,6 @@
       });
     }
 
-    function gradeLabel(code) {
-      if (code === "tk") return "TK";
-      if (code === "sd-1") return "SD Kelas 1";
-      if (code === "sd-1-2") return "SD Kelas 1–2";
-      return code.toUpperCase();
-    }
-
     function renderHeaderAndStats() {
       const player = store.getCurrentPlayer();
       const summary = store.getPlayerSummary(player);
@@ -609,48 +581,6 @@
       }
     }
 
-    function renderFilters() {
-      if (!catalog) return;
-      const grades = ["all", ...new Set(catalog.shards.map((s) => s.gradeBand))];
-      const comps = ["all", ...new Set(catalog.shards.flatMap((s) => s.competitions))];
-
-      const gWrap = $("gradeFilters");
-      gWrap.innerHTML = `<span class="filter-label">Jenjang:</span>`;
-      const gFrag = document.createDocumentFragment();
-      grades.forEach((g) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = `oa-gh${activeGrade === g ? " active" : ""}`;
-        btn.setAttribute("aria-pressed", String(activeGrade === g));
-        btn.textContent = g === "all" ? "Semua" : gradeLabel(g);
-        btn.onclick = () => {
-          activeGrade = g;
-          renderFilters();
-          renderCards();
-        };
-        gFrag.appendChild(btn);
-      });
-      gWrap.appendChild(gFrag);
-
-      const cWrap = $("compFilters");
-      cWrap.innerHTML = `<span class="filter-label">Sumber:</span>`;
-      const cFrag = document.createDocumentFragment();
-      comps.forEach((c) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = `oa-gh${activeComp === c ? " active" : ""}`;
-        btn.setAttribute("aria-pressed", String(activeComp === c));
-        btn.textContent = c === "all" ? "Semua" : c;
-        btn.onclick = () => {
-          activeComp = c;
-          renderFilters();
-          renderCards();
-        };
-        cFrag.appendChild(btn);
-      });
-      cWrap.appendChild(cFrag);
-    }
-
     function renderCards() {
       if (!catalog) return;
       const wrap = $("subjectCards");
@@ -659,39 +589,19 @@
 
       for (const subj of ["math", "science", "english"]) {
         const meta = SUBJECT_META[subj];
-        const shards = catalog.shards.filter((s) => {
-          if (s.subject !== subj) return false;
-          if (activeGrade !== "all" && s.gradeBand !== activeGrade) return false;
-          if (activeComp !== "all" && !s.competitions.includes(activeComp)) return false;
-          return true;
-        });
-
+        const shards = catalog.shards.filter((s) => s.subject === subj);
         const totalQ = shards.reduce((acc, s) => acc + s.questionCount, 0);
-        const firstShard = shards[0];
+        const olympiadCount = shards.filter((s) => s.category !== "topic").length;
+        const topicCount = shards.filter((s) => s.category === "topic").length;
+        const packLabel = topicCount > 0
+          ? `${olympiadCount} olimpiade · ${topicCount} topik`
+          : `${shards.length} paket`;
+        const subjectComps = Array.isArray(catalog.subjects?.[subj]?.competitions)
+          ? catalog.subjects[subj].competitions
+          : [...new Set(shards.flatMap((s) => s.competitions))].sort();
+
         const card = document.createElement("article");
         card.className = `subj-card ${subj}`;
-
-        const shardRows = shards.length
-          ? shards
-              .map((s) => {
-                const prog = store.getShardProgress(s.id);
-                const safeStars = Math.max(0, Math.min(3, Number(prog.stars) || 0));
-                const starTxt = "⭐".repeat(safeStars) + "☆".repeat(3 - safeStars);
-                return `
-                  <a class="shard-link" href="${meta.href}?shard=${encodeURIComponent(s.shardId)}">
-                    <div>
-                      <strong>${escapeHtml(s.title)}</strong>
-                      <small>${gradeLabel(s.gradeBand)} · ${s.competitions.join(", ")} · ${s.questionCount} soal</small>
-                    </div>
-                    <div class="shard-meta">
-                      <div>${starTxt}</div>
-                      <small>${prog.bestScore ? `Skor ${prog.bestScore}` : "Mulai ▶"}</small>
-                    </div>
-                  </a>`;
-              })
-              .join("")
-          : `<p style="margin:6px 0;font-size:14px;color:#cfc5f5">Belum ada paket cocok dengan filter ini.</p>`;
-
         card.innerHTML = `
           <div class="subj-head">
             <h3>
@@ -701,15 +611,11 @@
               </a>
             </h3>
             <p>${meta.desc}</p>
+            <p class="subj-olympiads"><strong>Olimpiade:</strong> ${escapeHtml(subjectComps.join(", "))}</p>
           </div>
-          <div class="shard-list">${shardRows}</div>
           <div class="subj-foot">
-            <span class="subj-count">${totalQ} soal tersedia</span>
-            ${
-              firstShard
-                ? `<a class="oa-btn" style="padding:9px 22px;font-size:17px" href="${meta.href}?shard=${encodeURIComponent(firstShard.shardId)}">Main!</a>`
-                : ""
-            }
+            <span class="subj-count">${totalQ} soal</span>
+            <span class="subj-count">${packLabel}</span>
           </div>
         `;
         cardsFrag.appendChild(card);
@@ -731,7 +637,6 @@
           store.selectPlayer(p.id);
           audio.playSfx("click");
           renderHeaderAndStats();
-          renderCards();
           $("profileDialog").close();
         };
         list.appendChild(btn);
@@ -822,7 +727,6 @@
       input.value = "";
       audio.playSfx("win");
       renderHeaderAndStats();
-      renderCards();
       $("profileDialog").close();
     };
 
@@ -836,7 +740,6 @@
       try {
         catalog = await loadCatalog("./");
         renderHeaderAndStats();
-        renderFilters();
         renderCards();
       } catch (err) {
         $("subjectCards").innerHTML = `<p>Gagal memuat bank soal: ${escapeHtml(err.message)}</p>`;

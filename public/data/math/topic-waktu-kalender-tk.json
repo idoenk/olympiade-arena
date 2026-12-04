@@ -1,0 +1,971 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-waktu-kalender-tk",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Waktu & Kalender (TK)",
+  "subtitle": "Pagi-siang-malam, urutan hari, kemarin & besok, membaca jam tepat, dan cerita waktu",
+  "questions": [
+    {
+      "id": "math-topic-tk-time-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Matahari baru terbit di timur dan ayam mulai berkokok. Waktu apakah itu?",
+        "ttsText": "Matahari baru terbit di timur dan ayam mulai berkokok. Waktu apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q01.svg",
+          "alt": "Matahari terbit jingga di balik bukit dengan ayam berkokok"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Malam hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pagi hari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tengah malam",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Matahari baru muncul di awal hari saat kita bangun tidur.",
+      "explanation": "Matahari terbit di timur dan ayam berkokok menandakan pagi hari."
+    },
+    {
+      "id": "math-topic-tk-time-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Matahari bersinar terik tepat di atas kepala kita. Biasanya kita makan siang pada waktu...",
+        "ttsText": "Matahari bersinar terik tepat di atas kepala kita. Biasanya kita makan siang pada waktu apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q02.svg",
+          "alt": "Matahari terik tepat di puncak langit biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Siang hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Malam hari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Subuh",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Saat matahari paling tinggi dan terik, hari sedang di tengah waktu terang.",
+      "explanation": "Matahari bersinar terik tepat di atas kepala pada siang hari."
+    },
+    {
+      "id": "math-topic-tk-time-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Langit sudah gelap, bulan dan bintang mulai terlihat bersinar. Waktu apakah itu?",
+        "ttsText": "Langit sudah gelap, bulan dan bintang mulai terlihat bersinar. Waktu apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q03.svg",
+          "alt": "Langit biru gelap dengan bulan sabit dan bintang berkelip"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pagi hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Siang hari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Malam hari",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bulan dan bintang muncul di langit saat matahari sudah terbenam.",
+      "explanation": "Langit gelap dengan bulan dan bintang menandakan malam hari."
+    },
+    {
+      "id": "math-topic-tk-time-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kegiatan manakah yang biasa kita lakukan pada PAGI HARI sebelum berangkat sekolah?",
+        "ttsText": "Kegiatan manakah yang biasa kita lakukan pada pagi hari sebelum berangkat sekolah?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sarapan pagi",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-tk/opt-morning-breakfast.svg",
+            "alt": "Bangun tidur dan sarapan pagi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "Tidur malam",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-tk/opt-night-sleep.svg",
+            "alt": "Tidur nyenyak di malam gelap",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "Lihat bintang",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-tk/opt-night-stars.svg",
+            "alt": "Melihat bintang di langit malam",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari kegiatan saat matahari bersinar cerah sebelum pergi ke sekolah.",
+      "explanation": "Pada pagi hari kita bangun tidur dan sarapan sebelum berangkat sekolah."
+    },
+    {
+      "id": "math-topic-tk-time-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan nama hari: Senin, Selasa, [ ? ]. Hari apa selanjutnya?",
+        "ttsText": "Perhatikan urutan nama hari: Senin, Selasa, lalu hari apa selanjutnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q05.svg",
+          "alt": "Tiga gerbong kereta berurutan bertuliskan Senin, Selasa, dan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ucapkan urutan nama hari mulai dari Senin, Selasa, ...",
+      "explanation": "Urutan nama hari setelah Senin dan Selasa adalah Rabu."
+    },
+    {
+      "id": "math-topic-tk-time-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari apakah yang datang tepat SETELAH hari Jumat?",
+        "ttsText": "Hari apakah yang datang tepat setelah hari Jumat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q06.svg",
+          "alt": "Kartu hari Jumat dengan panah menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Setelah hari Jumat, kita masuk hari akhir pekan pertama.",
+      "explanation": "Hari tepat setelah hari Jumat adalah hari Sabtu."
+    },
+    {
+      "id": "math-topic-tk-time-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari apakah yang datang tepat SEBELUM hari Rabu?",
+        "ttsText": "Hari apakah yang datang tepat sebelum hari Rabu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q07.svg",
+          "alt": "Kartu tanda tanya dengan panah menuju kartu hari Rabu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Selasa",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung mundur satu hari dari Rabu: Senin, ..., Rabu.",
+      "explanation": "Hari tepat sebelum hari Rabu adalah hari Selasa."
+    },
+    {
+      "id": "math-topic-tk-time-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung jumlah kotak hari ini! Dalam SATU MINGGU ada berapa hari?",
+        "ttsText": "Hitung jumlah kotak hari ini! Dalam satu minggu ada berapa hari?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q08.svg",
+          "alt": "Tujuh kotak hari dari Senin sampai Minggu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung semua kotak dari Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, sampai Minggu.",
+      "explanation": "Dalam satu minggu terdapat 7 hari."
+    },
+    {
+      "id": "math-topic-tk-time-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika hari ini hari SENIN, maka BESOK adalah hari...",
+        "ttsText": "Jika hari ini hari Senin, maka besok adalah hari apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q09.svg",
+          "alt": "Kalender bertuliskan Hari Ini Senin dengan panah ke Besok tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Selasa",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Besok adalah satu hari setelah hari ini (Senin).",
+      "explanation": "Setelah hari Senin adalah hari Selasa, jadi besok adalah hari Selasa."
+    },
+    {
+      "id": "math-topic-tk-time-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika hari ini hari KAMIS, maka KEMARIN adalah hari...",
+        "ttsText": "Jika hari ini hari Kamis, maka kemarin adalah hari apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q10.svg",
+          "alt": "Panah mundur dari Hari Ini Kamis ke Kemarin tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kemarin adalah satu hari sebelum hari ini (Kamis).",
+      "explanation": "Satu hari sebelum hari Kamis adalah hari Rabu."
+    },
+    {
+      "id": "math-topic-tk-time-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q11.svg",
+          "alt": "Jam analog menunjukkan jarum pendek di angka 7 dan jarum panjang di angka 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "06.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "07.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "08.00",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat angka yang ditunjuk oleh jarum pendek merah.",
+      "explanation": "Jarum pendek di angka 7 dan jarum panjang di angka 12 menunjukkan pukul 07.00."
+    },
+    {
+      "id": "math-topic-tk-time-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q12.svg",
+          "alt": "Jam analog menunjukkan jarum pendek di angka 3 dan jarum panjang di angka 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "03.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "04.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12.00",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum panjang di 12 berarti tepat, lihat angka pada jarum pendek merah.",
+      "explanation": "Jarum pendek di angka 3 dan jarum panjang di angka 12 menunjukkan pukul 03.00."
+    },
+    {
+      "id": "math-topic-tk-time-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q13.svg",
+          "alt": "Jam analog menunjukkan jarum pendek di angka 9 dan jarum panjang di angka 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "08.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "09.00",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan angka di sebelah kiri yang ditunjuk jarum pendek merah.",
+      "explanation": "Jarum pendek di angka 9 dan jarum panjang di angka 12 menunjukkan pukul 09.00."
+    },
+    {
+      "id": "math-topic-tk-time-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kedua jarum jam sama-sama menunjuk ke atas di angka 12. Pukul berapakah ini?",
+        "ttsText": "Kedua jarum jam sama-sama menunjuk ke atas di angka dua belas. Pukul berapakah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q14.svg",
+          "alt": "Jam analog dengan jarum pendek dan jarum panjang sama-sama menunjuk angka 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "06.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "01.00",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Baik jarum pendek maupun jarum panjang menunjuk tepat ke angka 12.",
+      "explanation": "Saat kedua jarum menunjuk angka 12 bersamaan, jam menunjukkan pukul 12.00."
+    },
+    {
+      "id": "math-topic-tk-time-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih gambar jam yang menunjukkan pukul 05.00!",
+        "ttsText": "Pilih gambar jam yang menunjukkan pukul lima tepat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q15.svg",
+          "alt": "Kartu jam digital besar bertuliskan 05:00"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-tk/opt-clock-0500.svg",
+            "alt": "Jam analog pukul 05.00"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-tk/opt-clock-0600.svg",
+            "alt": "Jam analog pukul 06.00"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-tk/opt-clock-0400.svg",
+            "alt": "Jam analog pukul 04.00"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari jam dengan jarum pendek merah menunjuk angka 5 dan jarum panjang biru di angka 12.",
+      "explanation": "Pilihan A menunjukkan jarum pendek di angka 5 dan jarum panjang di angka 12, yaitu pukul 05.00."
+    },
+    {
+      "id": "math-topic-tk-time-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada jam dinding, jarum yang PENDEK digunakan untuk menunjukkan...",
+        "ttsText": "Pada jam dinding, jarum yang pendek digunakan untuk menunjukkan apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q16.svg",
+          "alt": "Jam analog pukul 02.00 dengan panah menunjuk jarum pendek merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bulan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jam",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum pendek yang berwarna merah selalu menunjuk angka jam.",
+      "explanation": "Jarum pendek pada jam dinding berfungsi menunjukkan jam."
+    },
+    {
+      "id": "math-topic-tk-time-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Rina masuk sekolah pukul 07.00. Satu jam kemudian ia mulai menggambar. Pukul berapa Rina mulai menggambar?",
+        "ttsText": "Rina masuk sekolah pukul tujuh tepat. Satu jam kemudian ia mulai menggambar. Pukul berapa Rina mulai menggambar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q17.svg",
+          "alt": "Jam analog pukul 07.00 ditambah 1 jam menuju jam bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "06.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "08.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "09.00",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Maju 1 angka setelah pukul 07.00.",
+      "explanation": "Pukul 07.00 ditambah 1 jam menjadi pukul 08.00."
+    },
+    {
+      "id": "math-topic-tk-time-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini hari Jumat. Besok adalah hari libur sekolah. Hari apakah itu?",
+        "ttsText": "Hari ini hari Jumat. Besok adalah hari libur sekolah. Hari apakah itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q18.svg",
+          "alt": "Kalender Hari Ini Jumat dengan panah menuju hari libur tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Senin",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sebutkan hari tepat setelah hari Jumat.",
+      "explanation": "Besok setelah hari Jumat adalah hari Sabtu."
+    },
+    {
+      "id": "math-topic-tk-time-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "time",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Budi mulai bermain sepeda pukul 04.00 sore, lalu berhenti pukul 05.00 sore. Berapa lama Budi bermain?",
+        "ttsText": "Budi mulai bermain sepeda pukul empat sore, lalu berhenti pukul lima sore. Berapa lama Budi bermain?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q19.svg",
+          "alt": "Jam analog pukul 04.00 dengan panah menuju jam analog pukul 05.00"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 jam",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3 jam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1 jam",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dari angka 4 maju ke angka 5 hanya berpindah 1 langkah jam.",
+      "explanation": "Dari pukul 04.00 sampai pukul 05.00 lamanya adalah 1 jam."
+    },
+    {
+      "id": "math-topic-tk-time-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (TK)"
+      },
+      "topics": [
+        "calendar",
+        "word-problem",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari Minggu KEMARIN Dika pergi ke kebun binatang. Berarti HARI INI adalah hari...",
+        "ttsText": "Hari Minggu kemarin Dika pergi ke kebun binatang. Berarti hari ini adalah hari apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-tk/q20.svg",
+          "alt": "Kartu Kemarin Minggu dengan panah menuju Hari Ini tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Senin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Selasa",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jika kemarin Minggu, maka hari ini adalah satu hari setelah Minggu.",
+      "explanation": "Hari setelah Minggu adalah Senin, jadi hari ini adalah hari Senin."
+    }
+  ]
+}

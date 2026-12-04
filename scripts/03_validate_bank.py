@@ -11,9 +11,12 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
+import re
 import shutil
 import struct
 import sys
+import xml.etree.ElementTree as ET
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -25,6 +28,12 @@ DATA_DIR = PUBLIC_DIR / "data"
 AUDIO_DIR = PUBLIC_DIR / "assets" / "audio"
 AUDIO_MANIFEST_PATH = AUDIO_DIR / "manifest.json"
 VALID_SUBJECTS = {"math", "science", "english"}
+VALID_CATEGORIES = {"olympiad", "topic"}
+DEFAULT_CATEGORY_LABELS = {
+    "olympiad": "Olimpiade",
+    "topic": "Topik",
+}
+CATEGORY_SORT_ORDER = {"olympiad": 0, "topic": 1}
 VALID_LANGS = {"id-ID", "en-US"}
 VALID_TYPES = {"mcq", "sequence", "multi-select"}
 VALID_JOINERS = {"", " "}
@@ -137,6 +146,69 @@ def read_webp_dimensions(path: Path) -> tuple[int, int]:
     raise ValueError(f"Unknown WebP chunk type {chunk_type!r} in {path}")
 
 
+def _xml_local_name(tag: str) -> str:
+    if "}" in tag:
+        return tag.split("}", 1)[1].lower()
+    return tag.lower()
+
+
+DISALLOWED_SVG_TAGS = {"script", "foreignobject", "iframe", "object", "embed"}
+UNSAFE_STYLE_URL_RE = re.compile(r"url\s*\(\s*['\"]?\s*(?:https?:|javascript:)", re.IGNORECASE)
+
+
+def validate_svg(path: Path, ctx: str, errors: list[str]) -> tuple[int, int] | None:
+    """Validate that an SVG asset is well-formed, bounded by viewBox, and script-free."""
+    try:
+        text = path.read_text(encoding="utf-8")
+        root = ET.fromstring(text)
+    except (OSError, UnicodeDecodeError, ET.ParseError) as exc:
+        errors.append(f"{ctx}: invalid SVG {path.name} ({exc})")
+        return None
+
+    if _xml_local_name(root.tag) != "svg":
+        errors.append(f"{ctx}: SVG root element must be <svg> in {path.name}")
+        return None
+
+    view_box = root.attrib.get("viewBox")
+    if not isinstance(view_box, str) or not view_box.strip():
+        errors.append(f"{ctx}: SVG {path.name} must define a numeric 'viewBox'")
+        return None
+
+    parts = view_box.replace(",", " ").split()
+    if len(parts) != 4:
+        errors.append(f"{ctx}: SVG {path.name} viewBox must have 4 numbers (got {view_box!r})")
+        return None
+    try:
+        nums = [float(p) for p in parts]
+    except ValueError:
+        errors.append(f"{ctx}: SVG {path.name} viewBox has non-numeric values ({view_box!r})")
+        return None
+
+    if any(not math.isfinite(v) for v in nums) or nums[2] <= 0 or nums[3] <= 0:
+        errors.append(f"{ctx}: SVG {path.name} viewBox width and height must be positive finite numbers")
+        return None
+
+    start_errs = len(errors)
+    for elem in root.iter():
+        local_tag = _xml_local_name(elem.tag)
+        if local_tag in DISALLOWED_SVG_TAGS:
+            errors.append(f"{ctx}: SVG {path.name} contains disallowed tag <{local_tag}>")
+        for attr_name, attr_val in elem.attrib.items():
+            attr_local = _xml_local_name(attr_name)
+            if attr_local.startswith("on"):
+                errors.append(f"{ctx}: SVG {path.name} contains disallowed event attribute '{attr_local}'")
+            elif attr_local == "style" and UNSAFE_STYLE_URL_RE.search(attr_val or ""):
+                errors.append(f"{ctx}: SVG {path.name} contains unsafe URL in style attribute")
+            elif attr_local.endswith("href"):
+                val = (attr_val or "").strip()
+                if val and not val.startswith("#"):
+                    errors.append(f"{ctx}: SVG {path.name} contains disallowed external/script href {val!r}")
+
+    if len(errors) > start_errs:
+        return None
+    return int(round(nums[2])), int(round(nums[3]))
+
+
 def validate_media(
     media: Any,
     ctx: str,
@@ -150,12 +222,16 @@ def validate_media(
         return
     if media.get("type") != "image":
         errors.append(f"{ctx}: media.type must be 'image'")
+    if "wide" in media and not isinstance(media.get("wide"), bool):
+        errors.append(f"{ctx}: media.wide must be a boolean when present")
     src = media.get("src")
     if not isinstance(src, str) or not src.startswith("./assets/diagrams/"):
         errors.append(f"{ctx}: media.src must start with './assets/diagrams/' (got {src!r})")
         return
-    if not src.endswith(".webp"):
-        errors.append(f"{ctx}: media.src must be a .webp file (got {src!r})")
+    is_webp = src.endswith(".webp")
+    is_svg = src.endswith(".svg")
+    if not (is_webp or is_svg):
+        errors.append(f"{ctx}: media.src must be a .webp or .svg file (got {src!r})")
     alt = media.get("alt")
     if not isinstance(alt, str) or not alt.strip():
         errors.append(f"{ctx}: media.alt must be a non-empty string")
@@ -172,13 +248,18 @@ def validate_media(
         return
 
     if src not in checked_assets:
-        try:
-            w, h = read_webp_dimensions(asset_path)
-            checked_assets[src] = (w, h)
-            if w > MAX_DIAGRAM_WIDTH:
-                errors.append(f"{ctx}: diagram {src} width {w}px exceeds max {MAX_DIAGRAM_WIDTH}px")
-        except ValueError as exc:
-            errors.append(f"{ctx}: {exc}")
+        if is_svg:
+            dims = validate_svg(asset_path, ctx, errors)
+            if dims is not None:
+                checked_assets[src] = dims
+        elif is_webp:
+            try:
+                w, h = read_webp_dimensions(asset_path)
+                checked_assets[src] = (w, h)
+                if w > MAX_DIAGRAM_WIDTH:
+                    errors.append(f"{ctx}: diagram {src} width {w}px exceeds max {MAX_DIAGRAM_WIDTH}px")
+            except ValueError as exc:
+                errors.append(f"{ctx}: {exc}")
 
 
 def validate_shard_data(
@@ -198,6 +279,15 @@ def validate_shard_data(
     subject = shard.get("subject")
     if subject not in VALID_SUBJECTS:
         errors.append(f"{file_label}: invalid subject {subject!r} (expected one of {sorted(VALID_SUBJECTS)})")
+    category = shard.get("category", "olympiad")
+    if category not in VALID_CATEGORIES:
+        errors.append(
+            f"{file_label}: invalid category {category!r} (expected one of {sorted(VALID_CATEGORIES)})"
+        )
+    if "categoryLabel" in shard and shard.get("categoryLabel") is not None:
+        cat_label = shard.get("categoryLabel")
+        if not isinstance(cat_label, str) or not cat_label.strip():
+            errors.append(f"{file_label}: 'categoryLabel' must be a non-empty string when present")
     for req_key in ("shardId", "gradeBand", "title"):
         val = shard.get(req_key)
         if not isinstance(val, str) or not val.strip():
@@ -226,8 +316,12 @@ def validate_shard_data(
             qctx = f"{file_label}({qid})"
 
         src_meta = q.get("source")
-        if not isinstance(src_meta, dict) or not src_meta.get("competition") or not src_meta.get("paper"):
-            errors.append(f"{qctx}: source must include 'competition' and 'paper'")
+        if not isinstance(src_meta, dict) or not isinstance(src_meta.get("paper"), str) or not src_meta.get("paper", "").strip():
+            errors.append(f"{qctx}: source must include non-empty 'paper'")
+        elif category == "olympiad" and (
+            not isinstance(src_meta.get("competition"), str) or not src_meta.get("competition", "").strip()
+        ):
+            errors.append(f"{qctx}: olympiad source must include non-empty 'competition'")
 
         if not isinstance(q.get("topics"), list) or not q["topics"]:
             errors.append(f"{qctx}: topics must be a non-empty list")
@@ -511,16 +605,28 @@ def merge_staging_files(merge_paths: list[Path]) -> None:
 def build_index(shard_records: list[tuple[Path, dict[str, Any]]]) -> dict[str, Any]:
     hasher = hashlib.sha256()
     subjects_summary: dict[str, dict[str, Any]] = {
-        s: {"questionCount": 0, "shardCount": 0, "gradeBands": [], "competitions": []}
+        s: {
+            "questionCount": 0,
+            "shardCount": 0,
+            "olympiadShardCount": 0,
+            "topicShardCount": 0,
+            "gradeBands": [],
+            "competitions": [],
+        }
         for s in sorted(VALID_SUBJECTS)
     }
     shards_list: list[dict[str, Any]] = []
     total_questions = 0
 
-    # Deterministic sort by subject, level, shardId
+    # Deterministic sort by subject, category, level, shardId
     ordered = sorted(
         shard_records,
-        key=lambda item: (item[1]["subject"], item[1]["level"], item[1]["shardId"]),
+        key=lambda item: (
+            item[1]["subject"],
+            CATEGORY_SORT_ORDER.get(item[1].get("category", "olympiad"), 0),
+            item[1]["level"],
+            item[1]["shardId"],
+        ),
     )
 
     for path, data in ordered:
@@ -532,7 +638,13 @@ def build_index(shard_records: list[tuple[Path, dict[str, Any]]]) -> dict[str, A
         q_count = len(questions)
         total_questions += q_count
 
-        competitions = sorted({q["source"]["competition"] for q in questions})
+        category = data.get("category", "olympiad")
+        category_label = data.get("categoryLabel") or DEFAULT_CATEGORY_LABELS.get(category, "Olimpiade")
+        if category == "topic":
+            competitions: list[str] = []
+        else:
+            competitions = sorted({q["source"]["competition"] for q in questions})
+
         topics = sorted({t for q in questions for t in q["topics"]})
         difficulties = sorted({q["difficulty"] for q in questions})
 
@@ -540,6 +652,10 @@ def build_index(shard_records: list[tuple[Path, dict[str, Any]]]) -> dict[str, A
         s_sum = subjects_summary[subj]
         s_sum["questionCount"] += q_count
         s_sum["shardCount"] += 1
+        if category == "topic":
+            s_sum["topicShardCount"] += 1
+        else:
+            s_sum["olympiadShardCount"] += 1
         if data["gradeBand"] not in s_sum["gradeBands"]:
             s_sum["gradeBands"].append(data["gradeBand"])
         for comp in competitions:
@@ -551,6 +667,8 @@ def build_index(shard_records: list[tuple[Path, dict[str, Any]]]) -> dict[str, A
                 "id": f"{subj}/{data['shardId']}",
                 "shardId": data["shardId"],
                 "subject": subj,
+                "category": category,
+                "categoryLabel": category_label,
                 "gradeBand": data["gradeBand"],
                 "level": data["level"],
                 "title": data["title"],

@@ -1,12 +1,22 @@
 import { ProgressStore } from "../../core/progress-store.js";
 import { AudioEngine } from "../../core/audio-engine.js";
 import { mountAudioMenu } from "../../core/audio-menu.js";
-import { loadCatalog, loadShard, buildMissionQueue, getQueryParams, syncShardUrl } from "../../core/data-loader.js";
-import { QuizSession, TimerPool, escapeHtml, computeSessionTimeLimitMs } from "../../core/quiz-engine.js";
+import {
+  loadCatalog,
+  loadShard,
+  buildMissionQueue,
+  getQueryParams,
+  getCategoryHash,
+  hasRawHash,
+  syncShardUrl,
+  syncCategoryHash
+} from "../../core/data-loader.js";
+import { QuizSession, TimerPool, escapeHtml, computeSessionTimeLimitMs, renderStageCrumb, renderDifficultyBadge } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
 import { mountResultDialog } from "../../core/result-dialog.js";
 import { mountSettingsDialog } from "../../core/settings-dialog.js";
 import { initPwaUpdater } from "../../core/pwa-updater.js";
+import { createMapFilterController, renderEmptyFilterState, gradeLabel } from "../../core/map-filters.js";
 
 const SUBJECT = "math";
 const BASE_TITLE = document.title;
@@ -21,6 +31,28 @@ let session = null;
 let navToken = 0;
 const fxTimers = new TimerPool();
 let bubbleTimerId = null;
+
+const mapFilters = createMapFilterController({
+  tabContainer: $("categoryTabs"),
+  gradeContainer: $("gradeFilters"),
+  compContainer: $("compFilters"),
+  onCategoryChange: (cat) => syncCategoryHash(cat, { replace: true }),
+  onChange: () => renderMap()
+});
+
+function syncMapCategoryFromHash({ normalizeUrl = true } = {}) {
+  const parsed = getCategoryHash();
+  const hasTopics = mapFilters.hasTopics();
+  const target = parsed === "topic" && hasTopics ? "topic" : "olympiad";
+  mapFilters.setActiveCategory(target, { silent: true });
+
+  if (!normalizeUrl) return;
+  if (hasTopics && (parsed === "topic" || parsed === "olympiad")) {
+    syncCategoryHash(target, { replace: true });
+  } else if (hasRawHash()) {
+    syncCategoryHash(hasTopics ? "olympiad" : "", { replace: true });
+  }
+}
 
 function clearStageFx() {
   fxTimers.clear();
@@ -73,25 +105,36 @@ function renderMap() {
   updateToolbarLabels();
 
   const grid = $("shardGrid");
-  grid.innerHTML = "";
-  mathShards.forEach((s) => {
+  const visibleShards = mapFilters.filter(mathShards);
+  if (visibleShards.length === 0 && mapFilters.isFiltered()) {
+    renderEmptyFilterState(grid, { onReset: () => mapFilters.reset() });
+    return;
+  }
+
+  const frag = document.createDocumentFragment();
+  visibleShards.forEach((s) => {
     const prog = store.getShardProgress(s.id);
     const safeStars = Math.max(0, Math.min(3, Number(prog.stars) || 0));
     const stars = "⭐".repeat(safeStars) + "☆".repeat(3 - safeStars);
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "shard-tile";
+    const isTopic = s.category === "topic";
+    const metaInfo = isTopic
+      ? `${s.questionCount} soal · ${gradeLabel(s.gradeBand)}`
+      : `${s.questionCount} soal · ${s.competitions.join(", ")}`;
     btn.innerHTML = `
       <strong>${escapeHtml(s.title)}</strong>
       <small>${escapeHtml(s.subtitle)}</small>
       <div class="meta-row">
-        <span>${s.questionCount} soal · ${s.competitions.join(", ")}</span>
+        <span>${escapeHtml(metaInfo)}</span>
         <span>${stars}</span>
       </div>
     `;
     btn.onclick = () => startShard(s, { historyMode: "push" });
-    grid.appendChild(btn);
+    frag.appendChild(btn);
   });
+  grid.replaceChildren(frag);
 }
 
 function renderDots(index, total, results) {
@@ -178,7 +221,7 @@ function renderTimerHud(formatted = "", urgent = false, visible = false, paused 
   }
 }
 
-function returnToMap({ historyMode = "push" } = {}) {
+function returnToMap({ historyMode = "push", category = "olympiad", hash = "" } = {}) {
   navToken += 1;
   clearStageFx();
   resultModal.close();
@@ -187,11 +230,15 @@ function returnToMap({ historyMode = "push" } = {}) {
   currentShardMeta = null;
   renderTimerHud("", false, false);
   document.title = BASE_TITLE;
+  const targetCat = category === "topic" && mapFilters.hasTopics() ? "topic" : "olympiad";
+  const targetHash = mapFilters.hasTopics() && (hash === "#topic" || hash === "#olympiad") ? hash : "";
+  mapFilters.setActiveCategory(targetCat, { silent: true });
   if (historyMode === "push") {
-    syncShardUrl(null, { replace: false });
+    syncShardUrl(null, { replace: false, hash: targetHash });
   } else if (historyMode === "replace") {
-    syncShardUrl(null, { replace: true });
+    syncShardUrl(null, { replace: true, hash: targetHash });
   }
+  mapFilters.render();
   renderMap();
   showScreen("mapScreen");
 }
@@ -209,9 +256,9 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   }
 
   if (historyMode === "push") {
-    syncShardUrl(shardMeta.shardId, { replace: false });
+    syncShardUrl(shardMeta.shardId, { replace: false, hash: "" });
   } else if (historyMode === "replace") {
-    syncShardUrl(shardMeta.shardId, { replace: true });
+    syncShardUrl(shardMeta.shardId, { replace: true, hash: "" });
   }
 
   let data;
@@ -220,7 +267,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   } catch (err) {
     if (token !== navToken) return;
     currentShardMeta = null;
-    syncShardUrl(null, { replace: true });
+    syncShardUrl(null, { replace: true, hash: "" });
     renderMap();
     showScreen("mapScreen");
     showMapError(`Gagal memuat paket soal: ${err?.message || "Periksa koneksi internet."}`);
@@ -237,13 +284,15 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   });
   if (queue.length === 0) {
     currentShardMeta = null;
-    syncShardUrl(null, { replace: true });
+    syncShardUrl(null, { replace: true, hash: "" });
     renderMap();
     showScreen("mapScreen");
     showMapError("Paket soal ini belum memiliki pertanyaan yang dapat dimainkan.");
     return;
   }
 
+  const shardCategory = shardMeta.category === "topic" ? "topic" : "olympiad";
+  mapFilters.setActiveCategory(shardCategory, { silent: true });
   document.title = `${shardMeta.title} — ${BASE_TITLE}`;
   const maxHearts = settings.maxHearts;
   const practiceMode = maxHearts === 0;
@@ -254,7 +303,20 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
   renderTimerHud("", false, timeLimitMs > 0);
 
-  $("stageCrumb").innerHTML = `<span class="crumb-subj">Roket Matematika</span><span class="crumb-sep">/</span><span>${escapeHtml(shardMeta.title)}</span>`;
+  renderStageCrumb($("stageCrumb"), {
+    subjectLabel: "Roket Matematika",
+    category: shardCategory,
+    categoryLabel: shardMeta.categoryLabel || (shardCategory === "topic" ? "Topik" : "Olimpiade"),
+    shardTitle: shardMeta.title,
+    onSubjectClick: () => returnToMap({ historyMode: "push", category: "olympiad", hash: "" }),
+    onCategoryClick: () =>
+      returnToMap({
+        historyMode: "push",
+        category: shardCategory,
+        hash: mapFilters.hasTopics() ? `#${shardCategory}` : ""
+      })
+  });
+  renderDifficultyBadge($("diffBadge"), queue[0]?.difficulty);
   $("playerHud").textContent = player.avatar;
   $("heroName").textContent = `${player.avatar} ${player.name}`;
   $("hpFill").style.width = "100%";
@@ -284,7 +346,8 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
       hintBtn: $("hintBtn")
     },
     callbacks: {
-      onQuestionLoad({ index, total, score, hearts, previousCorrect, streak }) {
+      onQuestionLoad({ question, index, total, score, hearts, previousCorrect, streak }) {
+        renderDifficultyBadge($("diffBadge"), question?.difficulty);
         renderDots(index, total, session.results);
         renderHearts(hearts, maxHearts, practiceMode);
         $("scoreHud").textContent = `Skor ${score}`;
@@ -394,21 +457,37 @@ window.addEventListener("popstate", () => {
   if (match) {
     startShard(match, { historyMode: "none" });
   } else {
-    returnToMap({ historyMode: "none" });
+    syncMapCategoryFromHash({ normalizeUrl: true });
+    returnToMap({
+      historyMode: "none",
+      category: mapFilters.getActiveCategory()
+    });
   }
+});
+
+window.addEventListener("hashchange", () => {
+  if (currentShardMeta) return;
+  syncMapCategoryFromHash({ normalizeUrl: true });
+  mapFilters.render();
+  renderMap();
 });
 
 async function boot() {
   try {
     const catalog = await loadCatalog("../../");
     mathShards = catalog.shards.filter((s) => s.subject === SUBJECT);
-    renderMap();
+    mapFilters.setShards(mathShards);
 
     const { shard } = getQueryParams();
     const match = shard ? mathShards.find((s) => s.shardId === shard) : null;
     if (match) {
+      mapFilters.render();
+      renderMap();
       startShard(match, { historyMode: "replace" });
     } else {
+      syncMapCategoryFromHash({ normalizeUrl: true });
+      mapFilters.render();
+      renderMap();
       syncShardUrl(null, { replace: true });
     }
   } catch (err) {

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" width="360" height="112" role="img">
+<text x="180" y="24" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#1e293b">Buku Cerita Sinta (30 halaman)</text>
+<rect x="24" y="44" width="312" height="44" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2.5"/>
+<rect x="24" y="44" width="132" height="44" rx="10" fill="#4ade80" stroke="#16a34a" stroke-width="2"/>
+<text x="90" y="66" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#14532d">Dibaca: 12</text>
+<text x="242" y="66" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#b45309">Sisa: ?</text>
+</svg>

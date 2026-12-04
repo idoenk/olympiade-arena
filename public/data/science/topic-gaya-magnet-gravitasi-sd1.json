@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-gaya-magnet-gravitasi-sd1",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Gaya, Magnet & Gravitasi (SD Kelas 1)",
+  "subtitle": "Pengaruh gaya pada gerak & bentuk, gravitasi, gaya gesek, kutub magnet & daya apung",
+  "questions": [
+    {
+      "id": "sci-topic-sd1-force-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "forces",
+        "movement"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kiper menangkap bola yang meluncur kencang ke arah gawang. Gaya yang dilakukan kiper membuat bola yang bergerak menjadi...",
+        "ttsText": "Kiper menangkap bola yang meluncur kencang ke arah gawang. Gaya yang dilakukan kiper membuat bola yang bergerak menjadi bagaimana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q01.svg",
+          "alt": "Kiper menangkap bola sepak yang datang kencang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Makin cepat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Berhenti diam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berubah jadi kotak",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Terbang ke bulan",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bola yang tadinya meluncur cepat kini tertahan di tangan kiper.",
+      "explanation": "Gaya dapat menghentikan benda yang sedang bergerak, seperti kiper yang menangkap bola."
+    },
+    {
+      "id": "sci-topic-sd1-force-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "forces",
+        "properties"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita menekan dan membentuk plastisin (lilin mainan) menjadi bentuk gajah, gaya tangan kita dapat mengubah...",
+        "ttsText": "Saat kita menekan dan membentuk plastisin atau lilin mainan menjadi bentuk gajah, gaya tangan kita dapat mengubah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q02.svg",
+          "alt": "Gumpalan plastisin bulat diubah menjadi bentuk gajah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bentuk benda",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Warna benda",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Suhu benda",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Berat bumi",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Plastisin yang tadinya bulat berubah menjadi bentuk gajah.",
+      "explanation": "Gaya tekan pada benda lunak seperti plastisin dapat mengubah bentuk benda."
+    },
+    {
+      "id": "sci-topic-sd1-force-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "forces",
+        "movement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pemain bulu tangkis memukul kok yang datang ke arahnya sehingga kok berbalik arah ke lawan. Gaya pukulan tersebut mengubah...",
+        "ttsText": "Pemain bulu tangkis memukul kok yang datang ke arahnya sehingga kok berbalik arah ke lawan. Gaya pukulan tersebut mengubah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q03.svg",
+          "alt": "Raket memukul kok sehingga memantul berbalik arah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bahan kok",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jumlah bulu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Arah gerak benda",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Warna raket",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kok yang tadinya datang ke kiri kini meluncur balik ke kanan.",
+      "explanation": "Gaya pukulan raket dapat mengubah arah gerak benda yang datang."
+    },
+    {
+      "id": "sci-topic-sd1-force-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "gravity",
+        "forces"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gaya tak terlihat dari Bumi yang selalu menarik semua benda jatuh ke bawah disebut gaya...",
+        "ttsText": "Gaya tak terlihat dari Bumi yang selalu menarik semua benda jatuh ke bawah disebut gaya apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q04.svg",
+          "alt": "Apel jatuh dari pohon menuju permukaan tanah dengan panah ke bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Magnet",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gesek",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Listrik",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gravitasi",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gaya tarik Bumi ini membuat kita tetap berpijak di tanah.",
+      "explanation": "Gaya gravitasi Bumi selalu menarik semua benda ke arah bawah menuju permukaan Bumi."
+    },
+    {
+      "id": "sci-topic-sd1-force-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "gravity",
+        "space"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa astronaut yang berada jauh di luar angkasa bisa melayang-layang di dalam pesawatnya?",
+        "ttsText": "Mengapa astronaut yang berada jauh di luar angkasa bisa melayang-layang di dalam pesawatnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q05.svg",
+          "alt": "Astronaut tersenyum melayang di dalam kabin pesawat luar angkasa"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena gaya gravitasi di sana sangat kecil",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena sepatu mereka punya sayap",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena ada angin kencang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena tubuh mereka terbuat dari kertas",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di Bumi kita tertarik kuat ke bawah oleh gravitasi; bagaimana di luar angkasa?",
+      "explanation": "Di luar angkasa, gaya gravitasi sangat kecil sehingga tubuh astronaut dapat melayang."
+    },
+    {
+      "id": "sci-topic-sd1-force-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "gravity",
+        "movement",
+        "fair-test"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah bola menggelinding turun di papan miring. Semakin CURAM (tinggi) papan miringnya, bagaimana kecepatan bola saat meluncur?",
+        "ttsText": "Sebuah bola menggelinding turun di papan miring. Semakin curam atau tinggi papan miringnya, bagaimana kecepatan bola saat meluncur?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q06.svg",
+          "alt": "Perbandingan Papan A landai dan Papan B curam dengan bola di atasnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Semakin pelan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Semakin cepat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berhenti di tengah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Naik kembali ke atas",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangkan saat kamu meluncur di perosotan yang sangat tinggi dan curam.",
+      "explanation": "Semakin curam papan miring, tarikan gravitasi membuat bola menggelinding semakin cepat."
+    },
+    {
+      "id": "sci-topic-sd1-force-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "forces",
+        "push-pull"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua anak mendorong meja ke arah yang SAMA secara bersama-sama. Dibandingkan didorong satu anak saja, meja akan terasa...",
+        "ttsText": "Dua anak mendorong meja ke arah yang sama secara bersama-sama. Dibandingkan didorong satu anak saja, meja akan terasa bagaimana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q07.svg",
+          "alt": "Dua anak mendorong satu meja bersama-sama ke arah kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Makin berat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tidak bisa bergerak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lebih ringan dan mudah bergerak",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mundur ke belakang",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gaya dorong dari dua orang yang searah saling menambah kekuatan.",
+      "explanation": "Gaya yang bekerja ke arah sama akan saling memperkuat, sehingga meja lebih mudah bergerak."
+    },
+    {
+      "id": "sci-topic-sd1-force-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "gravity",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika selembar kertas diremas menjadi bola padat, lalu dijatuhkan bersamaan dengan selembar kertas datar dari tinggi yang sama, mana yang sampai ke lantai duluan?",
+        "ttsText": "Jika selembar kertas diremas menjadi bola padat, lalu dijatuhkan bersamaan dengan selembar kertas datar dari tinggi yang sama, mana yang sampai ke lantai duluan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q08.svg",
+          "alt": "Bola kertas remas dibandingkan lembar kertas datar dijatuhkan dari ketinggian sama"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kertas datar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tidak ada yang jatuh",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Keduanya melayang terus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bola kertas remas (lebih sedikit tertahan udara)",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kertas datar lebar tertahan oleh hambatan udara sehingga melayang pelan.",
+      "explanation": "Bola kertas remas lebih ringkas sehingga lebih sedikit tertahan udara dan jatuh lebih cepat ke lantai."
+    },
+    {
+      "id": "sci-topic-sd1-force-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "friction",
+        "fair-test"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mobil mainan diluncurkan dengan dorongan sama kuat di 3 lintasan: lantai keramik licin, papan kayu, dan karpet berbulu tebal. Di lintasan mana mobil meluncur PALING JAUH?",
+        "ttsText": "Mobil mainan diluncurkan dengan dorongan sama kuat di tiga lintasan: lantai keramik licin, papan kayu, dan karpet berbulu tebal. Di lintasan mana mobil meluncur paling jauh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q09.svg",
+          "alt": "Tiga jalur sejajar: keramik licin, papan kayu, dan karpet berbulu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lantai keramik licin",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karpet berbulu tebal",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Di atas pasir",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Di rumput tinggi",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Permukaan yang paling halus dan licin memberi hambatan paling kecil.",
+      "explanation": "Lantai keramik licin memiliki gaya gesek paling kecil sehingga mobil mainan meluncur paling jauh."
+    },
+    {
+      "id": "sci-topic-sd1-force-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "friction",
+        "forces"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa mobil mainan cepat berhenti saat meluncur di atas karpet berbulu tebal?",
+        "ttsText": "Mengapa mobil mainan cepat berhenti saat meluncur di atas karpet berbulu tebal?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q10.svg",
+          "alt": "Roda mobil mainan di atas karpet bergerigi kasar dengan panah hambatan berlawanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena tidak ada gravitasi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena gaya geseknya besar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena rodanya hilang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena karpetnya licin",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Permukaan kasar menahan putaran roda dengan arah berlawanan.",
+      "explanation": "Karpet berbulu kasar menghasilkan gaya gesek yang besar sehingga cepat memperlambat laju mobil."
+    },
+    {
+      "id": "sci-topic-sd1-force-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "friction",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa alas sepatu olahraga dan ban mobil dibuat beralur kasar (tidak polos licin)?",
+        "ttsText": "Mengapa alas sepatu olahraga dan ban mobil dibuat beralur kasar, tidak polos licin?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q11.svg",
+          "alt": "Tapak bawah sepatu olahraga tampak dekat memperlihatkan pola alur kasar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar terlihat berat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Agar cepat rusak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Memperbesar gaya gesek agar tidak mudah terpeleset",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Agar bisa terbang",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pola alur membantu sepatu mencengkeram lantai dengan lebih mantap.",
+      "explanation": "Alur kasar memperbesar gaya gesek dengan tanah agar kita tidak mudah terpeleset saat berlari."
+    },
+    {
+      "id": "sci-topic-sd1-force-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "friction",
+        "heat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita menggosok-gosokkan kedua telapak tangan dengan cepat di hari dingin, telapak tangan terasa hangat. Gaya apa yang menghasilkan panas itu?",
+        "ttsText": "Saat kita menggosok-gosokkan kedua telapak tangan dengan cepat di hari dingin, telapak tangan terasa hangat. Gaya apa yang menghasilkan panas itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q12.svg",
+          "alt": "Dua telapak tangan saling menggosok dengan garis panas kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gaya gravitasi",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gaya magnet",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gaya pegas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gaya gesek",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dua permukaan kulit yang saling bergesekan menghasilkan energi panas.",
+      "explanation": "Gaya gesek antara kedua telapak tangan menghasilkan panas sehingga tangan terasa hangat."
+    },
+    {
+      "id": "sci-topic-sd1-force-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "friction",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagian sepeda manakah yang memanfaatkan gaya gesek untuk memperlambat dan menghentikan laju sepeda?",
+        "ttsText": "Bagian sepeda manakah yang memanfaatkan gaya gesek untuk memperlambat dan menghentikan laju sepeda?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q13.svg",
+          "alt": "Roda sepeda dengan panah merah menunjuk ke kampas rem"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rem sepeda",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bel sepeda",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lampu sepeda",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Keranjang depan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagian ini menjepit roda sepeda saat tuas di setang ditekan.",
+      "explanation": "Rem sepeda menjepit roda sehingga menimbulkan gaya gesek untuk menghentikan sepeda."
+    },
+    {
+      "id": "sci-topic-sd1-force-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "friction",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa lantai kamar mandi yang basah oleh air sabun sangat berbahaya dan mudah membuat kita jatuh?",
+        "ttsText": "Mengapa lantai kamar mandi yang basah oleh air sabun sangat berbahaya dan mudah membuat kita jatuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q14.svg",
+          "alt": "Lantai ubin biru basah berbusa dengan tanda peringatan licin"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gaya geseknya jadi sangat besar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gaya geseknya jadi sangat kecil (terlalu licin)",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Air sabun menarik kaki seperti magnet",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Lantai berubah jadi empuk",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Air sabun membuat permukaan ubin sangat licin sehingga kaki kehilangan cengkeraman.",
+      "explanation": "Air sabun memperkecil gaya gesek antara kaki dan lantai sehingga lantai sangat licin dan rawan terpeleset."
+    },
+    {
+      "id": "sci-topic-sd1-force-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Magnet batang memiliki dua ujung dengan daya tarik paling kuat. Kedua ujung itu disebut...",
+        "ttsText": "Magnet batang memiliki dua ujung dengan daya tarik paling kuat. Kedua ujung itu disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q15.svg",
+          "alt": "Magnet batang merah biru dengan label huruf U dan S di kedua ujung"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sisi dan sudut",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Atas dan bawah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kutub Utara dan Kutub Selatan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kepala dan ekor",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat huruf U dan S pada kedua ujung magnet batang di gambar.",
+      "explanation": "Kedua ujung magnet disebut Kutub Utara (U) dan Kutub Selatan (S)."
+    },
+    {
+      "id": "sci-topic-sd1-force-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa yang terjadi jika Kutub Utara (U) magnet didekatkan dengan Kutub Utara (U) magnet lainnya?",
+        "ttsText": "Apa yang terjadi jika Kutub Utara magnet didekatkan dengan Kutub Utara magnet lainnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q16.svg",
+          "alt": "Dua magnet batang berhadapan dengan ujung sama-sama Kutub Utara"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menempel sangat erat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Meleleh bersama",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berubah jadi kayu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Saling tolak-menolak",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dua kutub magnet yang senama (sama jenisnya) tidak mau saling menempel.",
+      "explanation": "Kutub magnet yang senama (Utara dengan Utara) akan saling tolak-menolak."
+    },
+    {
+      "id": "sci-topic-sd1-force-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apa yang terjadi jika Kutub Utara (U) didekatkan dengan Kutub Selatan (S)?",
+        "ttsText": "Apa yang terjadi jika Kutub Utara didekatkan dengan Kutub Selatan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q17.svg",
+          "alt": "Dua magnet batang berhadapan dengan ujung Utara bertemu ujung Selatan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Saling tarik-menarik dan menempel",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Saling menjauh",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tidak terjadi apa-apa",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Magnet jadi rusak",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dua kutub magnet yang berbeda jenis selalu saling mendekat.",
+      "explanation": "Kutub magnet yang berbeda jenis (Utara dan Selatan) akan saling tarik-menarik dan menempel."
+    },
+    {
+      "id": "sci-topic-sd1-force-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di atas selembar kertas tipis diletakkan klip kertas besi, lalu di bawah kertas digerakkan sebuah magnet. Apa yang terjadi pada klip besi di atas kertas?",
+        "ttsText": "Di atas selembar kertas tipis diletakkan klip kertas besi, lalu di bawah kertas digerakkan sebuah magnet. Apa yang terjadi pada klip besi di atas kertas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q18.svg",
+          "alt": "Kertas tipis di tengah dengan klip besi di atas dan magnet digeser di bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Klip diam saja",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Klip ikut bergerak karena gaya magnet menembus kertas tipis",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kertas ikut menempel kuat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Klip melompat menjauh",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gaya magnet bisa menembus benda tipis seperti kertas atau kaca.",
+      "explanation": "Gaya magnet dapat menembus kertas tipis sehingga klip besi ikut bergerak mengikuti magnet."
+    },
+    {
+      "id": "sci-topic-sd1-force-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Penjepit kertas besi jatuh ke dasar gelas berisi air. Tanpa membasahi tangan, alat apa yang paling mudah digunakan untuk mengangkatnya dari luar gelas?",
+        "ttsText": "Penjepit kertas besi jatuh ke dasar gelas berisi air. Tanpa membasahi tangan, alat apa yang paling mudah digunakan untuk mengangkatnya dari luar gelas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q19.svg",
+          "alt": "Gelas bening berisi air dengan klip besi di dasar dan tanda tanya di sisi luar gelas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-ruler.svg",
+            "alt": "Penggaris kayu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-straw.svg",
+            "alt": "Sedotan plastik"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-magnet.svg",
+            "alt": "Magnet"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-eraser.svg",
+            "alt": "Penghapus karet"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Alat ini bisa menarik klip besi menembus dinding gelas kaca.",
+      "explanation": "Magnet dapat menarik penjepit kertas besi menembus kaca dan air tanpa membasahi tangan."
+    },
+    {
+      "id": "sci-topic-sd1-force-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism",
+        "materials"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah kelompok benda berikut yang SEMUANYA dapat ditarik oleh magnet?",
+        "ttsText": "Manakah kelompok benda berikut yang semuanya dapat ditarik oleh magnet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kaca, plastik, kayu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kertas, kain, karet",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Paku besi, pensil, batu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Paku besi, jarum baja, penjepit kertas besi",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pastikan tidak ada kayu, batu, plastik, atau kertas di kelompok pilihanmu.",
+      "explanation": "Paku besi, jarum baja, dan penjepit kertas besi semuanya terbuat dari logam besi/baja yang ditarik magnet."
+    },
+    {
+      "id": "sci-topic-sd1-force-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah di rumah yang memanfaatkan magnet agar pintunya bisa menutup rapat dengan sendiri?",
+        "ttsText": "Benda manakah di rumah yang memanfaatkan magnet agar pintunya bisa menutup rapat dengan sendiri?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q21.svg",
+          "alt": "Siluet rumah dengan ikon magnet di sampingnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-fridge.svg",
+            "alt": "Pintu kulkas"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/shared/opt-pillow.svg",
+            "alt": "Bantal tidur"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-glass.svg",
+            "alt": "Gelas minum"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-broom.svg",
+            "alt": "Sapu lantai"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pintu alat penyimpan makanan dingin ini punya karet bermagnet di tepinya.",
+      "explanation": "Pintu kulkas dilengkapi strip magnet agar tertutup rapat dan udara dingin tidak keluar."
+    },
+    {
+      "id": "sci-topic-sd1-force-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "floating-sinking",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bola plastisin padat tenggelam saat dimasukkan ke air. Agar plastisin yang SAMA itu bisa MENGAPUNG, bagaimana bentuknya harus diubah?",
+        "ttsText": "Bola plastisin padat tenggelam saat dimasukkan ke air. Agar plastisin yang sama itu bisa mengapung, bagaimana bentuknya harus diubah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q22.svg",
+          "alt": "Bola plastisin tenggelam di kiri diubah bentuknya agar mengapung di kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-clay-cube.svg",
+            "alt": "Bentuk kubus padat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-clay-boat.svg",
+            "alt": "Bentuk perahu atau mangkuk cekung"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-clay-stick.svg",
+            "alt": "Bentuk tongkat padat"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/opt-clay-ball.svg",
+            "alt": "Bentuk bola lebih kecil"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bentuk cekung seperti mangkuk atau perahu dapat menampung ruang udara.",
+      "explanation": "Mengubah plastisin menjadi bentuk perahu cekung menciptakan ruang udara sehingga mampu mengapung."
+    },
+    {
+      "id": "sci-topic-sd1-force-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "floating-sinking",
+        "vehicles"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa kapal laut besar yang terbuat dari besi berat bisa mengapung dan tidak tenggelam di lautan?",
+        "ttsText": "Mengapa kapal laut besar yang terbuat dari besi berat bisa mengapung dan tidak tenggelam di lautan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q23.svg",
+          "alt": "Penampang kapal laut besar memperlihatkan ruang rongga udara besar di lambung"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Karena air laut itu beku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Karena kapal terbuat dari spons",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Karena bentuk lambung kapal berongga dan berisi banyak udara",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Karena tidak ada gravitasi di laut",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bagian dalam lambung kapal yang luas dan terisi udara pada gambar.",
+      "explanation": "Lambung kapal dibuat berongga besar berisi banyak udara sehingga gaya apung air mampu menopangnya."
+    },
+    {
+      "id": "sci-topic-sd1-force-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "floating-sinking",
+        "fair-test"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah botol plastik kosong yang ditutup rapat akan mengapung di air. Apa yang terjadi jika botol itu diisi penuh dengan pasir dan batu lalu ditutup?",
+        "ttsText": "Sebuah botol plastik kosong yang ditutup rapat akan mengapung di air. Apa yang terjadi jika botol itu diisi penuh dengan pasir dan batu lalu ditutup?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q24.svg",
+          "alt": "Botol plastik penuh pasir dan batu dimasukkan ke akuarium air"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Terbang ke udara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tetap mengapung tinggi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Meleleh di air",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tenggelam ke dasar karena menjadi jauh lebih berat",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Udara di dalam botol kini digantikan oleh pasir dan batu yang padat dan berat.",
+      "explanation": "Karena terisi penuh pasir dan batu, botol menjadi jauh lebih berat sehingga tenggelam ke dasar."
+    },
+    {
+      "id": "sci-topic-sd1-force-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Gaya, Magnet & Gravitasi (SD Kelas 1)"
+      },
+      "topics": [
+        "magnetism",
+        "tools"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kompas yang digunakan penjelajah untuk menunjukkan arah Utara dan Selatan bekerja dengan memanfaatkan sifat...",
+        "ttsText": "Kompas yang digunakan penjelajah untuk menunjukkan arah Utara dan Selatan bekerja dengan memanfaatkan sifat apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-gaya-magnet-gravitasi-sd1/q25.svg",
+          "alt": "Kompas bulat dengan jarum merah menunjuk huruf Utara"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Magnet (jarum kompas adalah magnet kecil)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cahaya senter",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bunyi angin",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Uap air",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum kompas selalu tertarik menunjuk ke kutub Utara dan Selatan Bumi.",
+      "explanation": "Jarum kompas adalah magnet kecil yang bebas berputar mengikuti medan magnet Bumi."
+    }
+  ]
+}

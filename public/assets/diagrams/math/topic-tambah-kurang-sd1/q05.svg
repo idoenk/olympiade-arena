@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 116" width="460" height="116" role="img">
+<line x1="24" y1="76" x2="436" y2="76" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="24.0" y1="70" x2="24.0" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="24.0" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">0</text>
+<line x1="44.6" y1="70" x2="44.6" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="65.2" y1="70" x2="65.2" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="65.2" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">2</text>
+<line x1="85.8" y1="70" x2="85.8" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="106.4" y1="70" x2="106.4" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="106.4" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">4</text>
+<line x1="127.0" y1="70" x2="127.0" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="147.6" y1="70" x2="147.6" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="147.60000000000002" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">6</text>
+<line x1="168.2" y1="70" x2="168.2" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="168.20000000000002" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">7</text>
+<line x1="188.8" y1="70" x2="188.8" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="188.8" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">8</text>
+<line x1="209.4" y1="70" x2="209.4" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="230.0" y1="70" x2="230.0" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="230.0" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">10</text>
+<line x1="250.6" y1="70" x2="250.6" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="271.2" y1="70" x2="271.2" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="271.20000000000005" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">12</text>
+<line x1="291.8" y1="70" x2="291.8" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="312.4" y1="70" x2="312.4" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="312.40000000000003" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">14</text>
+<line x1="333.0" y1="70" x2="333.0" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="353.6" y1="70" x2="353.6" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="353.6" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">16</text>
+<line x1="374.2" y1="70" x2="374.2" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="394.8" y1="70" x2="394.8" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="394.8" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">18</text>
+<line x1="415.4" y1="70" x2="415.4" y2="82" stroke="#334155" stroke-width="2"/>
+<line x1="436.0" y1="70" x2="436.0" y2="82" stroke="#334155" stroke-width="2"/>
+<text x="436.0" y="94" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#334155">20</text>
+<circle cx="353.6" cy="76" r="5" fill="#dc2626"/>
+<path d="M353.6 72 Q260.9 7.1 168.2 70" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="5 3"/>
+<polygon points="168.2,72 163.2,62 173.2,62" fill="#dc2626"/>
+<rect x="234.90000000000003" y="-2.8900000000000006" width="52" height="22" rx="11.0" fill="#fef3c7" stroke="#dc2626" stroke-width="2"/>
+<text x="260.90000000000003" y="9.11" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#1e293b">− 9</text>
+</svg>

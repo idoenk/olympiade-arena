@@ -67,6 +67,34 @@
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 14px;
       width: 100%;
+      --oa-empty-bg: rgba(15, 41, 51, 0.56);
+      --oa-empty-border: rgba(255, 255, 255, 0.48);
+      --oa-empty-text: #fffbeb;
+    }
+
+    .oa-cat-tabs {
+      --oa-tabs-bg: rgba(15, 41, 51, 0.52);
+      --oa-tabs-border: rgba(255, 255, 255, 0.42);
+      --oa-tab-text: #fffbeb;
+      --oa-tab-active-bg: #fde047;
+      --oa-tab-active-text: #0f2933;
+      --oa-tab-active-shadow: #ca8a04;
+    }
+
+    .oa-map-filters {
+      --oa-filter-label: #fffbeb;
+    }
+
+    .oa-map-filters .oa-filter-label {
+      text-shadow: 0 1px 2px rgba(15, 41, 51, 0.45);
+    }
+
+    .oa-map-filters .oa-gh.active,
+    .oa-map-filters .oa-gh[aria-pressed="true"] {
+      background: #fde047;
+      color: #0f2933;
+      border-color: transparent;
+      box-shadow: 0 3px 0 #ca8a04;
     }
 
     .shard-tile {
@@ -131,13 +159,27 @@
       box-shadow: 0 6px 16px rgba(15, 75, 80, 0.2);
     }
 
+    .stage-crumb-bar {
+      width: 100%;
+      max-width: 780px;
+      --oa-diff1-bg: rgba(15, 41, 51, 0.72);
+      --oa-diff1-border: #86efac;
+      --oa-diff1-text: #dcfce7;
+      --oa-diff2-bg: rgba(15, 41, 51, 0.72);
+      --oa-diff2-border: #fde047;
+      --oa-diff2-text: #fef3c7;
+      --oa-diff3-bg: rgba(15, 41, 51, 0.72);
+      --oa-diff3-border: #fda4af;
+      --oa-diff3-text: #ffe4e6;
+    }
+
     .stage-crumb {
       color: #ffffff;
       background: rgba(15, 41, 51, 0.5);
       padding: 4px 12px;
-      border-radius: 999px;
-      width: fit-content;
+      border-radius: 16px;
       text-shadow: 0 1px 2px rgba(15, 41, 51, 0.45);
+      --oa-crumb-cat: #7dd3fc;
     }
 
     .stage-crumb .crumb-subj {
@@ -249,6 +291,15 @@
       </div>
       <h1>🌴 English Island Quest</h1>
       <p id="mapPlayerInfo" style="margin:0;color:#fffbeb;font-weight:800;text-align:center"></p>
+      <div class="oa-cat-tabs" id="categoryTabs" role="tablist" aria-label="Kategori Paket Soal" hidden></div>
+      <div class="oa-map-filters" role="group" aria-label="Filter Jenjang dan Sumber">
+        <div class="oa-filter-group" id="gradeFilters">
+          <span class="oa-filter-label">Jenjang:</span>
+        </div>
+        <div class="oa-filter-group" id="compFilters">
+          <span class="oa-filter-label">Sumber:</span>
+        </div>
+      </div>
       <div class="shard-grid" id="shardGrid">
         <p style="color:#fffbeb;font-weight:800">Memuat paket soal Bahasa Inggris...</p>
       </div>
@@ -267,7 +318,10 @@
         </div>
       </div>
 
-      <div class="stage-crumb" id="stageCrumb"></div>
+      <div class="stage-crumb-bar">
+        <div class="stage-crumb" id="stageCrumb"></div>
+        <span class="oa-diff-badge" id="diffBadge" hidden></span>
+      </div>
 
       <div class="trail-card">
         <div class="trail-head">

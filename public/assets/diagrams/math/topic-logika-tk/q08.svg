@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 122" width="320" height="122" role="img">
+<rect x="20" y="16" width="280" height="92" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<text x="160" y="34" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#991b1b">KOTAK MERAH</text>
+<g transform="translate(105,76) scale(0.9)"><path d="M0 -18 C-14 -22,-24 -8,-20 8 C-17 20,-7 24,0 20 C7 24,17 20,20 8 C24 -8,14 -22,0 -18 Z" fill="#ef4444" stroke="#991b1b" stroke-width="2.2"/><ellipse cx="-7" cy="-6" rx="4" ry="7" fill="#fca5a5" opacity="0.65" transform="rotate(-20 -7 -6)"/><path d="M0 -18 Q2 -28,6 -30" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M2 -24 Q14 -30,14 -20 Q6 -18,2 -24 Z" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/></g>
+<g transform="translate(205,76) scale(1.1)"><path d="M0 -14 C16 -14,18 4,0 20 C-18 4,-16 -14,0 -14 Z" fill="#f43f5e" stroke="#9f1239" stroke-width="2"/><path d="M-10 -14 L0 -20 L10 -14 L4 -10 L-4 -10 Z" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/><circle cx="-5" cy="-2" r="1.5" fill="#fde047"/><circle cx="5" cy="-2" r="1.5" fill="#fde047"/><circle cx="0" cy="6" r="1.5" fill="#fde047"/><circle cx="-4" cy="11" r="1.5" fill="#fde047"/><circle cx="4" cy="11" r="1.5" fill="#fde047"/></g>
+</svg>

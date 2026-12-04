@@ -378,6 +378,15 @@
       </div>
       <h1>🚀 Roket Matematika</h1>
       <p id="mapPlayerInfo" style="margin:0;color:#dcd4ff;font-weight:700;text-align:center"></p>
+      <div class="oa-cat-tabs" id="categoryTabs" role="tablist" aria-label="Kategori Paket Soal" hidden></div>
+      <div class="oa-map-filters" role="group" aria-label="Filter Jenjang dan Sumber">
+        <div class="oa-filter-group" id="gradeFilters">
+          <span class="oa-filter-label">Jenjang:</span>
+        </div>
+        <div class="oa-filter-group" id="compFilters">
+          <span class="oa-filter-label">Sumber:</span>
+        </div>
+      </div>
       <div class="shard-grid" id="shardGrid">
         <p>Memuat paket soal Matematika...</p>
       </div>
@@ -437,7 +446,10 @@
     </div>
 
     <div id="panel">
-      <div class="stage-crumb" id="stageCrumb"></div>
+      <div class="stage-crumb-bar">
+        <div class="stage-crumb" id="stageCrumb"></div>
+        <span class="oa-diff-badge" id="diffBadge" hidden></span>
+      </div>
       <div class="step-bar" id="dotsBar" aria-label="Progres soal"></div>
       <div class="hud">
         <span class="hearts" id="heartsHud" aria-label="Nyawa"></span>

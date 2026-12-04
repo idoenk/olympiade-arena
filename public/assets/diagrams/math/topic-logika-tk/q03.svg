@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 96" width="430" height="96" role="img">
+<polygon points="32.0,26.0 37.8,40.0 52.9,41.2 41.4,51.1 44.9,65.8 32.0,57.9 19.1,65.8 22.6,51.1 11.1,41.2 26.2,40.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="80.0,37.0 82.9,44.0 90.5,44.6 84.7,49.5 86.5,56.9 80.0,53.0 73.5,56.9 75.3,49.5 69.5,44.6 77.1,44.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="128.0,37.0 130.9,44.0 138.5,44.6 132.7,49.5 134.5,56.9 128.0,53.0 121.5,56.9 123.3,49.5 117.5,44.6 125.1,44.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="176.0,26.0 181.8,40.0 196.9,41.2 185.4,51.1 188.9,65.8 176.0,57.9 163.1,65.8 166.6,51.1 155.1,41.2 170.2,40.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="224.0,37.0 226.9,44.0 234.5,44.6 228.7,49.5 230.5,56.9 224.0,53.0 217.5,56.9 219.3,49.5 213.5,44.6 221.1,44.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="272.0,37.0 274.9,44.0 282.5,44.6 276.7,49.5 278.5,56.9 272.0,53.0 265.5,56.9 267.3,49.5 261.5,44.6 269.1,44.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="320.0,26.0 325.8,40.0 340.9,41.2 329.4,51.1 332.9,65.8 320.0,57.9 307.1,65.8 310.6,51.1 299.1,41.2 314.2,40.0" fill="#facc15" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<rect x="352" y="24" width="46" height="46" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="375.0" y="48.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#b45309">?</text>
+</svg>

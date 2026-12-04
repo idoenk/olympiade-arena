@@ -43,6 +43,65 @@ export function escapeHtml(text) {
   })[ch]);
 }
 
+const DIFFICULTY_LABELS = {
+  1: "Mudah",
+  2: "Sedang",
+  3: "Menantang"
+};
+
+/**
+ * Render the 3-segment subject / category / shard breadcrumb inside #stageCrumb,
+ * with clickable subject (map home) and category (filtered map tab) links.
+ */
+export function renderStageCrumb(
+  el,
+  {
+    subjectLabel,
+    category = "olympiad",
+    categoryLabel = "Olimpiade",
+    shardTitle = "",
+    onSubjectClick,
+    onCategoryClick
+  } = {}
+) {
+  if (!el) return;
+  const targetHash = category === "topic" ? "#topic" : "#olympiad";
+  el.innerHTML = `<a class="crumb-link crumb-subj" href="./">${escapeHtml(subjectLabel)}</a><span class="crumb-sep">/</span><a class="crumb-link crumb-cat" href="./${targetHash}">${escapeHtml(categoryLabel)}</a><span class="crumb-sep">/</span><span class="crumb-title">${escapeHtml(shardTitle)}</span>`;
+
+  const handleLinkClick = (cb) => (e) => {
+    if (typeof cb !== "function") return;
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    cb();
+  };
+
+  el.querySelector(".crumb-subj")?.addEventListener("click", handleLinkClick(onSubjectClick));
+  el.querySelector(".crumb-cat")?.addEventListener("click", handleLinkClick(onCategoryClick));
+}
+
+/**
+ * Render a 3-slot flame difficulty badge (inactive slots dimmed) beside the breadcrumb.
+ */
+export function renderDifficultyBadge(el, difficulty) {
+  if (!el) return;
+  const level = Number.parseInt(difficulty, 10);
+  if (!Number.isFinite(level) || level < 1 || level > 3) {
+    el.hidden = true;
+    el.replaceChildren();
+    return;
+  }
+
+  const label = DIFFICULTY_LABELS[level];
+  el.hidden = false;
+  el.className = `oa-diff-badge diff-${level}`;
+  el.setAttribute("aria-label", `Tingkat kesulitan: ${label} (${level} dari 3)`);
+
+  const flamesHtml = [0, 1, 2]
+    .map((idx) => `<span class="diff-flame${idx < level ? " on" : ""}">🔥</span>`)
+    .join("");
+  el.innerHTML = `<span class="diff-flames" aria-hidden="true">${flamesHtml}</span><span class="diff-label">${label}</span>`;
+}
+
 export const ALLOWED_MATH_TAGS = new Set([
   "div",
   "span",
@@ -715,12 +774,13 @@ export class QuizSession {
   _renderMcq(q) {
     const count = q.options.length;
     const hasOptionImages = q.options.some((o) => Boolean(o.media?.src));
+    const hasWideMedia = q.options.some((o) => Boolean(o.media?.wide));
     const maxLabelLen = Math.max(
       0,
       ...q.options.map((o) => String(o.text || "").trim().length)
     );
     const stackMobile = count === 3 && !hasOptionImages && maxLabelLen > 7;
-    this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}${stackMobile ? " stack-mobile" : ""}`;
+    this.dom.optsBox.className = `oa-opts cols-${Math.min(4, Math.max(2, count))}${stackMobile ? " stack-mobile" : ""}${hasWideMedia ? " has-wide-media" : ""}`;
     this.dom.optsBox.innerHTML = "";
 
     const optBtns = q.options.map((opt) => {

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120" role="img">
+<text x="38" y="22" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0369a1">Depan</text>
+<g transform="translate(44,58) scale(1.0)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<text x="44" y="92" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#475569">1</text>
+<g transform="translate(112,58) scale(1.0)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<text x="112" y="92" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#475569">2</text>
+<g transform="translate(180,58) scale(1.0)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-14 -4 C-14 -18,14 -18,14 -4 Z" fill="#ef4444" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="-16" y="-6" width="32" height="4" rx="2" fill="#ef4444" stroke="#1e293b" stroke-width="1.5"/>
+</g>
+<text x="180" y="92" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#dc2626">Riko (3)</text>
+<g transform="translate(248,58) scale(1.0)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<text x="248" y="92" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#475569">?</text>
+<g transform="translate(316,58) scale(1.0)">
+<circle cx="0" cy="0" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="2"/>
+<circle cx="-5" cy="-2" r="2" fill="#1e293b"/><circle cx="5" cy="-2" r="2" fill="#1e293b"/>
+<path d="M-5 5 Q0 9,5 5" stroke="#9a3412" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M-13 -4 C-10 -16,10 -16,13 -4" fill="#451a03"/>
+</g>
+<text x="316" y="92" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#475569">?</text>
+</svg>

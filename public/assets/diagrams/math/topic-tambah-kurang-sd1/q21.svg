@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 116" width="340" height="116" role="img">
+<rect x="24" y="22" width="54" height="44" rx="22.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="51.0" y="45.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#1e3a8a">6</text>
+<text x="96" y="44" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#1e293b">+</text>
+<rect x="114" y="22" width="54" height="44" rx="22.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="141.0" y="45.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#1e3a8a">4</text>
+<path d="M51 70 L51 86 L141 86 L141 70" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+<rect x="72" y="74" width="48" height="24" rx="12.0" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="96.0" y="87.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#14532d">10</text>
+<text x="194" y="44" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="26" font-weight="900" fill="#1e293b">+</text>
+<rect x="216" y="22" width="54" height="44" rx="22.0" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="243.0" y="45.0" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#92400e">5</text>
+<text x="292" y="44" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#1e293b">= ?</text>
+</svg>

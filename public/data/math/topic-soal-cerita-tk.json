@@ -1,0 +1,993 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-soal-cerita-tk",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Soal Cerita (TK)",
+  "subtitle": "Memahami cerita sehari-hari dengan penjumlahan, pengurangan, selisih & logika ringan",
+  "questions": [
+    {
+      "id": "math-topic-tk-story-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Budi punya 3 apel. Ibu memberi 2 apel lagi. Berapa jumlah apel Budi sekarang?",
+        "ttsText": "Budi punya tiga apel. Ibu memberi dua apel lagi. Berapa jumlah apel Budi sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q01.svg",
+          "alt": "Ilustrasi soal cerita nomor 1"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Piring awalnya berisi 3 apel, lalu ditambah 2 apel lagi.",
+      "explanation": "3 apel + 2 apel = 5 apel."
+    },
+    {
+      "id": "math-topic-tk-story-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di taman ada 4 kupu-kupu. Datang lagi 3 kupu-kupu. Berapa semua kupu-kupu di taman?",
+        "ttsText": "Di taman ada empat kupu-kupu. Datang lagi tiga kupu-kupu. Berapa semua kupu-kupu di taman?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q02.svg",
+          "alt": "Ilustrasi soal cerita nomor 2"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung 4 kupu-kupu di kiri lalu lanjutkan 3 kupu-kupu yang baru datang.",
+      "explanation": "4 + 3 = 7 kupu-kupu."
+    },
+    {
+      "id": "math-topic-tk-story-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Rani membawa 2 balon merah dan 4 balon biru. Berapa semua balon Rani?",
+        "ttsText": "Rani membawa dua balon merah dan empat balon biru. Berapa semua balon Rani?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q03.svg",
+          "alt": "Ilustrasi soal cerita nomor 3"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gabungkan 2 balon merah dan 4 balon biru.",
+      "explanation": "2 balon merah + 4 balon biru = 6 balon."
+    },
+    {
+      "id": "math-topic-tk-story-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 5 ikan di akuarium. Kakak memasukkan 4 ikan lagi. Berapa jumlah ikan sekarang?",
+        "ttsText": "Ada lima ikan di akuarium. Kakak memasukkan empat ikan lagi. Berapa jumlah ikan sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q04.svg",
+          "alt": "Ilustrasi soal cerita nomor 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Mulai dari 5 ikan di akuarium, lalu hitung maju 4 ikan baru.",
+      "explanation": "5 + 4 = 9 ikan."
+    },
+    {
+      "id": "math-topic-tk-story-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam keranjang ada 3 jeruk dan 3 mangga. Berapa jumlah semua buah di keranjang?",
+        "ttsText": "Di dalam keranjang ada tiga jeruk dan tiga mangga. Berapa jumlah semua buah di keranjang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q05.svg",
+          "alt": "Ilustrasi soal cerita nomor 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-07.svg",
+            "alt": "Papan sepuluh dengan 7 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "3 + 3 = 6. Cari papan sepuluh yang berisi 6 titik (5 di atas + 1 di bawah).",
+      "explanation": "3 jeruk + 3 mangga = 6 buah."
+    },
+    {
+      "id": "math-topic-tk-story-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dika punya 6 kue donat. Ia makan 2 kue. Berapa sisa kue Dika?",
+        "ttsText": "Dika punya enam kue donat. Ia makan dua kue. Berapa sisa kue Dika?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q06.svg",
+          "alt": "Ilustrasi soal cerita nomor 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung donat yang masih utuh dan belum dimakan.",
+      "explanation": "6 donat dikurangi 2 donat yang dimakan tersisa 4 donat."
+    },
+    {
+      "id": "math-topic-tk-story-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di ranting pohon ada 7 burung. Lalu 3 burung terbang pergi. Berapa burung yang masih di ranting?",
+        "ttsText": "Di ranting pohon ada tujuh burung. Lalu tiga burung terbang pergi. Berapa burung yang masih di ranting?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q07.svg",
+          "alt": "Ilustrasi soal cerita nomor 7"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "7 dikurangi 3. Hitung burung biru yang masih bertengger di ranting.",
+      "explanation": "7 - 3 = 4 burung masih bertengger di ranting."
+    },
+    {
+      "id": "math-topic-tk-story-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu membeli 8 telur. Saat di jalan, 2 telur pecah. Berapa telur yang masih utuh?",
+        "ttsText": "Ibu membeli delapan telur. Saat di jalan, dua telur pecah. Berapa telur yang masih utuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q08.svg",
+          "alt": "Ilustrasi soal cerita nomor 8"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung telur berwarna putih yang tidak retak.",
+      "explanation": "8 telur dikurangi 2 yang pecah tersisa 6 telur utuh."
+    },
+    {
+      "id": "math-topic-tk-story-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 9 permen di toples. Adik mengambil 4 permen. Berapa sisa permen di toples?",
+        "ttsText": "Ada sembilan permen di toples. Adik mengambil empat permen. Berapa sisa permen di toples?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q09.svg",
+          "alt": "Toples berisi 9 permen dengan 4 permen di baris bawah diberi panah keluar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-04.svg",
+            "alt": "Papan sepuluh dengan 4 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-05.svg",
+            "alt": "Papan sepuluh dengan 5 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-06.svg",
+            "alt": "Papan sepuluh dengan 6 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "9 dikurangi 4 sama dengan 5. Pilih papan berisi 5 titik.",
+      "explanation": "9 - 4 = 5 permen tersisa di toples."
+    },
+    {
+      "id": "math-topic-tk-story-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sinta punya 10 stiker bintang. Ia menempel 5 stiker di buku. Berapa stiker yang belum ditempel?",
+        "ttsText": "Sinta punya sepuluh stiker bintang. Ia menempel lima stiker di buku. Berapa stiker yang belum ditempel?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q10.svg",
+          "alt": "Ilustrasi soal cerita nomor 10"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Baris bawah sudah terpakai 5. Hitung bintang kuning yang masih tersisa di baris atas.",
+      "explanation": "10 - 5 = 5 stiker bintang belum ditempel."
+    },
+    {
+      "id": "math-topic-tk-story-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ali punya 5 mobil mainan. Doni punya 3 mobil mainan. Berapa lebihnya mobil Ali dibanding Doni?",
+        "ttsText": "Ali punya lima mobil mainan. Doni punya tiga mobil mainan. Berapa lebihnya mobil Ali dibanding Doni?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q11.svg",
+          "alt": "Ilustrasi soal cerita nomor 11"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pasangkan mobil Ali dan Doni, lalu hitung mobil Ali yang tidak punya pasangan.",
+      "explanation": "5 - 3 = 2 mobil lebih banyak."
+    },
+    {
+      "id": "math-topic-tk-story-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di meja ada 6 gelas dan 4 sedotan. Berapa sedotan lagi yang kurang agar semua gelas dapat sedotan?",
+        "ttsText": "Di meja ada enam gelas dan empat sedotan. Berapa sedotan lagi yang kurang agar semua gelas dapat sedotan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q12.svg",
+          "alt": "Ilustrasi soal cerita nomor 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung jumlah gelas yang masih bertanda tanya karena belum punya sedotan.",
+      "explanation": "6 gelas dikurangi 4 gelas yang sudah bersumber sedotan = 2 sedotan kurang."
+    },
+    {
+      "id": "math-topic-tk-story-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kucing punya 3 ikan, dan Beruang punya 7 ikan. Berapa lebih banyak ikan milik Beruang?",
+        "ttsText": "Kucing punya tiga ikan, dan Beruang punya tujuh ikan. Berapa lebih banyak ikan milik Beruang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q13.svg",
+          "alt": "Ilustrasi soal cerita nomor 13"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dari 3 supaya menjadi 7 butuh tambahan berapa ikan?",
+      "explanation": "7 - 3 = 4 ikan lebih banyak milik Beruang."
+    },
+    {
+      "id": "math-topic-tk-story-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "comparison",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 6 anak yang mau makan, tetapi Ibu baru menyiapkan 4 piring. Berapa piring lagi yang harus Ibu ambil?",
+        "ttsText": "Ada enam anak yang mau makan, tetapi Ibu baru menyiapkan empat piring. Berapa piring lagi yang harus Ibu ambil?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q14.svg",
+          "alt": "Ilustrasi soal cerita nomor 14"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung anak di sebelah kanan yang belum mendapatkan piring.",
+      "explanation": "6 anak dikurangi 4 piring = 2 piring lagi yang harus diambil."
+    },
+    {
+      "id": "math-topic-tk-story-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di dalam bus ada 5 anak. Di halte, 2 anak turun lalu 1 anak naik. Berapa anak di dalam bus sekarang?",
+        "ttsText": "Di dalam bus ada lima anak. Di halte, dua anak turun lalu satu anak naik. Berapa anak di dalam bus sekarang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q15.svg",
+          "alt": "Ilustrasi soal cerita nomor 15"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung bertahap: 5 dikurangi 2 dulu, hasilnya ditambah 1.",
+      "explanation": "5 - 2 = 3 anak, lalu 3 + 1 = 4 anak di dalam bus."
+    },
+    {
+      "id": "math-topic-tk-story-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "algebra",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dina punya 4 kelereng. Kakak memberinya beberapa kelereng sehingga sekarang ada 7 kelereng. Berapa kelereng dari Kakak?",
+        "ttsText": "Dina punya empat kelereng. Kakak memberinya beberapa kelereng sehingga sekarang ada tujuh kelereng. Berapa kelereng dari Kakak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q16.svg",
+          "alt": "Ilustrasi soal cerita nomor 16"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "4 ditambah berapa supaya menjadi 7? Hitung maju dari 4 ke 7.",
+      "explanation": "4 + 3 = 7, jadi ada 3 kelereng pemberian Kakak."
+    },
+    {
+      "id": "math-topic-tk-story-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "division",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 6 stroberi yang akan dibagikan sama banyak kepada 2 anak. Berapa stroberi yang didapat setiap anak?",
+        "ttsText": "Ada enam stroberi yang akan dibagikan sama banyak kepada dua anak. Berapa stroberi yang didapat setiap anak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q17.svg",
+          "alt": "Ilustrasi soal cerita nomor 17"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bagikan satu per satu bergantian ke piring Anak 1 dan Anak 2 sampai habis.",
+      "explanation": "6 stroberi dibagi rata untuk 2 anak = 3 stroberi setiap anak (3 + 3 = 6)."
+    },
+    {
+      "id": "math-topic-tk-story-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "counting",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 3 ekor bebek di taman. Berapa jumlah semua kaki bebek itu?",
+        "ttsText": "Ada tiga ekor bebek di taman. Berapa jumlah semua kaki bebek itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q18.svg",
+          "alt": "Ilustrasi soal cerita nomor 18"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Setiap bebek punya 2 kaki. Hitung 2 + 2 + 2.",
+      "explanation": "3 bebek dengan masing-masing 2 kaki = 6 kaki."
+    },
+    {
+      "id": "math-topic-tk-story-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "counting",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di halaman ada 2 sepeda roda dua. Berapa jumlah semua roda sepeda itu?",
+        "ttsText": "Di halaman ada dua sepeda roda dua. Berapa jumlah semua roda sepeda itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q19.svg",
+          "alt": "Ilustrasi soal cerita nomor 19"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung semua lingkaran roda dari kedua sepeda.",
+      "explanation": "2 + 2 = 4 roda."
+    },
+    {
+      "id": "math-topic-tk-story-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Soal Cerita (TK)"
+      },
+      "topics": [
+        "logic",
+        "counting",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Riko berbaris di urutan ke-3 dari depan. Di belakang Riko masih ada 2 anak. Berapa semua anak dalam barisan itu?",
+        "ttsText": "Riko berbaris di urutan ketiga dari depan. Di belakang Riko masih ada dua anak. Berapa semua anak dalam barisan itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-soal-cerita-tk/q20.svg",
+          "alt": "Ilustrasi soal cerita nomor 20"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sampai Riko sudah ada 3 anak. Tambahkan 2 anak di belakangnya.",
+      "explanation": "3 + 2 = 5 anak dalam barisan."
+    }
+  ]
+}

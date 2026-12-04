@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 116" width="380" height="116" role="img">
+<rect x="14" y="16" width="128" height="84" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+<text x="78" y="40" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#0369a1">Motor</text>
+<text x="78" y="70" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#0c4a6e">16</text>
+<text x="164" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="30" font-weight="900" fill="#1e293b">+</text>
+<rect x="186" y="16" width="128" height="84" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+<text x="250" y="40" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#b45309">Mobil</text>
+<text x="250" y="70" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#78350f">7</text>
+<text x="342" y="58" text-anchor="middle" dominant-baseline="central" font-family="system-ui, sans-serif" font-size="24" font-weight="900" fill="#475569">= ?</text>
+</svg>

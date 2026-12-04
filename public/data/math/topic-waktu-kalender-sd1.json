@@ -1,0 +1,1578 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-waktu-kalender-sd1",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Waktu & Kalender (SD Kelas 1)",
+  "subtitle": "Jam tepat & setengah jam, nama bulan, membaca kalender bulanan, dan soal cerita durasi",
+  "questions": [
+    {
+      "id": "math-topic-sd1-time-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam dinding ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam dinding ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q01.svg",
+          "alt": "Jam analog: jarum pendek di angka 8 dan jarum panjang di angka 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "07.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "08.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "09.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12.00",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum panjang biru di 12 menandakan tepat; lihat angka yang ditunjuk jarum pendek merah.",
+      "explanation": "Jarum pendek di angka 8 dan jarum panjang di angka 12 menunjukkan pukul 08.00."
+    },
+    {
+      "id": "math-topic-sd1-time-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jarum panjang tepat di angka 6 dan jarum pendek di antara 7 dan 8. Pukul berapakah ini?",
+        "ttsText": "Jarum panjang tepat di angka enam dan jarum pendek di antara tujuh dan delapan. Pukul berapakah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q02.svg",
+          "alt": "Jam analog: jarum pendek di tengah antara 7 dan 8, jarum panjang di angka 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "07.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "08.30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "07.30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "06.30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum pendek sudah melewati angka 7 tetapi belum sampai angka 8, dan jarum panjang di 6 berarti 30 menit.",
+      "explanation": "Jarum pendek antara 7 dan 8 serta jarum panjang di 6 menunjukkan pukul 07.30."
+    },
+    {
+      "id": "math-topic-sd1-time-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q03.svg",
+          "alt": "Jam analog: jarum pendek di antara 2 dan 3, jarum panjang di angka 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "02.30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "03.30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "02.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "06.00",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum pendek baru melewati angka 2 dan jarum panjang menunjuk angka 6.",
+      "explanation": "Jarum pendek di antara 2 dan 3 serta jarum panjang di 6 menunjukkan pukul 02.30."
+    },
+    {
+      "id": "math-topic-sd1-time-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q04.svg",
+          "alt": "Jam analog: jarum pendek di antara 10 dan 11, jarum panjang di angka 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11.30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "06.10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10.30",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum pendek berada di tengah antara 10 dan 11, artinya lewat dari pukul 10.",
+      "explanation": "Jarum pendek antara 10 dan 11 dengan jarum panjang di 6 menunjukkan pukul 10.30."
+    },
+    {
+      "id": "math-topic-sd1-time-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih jam analog yang menunjukkan pukul 04.30!",
+        "ttsText": "Pilih jam analog yang menunjukkan pukul empat tiga puluh!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q05.svg",
+          "alt": "Layar jam digital bertuliskan 04:30"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/opt-clock-0400.svg",
+            "alt": "Jam analog 04.00"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/opt-clock-0430.svg",
+            "alt": "Jam analog 04.30"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/opt-clock-0530.svg",
+            "alt": "Jam analog 05.30"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/opt-clock-0600.svg",
+            "alt": "Jam analog 06.00"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Untuk 04.30, jarum panjang biru menunjuk angka 6 dan jarum pendek merah di antara 4 dan 5.",
+      "explanation": "Pilihan B menunjukkan jarum pendek di antara 4 dan 5 serta jarum panjang di 6, yaitu pukul 04.30."
+    },
+    {
+      "id": "math-topic-sd1-time-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jam digital menunjukkan pukul 09:30. Di angka berapakah JARUM PANJANG berada pada jam dinding?",
+        "ttsText": "Jam digital menunjukkan pukul sembilan tiga puluh. Di angka berapakah jarum panjang berada pada jam dinding?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q06.svg",
+          "alt": "Jam digital 09:30 di samping jam dinding kosong tanpa jarum"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Menit ke-30 (setengah jam) selalu ditunjukkan oleh jarum panjang yang lurus ke bawah.",
+      "explanation": "Pada menit 30, jarum panjang selalu menunjuk tepat ke angka 6."
+    },
+    {
+      "id": "math-topic-sd1-time-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jam digital menunjukkan pukul 11:00. Di angka berapakah JARUM PANJANG berada pada jam dinding?",
+        "ttsText": "Jam digital menunjukkan pukul sebelas tepat. Di angka berapakah jarum panjang berada pada jam dinding?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q07.svg",
+          "alt": "Jam digital 11:00 di samping jam dinding kosong tanpa jarum"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Menit 00 berarti jam tepat; jarum panjang selalu menunjuk ke paling atas.",
+      "explanation": "Setiap jam tepat (:00), jarum panjang selalu menunjuk ke angka 12."
+    },
+    {
+      "id": "math-topic-sd1-time-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "ttsText": "Pukul berapakah yang ditunjukkan oleh jam ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q08.svg",
+          "alt": "Jam analog: jarum pendek di antara 12 dan 1, jarum panjang di angka 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "01.30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "06.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12.30",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jarum pendek baru saja melewati angka 12 menuju angka 1.",
+      "explanation": "Jarum pendek di antara 12 dan 1 serta jarum panjang di angka 6 menunjukkan pukul 12.30."
+    },
+    {
+      "id": "math-topic-sd1-time-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di antara empat waktu pagi berikut, manakah yang waktunya PALING AWAL (paling pagi)?",
+        "ttsText": "Di antara empat waktu pagi berikut, manakah yang waktunya paling awal atau paling pagi?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "06.30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "07.30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "08.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "09.00",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari jam dengan angka jam yang paling kecil di pagi hari.",
+      "explanation": "Pukul 06.30 datang lebih dahulu dibanding 07.30, 08.00, dan 09.00."
+    },
+    {
+      "id": "math-topic-sd1-time-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time",
+        "fractions"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jarum panjang bergerak separuh putaran dari angka 12 ke angka 6 (setengah jam). Berapa menitkah setengah jam itu?",
+        "ttsText": "Jarum panjang bergerak separuh putaran dari angka dua belas ke angka enam atau setengah jam. Berapa menitkah setengah jam itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q10.svg",
+          "alt": "Jam analog dengan separuh kanan dari angka 12 ke 6 diarsir biru muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15 menit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30 menit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "60 menit",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10 menit",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Satu jam penuh sama dengan 60 menit; separuh dari 60 adalah...",
+      "explanation": "Satu jam adalah 60 menit, sehingga setengah jam sama dengan 30 menit."
+    },
+    {
+      "id": "math-topic-sd1-time-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dalam SATU TAHUN ada berapa bulan?",
+        "ttsText": "Dalam satu tahun ada berapa bulan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q11.svg",
+          "alt": "Kalender tahunan menampilkan 12 kotak bulan dari Januari sampai Desember"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung semua kotak bulan dari Januari sampai Desember pada gambar.",
+      "explanation": "Dalam satu tahun terdapat 12 bulan."
+    },
+    {
+      "id": "math-topic-sd1-time-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan apakah yang menjadi bulan PERTAMA di awal tahun?",
+        "ttsText": "Bulan apakah yang menjadi bulan pertama di awal tahun?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q12.svg",
+          "alt": "Kalender bertuliskan Bulan ke-1 dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Januari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Februari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Maret",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Desember",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tahun baru selalu dimulai pada tanggal 1 bulan ini.",
+      "explanation": "Januari adalah bulan pertama dalam satu tahun."
+    },
+    {
+      "id": "math-topic-sd1-time-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lengkapi urutan bulan berikut: Maret, April, [ ? ], Juni.",
+        "ttsText": "Lengkapi urutan bulan berikut: Maret, April, lalu bulan apa, lalu Juni?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q13.svg",
+          "alt": "Empat kartu bulan berjejer: Maret, April, tanda tanya, dan Juni"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Juli",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Februari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Agustus",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mei",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sebutkan urutan bulan ke-3, ke-4, ke-5, dan ke-6.",
+      "explanation": "Bulan ke-5 yang berada di antara April dan Juni adalah Mei."
+    },
+    {
+      "id": "math-topic-sd1-time-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan apakah yang menjadi bulan TERAKHIR (ke-12) dalam satu tahun?",
+        "ttsText": "Bulan apakah yang menjadi bulan terakhir atau kedua belas dalam satu tahun?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q14.svg",
+          "alt": "Kalender bertuliskan Bulan ke-12 dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "November",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Desember",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Oktober",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Januari",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Setelah bulan November, tahun berakhir di bulan ke-12 ini.",
+      "explanation": "Desember adalah bulan terakhir (ke-12) dalam kalender tahunan."
+    },
+    {
+      "id": "math-topic-sd1-time-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan apakah yang datang tepat SEBELUM bulan Oktober?",
+        "ttsText": "Bulan apakah yang datang tepat sebelum bulan Oktober?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q15.svg",
+          "alt": "Kartu tanda tanya dengan panah menuju kartu bulan Oktober"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "November",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Agustus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "September",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Juli",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ucapkan urutan bulan: Agustus, ..., Oktober, November.",
+      "explanation": "Bulan tepat sebelum Oktober adalah bulan September."
+    },
+    {
+      "id": "math-topic-sd1-time-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini hari SELASA. DUA HARI LAGI adalah hari...",
+        "ttsText": "Hari ini hari Selasa. Dua hari lagi adalah hari apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q16.svg",
+          "alt": "Garis lompatan maju 2 hari dari Selasa menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Senin",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Maju 1 hari ke Rabu, lalu maju 1 hari lagi menjadi...",
+      "explanation": "Dua hari setelah Selasa adalah Rabu (+1) lalu Kamis (+2)."
+    },
+    {
+      "id": "math-topic-sd1-time-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini hari MINGGU. DUA HARI YANG LALU adalah hari...",
+        "ttsText": "Hari ini hari Minggu. Dua hari yang lalu adalah hari apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q17.svg",
+          "alt": "Garis lompatan mundur 2 hari dari Minggu menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Senin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jumat",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Mundur 1 hari dari Minggu ke Sabtu, lalu mundur 1 hari lagi.",
+      "explanation": "Dua hari sebelum Minggu adalah Sabtu (-1) lalu Jumat (-2)."
+    },
+    {
+      "id": "math-topic-sd1-time-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua hari yang dikenal sebagai akhir pekan (hari libur sekolah) adalah...",
+        "ttsText": "Dua hari yang dikenal sebagai akhir pekan atau hari libur sekolah adalah hari apa saja?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q18.svg",
+          "alt": "Ilustrasi piknik taman di samping kalender dengan dua kolom akhir pekan disorot merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin dan Selasa",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sabtu dan Minggu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rabu dan Kamis",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kamis dan Jumat",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dua hari di ujung minggu yang biasanya ditandai warna merah pada kalender.",
+      "explanation": "Sabtu dan Minggu adalah dua hari akhir pekan."
+    },
+    {
+      "id": "math-topic-sd1-time-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan kalender mini ini! Tanggal 1 jatuh pada hari Senin. Hari apakah tanggal 5?",
+        "ttsText": "Perhatikan kalender mini ini! Tanggal satu jatuh pada hari Senin. Hari apakah tanggal lima?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q19.svg",
+          "alt": "Baris pertama kalender Senin tanggal 1 sampai Minggu tanggal 7 dengan tanggal 5 disorot"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat nama hari tepat di bagian atas kotak angka 5.",
+      "explanation": "Pada kalender tersebut, tanggal 5 berada tepat di bawah kolom Jum (Jumat)."
+    },
+    {
+      "id": "math-topic-sd1-time-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan kalender mini ini! Tanggal 1 jatuh pada hari Rabu. Tanggal berapakah hari MINGGU pertama di bulan itu?",
+        "ttsText": "Perhatikan kalender mini ini! Tanggal satu jatuh pada hari Rabu. Tanggal berapakah hari Minggu pertama di bulan itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q20.svg",
+          "alt": "Baris pertama kalender dimulai Rabu tanggal 1 hingga Minggu tanggal 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tanggal 5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tanggal 4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tanggal 6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tanggal 7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat angka yang terletak di kolom merah bertuliskan Min (Minggu).",
+      "explanation": "Pada kolom Minggu di baris pertama tertulis tanggal 5."
+    },
+    {
+      "id": "math-topic-sd1-time-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini tanggal 8. Satu minggu (7 hari) kemudian jatuh pada tanggal berapa?",
+        "ttsText": "Hari ini tanggal delapan. Satu minggu atau tujuh hari kemudian jatuh pada tanggal berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q21.svg",
+          "alt": "Kalender bulanan dengan tanggal 8 dilingkari dan panah turun satu baris ke tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tanggal 12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tanggal 14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tanggal 16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tanggal 15",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tambahkan 7 hari pada tanggal 8: 8 + 7 = ...",
+      "explanation": "Satu minggu sama dengan 7 hari, jadi 8 + 7 = tanggal 15."
+    },
+    {
+      "id": "math-topic-sd1-time-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada kalender ini, tanggal 10 adalah hari Kamis. Hari apakah tanggal 13?",
+        "ttsText": "Pada kalender ini, tanggal sepuluh adalah hari Kamis. Hari apakah tanggal tiga belas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q22.svg",
+          "alt": "Potongan kalender menunjukkan Kamis tanggal 10 hingga Minggu tanggal 13"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Senin",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung maju dari Kamis (10): Jumat (11), Sabtu (12), lalu tanggal 13 di kolom Min.",
+      "explanation": "Tanggal 13 berada di kolom Min, sehingga jatuh pada hari Minggu."
+    },
+    {
+      "id": "math-topic-sd1-time-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "ordering"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bulan Februari punya jumlah hari paling sedikit (28 atau 29 hari). Bulan apakah tepat SETELAH Februari?",
+        "ttsText": "Bulan Februari punya jumlah hari paling sedikit, dua puluh delapan atau dua puluh sembilan hari. Bulan apakah tepat setelah Februari?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q23.svg",
+          "alt": "Kartu Februari dengan panah menuju bulan berikutnya bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Maret",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Januari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "April",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mei",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ucapkan urutan awal tahun: Januari, Februari, ...",
+      "explanation": "Bulan ketiga yang datang tepat setelah Februari adalah Maret."
+    },
+    {
+      "id": "math-topic-sd1-time-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dalam 1 minggu ada 7 hari. Berapa jumlah semua hari dalam 2 MINGGU?",
+        "ttsText": "Dalam satu minggu ada tujuh hari. Berapa jumlah semua hari dalam dua minggu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q24.svg",
+          "alt": "Dua baris kalender utuh berisi 7 hari pada tiap baris"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10 hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12 hari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14 hari",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15 hari",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jumlahkan 7 hari pada minggu pertama dan 7 hari pada minggu kedua.",
+      "explanation": "Dua minggu sama dengan 7 + 7 = 14 hari."
+    },
+    {
+      "id": "math-topic-sd1-time-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Budi mulai belajar pukul 07.00 dan selesai pukul 09.00. Berapa jam lama Budi belajar?",
+        "ttsText": "Budi mulai belajar pukul tujuh tepat dan selesai pukul sembilan tepat. Berapa jam lama Budi belajar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q25.svg",
+          "alt": "Jam analog pukul 07.00 dengan panah durasi menuju jam analog pukul 09.00"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 jam",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3 jam",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4 jam",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2 jam",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung selisih dari pukul 7 ke pukul 9: 9 dikurang 7.",
+      "explanation": "Dari pukul 07.00 ke pukul 09.00 lamanya adalah 9 - 7 = 2 jam."
+    },
+    {
+      "id": "math-topic-sd1-time-026",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Film kartun dimulai pukul 08.30 dan berlangsung selama 1 jam. Pukul berapa film itu selesai?",
+        "ttsText": "Film kartun dimulai pukul delapan tiga puluh dan berlangsung selama satu jam. Pukul berapa film itu selesai?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q26.svg",
+          "alt": "Jam digital 08:30 ditambah satu jam menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "09.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "09.30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10.30",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tambahkan 1 pada angka jamnya (8 + 1), sedangkan menit 30 tetap.",
+      "explanation": "Pukul 08.30 ditambah 1 jam menjadi pukul 09.30."
+    },
+    {
+      "id": "math-topic-sd1-time-027",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu memanggang kue selama 30 menit (setengah jam). Jika Ibu mulai pukul 10.00, pukul berapa kue matang?",
+        "ttsText": "Ibu memanggang kue selama tiga puluh menit atau setengah jam. Jika Ibu mulai pukul sepuluh tepat, pukul berapa kue matang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q27.svg",
+          "alt": "Jam analog pukul 10.00 ditambah 30 menit menuju jam bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10.30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11.30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "09.30",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pukul 10.00 ditambah 30 menit artinya pukul 10 lewat 30 menit.",
+      "explanation": "Mulai pukul 10.00 ditambah 30 menit, kue matang pada pukul 10.30."
+    },
+    {
+      "id": "math-topic-sd1-time-028",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "word-problem",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lomba lari diadakan hari Jumat. Tiga hari SEBELUM lomba, Raka mulai berlatih. Hari apa Raka mulai berlatih?",
+        "ttsText": "Lomba lari diadakan hari Jumat. Tiga hari sebelum lomba, Raka mulai berlatih. Hari apa Raka mulai berlatih?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q28.svg",
+          "alt": "Deret hari Senin sampai Jumat dengan panah mundur tiga langkah dari Jumat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Selasa",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kamis",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ikuti 3 lompatan mundur dari Jumat: Kamis (1), Rabu (2), lalu...",
+      "explanation": "Tiga hari sebelum Jumat adalah Kamis (-1), Rabu (-2), dan Selasa (-3)."
+    },
+    {
+      "id": "math-topic-sd1-time-029",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "calendar",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ulang tahun Dina di bulan Agustus. Ulang tahun Adik 2 bulan SETELAH Dina. Di bulan apa ulang tahun Adik?",
+        "ttsText": "Ulang tahun Dina di bulan Agustus. Ulang tahun Adik dua bulan setelah Dina. Di bulan apa ulang tahun Adik?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q29.svg",
+          "alt": "Kartu bulan Agustus ditambah dua bulan menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "September",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Juni",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "November",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Oktober",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Maju 1 bulan setelah Agustus ke September, lalu maju 1 bulan lagi.",
+      "explanation": "Dua bulan setelah Agustus adalah September (+1) lalu Oktober (+2)."
+    },
+    {
+      "id": "math-topic-sd1-time-030",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Waktu & Kalender (SD Kelas 1)"
+      },
+      "topics": [
+        "time",
+        "word-problem",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kereta berangkat pukul 06.00 pagi dan tiba di tujuan pukul 08.30 pagi. Berapa lama perjalanan kereta itu?",
+        "ttsText": "Kereta berangkat pukul enam pagi dan tiba di tujuan pukul delapan tiga puluh pagi. Berapa lama perjalanan kereta itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-waktu-kalender-sd1/q30.svg",
+          "alt": "Kereta api di antara jam analog pukul 06.00 dan jam analog pukul 08.30"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 jam",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2 jam 30 menit",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3 jam",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1 jam 30 menit",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung dulu dari 06.00 ke 08.00 (2 jam), lalu tambahkan sisa 30 menitnya.",
+      "explanation": "Dari pukul 06.00 ke 08.00 adalah 2 jam, ditambah 30 menit menjadi 2 jam 30 menit."
+    }
+  ]
+}

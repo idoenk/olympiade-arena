@@ -1,0 +1,1078 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-logika-tk",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Logika (TK)",
+  "subtitle": "Pola gambar, klasifikasi benda, timbangan, bayangan & deduksi dasar",
+  "questions": [
+    {
+      "id": "math-topic-tk-logic-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "patterns",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan warna berikut! Warna lingkaran apa yang mengisi tanda tanya?",
+        "ttsText": "Perhatikan urutan warna berikut! Warna lingkaran apa yang mengisi tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q01.svg",
+          "alt": "Diagram logika nomor 1"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-circle-red.svg",
+            "alt": "Lingkaran Merah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-circle-blue.svg",
+            "alt": "Lingkaran Biru"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-circle-yellow.svg",
+            "alt": "Lingkaran Kuning"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Polanya bergantian: Merah, Biru, Merah, Biru, Merah, lalu apa?",
+      "explanation": "Setelah Merah selalu Biru, jadi tanda tanya diisi Lingkaran Biru."
+    },
+    {
+      "id": "math-topic-tk-logic-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola bentuk ini! Bentuk apa yang muncul selanjutnya?",
+        "ttsText": "Perhatikan pola bentuk ini! Bentuk apa yang muncul selanjutnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q02.svg",
+          "alt": "Diagram logika nomor 2"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-shape-sq.svg",
+            "alt": "Persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-shape-circle.svg",
+            "alt": "Lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-shape-tri.svg",
+            "alt": "Segitiga"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Urutannya selalu: Lingkaran, Segitiga, Persegi, lalu berulang lagi.",
+      "explanation": "Setelah Lingkaran dan Segitiga, bentuk berikutnya adalah Persegi."
+    },
+    {
+      "id": "math-topic-tk-logic-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "patterns",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola ukuran bintang berikut! Bintang mana yang mengisi tanda tanya?",
+        "ttsText": "Perhatikan pola ukuran bintang berikut! Bintang mana yang mengisi tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q03.svg",
+          "alt": "Diagram logika nomor 3"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-star-big.svg",
+            "alt": "Bintang Besar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-star-med.svg",
+            "alt": "Bintang Sedang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-star-sm.svg",
+            "alt": "Bintang Kecil"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Polanya adalah: Besar, Kecil, Kecil, Besar, Kecil, Kecil, Besar, lalu...",
+      "explanation": "Setiap Bintang Besar selalu diikuti oleh dua Bintang Kecil."
+    },
+    {
+      "id": "math-topic-tk-logic-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan angka di batu loncatan: 2, 4, 6, ... Angka berapa di batu selanjutnya?",
+        "ttsText": "Perhatikan angka di batu loncatan: dua, empat, enam. Angka berapa di batu selanjutnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q04.svg",
+          "alt": "Diagram logika nomor 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Setiap lompatan selalu bertambah 2.",
+      "explanation": "6 ditambah 2 sama dengan 8."
+    },
+    {
+      "id": "math-topic-tk-logic-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "patterns",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lihat arah tanda panah ini: Atas, Kanan, Bawah, Atas, Kanan, ... Arah mana selanjutnya?",
+        "ttsText": "Lihat arah tanda panah ini: atas, kanan, bawah, atas, kanan. Arah mana selanjutnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q05.svg",
+          "alt": "Diagram logika nomor 5"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-arr-up.svg",
+            "alt": "Panah Atas"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-arr-left.svg",
+            "alt": "Panah Kiri"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-arr-down.svg",
+            "alt": "Panah Bawah"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Urutannya berulang setiap 3 panah: Atas, Kanan, Bawah.",
+      "explanation": "Setelah Atas lalu Kanan, panah berikutnya adalah panah Bawah."
+    },
+    {
+      "id": "math-topic-tk-logic-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "logic",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar yang BUKAN termasuk kelompok buah-buahan?",
+        "ttsText": "Manakah gambar yang bukan termasuk kelompok buah-buahan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-apple.svg",
+            "alt": "Apel"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-banana.svg",
+            "alt": "Pisang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-car.svg",
+            "alt": "Mobil"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dua gambar bisa dimakan sebagai buah, satu gambar adalah kendaraan.",
+      "explanation": "Mobil bukan buah-buahan, sedangkan apel dan pisang adalah buah."
+    },
+    {
+      "id": "math-topic-tk-logic-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dari tiga bentuk ini, manakah yang berbeda sendiri karena tidak punya sudut?",
+        "ttsText": "Dari tiga bentuk ini, manakah yang berbeda sendiri karena tidak punya sudut?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-shape-sq.svg",
+            "alt": "Persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-shape-circle.svg",
+            "alt": "Lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-shape-tri.svg",
+            "alt": "Segitiga"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari bentuk yang sisinya bulat mulus tanpa pojok runcing.",
+      "explanation": "Lingkaran tidak memiliki sudut, sedangkan persegi punya 4 sudut dan segitiga punya 3 sudut."
+    },
+    {
+      "id": "math-topic-tk-logic-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "logic",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kotak ini khusus untuk benda berwarna merah. Benda mana yang TIDAK boleh masuk kotak?",
+        "ttsText": "Kotak ini khusus untuk benda berwarna merah. Benda mana yang tidak boleh masuk kotak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q08.svg",
+          "alt": "Diagram logika nomor 8"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-tomato.svg",
+            "alt": "Tomat merah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-banana.svg",
+            "alt": "Pisang kuning"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-cherry.svg",
+            "alt": "Ceri merah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari gambar yang warnanya bukan merah!",
+      "explanation": "Pisang berwarna kuning, jadi tidak boleh masuk ke kotak merah."
+    },
+    {
+      "id": "math-topic-tk-logic-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "logic",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hewan berkaki 4 masuk kandang kiri. Hewan berkaki 2 masuk kandang kanan. Ke mana Ayam harus masuk?",
+        "ttsText": "Hewan berkaki empat masuk kandang kiri. Hewan berkaki dua masuk kandang kanan. Ke mana ayam harus masuk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q09.svg",
+          "alt": "Diagram logika nomor 9"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kandang Kiri",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kandang Kanan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Di luar kandang",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ayam memiliki 2 kaki, sama seperti bebek.",
+      "explanation": "Karena ayam berkaki 2, maka ayam masuk ke Kandang Kanan."
+    },
+    {
+      "id": "math-topic-tk-logic-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "comparison",
+        "measurement",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lihat timbangan ini! Benda manakah yang lebih RINGAN?",
+        "ttsText": "Lihat timbangan ini! Benda manakah yang lebih ringan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q10.svg",
+          "alt": "Diagram logika nomor 10"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-apple.svg",
+            "alt": "Apel"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-watermelon.svg",
+            "alt": "Semangka"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Sama berat",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pada timbangan, benda yang lebih ringan selalu terangkat ke atas.",
+      "explanation": "Posisi Apel lebih tinggi di atas, artinya Apel lebih ringan daripada Semangka."
+    },
+    {
+      "id": "math-topic-tk-logic-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "algebra",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berat 1 Anjing sama dengan 2 Kucing. Jika ada 2 Anjing, berapa Kucing agar timbangan seimbang?",
+        "ttsText": "Berat satu anjing sama dengan dua kucing. Jika ada dua anjing, berapa kucing agar timbangan seimbang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q11.svg",
+          "alt": "Diagram logika nomor 11"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "1 Anjing = 2 Kucing. Kalau ada 2 Anjing, hitung 2 + 2 Kucing.",
+      "explanation": "2 Anjing setara dengan 2 + 2 = 4 Kucing."
+    },
+    {
+      "id": "math-topic-tk-logic-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "comparison",
+        "ordering",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pita Merah lebih panjang dari Pita Biru. Pita Biru lebih panjang dari Pita Kuning. Pita mana yang paling PENDEK?",
+        "ttsText": "Pita merah lebih panjang dari pita biru. Pita biru lebih panjang dari pita kuning. Pita mana yang paling pendek?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q12.svg",
+          "alt": "Diagram logika nomor 12"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pita Merah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pita Biru",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pita Kuning",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat garis paling pendek di sebelah kanan bawah.",
+      "explanation": "Urutan dari terpanjang adalah Merah, Biru, lalu Kuning. Jadi yang paling pendek adalah Pita Kuning."
+    },
+    {
+      "id": "math-topic-tk-logic-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "logic",
+        "measurement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tiga gelas berisi air sama banyak. Batu besar dimasukkan ke Gelas A, batu kecil ke Gelas B, dan Gelas C tidak diisi batu. Gelas mana yang airnya naik paling tinggi?",
+        "ttsText": "Tiga gelas berisi air sama banyak. Batu besar dimasukkan ke gelas A, batu kecil ke gelas B, dan gelas C tidak diisi batu. Gelas mana yang airnya naik paling tinggi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q13.svg",
+          "alt": "Diagram logika nomor 13"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gelas A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gelas B",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gelas C",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Batu yang lebih besar mendorong lebih banyak air ke atas.",
+      "explanation": "Gelas A diisi batu paling besar, sehingga permukaan airnya naik paling tinggi."
+    },
+    {
+      "id": "math-topic-tk-logic-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "comparison",
+        "counting",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan jumlah baloknya! Menara balok manakah yang paling TINGGI?",
+        "ttsText": "Perhatikan jumlah baloknya! Menara balok manakah yang paling tinggi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q14.svg",
+          "alt": "Diagram logika nomor 14"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menara A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menara B",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Menara C",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Jangan tertipu meja atau kotaknya! Bandingkan jumlah balok tiap menara.",
+      "explanation": "Menara B punya 5 balok (paling banyak), sedangkan A hanya 3 balok dan C 4 balok."
+    },
+    {
+      "id": "math-topic-tk-logic-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "observation",
+        "geometry",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih bayangan hitam yang cocok persis dengan gambar kelinci ini!",
+        "ttsText": "Pilih bayangan hitam yang cocok persis dengan gambar kelinci ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q15.svg",
+          "alt": "Diagram logika nomor 15"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-rab-upright.svg",
+            "alt": "Bayangan kelinci dua telinga tegak"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-rab-match.svg",
+            "alt": "Bayangan kelinci hadap kanan satu telinga menekuk"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-rab-left.svg",
+            "alt": "Bayangan kelinci hadap kiri"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan arah hadap kelinci (ke kanan) dan satu telinganya yang menekuk ke bawah.",
+      "explanation": "Bayangan B menghadap ke kanan dan punya satu telinga menekuk persis seperti gambar."
+    },
+    {
+      "id": "math-topic-tk-logic-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kertas berbentuk hati ini dilipat dua tepat di garis putus-putus, bentuk setengahnya yang mana?",
+        "ttsText": "Jika kertas berbentuk hati ini dilipat dua tepat di garis putus-putus, bentuk setengahnya yang mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q16.svg",
+          "alt": "Diagram logika nomor 16"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-half-heart.svg",
+            "alt": "Setengah hati"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-half-circle.svg",
+            "alt": "Setengah lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-half-star.svg",
+            "alt": "Setengah bintang"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangkan sisi kiri bentuk hati saat sisi kanan dilipat menutupinya.",
+      "explanation": "Hasil lipatan tepat di tengah bentuk hati adalah setengah hati."
+    },
+    {
+      "id": "math-topic-tk-logic-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "counting",
+        "geometry",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitungan kubus! Berapa jumlah semua kubus pada tumpukan ini? Hati-hati, ada kubus penopang di bawah.",
+        "ttsText": "Berapa jumlah semua kubus pada tumpukan ini? Hati-hati, ada kubus penopang di bawah.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q17.svg",
+          "alt": "Diagram logika nomor 17"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung 3 kubus di lantai dasar (termasuk 1 yang tersembunyi di bawah kubus kuning), lalu tambah 1 kubus kuning di atas.",
+      "explanation": "Ada 3 kubus di tingkat bawah + 1 kubus kuning di tingkat atas = 4 kubus."
+    },
+    {
+      "id": "math-topic-tk-logic-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "observation",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kelinci ingin mencari wortel. Jalur warna manakah yang sampai ke wortel?",
+        "ttsText": "Kelinci ingin mencari wortel. Jalur warna manakah yang sampai ke wortel?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q18.svg",
+          "alt": "Diagram logika nomor 18"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Jalur Merah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jalur Biru",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jalur Hijau",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ikuti tiap garis berwarna dari kiri menuju wortel di kanan bawah dengan jarimu.",
+      "explanation": "Hanya Jalur Hijau yang terhubung sampai ke wortel."
+    },
+    {
+      "id": "math-topic-tk-logic-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "ordering",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ani, Budi, dan Cici duduk berderet di 3 kursi. Ani di paling kiri, Budi di tengah. Di mana Cici duduk?",
+        "ttsText": "Ani, Budi, dan Cici duduk berderet di tiga kursi. Ani di paling kiri, Budi di tengah. Di mana Cici duduk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q19.svg",
+          "alt": "Diagram logika nomor 19"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paling kiri",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Di tengah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Paling kanan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kursi kiri sudah diisi Ani dan kursi tengah sudah diisi Budi. Tinggal satu kursi kosong!",
+      "explanation": "Kursi yang tersisa untuk Cici adalah kursi paling kanan."
+    },
+    {
+      "id": "math-topic-tk-logic-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Logika (TK)"
+      },
+      "topics": [
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 3 kotak: Merah, Kuning, dan Hijau. Mainan robot TIDAK ada di kotak Merah dan TIDAK ada di kotak Hijau. Di kotak mana mainan robot berada?",
+        "ttsText": "Ada tiga kotak: merah, kuning, dan hijau. Mainan robot tidak ada di kotak merah dan tidak ada di kotak hijau. Di kotak mana mainan robot berada?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-logika-tk/q20.svg",
+          "alt": "Diagram logika nomor 20"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-box-red.svg",
+            "alt": "Kotak Merah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-box-yellow.svg",
+            "alt": "Kotak Kuning"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-logika-tk/opt-box-green.svg",
+            "alt": "Kotak Hijau"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Karena kotak Merah dan Hijau bertanda silang, tinggal satu kotak yang tersisa.",
+      "explanation": "Robot pasti berada di Kotak Kuning."
+    }
+  ]
+}

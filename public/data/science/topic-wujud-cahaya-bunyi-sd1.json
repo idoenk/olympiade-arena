@@ -1,0 +1,1360 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-wujud-cahaya-bunyi-sd1",
+  "subject": "science",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Wujud Benda, Cahaya & Bunyi (SD Kelas 1)",
+  "subtitle": "Sifat & perubahan wujud benda, cahaya & bayangan, penghantar panas, serta bunyi",
+  "questions": [
+    {
+      "id": "sci-topic-sd1-waves-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Air yang dituang dari botol ke dalam gelas bentuknya akan berubah mengikuti bentuk gelas. Sifat ini dimiliki oleh benda berwujud...",
+        "ttsText": "Air yang dituang dari botol ke dalam gelas bentuknya akan berubah mengikuti bentuk gelas. Sifat ini dimiliki oleh benda berwujud apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q01.svg",
+          "alt": "Botol menuang air ke dalam gelas dan mangkuk mengikuti bentuk wadah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Padat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cair",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Logam",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Air, susu, dan minyak bisa mengalir mengikuti bentuk wadahnya.",
+      "explanation": "Benda cair memiliki sifat bentuk berubah-ubah mengikuti bentuk wadah tempatnya berada."
+    },
+    {
+      "id": "sci-topic-sd1-waves-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Penghapus karet dan pensil bentuknya selalu tetap meski dipindahkan dari meja ke dalam kotak pensil. Keduanya termasuk benda...",
+        "ttsText": "Penghapus karet dan pensil bentuknya selalu tetap meski dipindahkan dari meja ke dalam kotak pensil. Keduanya termasuk benda apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q02.svg",
+          "alt": "Pensil dan penghapus dipindahkan ke kotak pensil dengan bentuk tetap"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Padat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cair",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gas",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Uap",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Benda yang bentuknya tetap tidak berubah saat dipindahkan disebut benda...",
+      "explanation": "Benda padat memiliki bentuk dan ukuran tetap meskipun dipindahkan ke berbagai wadah."
+    },
+    {
+      "id": "sci-topic-sd1-waves-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat ban sepeda dipompa, ban menjadi keras karena terisi penuh oleh benda berwujud...",
+        "ttsText": "Saat ban sepeda dipompa, ban menjadi keras karena terisi penuh oleh benda berwujud apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q03.svg",
+          "alt": "Pompa tangan mengisi angin ke ban sepeda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Padat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cair",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Es",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gas",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Angin atau udara yang dipompa ke dalam ban termasuk wujud gas.",
+      "explanation": "Ban sepeda diisi oleh udara, yang merupakan benda berwujud gas."
+    },
+    {
+      "id": "sci-topic-sd1-waves-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "heat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mentega padat yang dipanaskan di atas wajan panas akan berubah menjadi cair. Perubahan wujud ini disebut...",
+        "ttsText": "Mentega padat yang dipanaskan di atas wajan panas akan berubah menjadi cair. Perubahan wujud ini disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q04.svg",
+          "alt": "Potongan mentega di atas wajan panas mulai meleleh menjadi cair"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Membeku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menguap",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mencair",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mengembun",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perubahan dari padat menjadi cair karena panas disebut...",
+      "explanation": "Perubahan wujud dari benda padat menjadi benda cair akibat pemanasan disebut mencair."
+    },
+    {
+      "id": "sci-topic-sd1-waves-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "heat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu merebus air di panci hingga mendidih dan keluar asap putih (uap air). Perubahan dari air menjadi uap disebut...",
+        "ttsText": "Ibu merebus air di panci hingga mendidih dan keluar asap putih atau uap air. Perubahan dari air menjadi uap disebut apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q05.svg",
+          "alt": "Panci air mendidih dengan gelembung dan garis uap naik ke atas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menguap",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Membeku",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Mencair",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mengeras",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Air berubah menjadi uap karena dipanaskan terus-menerus.",
+      "explanation": "Perubahan wujud benda cair menjadi gas atau uap disebut menguap."
+    },
+    {
+      "id": "sci-topic-sd1-waves-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "heat"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Baju basah yang dijemur di bawah sinar matahari lama-lama menjadi kering. Ke mana perginya air di baju tersebut?",
+        "ttsText": "Baju basah yang dijemur di bawah sinar matahari lama-lama menjadi kering. Ke mana perginya air di baju tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q06.svg",
+          "alt": "Baju di jemuran di bawah matahari dengan panah uap naik ke udara"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjadi es batu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menguap ke udara karena panas matahari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Menjadi tanah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Terserap ke dalam batu",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat panah biru naik ke atas dari baju yang terkena panas matahari.",
+      "explanation": "Panas matahari membuat air pada baju basah menguap menjadi uap air ke udara."
+    },
+    {
+      "id": "sci-topic-sd1-waves-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "water-cycle"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa di bagian luar gelas yang berisi air es sering muncul titik-titik air, padahal gelasnya tidak bocor?",
+        "ttsText": "Mengapa di bagian luar gelas yang berisi air es sering muncul titik-titik air, padahal gelasnya tidak bocor?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q07.svg",
+          "alt": "Gelas kaca berisi air es dengan butiran air menempel di dinding luar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Es menembus kaca",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gelasnya mencair",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Air di dalam melompat keluar",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Uap air di udara dingin mengembun di dinding gelas",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Udara di sekitar kita mengandung uap air yang bisa berubah jadi air saat kena dingin.",
+      "explanation": "Uap air di udara yang menyentuh dinding gelas dingin berubah menjadi titik air; peristiwa ini disebut mengembun."
+    },
+    {
+      "id": "sci-topic-sd1-waves-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "matter"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jus jeruk cair dimasukkan ke dalam cetakan es loli lalu ditaruh di dalam freezer. Setelah beberapa jam, jus jeruk mengalami peristiwa...",
+        "ttsText": "Jus jeruk cair dimasukkan ke dalam cetakan es loli lalu ditaruh di dalam freezer. Setelah beberapa jam, jus jeruk mengalami peristiwa apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q08.svg",
+          "alt": "Jus jeruk cair masuk simbol salju freezer berubah menjadi es loli padat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mencair",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menguap",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Membeku",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Menyublim",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perubahan dari benda cair menjadi padat karena suhu sangat dingin.",
+      "explanation": "Perubahan wujud benda cair menjadi benda padat saat didinginkan di freezer disebut membeku."
+    },
+    {
+      "id": "sci-topic-sd1-waves-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "states-of-matter",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua gelas berisi air sama banyak. Gelas A ditaruh di luar di bawah matahari terik, Gelas B ditaruh di dalam ruangan teduh. Air di gelas mana yang lebih cepat berkurang?",
+        "ttsText": "Dua gelas berisi air sama banyak. Gelas A ditaruh di luar di bawah matahari terik, Gelas B ditaruh di dalam ruangan teduh. Air di gelas mana yang lebih cepat berkurang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q09.svg",
+          "alt": "Gelas A di bawah matahari terik dibandingkan Gelas B di bawah atap teduh"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gelas A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gelas B",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Keduanya bertambah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada yang berkurang",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Suhu yang lebih panas mempercepat penguapan air ke udara.",
+      "explanation": "Air di Gelas A lebih cepat menguap dan berkurang karena terkena panas sinar matahari langsung."
+    },
+    {
+      "id": "sci-topic-sd1-waves-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "light"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Cahaya senter yang dinyalakan di ruang gelap selalu merambat membentuk garis...",
+        "ttsText": "Cahaya senter yang dinyalakan di ruang gelap selalu merambat membentuk garis apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q10.svg",
+          "alt": "Senter menyala memancarkan berkas sinar kuning lurus ke depan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Berbelok-belok",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lurus",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Melingkar",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Zig-zag",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan arah berkas sinar kuning yang keluar dari lampu senter.",
+      "explanation": "Salah satu sifat utama cahaya adalah selalu merambat dalam garis lurus."
+    },
+    {
+      "id": "sci-topic-sd1-waves-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "light",
+        "materials"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang BENING sehingga dapat ditembus oleh cahaya dengan jelas?",
+        "ttsText": "Benda manakah yang bening sehingga dapat ditembus oleh cahaya dengan jelas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-wood-board.svg",
+            "alt": "Papan kayu tebal"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-closed-book.svg",
+            "alt": "Buku tertutup"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-clear-glass.svg",
+            "alt": "Kaca jendela bening"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-metal-plate.svg",
+            "alt": "Piring besi"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari benda transparan yang bisa kita lihat tembus ke sisi sebaliknya.",
+      "explanation": "Kaca jendela bersifat bening (transparan) sehingga cahaya dapat menembusnya dengan jelas."
+    },
+    {
+      "id": "sci-topic-sd1-waves-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "shadows",
+        "light"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lampu senter menyinari sebuah pohon dari arah KIRI. Ke arah manakah bayangan pohon akan jatuh?",
+        "ttsText": "Lampu senter menyinari sebuah pohon dari arah kiri. Ke arah manakah bayangan pohon akan jatuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q12.svg",
+          "alt": "Senter di sisi kiri menyorot pohon di tengah dengan sisi kanan bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-shadow-left.svg",
+            "alt": "Bayangan jatuh ke kiri"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-shadow-top.svg",
+            "alt": "Bayangan di atas pohon"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-shadow-none.svg",
+            "alt": "Tidak ada bayangan"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-shadow-right.svg",
+            "alt": "Bayangan jatuh ke kanan"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangan selalu muncul di sisi yang berlawanan dari sumber cahaya.",
+      "explanation": "Karena senter menyinari dari sebelah kiri, bayangan pohon jatuh di sebelah kanan."
+    },
+    {
+      "id": "sci-topic-sd1-waves-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "shadows",
+        "light"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada pukul 12 siang, matahari berada tepat di atas kepala kita. Bagaimana ukuran bayangan tubuh kita saat itu?",
+        "ttsText": "Pada pukul dua belas siang, matahari berada tepat di atas kepala kita. Bagaimana ukuran bayangan tubuh kita saat itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q13.svg",
+          "alt": "Matahari tepat di atas kepala anak yang berdiri tegak di lapangan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sangat pendek (tepat di bawah kaki)",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sangat panjang sekali",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Menghilang ke langit",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Berwarna kuning",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat bayangan kecil tepat di bawah kaki anak saat matahari tegak di atasnya.",
+      "explanation": "Saat matahari tepat di atas kepala pada tengah hari, bayangan menjadi paling pendek tepat di bawah kaki."
+    },
+    {
+      "id": "sci-topic-sd1-waves-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "shadows",
+        "light"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika tangan didekatkan semakin DEKAT ke lampu senter, bagaimana ukuran bayangan tangan di dinding?",
+        "ttsText": "Jika tangan didekatkan semakin dekat ke lampu senter, bagaimana ukuran bayangan tangan di dinding?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q14.svg",
+          "alt": "Senter di kiri, tangan bergerak mendekat ke senter, dinding di kanan bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjadi sangat kecil",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Menjadi semakin besar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hilang sama sekali",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Terbalik warnanya",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Semakin dekat ke senter, semakin banyak berkas cahaya yang terhalang tangan.",
+      "explanation": "Benda yang semakin dekat dengan sumber cahaya akan menghasilkan bayangan yang semakin besar."
+    },
+    {
+      "id": "sci-topic-sd1-waves-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "light"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kita bisa melihat wajah kita sendiri di depan cermin karena cahaya mengalami...",
+        "ttsText": "Kita bisa melihat wajah kita sendiri di depan cermin karena cahaya mengalami apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q15.svg",
+          "alt": "Anak bercermin di cermin dinding dengan garis sinar memantul"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Penyerapan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Penguapan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pemantulan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Pembekuan",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat panah sinar yang menabrak permukaan cermin lalu kembali ke mata.",
+      "explanation": "Permukaan cermin yang rata dan mengilap memantulkan cahaya kembali ke mata kita."
+    },
+    {
+      "id": "sci-topic-sd1-waves-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "shadows",
+        "light",
+        "materials"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang akan menghasilkan bayangan PALING GELAP saat disinari lampu?",
+        "ttsText": "Benda manakah yang akan menghasilkan bayangan paling gelap saat disinari lampu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q16.svg",
+          "alt": "Senter menyorot benda misteri menghasilkan bayangan hitam pekat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Plastik bening",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Air jernih",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kaca jendela",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Buku tebal",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangan paling gelap dihasilkan oleh benda gelap (tidak tembus cahaya).",
+      "explanation": "Buku tebal tidak dapat ditembus cahaya sama sekali sehingga menghasilkan bayangan paling gelap."
+    },
+    {
+      "id": "sci-topic-sd1-waves-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "shadows",
+        "light",
+        "earth-and-sky"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di pagi hari matahari terbit di sebelah timur. Jika kamu berdiri menghadap matahari pagi, di manakah letak bayanganmu?",
+        "ttsText": "Di pagi hari matahari terbit di sebelah timur. Jika kamu berdiri menghadap matahari pagi, di manakah letak bayanganmu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q17.svg",
+          "alt": "Anak menghadap matahari terbit di depan dengan area belakang bertanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Di belakang tubuhmu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Di depan wajahmu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Di atas kepalamu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Di samping kanan saja",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangan selalu berada berlawanan arah dengan sumber cahaya.",
+      "explanation": "Karena matahari berada di depanmu, bayanganmu jatuh di belakang tubuhmu."
+    },
+    {
+      "id": "sci-topic-sd1-waves-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "heat",
+        "materials",
+        "fair-test"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sendok logam dan sendok kayu dimasukkan bersamaan ke dalam semangkuk sup yang sangat panas. Setelah 2 menit, gagang sendok mana yang terasa lebih panas saat dipegang?",
+        "ttsText": "Sendok logam dan sendok kayu dimasukkan bersamaan ke dalam semangkuk sup yang sangat panas. Setelah dua menit, gagang sendok mana yang terasa lebih panas saat dipegang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q18.svg",
+          "alt": "Mangkuk sup beruap panas berisi sendok logam mengilap dan sendok kayu cokelat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sendok kayu",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-wood-spoon.svg",
+            "alt": "Sendok kayu"
+          }
+        },
+        {
+          "id": "B",
+          "text": "Sendok logam",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-metal-spoon.svg",
+            "alt": "Sendok logam"
+          }
+        },
+        {
+          "id": "C",
+          "text": "Keduanya dingin",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Mangkuk jadi beku",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Logam menghantarkan panas jauh lebih cepat dibandingkan kayu.",
+      "explanation": "Logam adalah penghantar panas yang baik (konduktor), sehingga gagang sendok logam lebih cepat terasa panas."
+    },
+    {
+      "id": "sci-topic-sd1-waves-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "heat",
+        "materials",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mengapa gagang wajan penggorengan biasanya dilapisi bahan plastik keras atau kayu, bukan besi polos?",
+        "ttsText": "Mengapa gagang wajan penggorengan biasanya dilapisi bahan plastik keras atau kayu, bukan besi polos?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q19.svg",
+          "alt": "Wajan logam di atas api dengan panah merah menunjuk gagang plastik hitam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Agar wajan lebih berat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Agar masakan lebih asin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Agar tangan tidak kepanasan saat memegang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Agar wajan mudah meleleh",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Plastik keras dan kayu sulit menghantarkan panas dari api kompor.",
+      "explanation": "Plastik dan kayu bersifat isolator (penghambat panas) sehingga melindungi tangan agar tidak kepanasan."
+    },
+    {
+      "id": "sci-topic-sd1-waves-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "sound"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Semua bunyi yang kita dengar di sekitar kita berasal dari benda yang...",
+        "ttsText": "Semua bunyi yang kita dengar di sekitar kita berasal dari benda yang bagaimana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q20.svg",
+          "alt": "Senar gitar dipetik dengan garis getaran di sekelilingnya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Membeku",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Diam tak bergerak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Berwarna terang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bergetar",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan senar gitar yang bergoyang cepat saat dipetik.",
+      "explanation": "Setiap bunyi dihasilkan oleh benda yang bergetar."
+    },
+    {
+      "id": "sci-topic-sd1-waves-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "sound",
+        "human-body"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saat kita menaruh jari di leher sambil berbicara \"Aaaaa\", kita merasakan getaran halus. Itu membuktikan bahwa suara kita berasal dari getaran...",
+        "ttsText": "Saat kita menaruh jari di leher sambil berbicara aaaaa, kita merasakan getaran halus. Itu membuktikan bahwa suara kita berasal dari getaran apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q21.svg",
+          "alt": "Anak menyentuh tenggorokan dengan garis getar kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pita suara",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Telinga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rambut",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jari tangan",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Di dalam tenggorokan manusia terdapat bagian tipis yang bergetar saat berbicara.",
+      "explanation": "Suara manusia dihasilkan oleh getaran pita suara yang terletak di dalam tenggorokan."
+    },
+    {
+      "id": "sci-topic-sd1-waves-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "sound"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Drum dipukul pelan dan lalu dipukul sangat kuat. Apa perbedaan bunyi yang dihasilkan saat dipukul kuat?",
+        "ttsText": "Drum dipukul pelan lalu dipukul sangat kuat. Apa perbedaan bunyi yang dihasilkan saat dipukul kuat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q22.svg",
+          "alt": "Perbandingan drum dipukul pelan bergelombang kecil dan dipukul kuat bergelombang besar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bunyi menghilang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bunyi terdengar jauh lebih keras",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bunyi menjadi lebih pelan",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Drum tidak bergetar",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pukulan yang lebih kuat menghasilkan getaran lebih besar pada kulit drum.",
+      "explanation": "Semakin kuat drum dipukul, getarannya semakin besar sehingga bunyi yang dihasilkan jauh lebih keras."
+    },
+    {
+      "id": "sci-topic-sd1-waves-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "sound"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika tangan kita menahan permukaan gong atau lonceng yang sedang berbunyi hingga berhenti bergetar, apa yang terjadi pada suaranya?",
+        "ttsText": "Jika tangan kita menahan permukaan gong atau lonceng yang sedang berbunyi hingga berhenti bergetar, apa yang terjadi pada suaranya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q23.svg",
+          "alt": "Kedua tangan memegang erat lonceng kuningan agar berhenti bergetar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Suaranya makin keras",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Suaranya berubah jadi lagu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Suaranya langsung berhenti",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Suaranya terdengar sampai besok",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ingat bahwa bunyi hanya ada selama benda masih bergetar.",
+      "explanation": "Ketika getaran lonceng dihentikan oleh tangan, suaranya pun langsung berhenti."
+    },
+    {
+      "id": "sci-topic-sd1-waves-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "sound",
+        "materials"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Riko dan Dani bermain telepon kaleng dari dua gelas plastik yang dihubungkan benang tegang. Melalui benda apa bunyi suara Riko merambat ke telinga Dani?",
+        "ttsText": "Riko dan Dani bermain telepon kaleng dari dua gelas plastik yang dihubungkan benang tegang. Melalui benda apa bunyi suara Riko merambat ke telinga Dani?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/q24.svg",
+          "alt": "Dua anak memegang gelas plastik terhubung tali benang lurus tegang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Melalui bayangan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Melalui air",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Melalui sinar matahari",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Melalui benang (benda padat)",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat tali lurus yang menghubungkan kedua gelas plastik pada gambar.",
+      "explanation": "Bunyi dapat merambat melalui benda padat, yaitu tali benang tegang yang menghubungkan kedua gelas."
+    },
+    {
+      "id": "sci-topic-sd1-waves-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Wujud Benda, Cahaya & Bunyi (SD Kelas 1)"
+      },
+      "topics": [
+        "sound",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mana di antara alat musik berikut yang menghasilkan bunyi dengan cara DITIUP?",
+        "ttsText": "Mana di antara alat musik berikut yang menghasilkan bunyi dengan cara ditiup?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-flute.svg",
+            "alt": "Seruling"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-guitar.svg",
+            "alt": "Gitar"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-drum.svg",
+            "alt": "Drum"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/science/topic-wujud-cahaya-bunyi-sd1/opt-gendang.svg",
+            "alt": "Gendang"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gitar dipetik, drum dan gendang dipukul; pilih alat musik berbentuk pipa berlubang.",
+      "explanation": "Seruling menghasilkan bunyi ketika udara ditiupkan ke dalamnya hingga bergetar."
+    }
+  ]
+}

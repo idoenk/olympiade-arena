@@ -1,0 +1,1067 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-bangun-datar-ruang-tk",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "Bangun Datar & Ruang (TK)",
+  "subtitle": "Bentuk 2D & 3D sehari-hari, hitung bangun, potongan puzzle, simetri lipat & kubus dasar",
+  "questions": [
+    {
+      "id": "math-topic-tk-geo-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah bentuk LINGKARAN?",
+        "ttsText": "Manakah bentuk lingkaran?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-square.svg",
+            "alt": "Persegi biru"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-circle.svg",
+            "alt": "Lingkaran merah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-triangle.svg",
+            "alt": "Segitiga kuning"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lingkaran berbentuk bundar penuh tanpa sudut tajam.",
+      "explanation": "Pilihan B adalah lingkaran berwarna merah yang berbentuk bulat tanpa sudut."
+    },
+    {
+      "id": "math-topic-tk-geo-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk apakah potongan pizza ini?",
+        "ttsText": "Bentuk apakah potongan pizza ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q02.svg",
+          "alt": "Sepotong pizza berbentuk segitiga jelas"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Persegi",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung jumlah sisi lurus dan sudut lancip pada potongan pizza.",
+      "explanation": "Potongan pizza ini memiliki 3 sisi lurus dan 3 sudut sehingga berbentuk segitiga."
+    },
+    {
+      "id": "math-topic-tk-geo-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang permukaannya berbentuk LINGKARAN?",
+        "ttsText": "Benda manakah yang permukaannya berbentuk lingkaran?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-notebook.svg",
+            "alt": "Buku tulis"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-door.svg",
+            "alt": "Pintu rumah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-clock.svg",
+            "alt": "Jam dinding bundar"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Buku dan pintu berbentuk kotak, cari benda yang bundar penuh.",
+      "explanation": "Jam dinding pada pilihan C memiliki permukaan bundar berbentuk lingkaran."
+    },
+    {
+      "id": "math-topic-tk-geo-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar pintu rumah ini! Pintu berbentuk...",
+        "ttsText": "Perhatikan gambar pintu rumah ini! Pintu berbentuk apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q04.svg",
+          "alt": "Pintu kayu tegak berbentuk persegi panjang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Persegi panjang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segitiga",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pintu punya 4 sisi, dua sisinya panjang ke atas dan dua sisinya lebih pendek.",
+      "explanation": "Pintu rumah berbentuk persegi panjang karena memiliki dua sisi panjang dan dua sisi lebar."
+    },
+    {
+      "id": "math-topic-tk-geo-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah bangun yang memiliki tepat 3 sudut lancip?",
+        "ttsText": "Manakah bangun yang memiliki tepat tiga sudut lancip?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-tri-green.svg",
+            "alt": "Segitiga hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-sq-orange.svg",
+            "alt": "Persegi oranye"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-circ-purple.svg",
+            "alt": "Lingkaran ungu"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung pojok lancipnya: satu di atas dan dua di bawah.",
+      "explanation": "Segitiga memiliki tepat 3 sisi dan 3 sudut lancip."
+    },
+    {
+      "id": "math-topic-tk-geo-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Saputangan ini keempat sisinya sama panjang. Bentuk saputangan ini adalah...",
+        "ttsText": "Saputangan ini keempat sisinya sama panjang. Bentuk saputangan ini adalah apa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q06.svg",
+          "alt": "Saputangan kotak simetris sama sisi berwarna biru muda"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lingkaran",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Persegi",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bangun dengan 4 sisi sama panjang dan 4 sudut siku-siku disebut...",
+      "explanation": "Bangun datar yang memiliki empat sisi sama panjang disebut persegi."
+    },
+    {
+      "id": "math-topic-tk-geo-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda manakah yang berbentuk seperti BOLA dan bisa menggelinding ke segala arah?",
+        "ttsText": "Benda manakah yang berbentuk seperti bola dan bisa menggelinding ke segala arah?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-gift-cube.svg",
+            "alt": "Kotak kado kubus"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-basketball.svg",
+            "alt": "Bola basket"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-party-cone.svg",
+            "alt": "Topi kerucut"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari benda yang seluruh permukaannya bulat melengkung.",
+      "explanation": "Bola basket berbentuk bangun ruang bola sehingga mudah menggelinding ke segala arah."
+    },
+    {
+      "id": "math-topic-tk-geo-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lihat gambar dadu ini! Bentuk 3D yang sama dengan dadu adalah...",
+        "ttsText": "Lihat gambar dadu ini! Bentuk tiga dimensi yang sama dengan dadu adalah yang mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q08.svg",
+          "alt": "Dadu permainan 3D isometrik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-cube.svg",
+            "alt": "Kubus polos"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-cylinder.svg",
+            "alt": "Tabung polos"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-sphere.svg",
+            "alt": "Bola polos"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dadu punya 6 sisi kotak persegi sama besar.",
+      "explanation": "Dadu berbentuk kubus karena semua sisinya berbentuk persegi sama besar."
+    },
+    {
+      "id": "math-topic-tk-geo-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Topi ulang tahun ini ujung atasnya runcing dan bawahnya bulat. Bentuknya sama dengan...",
+        "ttsText": "Topi ulang tahun ini ujung atasnya runcing dan bawahnya bulat. Bentuknya sama dengan yang mana?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q09.svg",
+          "alt": "Topi ulang tahun warna-warni tegak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-cuboid.svg",
+            "alt": "Balok"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-sphere.svg",
+            "alt": "Bola"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-cone.svg",
+            "alt": "Kerucut"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Cari bangun ruang dengan puncak runcing di atas dan alas lingkaran di bawah.",
+      "explanation": "Topi ulang tahun berbentuk kerucut yang beralas bulat dan berpuncak runcing."
+    },
+    {
+      "id": "math-topic-tk-geo-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kaleng susu dan gelas ini berbentuk TABUNG. Benda mana lagi yang berbentuk tabung?",
+        "ttsText": "Kaleng susu dan gelas ini berbentuk tabung. Benda mana lagi yang berbentuk tabung?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q10.svg",
+          "alt": "Ilustrasi bangun ruang tabung tegak"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-can.svg",
+            "alt": "Kaleng minuman"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-die.svg",
+            "alt": "Dadu"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-marble.svg",
+            "alt": "Kelereng"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tabung punya tutup dan alas berbentuk lingkaran serta badan melengkung tegak.",
+      "explanation": "Kaleng minuman berbentuk tabung karena memiliki alas dan tutup berbentuk lingkaran."
+    },
+    {
+      "id": "math-topic-tk-geo-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika diletakkan di papan miring, benda manakah yang paling mudah MENGGELINDING?",
+        "ttsText": "Jika diletakkan di papan miring, benda manakah yang paling mudah menggelinding?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q11.svg",
+          "alt": "Papan miring dengan panah arah turun"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-tissue-box.svg",
+            "alt": "Kotak tisu balok"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-soccer.svg",
+            "alt": "Bola sepak"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-thick-book.svg",
+            "alt": "Buku tebal"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Benda berbentuk bola bulat tanpa sudut paling mudah menggelinding.",
+      "explanation": "Bola sepak berbentuk bulat sehingga langsung menggelinding di papan miring."
+    },
+    {
+      "id": "math-topic-tk-geo-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Mana benda yang bisa ditumpuk tinggi dengan stabil karena permukaannya datar semua?",
+        "ttsText": "Mana benda yang bisa ditumpuk tinggi dengan stabil karena permukaannya datar semua?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-beach-ball.svg",
+            "alt": "Bola pantai"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-icecream-cone.svg",
+            "alt": "Kerucut es krim terbalik"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-wood-block.svg",
+            "alt": "Balok kayu kotak"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bola menggelinding dan kerucut runcing; pilih benda kotak datar.",
+      "explanation": "Balok kayu kotak memiliki permukaan datar di semua sisinya sehingga stabil untuk ditumpuk."
+    },
+    {
+      "id": "math-topic-tk-geo-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa jumlah SEGITIGA pada gambar roket ini?",
+        "ttsText": "Ada berapa jumlah segitiga pada gambar roket ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q13.svg",
+          "alt": "Roket dari bangun datar: satu segitiga moncong atas, badan persegi panjang, dan dua segitiga sirip"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung moncong merah di atas dan dua sirip kuning di kiri serta kanan.",
+      "explanation": "Ada 3 segitiga: 1 di ujung atas roket dan 2 di bagian sirip kiri serta kanan."
+    },
+    {
+      "id": "math-topic-tk-geo-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa jumlah LINGKARAN pada gambar mobil ini?",
+        "ttsText": "Ada berapa jumlah lingkaran pada gambar mobil ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q14.svg",
+          "alt": "Mobil mainan dari persegi panjang, jendela persegi, dan dua roda lingkaran"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Perhatikan bagian roda mobil yang berbentuk bulat.",
+      "explanation": "Hanya ada 2 lingkaran pada gambar mobil ini, yaitu kedua rodanya."
+    },
+    {
+      "id": "math-topic-tk-geo-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Potongan kue berbentuk lingkaran ini hilang separuhnya. Potongan mana yang pas untuk melengkapinya?",
+        "ttsText": "Potongan kue berbentuk lingkaran ini hilang separuhnya. Potongan mana yang pas untuk melengkapinya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q15.svg",
+          "alt": "Setengah lingkaran kuning di kiri dengan sisi kanan garis putus-putus kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-triangle.svg",
+            "alt": "Segitiga"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-small-sq.svg",
+            "alt": "Persegi kecil"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-semi-right.svg",
+            "alt": "Setengah lingkaran kanan"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat garis lengkung putus-putus di sebelah kanan kue.",
+      "explanation": "Setengah lingkaran kanan pada pilihan C melengkapi kue menjadi lingkaran utuh."
+    },
+    {
+      "id": "math-topic-tk-geo-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua segitiga sama kaki ini digabung menempel di bagian alasnya. Bentuk baru apa yang muncul?",
+        "ttsText": "Dua segitiga sama kaki ini digabung menempel di bagian alasnya. Bentuk baru apa yang muncul?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q16.svg",
+          "alt": "Dua segitiga siku-siku identik saling mendekat membentuk satu persegi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-square.svg",
+            "alt": "Persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/geo-circle.svg",
+            "alt": "Lingkaran"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/opt-star.svg",
+            "alt": "Bintang"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bayangkan kedua sisi miring segitiga menempel rapat membentuk kotak sama sisi.",
+      "explanation": "Dua segitiga siku-siku sama kaki yang digabungkan membentuk satu bangun persegi."
+    },
+    {
+      "id": "math-topic-tk-geo-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kertas kupu-kupu ini dilipat tepat di garis putus-putus tengah. Apakah sisi kiri dan kanan sama persis?",
+        "ttsText": "Kertas kupu-kupu ini dilipat tepat di garis putus-putus tengah. Apakah sisi kiri dan kanan sama persis?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q17.svg",
+          "alt": "Kupu-kupu simetris dengan garis lipat vertikal merah di tengah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tidak sama",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ya, sama persis",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sisi kiri lebih kecil",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Bandingkan bentuk sayap di kiri dan di kanan garis merah.",
+      "explanation": "Sayap kupu-kupu di kiri dan kanan simetris sehingga saling menutup sama persis saat dilipat."
+    },
+    {
+      "id": "math-topic-tk-geo-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung jumlah semua kubus pada susunan ini!",
+        "ttsText": "Hitung jumlah semua kubus pada susunan ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q18.svg",
+          "alt": "Tiga kubus 3D isometrik berjejer lurus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung kubus biru satu per satu dari kiri ke kanan.",
+      "explanation": "Ada 3 kubus yang berjejer rapi dari kiri ke kanan."
+    },
+    {
+      "id": "math-topic-tk-geo-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung semua kubus pada menara tangga ini!",
+        "ttsText": "Hitung semua kubus pada menara tangga ini!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q19.svg",
+          "alt": "Menara tangga 3D isometrik terdiri dari 4 kubus kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Ada 3 kubus di lantai bawah ditambah 1 kubus di tingkat atas sebelah kiri.",
+      "explanation": "Jumlah semua kubus adalah 3 di bawah + 1 di atas = 4 kubus."
+    },
+    {
+      "id": "math-topic-tk-geo-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Bangun Datar & Ruang (TK)"
+      },
+      "topics": [
+        "geometry",
+        "colors",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Balok warna apa yang berada PALING BAWAH pada tumpukan ini?",
+        "ttsText": "Balok warna apa yang berada paling bawah pada tumpukan ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-bangun-datar-ruang-tk/q20.svg",
+          "alt": "Tumpukan tiga balok: segitiga merah di atas, persegi kuning di tengah, persegi panjang biru di bawah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Biru",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kuning",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat balok persegi panjang yang menyentuh dasar tumpukan.",
+      "explanation": "Balok berwarna biru berada di posisi paling bawah menopang balok kuning dan merah."
+    }
+  ]
+}

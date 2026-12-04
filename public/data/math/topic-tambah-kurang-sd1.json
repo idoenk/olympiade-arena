@@ -1,0 +1,1612 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-tambah-kurang-sd1",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Tambah & Kurang (SD Kelas 1)",
+  "subtitle": "Strategi membuat 10, nilai tempat puluhan-satuan, kotak misteri & hitung 2 digit",
+  "questions": [
+    {
+      "id": "math-topic-sd1-addsub-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "8 + 5 = ?",
+        "ttsText": "Delapan ditambah lima sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q01.svg",
+          "alt": "Diagram operasi hitung nomor 1"
+        },
+        "html": "<span class=\"math-eq\">8 + 5 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pindahkan 2 titik hijau ke papan atas agar genap 10, lalu sisa 3 di papan bawah.",
+      "explanation": "8 + 5 = 10 + 3 = 13."
+    },
+    {
+      "id": "math-topic-sd1-addsub-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "9 + 6 = ?",
+        "ttsText": "Sembilan ditambah enam sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q02.svg",
+          "alt": "Diagram operasi hitung nomor 2"
+        },
+        "html": "<span class=\"math-eq\">9 + 6 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Papan atas butuh 1 titik lagi agar menjadi 10. Ambil 1 dari 6 sehingga tersisa 5.",
+      "explanation": "9 + 6 = 10 + 5 = 15."
+    },
+    {
+      "id": "math-topic-sd1-addsub-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "7 + 7 = ?",
+        "ttsText": "Tujuh ditambah tujuh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q03.svg",
+          "alt": "Diagram operasi hitung nomor 3"
+        },
+        "html": "<span class=\"math-eq\">7 + 7 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "5 + 5 = 10, lalu tambahkan 2 + 2 = 4.",
+      "explanation": "7 + 7 = 14."
+    },
+    {
+      "id": "math-topic-sd1-addsub-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 − 6 = ?",
+        "ttsText": "Empat belas dikurangi enam sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q04.svg",
+          "alt": "Diagram operasi hitung nomor 4"
+        },
+        "html": "<span class=\"math-eq\">14 &minus; 6 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung titik biru yang tidak terkena tanda silang merah di papan atas.",
+      "explanation": "14 dikurangi 6 menyisakan 8 titik."
+    },
+    {
+      "id": "math-topic-sd1-addsub-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "16 − 9 = ?",
+        "ttsText": "Enam belas dikurangi sembilan sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q05.svg",
+          "alt": "Diagram operasi hitung nomor 5"
+        },
+        "html": "<span class=\"math-eq\">16 &minus; 9 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Lihat titik akhir panah merah yang melompat mundur 9 langkah dari 16.",
+      "explanation": "16 - 9 = 7."
+    },
+    {
+      "id": "math-topic-sd1-addsub-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 + 7 = ?",
+        "ttsText": "Dua belas ditambah tujuh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q06.svg",
+          "alt": "Diagram operasi hitung nomor 6"
+        },
+        "html": "<span class=\"math-eq\">12 + 7 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Mulai dari angka 12 lalu lompat maju 7 langkah pada garis bilangan.",
+      "explanation": "12 + 7 = 19."
+    },
+    {
+      "id": "math-topic-sd1-addsub-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "20 − 8 = ?",
+        "ttsText": "Dua puluh dikurangi delapan sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q07.svg",
+          "alt": "Diagram operasi hitung nomor 7"
+        },
+        "html": "<span class=\"math-eq\">20 &minus; 8 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Papan atas utuh berisi 10, dan di papan bawah tersisa 2 titik tanpa silang.",
+      "explanation": "20 - 8 = 10 + 2 = 12."
+    },
+    {
+      "id": "math-topic-sd1-addsub-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "ten-frame"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pilih papan yang menunjukkan hasil dari 15 − 7!",
+        "ttsText": "Pilih papan yang menunjukkan hasil dari lima belas dikurangi tujuh!",
+        "media": null,
+        "html": "<span class=\"math-eq\">15 &minus; 7 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-07.svg",
+            "alt": "Papan sepuluh dengan 7 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-09.svg",
+            "alt": "Papan sepuluh dengan 9 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-10.svg",
+            "alt": "Papan sepuluh dengan 10 kotak terisi",
+            "wide": true
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/shared/tf-val-08.svg",
+            "alt": "Papan sepuluh dengan 8 kotak terisi",
+            "wide": true
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "15 - 5 = 10, lalu kurangi 2 lagi menjadi 8.",
+      "explanation": "15 - 7 = 8, ditunjukkan oleh papan berisi 8 titik."
+    },
+    {
+      "id": "math-topic-sd1-addsub-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "place-value",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa bilangan yang ditunjukkan oleh blok berikut?",
+        "ttsText": "Berapa bilangan yang ditunjukkan oleh blok berikut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q09.svg",
+          "alt": "Diagram operasi hitung nomor 9"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "1 batang biru bernilai 10 (puluhan) dan 1 kubus kuning bernilai 1 (satuan).",
+      "explanation": "2 batang puluhan (20) dan 4 kubus satuan (4) membentuk bilangan 24."
+    },
+    {
+      "id": "math-topic-sd1-addsub-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "place-value"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "23 + 10 = ?",
+        "ttsText": "Dua puluh tiga ditambah sepuluh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q10.svg",
+          "alt": "Diagram operasi hitung nomor 10"
+        },
+        "html": "<span class=\"math-eq\">23 + 10 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "43",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Menambah 10 artinya menambah 1 batang puluhan; angka satuannya tetap 3.",
+      "explanation": "23 + 10 = 33."
+    },
+    {
+      "id": "math-topic-sd1-addsub-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "place-value"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "35 − 10 = ?",
+        "ttsText": "Tiga puluh lima dikurangi sepuluh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q11.svg",
+          "alt": "Diagram operasi hitung nomor 11"
+        },
+        "html": "<span class=\"math-eq\">35 &minus; 10 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Dari 3 batang puluhan, 1 batang dicoret sehingga tinggal 2 batang puluhan dan 5 satuan.",
+      "explanation": "35 - 10 = 25."
+    },
+    {
+      "id": "math-topic-sd1-addsub-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "place-value"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "24 + 5 = ?",
+        "ttsText": "Dua puluh empat ditambah lima sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q12.svg",
+          "alt": "Diagram operasi hitung nomor 12"
+        },
+        "html": "<span class=\"math-eq\">24 + 5 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "29",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Tambahkan satuannya saja: 4 + 5 = 9, puluhannya tetap 20.",
+      "explanation": "24 + 5 = 29."
+    },
+    {
+      "id": "math-topic-sd1-addsub-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "38 − 6 = ?",
+        "ttsText": "Tiga puluh delapan dikurangi enam sama dengan berapa?",
+        "media": null,
+        "html": "<span class=\"math-eq\">38 &minus; 6 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "34",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kurangi satuannya: 8 - 6 = 2, puluhannya tetap 30.",
+      "explanation": "38 - 6 = 32."
+    },
+    {
+      "id": "math-topic-sd1-addsub-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "place-value"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "21 + 14 = ?",
+        "ttsText": "Dua puluh satu ditambah empat belas sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q14.svg",
+          "alt": "Diagram operasi hitung nomor 14"
+        },
+        "html": "<span class=\"math-eq\">21 + 14 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "35",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Gabungkan puluhan (20 + 10 = 30) dan satuan (1 + 4 = 5).",
+      "explanation": "21 + 14 = 35."
+    },
+    {
+      "id": "math-topic-sd1-addsub-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "place-value"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "46 − 23 = ?",
+        "ttsText": "Empat puluh enam dikurangi dua puluh tiga sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q15.svg",
+          "alt": "Diagram operasi hitung nomor 15"
+        },
+        "html": "<span class=\"math-eq\">46 &minus; 23 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Kurangkan kolom satuan (6 - 3 = 3) dan kolom puluhan (4 - 2 = 2).",
+      "explanation": "46 - 23 = 23."
+    },
+    {
+      "id": "math-topic-sd1-addsub-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "place-value"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "27 + 6 = ?",
+        "ttsText": "Dua puluh tujuh ditambah enam sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q16.svg",
+          "alt": "Diagram operasi hitung nomor 16"
+        },
+        "html": "<span class=\"math-eq\">27 + 6 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "7 + 3 di dalam lingkaran menjadi 1 puluhan baru (total 30), lalu tambah 3 kubus di luar.",
+      "explanation": "27 + 6 = 33."
+    },
+    {
+      "id": "math-topic-sd1-addsub-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "ten-frame"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "8 + □ = 15. Angka berapa yang mengisi kotak?",
+        "ttsText": "Delapan ditambah berapa sama dengan lima belas? Angka berapa yang mengisi kotak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q17.svg",
+          "alt": "Diagram operasi hitung nomor 17"
+        },
+        "html": "<span class=\"math-eq\">8 + <span class=\"math-box\">?</span> = 15</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung semua lingkaran kuning bertanda tanya (2 di papan atas + 5 di papan bawah).",
+      "explanation": "8 + 7 = 15."
+    },
+    {
+      "id": "math-topic-sd1-addsub-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 9 = 17. Berapa nilai di dalam kotak?",
+        "ttsText": "Berapa ditambah sembilan sama dengan tujuh belas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q18.svg",
+          "alt": "Diagram operasi hitung nomor 18"
+        },
+        "html": "<span class=\"math-eq\"><span class=\"math-box\">?</span> + 9 = 17</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung mundur 17 - 9 atau cari pasangan 9 agar menjadi 17.",
+      "explanation": "8 + 9 = 17, jadi nilai kotak adalah 8."
+    },
+    {
+      "id": "math-topic-sd1-addsub-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "18 − □ = 11. Berapa angka yang hilang?",
+        "ttsText": "Delapan belas dikurangi berapa sama dengan sebelas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q19.svg",
+          "alt": "Diagram operasi hitung nomor 19"
+        },
+        "html": "<span class=\"math-eq\">18 &minus; <span class=\"math-box\">?</span> = 11</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung berapa langkah lompat mundur dari 18 ke 11.",
+      "explanation": "18 - 7 = 11, jadi angka yang hilang adalah 7."
+    },
+    {
+      "id": "math-topic-sd1-addsub-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ − 5 = 12. Angka berapa yang cocok mengisi kotak?",
+        "ttsText": "Berapa dikurangi lima sama dengan dua belas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q20.svg",
+          "alt": "Diagram operasi hitung nomor 20"
+        },
+        "html": "<span class=\"math-eq\"><span class=\"math-box\">?</span> &minus; 5 = 12</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Untuk mencari angka awal sebelum dikurangi 5, balikkan operasinya: 12 + 5.",
+      "explanation": "12 + 5 = 17, jadi 17 - 5 = 12."
+    },
+    {
+      "id": "math-topic-sd1-addsub-021",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "6 + 4 + 5 = ?",
+        "ttsText": "Enam ditambah empat ditambah lima sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q21.svg",
+          "alt": "Diagram operasi hitung nomor 21"
+        },
+        "html": "<span class=\"math-eq\">6 + 4 + 5 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pasangkan 6 + 4 = 10 terlebih dahulu, lalu tambahkan 5.",
+      "explanation": "6 + 4 = 10, lalu 10 + 5 = 15."
+    },
+    {
+      "id": "math-topic-sd1-addsub-022",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 − 5 + 3 = ?",
+        "ttsText": "Dua belas dikurangi lima ditambah tiga sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q22.svg",
+          "alt": "Diagram operasi hitung nomor 22"
+        },
+        "html": "<span class=\"math-eq\">12 &minus; 5 + 3 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung dari kiri: 12 - 5 = 7, lalu 7 + 3.",
+      "explanation": "12 - 5 = 7, lalu 7 + 3 = 10."
+    },
+    {
+      "id": "math-topic-sd1-addsub-023",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "7 + 6 = 10 + □. Berapa angka di dalam kotak agar seimbang?",
+        "ttsText": "Tujuh ditambah enam sama dengan sepuluh ditambah berapa? Agar seimbang!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q23.svg",
+          "alt": "Diagram operasi hitung nomor 23"
+        },
+        "html": "<span class=\"math-eq\">7 + 6 = 10 + <span class=\"math-box\">?</span></span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung sisi kiri dulu: 7 + 6 = 13. Lalu 10 ditambah berapa agar jadi 13?",
+      "explanation": "7 + 6 = 13, dan 10 + 3 = 13. Jadi kotaknya berisi 3."
+    },
+    {
+      "id": "math-topic-sd1-addsub-024",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "9 + 5 = 8 + □. Berapa angka di dalam kotak agar seimbang?",
+        "ttsText": "Sembilan ditambah lima sama dengan delapan ditambah berapa? Agar seimbang!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q24.svg",
+          "alt": "Diagram operasi hitung nomor 24"
+        },
+        "html": "<span class=\"math-eq\">9 + 5 = 8 + <span class=\"math-box\">?</span></span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Sisi kiri bernilai 9 + 5 = 14. Sekarang cari 8 + berapa = 14.",
+      "explanation": "9 + 5 = 14, dan 8 + 6 = 14. Jadi kotaknya berisi 6."
+    },
+    {
+      "id": "math-topic-sd1-addsub-025",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "place-value"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "30 + 40 = ?",
+        "ttsText": "Tiga puluh ditambah empat puluh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q25.svg",
+          "alt": "Diagram operasi hitung nomor 25"
+        },
+        "html": "<span class=\"math-eq\">30 + 40 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "70",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "80",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "50",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "3 puluhan + 4 puluhan = 7 puluhan.",
+      "explanation": "30 + 40 = 70."
+    },
+    {
+      "id": "math-topic-sd1-addsub-026",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "place-value"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "80 − 30 = ?",
+        "ttsText": "Delapan puluh dikurangi tiga puluh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q26.svg",
+          "alt": "Diagram operasi hitung nomor 26"
+        },
+        "html": "<span class=\"math-eq\">80 &minus; 30 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "50",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "8 batang puluhan dikurangi 3 batang puluhan menyisakan 5 batang puluhan.",
+      "explanation": "80 - 30 = 50."
+    },
+    {
+      "id": "math-topic-sd1-addsub-027",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition",
+        "place-value"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "34 + 18 = ?",
+        "ttsText": "Tiga puluh empat ditambah delapan belas sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q27.svg",
+          "alt": "Diagram operasi hitung nomor 27"
+        },
+        "html": "<span class=\"math-eq\">34 + 18 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "51",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "52",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "54",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Satuan 4 + 8 = 12 (tulis 2, simpan 1 ke puluhan). Puluhan: 1 + 3 + 1 = 5.",
+      "explanation": "34 + 18 = 52."
+    },
+    {
+      "id": "math-topic-sd1-addsub-028",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "place-value"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "53 − 15 = ?",
+        "ttsText": "Lima puluh tiga dikurangi lima belas sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q28.svg",
+          "alt": "Diagram operasi hitung nomor 28"
+        },
+        "html": "<span class=\"math-eq\">53 &minus; 15 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "37",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "48",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "38",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Pinjam 1 puluhan untuk satuan: 13 - 5 = 8, sisa puluhan 4 - 1 = 3.",
+      "explanation": "53 - 15 = 38."
+    },
+    {
+      "id": "math-topic-sd1-addsub-029",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "25 + 25 = ?",
+        "ttsText": "Dua puluh lima ditambah dua puluh lima sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q29.svg",
+          "alt": "Diagram operasi hitung nomor 29"
+        },
+        "html": "<span class=\"math-eq\">25 + 25 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "45",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "50",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "55",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "20 + 20 = 40, dan 5 + 5 = 10. Gabungkan 40 + 10!",
+      "explanation": "25 + 25 = 50."
+    },
+    {
+      "id": "math-topic-sd1-addsub-030",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Tambah & Kurang (SD Kelas 1)"
+      },
+      "topics": [
+        "subtraction",
+        "place-value"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "100 − 40 = ?",
+        "ttsText": "Seratus dikurangi empat puluh sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-tambah-kurang-sd1/q30.svg",
+          "alt": "Diagram operasi hitung nomor 30"
+        },
+        "html": "<span class=\"math-eq\">100 &minus; 40 = ?</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "50",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "70",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "10 batang puluhan dikurangi 4 batang puluhan menyisakan 6 batang puluhan.",
+      "explanation": "100 - 40 = 60."
+    }
+  ]
+}
