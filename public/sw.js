@@ -7,8 +7,8 @@
  */
 const SHELL_VERSION = "dev";
 const DATA_VERSION = "dev";
-const MEDIA_VERSION = "v1";
-const AUDIO_VERSION = "v1";
+const MEDIA_VERSION = "v2";
+const AUDIO_VERSION = "v2";
 
 const SHELL_CACHE = `oa-shell-${SHELL_VERSION}`;
 const DATA_CACHE = `oa-data-${DATA_VERSION}`;
