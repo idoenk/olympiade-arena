@@ -1,9 +1,13 @@
 /**
  * Reusable, caller-aware Player Report <dialog> component.
  * Displays stored player stats, mastery accuracy, per-subject progress,
- * and played pack scores. Supports optional `returnTo` referrer hand-off
- * so closing the report can automatically reopen the calling dialog.
+ * recent activity highlights, per-pack session backlogs, and lazy-loaded
+ * per-question mistake diagnostics. Supports optional `returnTo` referrer
+ * hand-off so closing the report can automatically reopen the calling dialog.
  */
+
+import { detectBasePath, loadShard } from "./data-loader.js";
+import { sanitizeRichHtmlToFragment } from "./quiz-engine.js";
 
 const SUBJECT_META = {
   math: { label: "Matematika", icon: "🚀" },
@@ -17,6 +21,8 @@ const GRADE_LABELS = {
   "sd-1": "SD 1",
   "sd-1-2": "SD 1–2"
 };
+
+const INITIAL_RECENT_LIMIT = 5;
 
 function escapeHtml(value) {
   return String(value ?? "")
@@ -43,6 +49,21 @@ function formatDateTime(timestamp) {
   }
 }
 
+function formatCompactDateTime(timestamp) {
+  const num = Number(timestamp);
+  if (!Number.isFinite(num) || num <= 0) return "-";
+  try {
+    return new Intl.DateTimeFormat("id-ID", {
+      day: "numeric",
+      month: "short",
+      hour: "2-digit",
+      minute: "2-digit"
+    }).format(new Date(num));
+  } catch {
+    return formatDateTime(num);
+  }
+}
+
 function formatShortDate(timestamp) {
   const num = Number(timestamp);
   if (!Number.isFinite(num) || num <= 0) return "-";
@@ -64,6 +85,34 @@ function formatNumber(value) {
   } catch {
     return String(num);
   }
+}
+
+function formatDuration(ms) {
+  const num = Number(ms);
+  if (!Number.isFinite(num) || num < 0) return "";
+  const totalSec = Math.max(0, Math.round(num / 1000));
+  const hours = Math.floor(totalSec / 3600);
+  const minutes = Math.floor((totalSec % 3600) / 60);
+  const seconds = totalSec % 60;
+
+  const durationParts = {};
+  if (hours > 0) durationParts.hours = hours;
+  if (minutes > 0) durationParts.minutes = minutes;
+  if (seconds > 0 || (hours === 0 && minutes === 0)) durationParts.seconds = seconds;
+
+  if (typeof Intl !== "undefined" && typeof Intl.DurationFormat === "function") {
+    try {
+      return new Intl.DurationFormat("id-ID", { style: "narrow" }).format(durationParts);
+    } catch {
+      // Fallback below
+    }
+  }
+
+  const tokens = [];
+  if (hours > 0) tokens.push(`${hours}j`);
+  if (minutes > 0) tokens.push(`${minutes}m`);
+  if (seconds > 0 || tokens.length === 0) tokens.push(`${seconds}d`);
+  return tokens.join(" ");
 }
 
 function isOutsideDialog(event, dialog) {
@@ -115,6 +164,380 @@ function normalizeReturnTo(returnTo) {
   return null;
 }
 
+function getItemStatusInfo(item) {
+  const attempts = Math.max(1, Number(item?.att) || 1);
+  if (item?.ok) {
+    if (attempts <= 1) {
+      return { variant: "ok", label: "✓ Benar", hasIssue: false };
+    }
+    return { variant: "retry", label: `↺ Benar · ${attempts}× coba`, hasIssue: true };
+  }
+  if (item?.g) {
+    return { variant: "wrong", label: `🏳️ Menyerah · ${attempts}× coba`, hasIssue: true };
+  }
+  if (item?.to) {
+    return { variant: "wrong", label: `⏰ Waktu habis · ${attempts}× coba`, hasIssue: true };
+  }
+  return { variant: "wrong", label: `✕ Salah · ${attempts}× coba`, hasIssue: true };
+}
+
+function buildSessionPillsHtml(session) {
+  const pills = [];
+  const answeredLabel =
+    session.answeredCount < session.total
+      ? `${session.correct}/${session.total} benar (${session.answeredCount} dijawab)`
+      : `${session.correct}/${session.total} benar`;
+  pills.push(`<span class="oa-report-pill oa-report-pill-neutral">${escapeHtml(answeredLabel)}</span>`);
+
+  if (session.wrongCount > 0 || session.retriedCount > 0) {
+    const parts = [];
+    if (session.wrongCount > 0) parts.push(`${session.wrongCount} salah`);
+    if (session.retriedCount > 0) parts.push(`${session.retriedCount} dicoba ulang`);
+    const pillTone = session.wrongCount > 0 ? "wrong" : "retry";
+    pills.push(`<span class="oa-report-pill oa-report-pill-${pillTone}">${escapeHtml(parts.join(" · "))}</span>`);
+  } else if (session.completed && session.answeredCount > 0) {
+    pills.push('<span class="oa-report-pill oa-report-pill-ok">✓ Lancar</span>');
+  }
+
+  if (session.timeLimitMs > 0) {
+    if (session.timedOut) {
+      pills.push(
+        `<span class="oa-report-pill oa-report-pill-timeout">⏰ Waktu habis (${escapeHtml(formatDuration(session.timeLimitMs))})</span>`
+      );
+    } else {
+      pills.push(
+        `<span class="oa-report-pill oa-report-pill-timer">⏱️ ${escapeHtml(formatDuration(session.elapsedMs))} / ${escapeHtml(formatDuration(session.timeLimitMs))}</span>`
+      );
+    }
+  } else if (session.elapsedMs > 0) {
+    pills.push(
+      `<span class="oa-report-pill oa-report-pill-timer">⏱️ ${escapeHtml(formatDuration(session.elapsedMs))}</span>`
+    );
+  }
+
+  if (session.practice) {
+    pills.push('<span class="oa-report-pill oa-report-pill-practice">♾️ Latihan</span>');
+  }
+
+  return pills.join("");
+}
+
+function buildSessionAccordionHtml(session, { compactPack = false } = {}) {
+  const subjMeta = SUBJECT_META[session.subject] || SUBJECT_META.other;
+  const starsVisual = "⭐".repeat(session.stars) + "☆".repeat(3 - session.stars);
+  const dateText = formatCompactDateTime(session.at);
+  const pillsHtml = buildSessionPillsHtml(session);
+
+  const headHtml = compactPack
+    ? `
+      <div class="oa-report-session-head">
+        <span class="oa-report-session-title">${escapeHtml(dateText)}</span>
+        <span class="oa-report-session-score-inline">
+          <span aria-label="${session.stars} dari 3 bintang">${starsVisual}</span>
+          <span>${formatNumber(session.score)} pts</span>
+        </span>
+      </div>
+    `
+    : `
+      <div class="oa-report-session-head">
+        <span class="oa-report-session-pack">
+          <span class="oa-report-session-icon" aria-hidden="true">${subjMeta.icon}</span>
+          <strong class="oa-report-session-title">${escapeHtml(session.title)}</strong>
+        </span>
+        <span class="oa-report-session-time">${escapeHtml(dateText)}</span>
+      </div>
+      <div class="oa-report-session-score-row">
+        <span class="oa-report-pack-stars" aria-label="${session.stars} dari 3 bintang">${starsVisual}</span>
+        <span class="oa-report-pack-score">${formatNumber(session.score)} pts</span>
+      </div>
+    `;
+
+  return `
+    <details
+      class="oa-report-session oa-report-session-${escapeHtml(session.subject)}${compactPack ? " is-nested" : ""}"
+      data-session-id="${escapeHtml(session.id)}"
+    >
+      <summary class="oa-report-session-summary">
+        <span class="oa-report-session-summary-content">
+          ${headHtml}
+          <span class="oa-report-session-pills">${pillsHtml}</span>
+        </span>
+      </summary>
+      <div class="oa-report-session-panel" data-item-filter="all">
+        <p class="oa-report-session-loading">Ketuk untuk melihat detail soal...</p>
+      </div>
+    </details>
+  `;
+}
+
+function createThumbImg(media, className, fallbackAlt = "Gambar", size = 64) {
+  const img = document.createElement("img");
+  img.className = className;
+  img.src = media.src;
+  img.alt = media.alt || fallbackAlt;
+  img.width = size;
+  img.height = size;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.addEventListener(
+    "error",
+    () => {
+      img.remove();
+    },
+    { once: true }
+  );
+  return img;
+}
+
+function createOptionChip(optId, opt, variantClass, prefixLabel = "") {
+  const chip = document.createElement("span");
+  chip.className = `oa-mistake-opt oa-mistake-opt-${variantClass}`;
+
+  if (prefixLabel) {
+    const tag = document.createElement("span");
+    tag.className = "oa-mistake-tag";
+    tag.textContent = prefixLabel;
+    chip.appendChild(tag);
+  }
+
+  const idBadge = document.createElement("span");
+  idBadge.className = "oa-mistake-opt-id";
+  idBadge.textContent = optId;
+  chip.appendChild(idBadge);
+
+  if (opt?.media?.src) {
+    chip.appendChild(createThumbImg(opt.media, "oa-mistake-opt-thumb", opt.text || optId, 30));
+  }
+
+  const labelEl = document.createElement("span");
+  labelEl.className = "oa-mistake-opt-label";
+  if (typeof opt?.html === "string" && opt.html.trim()) {
+    labelEl.appendChild(sanitizeRichHtmlToFragment(opt.html));
+  } else if (opt?.text) {
+    labelEl.textContent = opt.text;
+  } else if (opt?.media?.alt) {
+    labelEl.textContent = opt.media.alt;
+  }
+  if (labelEl.childNodes.length > 0) {
+    chip.appendChild(labelEl);
+  }
+
+  return chip;
+}
+
+function createMistakeRow(labelText, chips) {
+  const row = document.createElement("div");
+  row.className = "oa-mistake-row";
+
+  const label = document.createElement("span");
+  label.className = "oa-mistake-row-label";
+  label.textContent = labelText;
+  row.appendChild(label);
+
+  const list = document.createElement("div");
+  list.className = "oa-mistake-row-list";
+  chips.forEach((chip) => list.appendChild(chip));
+  row.appendChild(list);
+  return row;
+}
+
+function buildMistakeDiagnostics(item, q) {
+  const wrongInputs = Array.isArray(item.w) ? item.w : [];
+  const shouldShow = wrongInputs.length > 0 || !item.ok;
+  if (!shouldShow) return null;
+
+  const box = document.createElement("div");
+  box.className = "oa-report-mistake-box";
+
+  if (!q) {
+    if (wrongInputs.length > 0) {
+      const rawText = wrongInputs
+        .map((entry) => (Array.isArray(entry) ? entry.join(", ") : String(entry)))
+        .join(" · ");
+      const p = document.createElement("p");
+      p.className = "oa-mistake-fallback";
+      p.textContent = `Input salah tercatat: ${rawText}`;
+      box.appendChild(p);
+    }
+    return box.childNodes.length > 0 ? box : null;
+  }
+
+  if (q.type === "sequence" && q.sequence) {
+    const expectedTokens = Array.isArray(q.sequence.tokens) ? q.sequence.tokens : [];
+    const joiner = typeof q.sequence.joiner === "string" ? q.sequence.joiner : "";
+
+    wrongInputs.forEach((attempt, idx) => {
+      const attemptTokens = Array.isArray(attempt)
+        ? attempt
+        : joiner
+          ? String(attempt).split(joiner)
+          : Array.from(String(attempt));
+      const maxLen = Math.max(expectedTokens.length, attemptTokens.length);
+      const chips = [];
+      for (let i = 0; i < maxLen; i++) {
+        const actual = attemptTokens[i] ?? "—";
+        const expected = expectedTokens[i] ?? "";
+        const match =
+          expected !== "" && actual.trim().toUpperCase() === expected.trim().toUpperCase();
+        const chip = document.createElement("span");
+        chip.className = `oa-seq-diff-chip ${match ? "ok" : "no"}`;
+        chip.textContent = actual;
+        if (!match && expected) {
+          chip.title = `Posisi ${i + 1}: seharusnya "${expected}"`;
+          chip.setAttribute("aria-label", `${actual}, salah, seharusnya ${expected}`);
+        }
+        chips.push(chip);
+      }
+      const label =
+        wrongInputs.length > 1 ? `Susunan salah #${idx + 1}:` : "Susunan anak (bagian salah merah):";
+      box.appendChild(createMistakeRow(label, chips));
+    });
+
+    const answerChip = document.createElement("span");
+    answerChip.className = "oa-mistake-opt oa-mistake-opt-answer";
+    answerChip.textContent = expectedTokens.join(joiner);
+    box.appendChild(createMistakeRow("Susunan benar:", [answerChip]));
+  } else if (q.type === "multi-select") {
+    const optById = new Map((q.options || []).map((opt) => [opt.id, opt]));
+    const expectedIds = Array.isArray(q.answerIds) ? q.answerIds : [];
+    const expectedSet = new Set(expectedIds);
+
+    wrongInputs.forEach((attempt, idx) => {
+      const pickedIds = Array.isArray(attempt) ? attempt : [String(attempt)];
+      const pickedSet = new Set(pickedIds);
+      const chips = [];
+
+      for (const id of pickedIds) {
+        if (!expectedSet.has(id)) {
+          chips.push(createOptionChip(id, optById.get(id), "wrong", "✕ Salah pilih"));
+        }
+      }
+      for (const id of expectedIds) {
+        if (!pickedSet.has(id)) {
+          chips.push(createOptionChip(id, optById.get(id), "missed", "! Terlewat"));
+        }
+      }
+      for (const id of pickedIds) {
+        if (expectedSet.has(id)) {
+          chips.push(createOptionChip(id, optById.get(id), "ok", "✓ Benar"));
+        }
+      }
+
+      const label = wrongInputs.length > 1 ? `Percobaan salah #${idx + 1}:` : "Bagian yang salah:";
+      box.appendChild(createMistakeRow(label, chips));
+    });
+
+    if (expectedIds.length > 0) {
+      const answerChips = expectedIds.map((id) => createOptionChip(id, optById.get(id), "answer"));
+      box.appendChild(createMistakeRow("Kunci jawaban:", answerChips));
+    }
+  } else {
+    const optById = new Map((q.options || []).map((opt) => [opt.id, opt]));
+    if (wrongInputs.length > 0) {
+      const wrongChips = wrongInputs.map((entry) => {
+        const optId = Array.isArray(entry) ? entry.join(",") : String(entry);
+        return createOptionChip(optId, optById.get(optId), "wrong");
+      });
+      box.appendChild(createMistakeRow("Pilihan salah:", wrongChips));
+    }
+    if (q.answerId) {
+      box.appendChild(
+        createMistakeRow("Jawaban benar:", [
+          createOptionChip(q.answerId, optById.get(q.answerId), "answer")
+        ])
+      );
+    }
+  }
+
+  const wrongAttemptsCount = item.ok ? Math.max(0, item.att - 1) : item.att;
+  if (wrongInputs.length > 0 && wrongAttemptsCount > wrongInputs.length) {
+    const capNote = document.createElement("p");
+    capNote.className = "oa-mistake-note";
+    capNote.textContent = `Menampilkan ${wrongInputs.length} percobaan salah terakhir dari ${wrongAttemptsCount}× salah.`;
+    box.appendChild(capNote);
+  }
+
+  if (q.explanation) {
+    const explain = document.createElement("p");
+    explain.className = "oa-mistake-explain";
+    explain.textContent = `📘 ${q.explanation}`;
+    box.appendChild(explain);
+  }
+
+  return box;
+}
+
+function buildQuestionItemElement(item, index, questionMap) {
+  const q = questionMap.get(item.q) || null;
+  const status = getItemStatusInfo(item);
+
+  const card = document.createElement("article");
+  card.className = `oa-report-qitem oa-report-qitem-${status.variant}`;
+  card.dataset.hasIssue = String(status.hasIssue);
+
+  const head = document.createElement("div");
+  head.className = "oa-report-qitem-head";
+
+  const numEl = document.createElement("span");
+  numEl.className = "oa-report-qitem-num";
+  numEl.textContent = `#${index + 1}`;
+  head.appendChild(numEl);
+
+  const badgeEl = document.createElement("span");
+  badgeEl.className = `oa-report-pill oa-report-pill-${status.variant}`;
+  badgeEl.textContent = status.label;
+  head.appendChild(badgeEl);
+
+  card.appendChild(head);
+
+  const body = document.createElement("div");
+  body.className = "oa-report-qitem-body";
+
+  if (q) {
+    if (q.prompt?.passage?.title) {
+      const passageBadge = document.createElement("span");
+      passageBadge.className = "oa-report-qitem-passage";
+      passageBadge.textContent = `📖 ${q.prompt.passage.title}`;
+      body.appendChild(passageBadge);
+    }
+
+    const promptRow = document.createElement("div");
+    promptRow.className = "oa-report-qitem-prompt-row";
+
+    if (q.prompt?.media?.src) {
+      promptRow.appendChild(createThumbImg(q.prompt.media, "oa-report-qitem-thumb", "Diagram soal"));
+    }
+
+    const promptText = document.createElement("div");
+    promptText.className = "oa-report-qitem-prompt";
+    if (typeof q.prompt?.html === "string" && q.prompt.html.trim()) {
+      promptText.classList.add("has-rich");
+      promptText.appendChild(sanitizeRichHtmlToFragment(q.prompt.html));
+    } else if (q.prompt?.text) {
+      promptText.textContent = q.prompt.text;
+    } else if (q.prompt?.media?.alt) {
+      promptText.textContent = q.prompt.media.alt;
+    } else {
+      promptText.textContent = `Soal ${item.q}`;
+    }
+    promptRow.appendChild(promptText);
+    body.appendChild(promptRow);
+  } else {
+    const fallback = document.createElement("p");
+    fallback.className = "oa-report-qitem-fallback";
+    fallback.textContent = `Detail soal tidak tersedia (${item.q})`;
+    body.appendChild(fallback);
+  }
+
+  const diagnostics = buildMistakeDiagnostics(item, q);
+  if (diagnostics) {
+    body.appendChild(diagnostics);
+  }
+
+  card.appendChild(body);
+  return card;
+}
+
 function buildDialogMarkup() {
   return `
     <div class="oa-dialog-header oa-dialog-header-left-align">
@@ -127,6 +550,13 @@ function buildDialogMarkup() {
       <section class="oa-report-section" aria-labelledby="reportSubjectsHeading">
         <h4 id="reportSubjectsHeading" class="oa-report-heading">Progres per Bidang</h4>
         <div class="oa-report-subjects" id="reportSubjects"></div>
+      </section>
+      <section class="oa-report-section" aria-labelledby="reportActivityHeading">
+        <div class="oa-report-section-row">
+          <h4 id="reportActivityHeading" class="oa-report-heading">Aktivitas Terbaru</h4>
+          <span class="oa-report-section-sub" id="reportActivitySub"></span>
+        </div>
+        <div class="oa-report-sessions" id="reportRecentActivity"></div>
       </section>
       <section class="oa-report-section" aria-labelledby="reportPacksHeading">
         <div class="oa-report-section-head">
@@ -149,8 +579,15 @@ function buildDialogMarkup() {
  * @param {{ playSfx?: (name: string) => void }} [options.audio]
  * @param {object | null} [options.catalog]
  * @param {() => object | null} [options.getCatalog]
+ * @param {string} [options.basePath]
  */
-export function mountPlayerReportDialog({ store, audio, catalog = null, getCatalog } = {}) {
+export function mountPlayerReportDialog({
+  store,
+  audio,
+  catalog = null,
+  getCatalog,
+  basePath
+} = {}) {
   let dialog = document.getElementById("playerReportDialog");
   if (!dialog) {
     dialog = document.createElement("dialog");
@@ -162,11 +599,12 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
     document.body.appendChild(dialog);
   }
 
-  const titleEl = dialog.querySelector("#playerReportTitle");
   const bodyEl = dialog.querySelector("#playerReportBody");
   const heroEl = dialog.querySelector("#reportPlayerHero");
   const kpisEl = dialog.querySelector("#reportKpis");
   const subjectsEl = dialog.querySelector("#reportSubjects");
+  const activitySubEl = dialog.querySelector("#reportActivitySub");
+  const activityEl = dialog.querySelector("#reportRecentActivity");
   const filtersEl = dialog.querySelector("#reportSubjectFilters");
   const packsEl = dialog.querySelector("#reportPacksList");
   const closeBtn = dialog.querySelector("#reportCloseBtn");
@@ -176,6 +614,138 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
   let activeSession = null;
   let currentReport = null;
   let activeSubjectFilter = "all";
+  let showAllRecent = false;
+  let renderToken = 0;
+  const sessionById = new Map();
+  const shardQuestionCache = new Map();
+
+  const resolveShardQuestions = async (session) => {
+    const key = session.shardKey;
+    if (!key) return { questionMap: new Map(), loadError: true };
+
+    if (shardQuestionCache.has(key)) {
+      return shardQuestionCache.get(key);
+    }
+
+    const [prefix, ...rest] = key.split("/");
+    const subject = session.subject && session.subject !== "other" ? session.subject : prefix;
+    const shardId = session.shardId || rest.join("/");
+    if (!subject || !shardId) {
+      return { questionMap: new Map(), loadError: true };
+    }
+
+    const resolvedBase = typeof basePath === "string" ? basePath : detectBasePath();
+    const pending = loadShard(subject, shardId, resolvedBase)
+      .then((shardData) => {
+        const questionMap = new Map();
+        for (const q of shardData?.questions || []) {
+          if (q?.id) questionMap.set(q.id, q);
+        }
+        const result = { questionMap, loadError: false };
+        shardQuestionCache.set(key, result);
+        return result;
+      })
+      .catch(() => {
+        shardQuestionCache.delete(key);
+        return { questionMap: new Map(), loadError: true };
+      });
+
+    shardQuestionCache.set(key, pending);
+    return pending;
+  };
+
+  const renderSessionPanelContent = (panel, session, { questionMap, loadError }) => {
+    const frag = document.createDocumentFragment();
+    const items = Array.isArray(session.items) ? session.items : [];
+    const issueCount = items.filter((item) => getItemStatusInfo(item).hasIssue).length;
+
+    if (loadError && items.length > 0) {
+      const notice = document.createElement("p");
+      notice.className = "oa-report-session-notice";
+      notice.textContent = "Detail paket soal belum tersedia offline. Menampilkan ringkasan ID soal.";
+      frag.appendChild(notice);
+    }
+
+    if (items.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "oa-report-session-empty";
+      empty.textContent = session.timedOut
+        ? "Waktu habis sebelum ada soal yang terjawab."
+        : "Tidak ada soal terjawab pada sesi ini.";
+      frag.appendChild(empty);
+      panel.replaceChildren(frag);
+      return;
+    }
+
+    if (issueCount > 0 && issueCount < items.length) {
+      const filterRow = document.createElement("div");
+      filterRow.className = "oa-report-session-filters";
+      filterRow.setAttribute("role", "group");
+      filterRow.setAttribute("aria-label", "Filter daftar soal sesi");
+
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.className = "oa-report-mini-filter active";
+      allBtn.dataset.sessionItemFilter = "all";
+      allBtn.setAttribute("aria-pressed", "true");
+      allBtn.textContent = `Semua (${items.length})`;
+
+      const issuesBtn = document.createElement("button");
+      issuesBtn.type = "button";
+      issuesBtn.className = "oa-report-mini-filter";
+      issuesBtn.dataset.sessionItemFilter = "issues";
+      issuesBtn.setAttribute("aria-pressed", "false");
+      issuesBtn.textContent = `Salah / Dicoba Ulang (${issueCount})`;
+
+      filterRow.appendChild(allBtn);
+      filterRow.appendChild(issuesBtn);
+      frag.appendChild(filterRow);
+    }
+
+    const list = document.createElement("div");
+    list.className = "oa-report-qlist";
+    items.forEach((item, idx) => {
+      list.appendChild(buildQuestionItemElement(item, idx, questionMap));
+    });
+    frag.appendChild(list);
+
+    if (session.answeredCount < session.total) {
+      const unanswered = session.total - session.answeredCount;
+      const foot = document.createElement("p");
+      foot.className = "oa-report-session-foot";
+      foot.textContent = `${unanswered} soal lainnya belum sempat dikerjakan${session.timedOut ? " karena waktu habis" : ""}.`;
+      frag.appendChild(foot);
+    }
+
+    panel.dataset.itemFilter = "all";
+    panel.replaceChildren(frag);
+  };
+
+  const renderRecentActivity = () => {
+    if (!currentReport) return;
+    const sessions = currentReport.recentSessions || [];
+    activitySubEl.textContent =
+      sessions.length > 0 ? `${sessions.length} sesi tersimpan` : "";
+
+    if (sessions.length === 0) {
+      activityEl.innerHTML =
+        '<p class="oa-report-empty">Belum ada riwayat sesi detail. Selesaikan satu paket soal untuk melihat daftar soal yang dikerjakan, jumlah percobaan, dan durasi di sini.</p>';
+      return;
+    }
+
+    const visible = showAllRecent ? sessions : sessions.slice(0, INITIAL_RECENT_LIMIT);
+    const itemsHtml = visible.map((s) => buildSessionAccordionHtml(s, { compactPack: false })).join("");
+    const toggleHtml =
+      sessions.length > INITIAL_RECENT_LIMIT
+        ? `
+          <button type="button" class="oa-report-more-btn" data-toggle-recent>
+            ${showAllRecent ? "Tampilkan lebih ringkas" : `Lihat semua sesi (${sessions.length})`}
+          </button>
+        `
+        : "";
+
+    activityEl.innerHTML = `${itemsHtml}${toggleHtml}`;
+  };
 
   const renderPlayedPacks = () => {
     if (!currentReport) return;
@@ -230,21 +800,47 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
         } else if (shard.category === "olympiad") {
           badges.push("Olimpiade");
         }
+        const packSessions = Array.isArray(shard.recentSessions) ? shard.recentSessions : [];
+        if (packSessions.length > 0) {
+          badges.push(`${packSessions.length} sesi terakhir`);
+        }
         const metaLine = [subjMeta.label, ...badges].filter(Boolean).join(" · ");
+
+        const packInnerHtml = `
+          <div class="oa-report-pack-main">
+            <span class="oa-report-pack-icon" aria-hidden="true">${subjMeta.icon}</span>
+            <div class="oa-report-pack-copy">
+              <strong class="oa-report-pack-title">${escapeHtml(shard.title)}</strong>
+              <span class="oa-report-pack-meta">${escapeHtml(metaLine)}</span>
+            </div>
+          </div>
+          <div class="oa-report-pack-stats">
+            <span class="oa-report-pack-stars" aria-label="${shard.stars} dari 3 bintang">${starsVisual}</span>
+            <span class="oa-report-pack-score">${formatNumber(shard.bestScore)} pts</span>
+          </div>
+        `;
+
+        if (packSessions.length === 0) {
+          return `
+            <article class="oa-report-pack oa-report-pack-${escapeHtml(shard.subject)}">
+              ${packInnerHtml}
+            </article>
+          `;
+        }
+
+        const nestedSessionsHtml = packSessions
+          .map((session) => buildSessionAccordionHtml(session, { compactPack: true }))
+          .join("");
+
         return `
-          <article class="oa-report-pack oa-report-pack-${escapeHtml(shard.subject)}">
-            <div class="oa-report-pack-main">
-              <span class="oa-report-pack-icon" aria-hidden="true">${subjMeta.icon}</span>
-              <div class="oa-report-pack-copy">
-                <strong class="oa-report-pack-title">${escapeHtml(shard.title)}</strong>
-                <span class="oa-report-pack-meta">${escapeHtml(metaLine)}</span>
-              </div>
+          <details class="oa-report-pack-details oa-report-pack-${escapeHtml(shard.subject)}">
+            <summary class="oa-report-pack-summary">
+              <span class="oa-report-pack-summary-grid">${packInnerHtml}</span>
+            </summary>
+            <div class="oa-report-pack-sessions">
+              ${nestedSessionsHtml}
             </div>
-            <div class="oa-report-pack-stats">
-              <span class="oa-report-pack-stars" aria-label="${shard.stars} dari 3 bintang">${starsVisual}</span>
-              <span class="oa-report-pack-score">${formatNumber(shard.bestScore)} pts</span>
-            </div>
-          </article>
+          </details>
         `;
       })
       .join("");
@@ -260,12 +856,69 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
     renderPlayedPacks();
   });
 
+  bodyEl.addEventListener("click", (e) => {
+    const recentToggle = e.target.closest("[data-toggle-recent]");
+    if (recentToggle) {
+      showAllRecent = !showAllRecent;
+      audio?.playSfx?.("click");
+      renderRecentActivity();
+      return;
+    }
+
+    const itemFilterBtn = e.target.closest("[data-session-item-filter]");
+    if (itemFilterBtn) {
+      const panel = itemFilterBtn.closest(".oa-report-session-panel");
+      const nextFilter = itemFilterBtn.dataset.sessionItemFilter;
+      if (!panel || !nextFilter || panel.dataset.itemFilter === nextFilter) return;
+      panel.dataset.itemFilter = nextFilter;
+      audio?.playSfx?.("click");
+      panel.querySelectorAll("[data-session-item-filter]").forEach((btn) => {
+        const isActive = btn.dataset.sessionItemFilter === nextFilter;
+        btn.classList.toggle("active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+      panel.querySelectorAll(".oa-report-qitem").forEach((card) => {
+        card.hidden = nextFilter === "issues" && card.dataset.hasIssue !== "true";
+      });
+    }
+  });
+
+  dialog.addEventListener(
+    "toggle",
+    async (e) => {
+      const details = e.target;
+      if (!(details instanceof HTMLDetailsElement) || !details.open) return;
+      if (!details.matches(".oa-report-session[data-session-id]")) return;
+
+      const panel = details.querySelector(".oa-report-session-panel");
+      if (!panel || panel.dataset.loaded === "true" || panel.dataset.loading === "true") return;
+
+      const session = sessionById.get(details.dataset.sessionId);
+      if (!session) return;
+
+      panel.dataset.loading = "true";
+      panel.innerHTML = '<p class="oa-report-session-loading">Memuat detail soal...</p>';
+
+      const token = renderToken;
+      const loaded = await resolveShardQuestions(session);
+      if (token !== renderToken || !panel.isConnected) return;
+
+      delete panel.dataset.loading;
+      panel.dataset.loaded = "true";
+      renderSessionPanelContent(panel, session, loaded);
+    },
+    { capture: true }
+  );
+
   const renderReport = (report) => {
     currentReport = report;
+    sessionById.clear();
+    for (const s of report.recentSessions || []) {
+      sessionById.set(s.id, s);
+    }
+
     const { player, summary, subjects } = report;
     const isActivePlayer = store.getCurrentPlayer()?.id === player.id;
-
-    // titleEl.textContent = `📊 Laporan ${player.name}`;
 
     heroEl.innerHTML = `
       <div class="oa-report-avatar" aria-hidden="true">${escapeHtml(player.avatar)}</div>
@@ -334,6 +987,7 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
       })
       .join("");
 
+    renderRecentActivity();
     renderPlayedPacks();
   };
 
@@ -341,6 +995,8 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
     const session = activeSession;
     activeSession = null;
     activeSubjectFilter = "all";
+    showAllRecent = false;
+    renderToken += 1;
     if (!session) return;
 
     session.onClose?.({
@@ -386,6 +1042,8 @@ export function mountPlayerReportDialog({ store, audio, catalog = null, getCatal
         onClose: typeof onClose === "function" ? onClose : null
       };
       activeSubjectFilter = "all";
+      showAllRecent = false;
+      renderToken += 1;
 
       closeBtn.textContent = normalizedReturn ? "← Kembali" : "Tutup";
       renderReport(report);

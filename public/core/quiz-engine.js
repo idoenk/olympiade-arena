@@ -49,6 +49,8 @@ const DIFFICULTY_LABELS = {
   3: "Menantang"
 };
 
+const MAX_WRONG_INPUTS_PER_QUESTION = 5;
+
 /**
  * Render the 3-segment subject / category / shard breadcrumb inside #stageCrumb,
  * with clickable subject (map home) and category (filtered map tab) links.
@@ -229,6 +231,7 @@ export class QuizSession {
     this.autoSpeak = autoSpeak !== false;
     this.timeLimitMs = Math.max(0, Number(timeLimitMs) || 0);
     this.remainingMs = this.timeLimitMs;
+    this.elapsedMs = 0;
     this.audio = audio;
     this.store = store;
     this.dom = dom;
@@ -244,6 +247,7 @@ export class QuizSession {
     this.hintShown = false;
     this.wrongAttempts = 0;
     this._wrongOptionIds = new Set();
+    this._wrongInputs = [];
     this._awaitingAdvance = false;
     this._pendingFinish = false;
     this._currentRevealFn = null;
@@ -257,6 +261,7 @@ export class QuizSession {
     this._unsubSpeech = null;
     this._passageBtn = null;
     this._timerLastTick = 0;
+    this._activeClockStart = 0;
     this._lastEmittedSec = -1;
     this._lastEmittedPaused = null;
     this._preloadedUrls = new Set();
@@ -278,10 +283,14 @@ export class QuizSession {
     this.locked = false;
     this.wrongAttempts = 0;
     this._wrongOptionIds.clear();
+    this._wrongInputs = [];
     this._awaitingAdvance = false;
     this._pendingFinish = false;
     this._currentRevealFn = null;
     this.remainingMs = this.timeLimitMs;
+    this.elapsedMs = 0;
+    this._timerLastTick = 0;
+    this._activeClockStart = 0;
     this._lastEmittedSec = -1;
     this._lastEmittedPaused = null;
     this._bindControls();
@@ -301,6 +310,7 @@ export class QuizSession {
   }
 
   destroy() {
+    this._pauseActiveClock();
     this.finished = true;
     this._awaitingAdvance = false;
     this._pendingFinish = false;
@@ -356,15 +366,65 @@ export class QuizSession {
     });
   }
 
-  _startSessionTimer() {
-    if (this.timeLimitMs <= 0) return;
-    this._timerLastTick = Date.now();
-    this._emitTimerTick(true);
+  _recordWrongInput(input) {
+    this._wrongInputs.push(input);
+    if (this._wrongInputs.length > MAX_WRONG_INPUTS_PER_QUESTION) {
+      this._wrongInputs.splice(0, this._wrongInputs.length - MAX_WRONG_INPUTS_PER_QUESTION);
+    }
+  }
 
+  _syncTimedClock() {
+    if (this.timeLimitMs <= 0) return;
+    const now = Date.now();
+    if (!this.finished && !this.locked && !document.hidden && this._timerLastTick > 0) {
+      const delta = Math.max(0, now - this._timerLastTick);
+      this.remainingMs = Math.max(0, this.remainingMs - delta);
+    }
+    this._timerLastTick = now;
+    this.elapsedMs = Math.min(
+      this.timeLimitMs,
+      Math.max(0, Math.round(this.timeLimitMs - this.remainingMs))
+    );
+  }
+
+  _resumeActiveClock() {
+    if (this.finished || this.locked || document.hidden) return;
+    const now = Date.now();
+    if (this.timeLimitMs > 0) {
+      this._timerLastTick = now;
+    } else if (this._activeClockStart <= 0) {
+      this._activeClockStart = now;
+    }
+  }
+
+  _pauseActiveClock() {
+    if (this.timeLimitMs > 0) {
+      this._syncTimedClock();
+      return;
+    }
+    if (this._activeClockStart > 0) {
+      this.elapsedMs += Math.max(0, Date.now() - this._activeClockStart);
+      this._activeClockStart = 0;
+    }
+  }
+
+  _startSessionTimer() {
     this._visHandler = () => {
-      this._timerLastTick = Date.now();
+      if (document.hidden) {
+        this._pauseActiveClock();
+      } else {
+        this._resumeActiveClock();
+      }
     };
     document.addEventListener("visibilitychange", this._visHandler);
+
+    if (this.timeLimitMs <= 0) {
+      this._resumeActiveClock();
+      return;
+    }
+
+    this._timerLastTick = Date.now();
+    this._emitTimerTick(true);
 
     this.timers.every(() => {
       if (this.finished) return;
@@ -373,12 +433,24 @@ export class QuizSession {
         this._timerLastTick = now;
         return;
       }
-      const delta = Math.max(0, now - this._timerLastTick);
-      this._timerLastTick = now;
-      this.remainingMs = Math.max(0, this.remainingMs - delta);
+      this._syncTimedClock();
       this._emitTimerTick(false);
 
       if (this.remainingMs <= 0) {
+        const activeQ = this.currentQuestion();
+        if (activeQ && this.wrongAttempts > 0) {
+          this.results.push({
+            id: activeQ.id,
+            correct: false,
+            retried: this.wrongAttempts > 1,
+            surrendered: false,
+            timedOut: true,
+            masteryOk: false,
+            attempts: Math.max(1, this.wrongAttempts),
+            wrongAttempts: this.wrongAttempts,
+            wrongInputs: this._wrongInputs.slice()
+          });
+        }
         this.locked = true;
         this.audio?.stopSpeech();
         this.audio?.playSfx("no");
@@ -564,11 +636,13 @@ export class QuizSession {
     this.hintShown = false;
     this.wrongAttempts = 0;
     this._wrongOptionIds.clear();
+    this._wrongInputs = [];
     this._awaitingAdvance = false;
     this._pendingFinish = false;
     this._currentRevealFn = null;
     this._unbindSeqKeyboard();
     this._hideActionControls();
+    this._resumeActiveClock();
     this._emitTimerTick(true);
 
     if (this.dom.qText) {
@@ -933,6 +1007,7 @@ export class QuizSession {
       }
 
       this.wrongAttempts += 1;
+      this._recordWrongInput([...selected].sort());
       const outOfHearts = !this.practiceMode && this.hearts - 1 <= 0;
       if (outOfHearts) {
         this._handleTerminalWrong(q, { exhausted: false, outOfHearts: true });
@@ -1180,6 +1255,7 @@ export class QuizSession {
       }
 
       this.wrongAttempts += 1;
+      this._recordWrongInput(slots.map((s) => s.token.trim()));
       const outOfHearts = !this.practiceMode && this.hearts - 1 <= 0;
       if (outOfHearts) {
         this._handleTerminalWrong(q, { exhausted: false, outOfHearts: true });
@@ -1250,6 +1326,7 @@ export class QuizSession {
 
     this.wrongAttempts += 1;
     this._wrongOptionIds.add(optionId);
+    this._recordWrongInput(optionId);
     if (clickedBtn) {
       clickedBtn.disabled = true;
       clickedBtn.classList.add("no");
@@ -1283,6 +1360,7 @@ export class QuizSession {
   }
 
   _handleCorrect(q, { scoreMode = "mcq" } = {}) {
+    this._pauseActiveClock();
     this.locked = true;
     this._hideGiveUpButton();
     this._currentRevealFn?.({ fillExpected: false });
@@ -1307,7 +1385,11 @@ export class QuizSession {
       correct: true,
       retried,
       surrendered: false,
-      masteryOk: !retried
+      timedOut: false,
+      masteryOk: !retried,
+      attempts: this.wrongAttempts + 1,
+      wrongAttempts: this.wrongAttempts,
+      wrongInputs: this._wrongInputs.slice()
     });
     this.correctCount += 1;
     this.score += gain;
@@ -1359,6 +1441,7 @@ export class QuizSession {
   }
 
   _handleTerminalWrong(q, { exhausted = false, outOfHearts = false } = {}) {
+    this._pauseActiveClock();
     this.locked = true;
     this.streak = 0;
     if (!this.practiceMode) {
@@ -1374,7 +1457,11 @@ export class QuizSession {
       correct: false,
       retried: this.wrongAttempts > 1,
       surrendered: false,
-      masteryOk: false
+      timedOut: false,
+      masteryOk: false,
+      attempts: Math.max(1, this.wrongAttempts),
+      wrongAttempts: this.wrongAttempts,
+      wrongInputs: this._wrongInputs.slice()
     });
     this.audio?.feedback("wrong", { lang: q.lang });
     this.callbacks.onWrong?.({
@@ -1398,6 +1485,7 @@ export class QuizSession {
     const q = this.currentQuestion();
     if (!q) return;
 
+    this._pauseActiveClock();
     this.locked = true;
     this.streak = 0;
     this._hideGiveUpButton();
@@ -1412,7 +1500,11 @@ export class QuizSession {
       correct: false,
       retried: true,
       surrendered: true,
-      masteryOk: false
+      timedOut: false,
+      masteryOk: false,
+      attempts: Math.max(1, this.wrongAttempts),
+      wrongAttempts: this.wrongAttempts,
+      wrongInputs: this._wrongInputs.slice()
     });
     this.callbacks.onGiveUp?.({
       question: q,
@@ -1465,6 +1557,10 @@ export class QuizSession {
 
   _finish(completed, { timedOut = false } = {}) {
     if (this.finished) return;
+    this._pauseActiveClock();
+    if (timedOut && this.timeLimitMs > 0) {
+      this.elapsedMs = this.timeLimitMs;
+    }
     this.finished = true;
     this._awaitingAdvance = false;
     this._pendingFinish = false;
@@ -1483,10 +1579,19 @@ export class QuizSession {
       else if (ratio >= 0.5) stars = 1;
     }
 
+    const safeElapsedMs = Math.max(0, Math.round(this.elapsedMs));
+
     this.store?.recordMission(this.shardKey, {
       score: this.score,
       stars,
-      results: this.results
+      results: this.results,
+      totalQuestions: this.questions.length,
+      correctCount: this.correctCount,
+      completed,
+      timedOut,
+      practiceMode: this.practiceMode,
+      elapsedMs: safeElapsedMs,
+      timeLimitMs: this.timeLimitMs
     });
 
     if (stars >= 2) this.audio?.playSfx("fanfare");
@@ -1496,6 +1601,8 @@ export class QuizSession {
       passed: completed && ratio >= 0.6,
       timedOut,
       remainingMs: this.remainingMs,
+      elapsedMs: safeElapsedMs,
+      timeLimitMs: this.timeLimitMs,
       score: this.score,
       stars,
       correctCount: this.correctCount,

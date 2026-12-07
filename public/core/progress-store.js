@@ -6,6 +6,9 @@
 const STORAGE_KEY = "olympiadArenaV1";
 export const AVATARS = ["🚀", "🧪", "🦉", "🦁", "🐼", "🦊", "🌟", "🤖"];
 export const TIMER_MODES = ["off", "auto", "fixed"];
+export const MAX_SESSIONS_PER_SHARD = 5;
+export const MAX_SESSIONS_PER_PLAYER = 40;
+const MAX_WRONG_INPUTS_PER_ITEM = 5;
 
 export const DEFAULT_QUIZ_SETTINGS = {
   mute: false,
@@ -55,6 +58,117 @@ function sanitizeMastery(raw) {
   return out;
 }
 
+function sanitizeWrongInputs(raw) {
+  if (!Array.isArray(raw) || raw.length === 0) return [];
+  const cleaned = [];
+  for (const entry of raw) {
+    if (typeof entry === "string") {
+      const trimmed = entry.trim().slice(0, 32);
+      if (trimmed) cleaned.push(trimmed);
+    } else if (Array.isArray(entry)) {
+      const tokens = entry
+        .map((tok) => (typeof tok === "string" ? tok.trim().slice(0, 64) : ""))
+        .filter(Boolean)
+        .slice(0, 30);
+      if (tokens.length > 0) cleaned.push(tokens);
+    }
+  }
+  if (cleaned.length > MAX_WRONG_INPUTS_PER_ITEM) {
+    return cleaned.slice(cleaned.length - MAX_WRONG_INPUTS_PER_ITEM);
+  }
+  return cleaned;
+}
+
+function sanitizeSessionItem(raw) {
+  if (!isPlainObject(raw)) return null;
+  const rawQ = typeof raw.q === "string" ? raw.q : typeof raw.id === "string" ? raw.id : "";
+  const q = rawQ.trim();
+  if (!q) return null;
+
+  const ok = raw.ok !== undefined ? Boolean(raw.ok) : Boolean(raw.correct);
+  const rawAtt = raw.att !== undefined ? raw.att : raw.attempts;
+  let fallbackAtt = 1;
+  if (rawAtt === undefined && Number.isFinite(Number(raw.wrongAttempts))) {
+    const wrongCount = Math.max(0, Math.round(Number(raw.wrongAttempts)));
+    fallbackAtt = ok ? wrongCount + 1 : Math.max(1, wrongCount);
+  }
+  const att = clampInt(rawAtt, 1, 999, fallbackAtt);
+  const g = Boolean(raw.g !== undefined ? raw.g : raw.surrendered);
+  const to = Boolean(raw.to !== undefined ? raw.to : raw.timedOut);
+  const w = sanitizeWrongInputs(raw.w !== undefined ? raw.w : raw.wrongInputs);
+
+  const item = { q, ok, att };
+  if (g) item.g = true;
+  if (to) item.to = true;
+  if (w.length > 0) item.w = w;
+  return item;
+}
+
+function sanitizeSession(raw, idx = 0) {
+  if (!isPlainObject(raw)) return null;
+  const shardKey = typeof raw.shardKey === "string" ? raw.shardKey.trim() : "";
+  if (!shardKey) return null;
+
+  const rawAt = Number(raw.at);
+  const at = Number.isFinite(rawAt) && rawAt > 0 ? Math.round(rawAt) : Date.now();
+  const id =
+    typeof raw.id === "string" && raw.id.trim()
+      ? raw.id.trim().slice(0, 40)
+      : `s-${at.toString(36)}-${idx}`;
+
+  const rawItems = Array.isArray(raw.items) ? raw.items : [];
+  const items = rawItems.map(sanitizeSessionItem).filter(Boolean).slice(0, 150);
+
+  const derivedCorrect = items.filter((item) => item.ok).length;
+  const correct = clampInt(raw.correct, 0, 500, derivedCorrect);
+  const minTotal = Math.max(items.length, correct);
+  const total = clampInt(raw.total, minTotal, 500, minTotal);
+  const score = Math.max(0, Number.isFinite(Number(raw.score)) ? Math.round(Number(raw.score)) : 0);
+  const stars = clampInt(raw.stars, 0, 3, 0);
+  const elapsedMs = clampInt(raw.elapsedMs, 0, 86400000, 0);
+  const timeLimitMs = clampInt(raw.timeLimitMs, 0, 86400000, 0);
+
+  return {
+    id,
+    shardKey,
+    at,
+    score,
+    stars,
+    correct,
+    total,
+    completed: Boolean(raw.completed),
+    timedOut: Boolean(raw.timedOut),
+    practice: Boolean(raw.practice),
+    elapsedMs,
+    timeLimitMs,
+    items
+  };
+}
+
+function pruneSessions(rawSessions) {
+  if (!Array.isArray(rawSessions) || rawSessions.length === 0) return [];
+  const sorted = rawSessions.slice().sort((a, b) => (b.at || 0) - (a.at || 0));
+  const perShard = new Map();
+  const kept = [];
+
+  for (const session of sorted) {
+    if (!session || !session.shardKey) continue;
+    const count = perShard.get(session.shardKey) || 0;
+    if (count >= MAX_SESSIONS_PER_SHARD) continue;
+    perShard.set(session.shardKey, count + 1);
+    kept.push(session);
+    if (kept.length >= MAX_SESSIONS_PER_PLAYER) break;
+  }
+
+  return kept;
+}
+
+function sanitizeSessions(raw) {
+  if (!Array.isArray(raw) || raw.length === 0) return [];
+  const cleaned = raw.map((entry, idx) => sanitizeSession(entry, idx)).filter(Boolean);
+  return pruneSessions(cleaned);
+}
+
 function sanitizePlayer(raw, fallbackId) {
   const safeId = typeof raw?.id === "string" && raw.id.trim() ? raw.id.trim() : fallbackId;
   const rawName = typeof raw?.name === "string" ? raw.name.trim().slice(0, 16) : "";
@@ -70,6 +184,7 @@ function sanitizePlayer(raw, fallbackId) {
     bestByShard: sanitizeScoreMap(raw?.bestByShard),
     starsByShard: sanitizeScoreMap(raw?.starsByShard, 3),
     mastery: sanitizeMastery(raw?.mastery),
+    sessions: sanitizeSessions(raw?.sessions),
     createdAt: safeCreatedAt,
     lastActiveAt: safeLastActiveAt
   };
@@ -126,6 +241,7 @@ function createDefaultState() {
         bestByShard: {},
         starsByShard: {},
         mastery: {},
+        sessions: [],
         createdAt: now,
         lastActiveAt: now
       }
@@ -179,7 +295,21 @@ export class ProgressStore {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
     } catch {
-      // Ignore storage quota errors in restricted browsing modes
+      // Under quota pressure, trim older session logs first so core progress stays intact.
+      let trimmed = false;
+      for (const player of Object.values(this.state.players || {})) {
+        if (Array.isArray(player.sessions) && player.sessions.length > 0) {
+          const nextLen = player.sessions.length > 1 ? Math.floor(player.sessions.length / 2) : 0;
+          player.sessions = player.sessions.slice(0, nextLen);
+          trimmed = true;
+        }
+      }
+      if (!trimmed) return;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(this.state));
+      } catch {
+        // Ignore remaining storage quota errors in restricted browsing modes
+      }
     }
   }
 
@@ -271,6 +401,7 @@ export class ProgressStore {
       bestByShard: {},
       starsByShard: {},
       mastery: {},
+      sessions: [],
       createdAt: now,
       lastActiveAt: now
     };
@@ -354,7 +485,21 @@ export class ProgressStore {
     };
   }
 
-  recordMission(shardKey, { score = 0, stars = 0, results = [] } = {}) {
+  recordMission(
+    shardKey,
+    {
+      score = 0,
+      stars = 0,
+      results = [],
+      totalQuestions,
+      correctCount,
+      completed = true,
+      timedOut = false,
+      practiceMode = false,
+      elapsedMs = 0,
+      timeLimitMs = 0
+    } = {}
+  ) {
     if (!shardKey || typeof shardKey !== "string") return;
     this.reload();
     const p = this.getCurrentPlayer();
@@ -363,6 +508,7 @@ export class ProgressStore {
     if (!isPlainObject(p.bestByShard)) p.bestByShard = {};
     if (!isPlainObject(p.starsByShard)) p.starsByShard = {};
     if (!isPlainObject(p.mastery)) p.mastery = {};
+    if (!Array.isArray(p.sessions)) p.sessions = [];
 
     const numScore = Number(score);
     const safeScore = Math.max(0, Number.isFinite(numScore) ? Math.round(numScore) : 0);
@@ -372,6 +518,7 @@ export class ProgressStore {
     p.starsByShard[shardKey] = Math.max(p.starsByShard[shardKey] || 0, safeStars);
 
     const safeResults = Array.isArray(results) ? results : [];
+    const sessionItems = [];
     for (const r of safeResults) {
       if (!r || typeof r.id !== "string" || !r.id) continue;
       const entry = p.mastery[r.id] || { ok: 0, miss: 0 };
@@ -379,8 +526,43 @@ export class ProgressStore {
       if (passedMastery) entry.ok += 1;
       else entry.miss += 1;
       p.mastery[r.id] = entry;
+
+      const compactItem = sanitizeSessionItem(r);
+      if (compactItem) sessionItems.push(compactItem);
     }
-    p.lastActiveAt = Date.now();
+
+    const now = Date.now();
+    const derivedCorrect = sessionItems.filter((item) => item.ok).length;
+    const safeTotal = clampInt(
+      totalQuestions,
+      Math.max(sessionItems.length, derivedCorrect),
+      500,
+      Math.max(sessionItems.length, derivedCorrect)
+    );
+    const safeCorrect = clampInt(correctCount, 0, Math.max(safeTotal, derivedCorrect), derivedCorrect);
+
+    if (safeTotal > 0 || sessionItems.length > 0) {
+      const sessionRecord = sanitizeSession({
+        id: `s-${now.toString(36)}-${Math.random().toString(36).slice(2, 5)}`,
+        shardKey,
+        at: now,
+        score: safeScore,
+        stars: safeStars,
+        correct: safeCorrect,
+        total: safeTotal,
+        completed: Boolean(completed),
+        timedOut: Boolean(timedOut),
+        practice: Boolean(practiceMode),
+        elapsedMs: clampInt(elapsedMs, 0, 86400000, 0),
+        timeLimitMs: clampInt(timeLimitMs, 0, 86400000, 0),
+        items: sessionItems
+      });
+      if (sessionRecord) {
+        p.sessions = pruneSessions([sessionRecord, ...p.sessions]);
+      }
+    }
+
+    p.lastActiveAt = now;
     this._save();
   }
 
@@ -412,9 +594,65 @@ export class ProgressStore {
 
     const catalogShards = Array.isArray(catalog?.shards) ? catalog.shards : [];
     const shardMetaById = new Map(catalogShards.map((shard) => [shard.id, shard]));
+    const rawSessions = sanitizeSessions(player.sessions);
+
+    const recentSessions = rawSessions.map((session) => {
+      const meta = shardMetaById.get(session.shardKey) || null;
+      const [prefix, ...rest] = session.shardKey.split("/");
+      const subject =
+        meta?.subject || (["math", "science", "english"].includes(prefix) ? prefix : "other");
+      const shardId = meta?.shardId || rest.join("/");
+
+      let firstTryCount = 0;
+      let retriedCount = 0;
+      let wrongCount = 0;
+      let surrenderedCount = 0;
+      let totalWrongAttempts = 0;
+
+      for (const item of session.items) {
+        if (item.ok) {
+          if (item.att <= 1) {
+            firstTryCount += 1;
+          } else {
+            retriedCount += 1;
+            totalWrongAttempts += item.att - 1;
+          }
+        } else {
+          wrongCount += 1;
+          if (item.g) surrenderedCount += 1;
+          totalWrongAttempts += item.att;
+        }
+      }
+
+      return {
+        ...session,
+        subject,
+        shardId,
+        title: meta?.title || session.shardKey,
+        gradeBand: meta?.gradeBand || "",
+        category: meta?.category || "",
+        categoryLabel: meta?.categoryLabel || "",
+        isOrphan: !meta,
+        answeredCount: session.items.length,
+        firstTryCount,
+        retriedCount,
+        wrongCount,
+        surrenderedCount,
+        totalWrongAttempts
+      };
+    });
+
+    const sessionsByShard = new Map();
+    for (const session of recentSessions) {
+      const list = sessionsByShard.get(session.shardKey);
+      if (list) list.push(session);
+      else sessionsByShard.set(session.shardKey, [session]);
+    }
+
     const playedKeys = new Set([
       ...Object.keys(player.bestByShard || {}),
-      ...Object.keys(player.starsByShard || {})
+      ...Object.keys(player.starsByShard || {}),
+      ...sessionsByShard.keys()
     ]);
 
     const playedShards = [];
@@ -426,6 +664,7 @@ export class ProgressStore {
       const prefix = shardKey.split("/")[0];
       const subject =
         meta?.subject || (["math", "science", "english"].includes(prefix) ? prefix : "other");
+      const shardSessions = sessionsByShard.get(shardKey) || [];
 
       playedShards.push({
         shardKey,
@@ -437,7 +676,9 @@ export class ProgressStore {
         questionCount: Number.isFinite(Number(meta?.questionCount)) ? Number(meta.questionCount) : 0,
         stars,
         bestScore,
-        isOrphan: !meta
+        isOrphan: !meta,
+        recentSessions: shardSessions,
+        lastPlayedAt: shardSessions[0]?.at || null
       });
     }
 
@@ -498,10 +739,12 @@ export class ProgressStore {
         needsPracticeCount,
         totalOk,
         totalMiss,
-        accuracyPct
+        accuracyPct,
+        recentSessionsCount: recentSessions.length
       },
       subjects,
-      playedShards
+      playedShards,
+      recentSessions
     };
   }
 
