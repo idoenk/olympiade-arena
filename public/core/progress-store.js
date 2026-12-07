@@ -513,10 +513,10 @@ export class ProgressStore {
       timeLimitMs = 0
     } = {}
   ) {
-    if (!shardKey || typeof shardKey !== "string") return;
+    if (!shardKey || typeof shardKey !== "string") return null;
     this.reload();
     const p = this.getCurrentPlayer();
-    if (!p) return;
+    if (!p) return null;
 
     if (!isPlainObject(p.bestByShard)) p.bestByShard = {};
     if (!isPlainObject(p.starsByShard)) p.starsByShard = {};
@@ -554,6 +554,7 @@ export class ProgressStore {
     );
     const safeCorrect = clampInt(correctCount, 0, Math.max(safeTotal, derivedCorrect), derivedCorrect);
 
+    let savedSession = null;
     if (safeTotal > 0 || sessionItems.length > 0) {
       const sessionRecord = sanitizeSession({
         id: `s-${now.toString(36)}-${Math.random().toString(36).slice(2, 5)}`,
@@ -572,11 +573,13 @@ export class ProgressStore {
       });
       if (sessionRecord) {
         p.sessions = pruneSessions([sessionRecord, ...p.sessions]);
+        savedSession = sessionRecord;
       }
     }
 
     p.lastActiveAt = now;
     this._save();
+    return savedSession;
   }
 
   getShardProgress(shardKey) {

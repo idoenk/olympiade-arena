@@ -144,17 +144,27 @@ python3 -m venv .venv
 # Preview matching shards and deduplicated clip counts without generating files
 .venv/bin/python scripts/04_generate_audio.py --shard tk-jso-final --dry-run
 
-# Generate for a shard across all subjects (merges incrementally into manifest.json)
+# Generate for a shard across all subjects (merges incrementally, updates manifest.json)
 .venv/bin/python scripts/04_generate_audio.py --shard tk-jso-final
 
-# Generate SPEECH_PRESETS feedback clips (id-ID & en-US)
-.venv/bin/python scripts/04_generate_audio.py --feedback
+# Generate SPEECH_PRESETS feedback clips (id-ID & en-US) & delete orphan clips
+.venv/bin/python scripts/04_generate_audio.py --feedback --prune
 
 # Target a single subject/shard or an entire grade band (rate-limit-safe defaults: concurrency=2, delay=0.4s)
 .venv/bin/python scripts/04_generate_audio.py --shard english/sd-1-2-koala
 .venv/bin/python scripts/04_generate_audio.py --grade-band sd-1 --concurrency 2 --delay 0.4
 
 # Optional flags: --subject, --all, --fields prompt hint passage, --concurrency, --delay, --force, --prune
+
+# Use --dry-run to check number of clips before generate
+# Use --force when text not changed but want to regenerate any way. eg., configuring voice/bitrate
+# Use --prune to delete orphan clips
+# Use --concurrency to control the number of concurrent requests
+# Use --delay to control the delay between requests
+# Use --fields to control the fields to generate audio for
+# Use --all to generate audio for all fields
+# Use --subject to generate audio for a specific subject
+# Use --shard to generate audio for a specific shard
 ```
 
 After generating or pruning clips, verify manifest and clip integrity using system Python:

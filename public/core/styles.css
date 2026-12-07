@@ -236,6 +236,31 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   margin: 0 0 18px;
 }
 
+.oa-result-primary {
+  display: flex;
+  justify-content: center;
+}
+
+.oa-result-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  margin-bottom: 5px;
+}
+
+.oa-result-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.oa-result-actions [hidden] {
+  display: none;
+}
+
 /* Shared Fixed Header / Scrollable Body / Fixed Footer Dialog Shell */
 dialog.oa-dialog.oa-dialog-shell,
 #settingsDialog.oa-dialog {
@@ -2871,6 +2896,11 @@ dialog.oa-dialog.oa-report-dialog {
 .oa-report-session.is-nested {
   background: rgba(16, 10, 44, 0.52);
   border-left-width: 3px;
+}
+
+.oa-report-session.is-target {
+  border-color: rgba(255, 216, 77, 0.65);
+  box-shadow: 0 0 0 2px rgba(255, 216, 77, 0.25);
 }
 
 .oa-report-session-summary,

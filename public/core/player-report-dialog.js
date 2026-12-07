@@ -24,6 +24,7 @@ const GRADE_LABELS = {
 };
 
 const INITIAL_RECENT_LIMIT = 5;
+const DETAILS_OPEN_SCROLL_DELAY_MS = 260;
 
 function escapeHtml(value) {
   return String(value ?? "")
@@ -870,8 +871,16 @@ export function mountPlayerReportDialog({
   let showAllRecent = false;
   let renderToken = 0;
   let fallbackConfirmModal = null;
+  let pendingScrollTimer = null;
   const sessionById = new Map();
   const shardQuestionCache = new Map();
+
+  const clearPendingScroll = () => {
+    if (pendingScrollTimer !== null) {
+      clearTimeout(pendingScrollTimer);
+      pendingScrollTimer = null;
+    }
+  };
 
   const clearStatusMessage = () => {
     if (!statusMsgEl) return;
@@ -905,6 +914,7 @@ export function mountPlayerReportDialog({
     activeSubjectFilter = "all";
     showAllRecent = false;
     renderToken += 1;
+    clearPendingScroll();
 
     const resolvedCatalog =
       activeSession?.catalog ?? (typeof getCatalog === "function" ? getCatalog() : catalog) ?? null;
@@ -1205,29 +1215,33 @@ export function mountPlayerReportDialog({
     }
   });
 
+  const hydrateSessionDetails = async (details) => {
+    if (!(details instanceof HTMLDetailsElement)) return;
+    const panel = details.querySelector(".oa-report-session-panel");
+    if (!panel || panel.dataset.loaded === "true" || panel.dataset.loading === "true") return;
+
+    const session = sessionById.get(details.dataset.sessionId);
+    if (!session) return;
+
+    panel.dataset.loading = "true";
+    panel.innerHTML = '<p class="oa-report-session-loading">Memuat detail soal...</p>';
+
+    const token = renderToken;
+    const loaded = await resolveShardQuestions(session);
+    if (token !== renderToken || !panel.isConnected) return;
+
+    delete panel.dataset.loading;
+    panel.dataset.loaded = "true";
+    renderSessionPanelContent(panel, session, loaded);
+  };
+
   dialog.addEventListener(
     "toggle",
-    async (e) => {
+    (e) => {
       const details = e.target;
       if (!(details instanceof HTMLDetailsElement) || !details.open) return;
       if (!details.matches(".oa-report-session[data-session-id]")) return;
-
-      const panel = details.querySelector(".oa-report-session-panel");
-      if (!panel || panel.dataset.loaded === "true" || panel.dataset.loading === "true") return;
-
-      const session = sessionById.get(details.dataset.sessionId);
-      if (!session) return;
-
-      panel.dataset.loading = "true";
-      panel.innerHTML = '<p class="oa-report-session-loading">Memuat detail soal...</p>';
-
-      const token = renderToken;
-      const loaded = await resolveShardQuestions(session);
-      if (token !== renderToken || !panel.isConnected) return;
-
-      delete panel.dataset.loading;
-      panel.dataset.loaded = "true";
-      renderSessionPanelContent(panel, session, loaded);
+      hydrateSessionDetails(details);
     },
     { capture: true }
   );
@@ -1314,6 +1328,7 @@ export function mountPlayerReportDialog({
   };
 
   dialog.addEventListener("close", () => {
+    clearPendingScroll();
     headerActionMenu.close();
     clearStatusMessage();
     const session = activeSession;
@@ -1321,6 +1336,7 @@ export function mountPlayerReportDialog({
     activeSubjectFilter = "all";
     showAllRecent = false;
     renderToken += 1;
+    clearPendingScroll();
     if (!session) return;
 
     session.onClose?.({
@@ -1345,19 +1361,33 @@ export function mountPlayerReportDialog({
   return {
     dialog,
     /**
-     * Opens the report dialog for a player with optional referrer return hand-off.
+     * Opens the report dialog for a player with optional referrer return hand-off
+     * and optional `sessionId` deep-link to expand and scroll to a specific session.
      * @param {object} [opts]
      * @param {string} [opts.playerId]
      * @param {object | null} [opts.catalog]
      * @param {HTMLDialogElement | { dialog?: HTMLDialogElement, reopen?: () => void, focusEl?: HTMLElement | null } | null} [opts.returnTo]
      * @param {(info: { playerId: string, returned: boolean }) => void} [opts.onClose]
+     * @param {string | null} [opts.sessionId]
      */
-    open({ playerId, catalog: catalogOverride, returnTo = null, onClose = null } = {}) {
+    open({
+      playerId,
+      catalog: catalogOverride,
+      returnTo = null,
+      onClose = null,
+      sessionId = null
+    } = {}) {
       store.reload();
       const resolvedCatalog =
         catalogOverride ?? (typeof getCatalog === "function" ? getCatalog() : catalog) ?? null;
       const report = store.getPlayerReport(playerId ?? store.getCurrentPlayer()?.id, resolvedCatalog);
       if (!report) return false;
+
+      const targetSessionId =
+        typeof sessionId === "string" && sessionId.trim() ? sessionId.trim() : null;
+      const targetIndex = targetSessionId
+        ? (report.recentSessions || []).findIndex((s) => s.id === targetSessionId)
+        : -1;
 
       const normalizedReturn = normalizeReturnTo(returnTo);
       activeSession = {
@@ -1367,8 +1397,10 @@ export function mountPlayerReportDialog({
         onClose: typeof onClose === "function" ? onClose : null
       };
       activeSubjectFilter = "all";
-      showAllRecent = false;
+      showAllRecent = targetIndex >= INITIAL_RECENT_LIMIT;
       renderToken += 1;
+      const openToken = renderToken;
+      clearPendingScroll();
       headerActionMenu.close();
       clearStatusMessage();
 
@@ -1384,6 +1416,45 @@ export function mountPlayerReportDialog({
       }
       dialog.scrollTop = 0;
       if (bodyEl) bodyEl.scrollTop = 0;
+
+      let targetDetails = null;
+      if (targetSessionId) {
+        for (const el of activityEl.querySelectorAll("details[data-session-id]")) {
+          if (el.dataset.sessionId === targetSessionId) {
+            targetDetails = el;
+            break;
+          }
+        }
+      }
+
+      if (targetDetails) {
+        targetDetails.open = true;
+        targetDetails.classList.add("is-target");
+        const hydratePromise = hydrateSessionDetails(targetDetails);
+        const prefersReducedMotion =
+          typeof window !== "undefined" &&
+          typeof window.matchMedia === "function" &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const delayMs = prefersReducedMotion ? 0 : DETAILS_OPEN_SCROLL_DELAY_MS;
+        const delayPromise = new Promise((resolve) => {
+          pendingScrollTimer = setTimeout(() => {
+            pendingScrollTimer = null;
+            resolve();
+          }, delayMs);
+        });
+        Promise.all([hydratePromise, delayPromise]).then(() => {
+          if (openToken !== renderToken || !dialog.open || !targetDetails.isConnected) return;
+          if (bodyEl && bodyEl.scrollTop > 0) return;
+          requestAnimationFrame(() => {
+            if (openToken !== renderToken || !dialog.open || !targetDetails.isConnected) return;
+            if (bodyEl && bodyEl.scrollTop > 0) return;
+            targetDetails.scrollIntoView({
+              behavior: prefersReducedMotion ? "auto" : "smooth",
+              block: "start"
+            });
+          });
+        });
+      }
       return true;
     },
     close() {

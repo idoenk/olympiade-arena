@@ -1581,18 +1581,19 @@ export class QuizSession {
 
     const safeElapsedMs = Math.max(0, Math.round(this.elapsedMs));
 
-    this.store?.recordMission(this.shardKey, {
-      score: this.score,
-      stars,
-      results: this.results,
-      totalQuestions: this.questions.length,
-      correctCount: this.correctCount,
-      completed,
-      timedOut,
-      practiceMode: this.practiceMode,
-      elapsedMs: safeElapsedMs,
-      timeLimitMs: this.timeLimitMs
-    });
+    const savedSession =
+      this.store?.recordMission(this.shardKey, {
+        score: this.score,
+        stars,
+        results: this.results,
+        totalQuestions: this.questions.length,
+        correctCount: this.correctCount,
+        completed,
+        timedOut,
+        practiceMode: this.practiceMode,
+        elapsedMs: safeElapsedMs,
+        timeLimitMs: this.timeLimitMs
+      }) || null;
 
     if (stars >= 2) this.audio?.playSfx("fanfare");
 
@@ -1603,6 +1604,7 @@ export class QuizSession {
       remainingMs: this.remainingMs,
       elapsedMs: safeElapsedMs,
       timeLimitMs: this.timeLimitMs,
+      sessionId: savedSession?.id || null,
       score: this.score,
       stars,
       correctCount: this.correctCount,

@@ -14,6 +14,7 @@ import {
 import { QuizSession, escapeHtml, computeSessionTimeLimitMs, renderStageCrumb, renderDifficultyBadge } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
 import { mountResultDialog } from "../../core/result-dialog.js";
+import { mountPlayerReportDialog } from "../../core/player-report-dialog.js";
 import { mountSettingsDialog } from "../../core/settings-dialog.js";
 import { initPwaUpdater } from "../../core/pwa-updater.js";
 import { createMapFilterController, renderEmptyFilterState, gradeLabel } from "../../core/map-filters.js";
@@ -25,6 +26,7 @@ const audio = new AudioEngine(store);
 const pwaUpdater = initPwaUpdater({ basePath: "../../" });
 const $ = (id) => document.getElementById(id);
 
+let fullCatalog = null;
 let englishShards = [];
 let currentShardMeta = null;
 let session = null;
@@ -352,6 +354,14 @@ const settingsModal = mountSettingsDialog({
   }
 });
 
+const playerReportModal = mountPlayerReportDialog({
+  store,
+  audio,
+  getCatalog: () => fullCatalog,
+  basePath: "../../",
+  onReset: () => renderMap()
+});
+
 const resultModal = mountResultDialog({
   titles: {
     default: "Island Quest Complete!",
@@ -368,6 +378,16 @@ const resultModal = mountResultDialog({
   },
   onBackToMap: () => {
     returnToMap({ historyMode: "push" });
+  },
+  onReport: ({ sessionId, triggerEl }) => {
+    audio.playSfx("click");
+    playerReportModal.open({
+      sessionId,
+      returnTo: {
+        dialog: resultModal.dialog,
+        focusEl: triggerEl
+      }
+    });
   }
 });
 
@@ -407,6 +427,7 @@ window.addEventListener("hashchange", () => {
 async function boot() {
   try {
     const catalog = await loadCatalog("../../");
+    fullCatalog = catalog;
     englishShards = catalog.shards.filter((s) => s.subject === SUBJECT);
     mapFilters.setShards(englishShards);
 

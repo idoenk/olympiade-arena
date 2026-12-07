@@ -22,10 +22,15 @@ function buildDialogMarkup() {
     <h3 id="resTitle" tabindex="-1" autofocus></h3>
     <div class="result-stars" id="resStars" role="img" aria-label="3 dari 3 bintang">⭐⭐⭐</div>
     <p id="resSummary" class="result-summary"></p>
-    <div class="oa-row">
+    <div class="oa-result-primary">
       <button type="button" class="oa-btn" id="replayBtn"></button>
-      <button type="button" class="oa-alt" id="resMapBtn"></button>
-      <a class="oa-alt oa-alt-gh" id="resHomeLink" href="../../">🏠</a>
+    </div>
+    <div class="oa-result-actions">
+      <div class="oa-result-nav">
+        <a class="oa-alt oa-alt-gh" id="resHomeLink" href="../../">🏠</a>
+        <button type="button" class="oa-alt" id="resMapBtn"></button>
+      </div>
+      <button type="button" class="oa-alt" id="resReportBtn" hidden></button>
     </div>
   `;
 }
@@ -40,21 +45,25 @@ function buildDialogMarkup() {
  * @param {string} [options.titles.timedOut]
  * @param {string} [options.replayLabel]
  * @param {string} [options.mapLabel]
+ * @param {string} [options.reportLabel]
  * @param {string} [options.homeHref]
  * @param {string} [options.homeLabel]
  * @param {(result: object) => string} [options.formatSummary]
  * @param {() => void} [options.onReplay]
  * @param {() => void} [options.onBackToMap]
+ * @param {(info: { sessionId: string | null, result: object | null, triggerEl: HTMLButtonElement }) => void} [options.onReport]
  */
 export function mountResultDialog({
   titles = {},
   replayLabel = "Main Lagi",
   mapLabel = "Buka Peta",
+  reportLabel = "Laporan",
   homeHref = "../../",
   homeLabel = "Kembali ke Beranda",
   formatSummary,
   onReplay,
-  onBackToMap
+  onBackToMap,
+  onReport
 } = {}) {
   const resolvedTitles = { ...DEFAULT_TITLES, ...titles };
   const summaryFormatter = typeof formatSummary === "function" ? formatSummary : defaultFormatSummary;
@@ -78,6 +87,9 @@ export function mountResultDialog({
   const replayBtn = byId("replayBtn");
   const mapBtn = byId("resMapBtn");
   const homeLink = byId("resHomeLink");
+  const reportBtn = byId("resReportBtn");
+
+  let lastResult = null;
 
   titleEl.textContent = resolvedTitles.default;
   replayBtn.textContent = replayLabel;
@@ -85,6 +97,20 @@ export function mountResultDialog({
   homeLink.setAttribute("href", homeHref);
   homeLink.setAttribute("aria-label", homeLabel);
   homeLink.setAttribute("title", homeLabel);
+
+  if (reportBtn) {
+    const hasReportHandler = typeof onReport === "function";
+    reportBtn.textContent = reportLabel;
+    reportBtn.hidden = !hasReportHandler;
+    reportBtn.addEventListener("click", () => {
+      if (!hasReportHandler) return;
+      onReport({
+        sessionId: lastResult?.sessionId || null,
+        result: lastResult,
+        triggerEl: reportBtn
+      });
+    });
+  }
 
   replayBtn.addEventListener("click", () => {
     if (dialog.open) dialog.close();
@@ -99,6 +125,7 @@ export function mountResultDialog({
   return {
     dialog,
     open(result = {}) {
+      lastResult = result;
       const {
         completed = false,
         timedOut = false,
