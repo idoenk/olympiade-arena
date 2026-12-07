@@ -59,6 +59,10 @@ function sanitizePlayer(raw, fallbackId) {
   const safeId = typeof raw?.id === "string" && raw.id.trim() ? raw.id.trim() : fallbackId;
   const rawName = typeof raw?.name === "string" ? raw.name.trim().slice(0, 16) : "";
   const createdAt = Number(raw?.createdAt);
+  const safeCreatedAt = Number.isFinite(createdAt) && createdAt > 0 ? createdAt : Date.now();
+  const lastActiveAt = Number(raw?.lastActiveAt);
+  const safeLastActiveAt =
+    Number.isFinite(lastActiveAt) && lastActiveAt > 0 ? lastActiveAt : safeCreatedAt;
   return {
     id: safeId,
     name: rawName || "Juara Cilik",
@@ -66,7 +70,8 @@ function sanitizePlayer(raw, fallbackId) {
     bestByShard: sanitizeScoreMap(raw?.bestByShard),
     starsByShard: sanitizeScoreMap(raw?.starsByShard, 3),
     mastery: sanitizeMastery(raw?.mastery),
-    createdAt: Number.isFinite(createdAt) && createdAt > 0 ? createdAt : Date.now()
+    createdAt: safeCreatedAt,
+    lastActiveAt: safeLastActiveAt
   };
 }
 
@@ -108,6 +113,7 @@ function sanitizeSettings(raw = {}) {
 }
 
 function createDefaultState() {
+  const now = Date.now();
   return {
     version: 1,
     currentPlayerId: "guest-1",
@@ -120,7 +126,8 @@ function createDefaultState() {
         bestByShard: {},
         starsByShard: {},
         mastery: {},
-        createdAt: Date.now()
+        createdAt: now,
+        lastActiveAt: now
       }
     }
   };
@@ -232,6 +239,11 @@ export class ProgressStore {
     return Object.values(this.state.players).sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
   }
 
+  getPlayerById(id) {
+    if (typeof id !== "string" || !id) return null;
+    return this.state.players[id] || null;
+  }
+
   getCurrentPlayer() {
     return this.state.players[this.state.currentPlayerId] || this.getPlayers()[0];
   }
@@ -240,6 +252,7 @@ export class ProgressStore {
     this.reload();
     if (typeof id === "string" && this.state.players[id]) {
       this.state.currentPlayerId = id;
+      this.state.players[id].lastActiveAt = Date.now();
       this._save();
     }
     return this.getCurrentPlayer();
@@ -249,7 +262,8 @@ export class ProgressStore {
     this.reload();
     const clean = String(name || "").trim().slice(0, 16);
     if (!clean) return this.getCurrentPlayer();
-    const id = `p-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
+    const now = Date.now();
+    const id = `p-${now.toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
     this.state.players[id] = {
       id,
       name: clean,
@@ -257,11 +271,87 @@ export class ProgressStore {
       bestByShard: {},
       starsByShard: {},
       mastery: {},
-      createdAt: Date.now()
+      createdAt: now,
+      lastActiveAt: now
     };
     this.state.currentPlayerId = id;
     this._save();
     return this.state.players[id];
+  }
+
+  updatePlayer(id, { name, avatar } = {}) {
+    this.reload();
+    if (typeof id !== "string" || !this.state.players[id]) return null;
+    const player = this.state.players[id];
+    if (name !== undefined) {
+      const clean = String(name || "").trim().slice(0, 16);
+      if (!clean) return null;
+      player.name = clean;
+    }
+    if (avatar !== undefined && AVATARS.includes(avatar)) {
+      player.avatar = avatar;
+    }
+    this._save();
+    return player;
+  }
+
+  deletePlayer(id) {
+    this.reload();
+    if (typeof id !== "string" || !this.state.players[id]) {
+      return {
+        deleted: false,
+        recreatedDefault: false,
+        currentPlayer: this.getCurrentPlayer()
+      };
+    }
+    const wasCurrent = this.state.currentPlayerId === id;
+    delete this.state.players[id];
+
+    const remaining = Object.values(this.state.players);
+    if (remaining.length === 0) {
+      const preservedSettings = sanitizeSettings(this.state.settings);
+      this.state = {
+        ...createDefaultState(),
+        settings: preservedSettings
+      };
+      this._save();
+      return {
+        deleted: true,
+        recreatedDefault: true,
+        currentPlayer: this.getCurrentPlayer()
+      };
+    }
+
+    if (wasCurrent) {
+      remaining.sort((a, b) => {
+        const aActivity = a.lastActiveAt || a.createdAt || 0;
+        const bActivity = b.lastActiveAt || b.createdAt || 0;
+        if (bActivity !== aActivity) return bActivity - aActivity;
+        return (b.createdAt || 0) - (a.createdAt || 0);
+      });
+      this.state.currentPlayerId = remaining[0].id;
+    }
+
+    this._save();
+    return {
+      deleted: true,
+      recreatedDefault: false,
+      currentPlayer: this.getCurrentPlayer()
+    };
+  }
+
+  deleteAllPlayers() {
+    this.reload();
+    const preservedSettings = sanitizeSettings(this.state.settings);
+    this.state = {
+      ...createDefaultState(),
+      settings: preservedSettings
+    };
+    this._save();
+    return {
+      recreatedDefault: true,
+      currentPlayer: this.getCurrentPlayer()
+    };
   }
 
   recordMission(shardKey, { score = 0, stars = 0, results = [] } = {}) {
@@ -290,6 +380,7 @@ export class ProgressStore {
       else entry.miss += 1;
       p.mastery[r.id] = entry;
     }
+    p.lastActiveAt = Date.now();
     this._save();
   }
 
@@ -308,6 +399,110 @@ export class ProgressStore {
     const totalStars = Object.values(player.starsByShard || {}).reduce((a, b) => a + b, 0);
     const masteredCount = Object.values(player.mastery || {}).filter((m) => m.ok > 0).length;
     return { bestScore, totalStars, masteredCount };
+  }
+
+  getPlayerReport(playerOrId = this.getCurrentPlayer(), catalog = null) {
+    const player =
+      typeof playerOrId === "string"
+        ? this.getPlayerById(playerOrId)
+        : isPlainObject(playerOrId)
+          ? playerOrId
+          : this.getCurrentPlayer();
+    if (!player) return null;
+
+    const catalogShards = Array.isArray(catalog?.shards) ? catalog.shards : [];
+    const shardMetaById = new Map(catalogShards.map((shard) => [shard.id, shard]));
+    const playedKeys = new Set([
+      ...Object.keys(player.bestByShard || {}),
+      ...Object.keys(player.starsByShard || {})
+    ]);
+
+    const playedShards = [];
+    for (const shardKey of playedKeys) {
+      const rawBest = Number(player.bestByShard?.[shardKey] || 0);
+      const bestScore = Number.isFinite(rawBest) ? Math.max(0, Math.round(rawBest)) : 0;
+      const stars = clampInt(player.starsByShard?.[shardKey], 0, 3, 0);
+      const meta = shardMetaById.get(shardKey) || null;
+      const prefix = shardKey.split("/")[0];
+      const subject =
+        meta?.subject || (["math", "science", "english"].includes(prefix) ? prefix : "other");
+
+      playedShards.push({
+        shardKey,
+        subject,
+        title: meta?.title || shardKey,
+        gradeBand: meta?.gradeBand || "",
+        category: meta?.category || "",
+        categoryLabel: meta?.categoryLabel || "",
+        questionCount: Number.isFinite(Number(meta?.questionCount)) ? Number(meta.questionCount) : 0,
+        stars,
+        bestScore,
+        isOrphan: !meta
+      });
+    }
+
+    playedShards.sort(
+      (a, b) => b.stars - a.stars || b.bestScore - a.bestScore || a.title.localeCompare(b.title, "id")
+    );
+
+    const subjects = ["math", "science", "english"].map((subject) => {
+      const subjectCatalogShards = catalogShards.filter((shard) => shard.subject === subject);
+      const subjectPlayed = playedShards.filter((shard) => shard.subject === subject);
+      const totalShards = subjectCatalogShards.length || subjectPlayed.length;
+      const playedCount = subjectPlayed.length;
+      const stars = subjectPlayed.reduce((acc, shard) => acc + shard.stars, 0);
+      const maxStars = Math.max(totalShards, playedCount) * 3;
+      const bestScore = subjectPlayed.reduce((acc, shard) => acc + shard.bestScore, 0);
+      const progressPct =
+        totalShards > 0 ? Math.min(100, Math.round((playedCount / totalShards) * 100)) : 0;
+
+      return {
+        subject,
+        playedShards: playedCount,
+        totalShards,
+        stars,
+        maxStars,
+        bestScore,
+        progressPct
+      };
+    });
+
+    const masteryEntries = Object.values(player.mastery || {});
+    const attemptedQuestions = masteryEntries.length;
+    const masteredCount = masteryEntries.filter((m) => (m.ok || 0) > 0).length;
+    const needsPracticeCount = masteryEntries.filter(
+      (m) => (m.miss || 0) > 0 && (m.ok || 0) <= (m.miss || 0)
+    ).length;
+    const totalOk = masteryEntries.reduce((acc, m) => acc + (m.ok || 0), 0);
+    const totalMiss = masteryEntries.reduce((acc, m) => acc + (m.miss || 0), 0);
+    const totalAttempts = totalOk + totalMiss;
+    const accuracyPct = totalAttempts > 0 ? Math.round((totalOk / totalAttempts) * 100) : null;
+
+    const totalStars = playedShards.reduce((acc, shard) => acc + shard.stars, 0);
+    const bestScore = playedShards.reduce((acc, shard) => acc + shard.bestScore, 0);
+    const totalShardsCount = catalogShards.length || playedShards.length;
+    const maxStars = Math.max(totalShardsCount, playedShards.length) * 3;
+    const threeStarCount = playedShards.filter((shard) => shard.stars === 3).length;
+
+    return {
+      player,
+      summary: {
+        totalStars,
+        maxStars,
+        bestScore,
+        playedShardsCount: playedShards.length,
+        totalShardsCount,
+        threeStarCount,
+        attemptedQuestions,
+        masteredCount,
+        needsPracticeCount,
+        totalOk,
+        totalMiss,
+        accuracyPct
+      },
+      subjects,
+      playedShards
+    };
   }
 
   getLeaderboard() {

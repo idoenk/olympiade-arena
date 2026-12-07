@@ -298,30 +298,123 @@
       color: #d7ceff;
     }
 
-    .profile-grid {
+    .profile-list {
       display: flex;
-      flex-wrap: wrap;
-      gap: 12px 10px;
-      justify-content: center;
-      margin: 12px 0 20px;
-      font-size: 14px;
+      flex-direction: column;
+      gap: 8px;
+      margin: 0;
     }
 
-    .pchip {
-      background: #ffffff;
-      color: var(--oa-ink);
-      border-radius: 18px;
-      padding: 5px 10px;
-      font-weight: 800;
-      box-shadow: 0 4px 0 #9d86d6;
+    .profile-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .profile-row {
+      flex: 1;
+      min-width: 0;
       display: flex;
       align-items: center;
       gap: 8px;
+      background: #ffffff;
+      color: var(--oa-ink);
+      border-radius: 16px;
+      font-size: 14px;
+      font-weight: 800;
+      box-shadow: 0 3px 0 #9d86d6;
+      transition: background 0.14s ease, transform 0.1s ease;
     }
 
-    .pchip.active {
-      outline: 4px solid var(--oa-gold);
+    .profile-more-btn {
+      flex: none;
+      width: 44px;
+      min-width: 44px;
+      height: 44px;
+      padding: 0;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .profile-row.active {
+      outline: 3px solid var(--oa-gold);
       background: #fff7cf;
+    }
+
+    .profile-select {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 44px;
+      padding: 7px 14px;
+      background: transparent;
+      color: inherit;
+      border-radius: inherit;
+      text-align: left;
+    }
+
+    .profile-select:active {
+      transform: translateY(1px);
+    }
+
+    .profile-main {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .profile-avatar {
+      flex-shrink: 0;
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    .profile-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .profile-badge {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--oa-gold);
+      color: var(--oa-ink);
+    }
+
+    .profile-stars {
+      flex-shrink: 0;
+      white-space: nowrap;
+      color: #4d3c7d;
+    }
+
+    .add-player-panel {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .add-player-panel[hidden] {
+      display: none;
+    }
+
+    .add-player-title {
+      margin: 0;
+      text-align: center;
+      font-size: 14px;
+      color: #d7ceff;
+      font-weight: 700;
     }
 
     .avatar-pick {
@@ -329,7 +422,7 @@
       gap: 7px;
       flex-wrap: wrap;
       justify-content: center;
-      margin: 8px 0 12px;
+      margin: 0;
     }
 
     .av-btn {
@@ -352,6 +445,7 @@
       gap: 8px;
       flex-wrap: wrap;
       justify-content: center;
+      align-items: center;
     }
 
     .new-form input {
@@ -365,11 +459,26 @@
       font-weight: 800;
     }
 
+    .new-form-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .profile-form-cancel[hidden] {
+      display: none;
+    }
+
+    .profile-add-submit {
+      padding: 9px 20px;
+      font-size: 16px;
+    }
+
     .lb-list {
       display: flex;
       flex-direction: column;
       gap: 8px;
-      margin: 12px 0 18px;
+      margin: 0;
     }
 
     .lb-row {
@@ -380,16 +489,28 @@
       background: #ffffff;
       color: var(--oa-ink);
       border-radius: 16px;
-      padding: 7px 14px;
+      padding: 9px 14px;
       font-size: 14px;
       font-weight: 800;
+    }
+
+    .lb-row.active {
+      outline: 3px solid var(--oa-gold);
+      background: #fff7cf;
+    }
+
+    .install-intro {
+      margin: 0;
+      text-align: center;
+      font-size: 15px;
+      color: #e2dbff;
     }
 
     .install-steps {
       background: rgba(255, 255, 255, 0.1);
       border-radius: 16px;
       padding: 13px 15px;
-      margin: 10px 0 16px;
+      margin: 0;
       font-size: 14px;
       line-height: 1.5;
     }
@@ -456,56 +577,92 @@
   </main>
 
   <!-- Player Switcher Dialog -->
-  <dialog id="profileDialog" class="oa-dialog" closedby="any">
-    <h3>Siapa yang Main?</h3>
-    <div class="profile-grid" id="profileList"></div>
-    <p style="margin:0 0 6px;text-align:center;font-size:14px;color:#d7ceff;font-weight:700">
-      Tambah pemain baru:
-    </p>
-    <div class="avatar-pick" id="avatarPicker"></div>
-    <form class="new-form" id="newPlayerForm">
-      <input id="newPlayerName" maxlength="16" placeholder="Nama anak..." autocomplete="off" required>
-      <button type="submit" class="oa-btn" style="padding:9px 20px;font-size:17px">Tambah</button>
-    </form>
-    <div class="oa-row" style="margin-top:16px">
-      <button type="button" class="oa-gh" data-close-dialog>Tutup</button>
+  <dialog id="profileDialog" class="oa-dialog oa-dialog-shell" closedby="any" aria-labelledby="profileTitle">
+    <div class="oa-dialog-header">
+      <button
+        type="button"
+        class="oa-gh oa-dialog-header-left-menu"
+        id="profileHeaderMenuBtn"
+        aria-haspopup="menu"
+        aria-expanded="false"
+        aria-controls="profileActionMenu"
+        aria-label="Menu profil lainnya"
+        title="Menu lainnya"
+      >⋯</button>
+      <h3 id="profileTitle" tabindex="-1" autofocus>Siapa yang Main?</h3>
+      <button type="button" class="oa-gh oa-dialog-close" data-close-dialog aria-label="Tutup pilih pemain" title="Tutup">✕</button>
+    </div>
+    <div class="oa-dialog-body" id="profileDialogBody">
+      <div class="profile-list" id="profileList"></div>
+      <div class="add-player-panel" id="addPlayerPanel" hidden>
+        <p class="add-player-title" id="playerFormTitle">Tambah pemain baru:</p>
+        <div class="avatar-pick" id="avatarPicker" role="group" aria-label="Pilih avatar"></div>
+        <form class="new-form" id="newPlayerForm">
+          <input id="newPlayerName" maxlength="16" placeholder="Nama anak..." autocomplete="off" required>
+          <div class="new-form-actions">
+            <button type="button" class="oa-gh profile-form-cancel" id="cancelPlayerFormBtn" hidden>Batal</button>
+            <button type="submit" class="oa-btn profile-add-submit" id="submitPlayerFormBtn">Tambah</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="oa-dialog-footer">
+      <button type="button" class="oa-gh" id="toggleAddPlayerBtn" aria-expanded="false" aria-controls="addPlayerPanel">➕ Tambah Pemain</button>
+      <div class="oa-dialog-footer-end">
+        <button type="button" class="oa-gh" data-close-dialog>Tutup</button>
+      </div>
+    </div>
+    <div id="profileActionMenu" class="oa-action-menu" popover="auto">
+      <div class="oa-action-menu-list" id="profileActionMenuList" focusgroup="menu nomemory"></div>
     </div>
   </dialog>
 
   <!-- Leaderboard Dialog -->
-  <dialog id="boardDialog" class="oa-dialog" closedby="any">
-    <h3>🏆 Papan Skor Perangkat</h3>
-    <div class="lb-list" id="boardList"></div>
-    <div class="oa-row">
+  <dialog id="boardDialog" class="oa-dialog oa-dialog-shell" closedby="any" aria-labelledby="boardTitle">
+    <div class="oa-dialog-header oa-dialog-header-left-align">
+      <h3 id="boardTitle" tabindex="-1" autofocus>🏆 Papan Skor Perangkat</h3>
+      <button type="button" class="oa-gh oa-dialog-close" data-close-dialog aria-label="Tutup papan skor" title="Tutup">✕</button>
+    </div>
+    <div class="oa-dialog-body">
+      <div class="lb-list" id="boardList"></div>
+    </div>
+    <div class="oa-dialog-footer oa-dialog-footer-center-align">
       <button type="button" class="oa-gh" data-close-dialog>Tutup</button>
     </div>
   </dialog>
 
   <!-- Add to Home Screen Helper Dialog -->
-  <dialog id="installDialog" class="oa-dialog" closedby="any">
-    <h3>📲 Pasang Seperti Aplikasi</h3>
-    <p style="margin:0 0 10px;text-align:center;font-size:15px;color:#e2dbff">
-      Pasang Olympiad Arena ke layar utama agar layar penuh tanpa address bar dan tetap bisa dimainkan saat offline!
-    </p>
-    <div id="nativeInstallWrap" style="display:none;text-align:center;margin-bottom:14px">
-      <button type="button" class="oa-btn" id="nativeInstallBtn">Pasang Sekarang</button>
+  <dialog id="installDialog" class="oa-dialog oa-dialog-shell" closedby="any" aria-labelledby="installTitle">
+    <div class="oa-dialog-header">
+      <h3 id="installTitle" tabindex="-1" autofocus>📲 Pasang Seperti Aplikasi</h3>
+      <button type="button" class="oa-gh oa-dialog-close" data-close-dialog aria-label="Tutup panduan pasang aplikasi" title="Tutup">✕</button>
     </div>
-    <div class="install-steps">
-      <strong>Di iPad / iPhone (Safari):</strong>
-      <ol>
-        <li>Ketuk tombol <strong>Bagikan (Share)</strong> di bilah atas/bawah Safari.</li>
-        <li>Pilih <strong>Tambah ke Layar Utama (Add to Home Screen)</strong>.</li>
-        <li>Ketuk <strong>Tambah</strong> — ikon Olympiad Arena langsung muncul di Home Screen.</li>
-      </ol>
+    <div class="oa-dialog-body">
+      <p class="install-intro">
+        Pasang Olympiad Arena ke layar utama agar layar penuh tanpa address bar dan tetap bisa dimainkan saat offline!
+      </p>
+      <div id="nativeInstallWrap" style="display:none;text-align:center">
+        <button type="button" class="oa-btn" id="nativeInstallBtn">Pasang Sekarang</button>
+      </div>
+      <div class="install-steps">
+        <strong>Di iPad / iPhone (Safari):</strong>
+        <ol>
+          <li>Ketuk tombol <strong>Bagikan (Share)</strong> di bilah atas/bawah Safari.</li>
+          <li>Pilih <strong>Tambah ke Layar Utama (Add to Home Screen)</strong>.</li>
+          <li>Ketuk <strong>Tambah</strong> — ikon Olympiad Arena langsung muncul di Home Screen.</li>
+        </ol>
+      </div>
+      <div class="install-steps">
+        <strong>Di Android / Desktop (Chrome / Edge):</strong>
+        <ol>
+          <li>Buka menu <strong>⋮</strong> lalu pilih <strong>Tambahkan ke layar utama / Install app</strong>.</li>
+        </ol>
+      </div>
     </div>
-    <div class="install-steps">
-      <strong>Di Android / Desktop (Chrome / Edge):</strong>
-      <ol>
-        <li>Buka menu <strong>⋮</strong> lalu pilih <strong>Tambahkan ke layar utama / Install app</strong>.</li>
-      </ol>
-    </div>
-    <div class="oa-row">
-      <button type="button" class="oa-gh" data-close-dialog>Mengerti</button>
+    <div class="oa-dialog-footer">
+      <div class="oa-dialog-footer-end">
+        <button type="button" class="oa-gh" data-close-dialog>Mengerti</button>
+      </div>
     </div>
   </dialog>
 
@@ -516,6 +673,8 @@
     import { loadCatalog } from "./core/data-loader.js";
     import { escapeHtml } from "./core/quiz-engine.js";
     import { mountSettingsDialog } from "./core/settings-dialog.js";
+    import { mountConfirmDialog } from "./core/confirm-dialog.js";
+    import { mountPlayerReportDialog } from "./core/player-report-dialog.js";
     import { initPwaUpdater } from "./core/pwa-updater.js";
 
     const store = new ProgressStore();
@@ -523,6 +682,8 @@
     const pwaUpdater = initPwaUpdater({ basePath: "./" });
     let catalog = null;
     let selectedAvatar = AVATARS[0];
+    let formMode = "create";
+    let editingPlayerId = null;
     let deferredInstallPrompt = null;
 
     const SUBJECT_META = {
@@ -550,15 +711,22 @@
 
     function wireDialogBackdrop(dialog) {
       if (!("closedBy" in HTMLDialogElement.prototype)) {
-        dialog.addEventListener("click", (e) => {
-          if (e.target !== dialog) return;
+        const isOutside = (e) => {
           const rect = dialog.getBoundingClientRect();
-          const inside =
-            rect.top <= e.clientY &&
-            e.clientY <= rect.top + rect.height &&
-            rect.left <= e.clientX &&
-            e.clientX <= rect.left + rect.width;
-          if (!inside) dialog.close();
+          return (
+            e.clientX < rect.left ||
+            e.clientX > rect.right ||
+            e.clientY < rect.top ||
+            e.clientY > rect.bottom
+          );
+        };
+        let pressedOutside = false;
+        dialog.addEventListener("pointerdown", (e) => {
+          pressedOutside = isOutside(e);
+        });
+        dialog.addEventListener("pointerup", (e) => {
+          if (pressedOutside && isOutside(e)) dialog.close();
+          pressedOutside = false;
         });
       }
       dialog.querySelectorAll("[data-close-dialog]").forEach((btn) => {
@@ -623,38 +791,506 @@
       wrap.appendChild(cardsFrag);
     }
 
-    function renderProfileDialog() {
-      const cur = store.getCurrentPlayer();
-      const list = $("profileList");
-      list.innerHTML = "";
-      store.getPlayers().forEach((p) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = `pchip${p.id === cur.id ? " active" : ""}`;
-        const sum = store.getPlayerSummary(p);
-        btn.innerHTML = `<span>${p.avatar}</span><span>${escapeHtml(p.name)} <small style="color:#5c4e8a">(${sum.totalStars}⭐)</small></span>`;
-        btn.onclick = () => {
-          store.selectPlayer(p.id);
-          audio.playSfx("click");
-          renderHeaderAndStats();
-          $("profileDialog").close();
-        };
-        list.appendChild(btn);
-      });
+    function openDialog(dialog) {
+      dialog.showModal();
+      dialog.scrollTop = 0;
+      const bodyEl = dialog.querySelector(".oa-dialog-body");
+      if (bodyEl) bodyEl.scrollTop = 0;
+    }
 
+    function closePlayerForm() {
+      formMode = "create";
+      editingPlayerId = null;
+      const panel = $("addPlayerPanel");
+      const toggleBtn = $("toggleAddPlayerBtn");
+      panel.hidden = true;
+      toggleBtn.setAttribute("aria-expanded", "false");
+      $("playerFormTitle").textContent = "Tambah pemain baru:";
+      $("submitPlayerFormBtn").textContent = "Tambah";
+      $("cancelPlayerFormBtn").hidden = true;
+      $("newPlayerName").value = "";
+      selectedAvatar = AVATARS[0];
+      renderAvatarPicker();
+    }
+
+    function openCreatePlayerForm({ focusInput = false } = {}) {
+      formMode = "create";
+      editingPlayerId = null;
+      selectedAvatar = AVATARS[0];
+      $("playerFormTitle").textContent = "Tambah pemain baru:";
+      $("submitPlayerFormBtn").textContent = "Tambah";
+      $("cancelPlayerFormBtn").hidden = true;
+      $("newPlayerName").value = "";
+      renderAvatarPicker();
+
+      const panel = $("addPlayerPanel");
+      panel.hidden = false;
+      $("toggleAddPlayerBtn").setAttribute("aria-expanded", "true");
+      panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      if (focusInput) {
+        $("newPlayerName").focus();
+      }
+    }
+
+    function openEditPlayerForm(player) {
+      if (!player) return;
+      formMode = "edit";
+      editingPlayerId = player.id;
+      selectedAvatar = AVATARS.includes(player.avatar) ? player.avatar : AVATARS[0];
+      $("playerFormTitle").textContent = `Ubah profil "${player.name}":`;
+      $("submitPlayerFormBtn").textContent = "Simpan";
+      $("cancelPlayerFormBtn").hidden = false;
+      const input = $("newPlayerName");
+      input.value = player.name;
+      renderAvatarPicker();
+
+      const panel = $("addPlayerPanel");
+      panel.hidden = false;
+      $("toggleAddPlayerBtn").setAttribute("aria-expanded", "false");
+      panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      input.focus();
+      input.select();
+    }
+
+    function renderAvatarPicker() {
       const picker = $("avatarPicker");
       picker.innerHTML = "";
       AVATARS.forEach((av) => {
         const b = document.createElement("button");
         b.type = "button";
-        b.className = `av-btn${av === selectedAvatar ? " active" : ""}`;
+        const isSelected = av === selectedAvatar;
+        b.className = `av-btn${isSelected ? " active" : ""}`;
+        b.setAttribute("aria-pressed", String(isSelected));
         b.textContent = av;
         b.onclick = () => {
           selectedAvatar = av;
-          renderProfileDialog();
+          renderAvatarPicker();
         };
         picker.appendChild(b);
       });
+    }
+
+    const profileActionMenu = (() => {
+      const menu = $("profileActionMenu");
+      const list = $("profileActionMenuList");
+      const supportsPopover = Object.hasOwn(HTMLElement.prototype, "popover");
+      const supportsAnchor =
+        typeof CSS !== "undefined" &&
+        typeof CSS.supports === "function" &&
+        CSS.supports("position-area: block-end");
+      const supportsFocusGroup = "focusGroup" in HTMLElement.prototype;
+
+      if (!supportsPopover) {
+        menu.removeAttribute("popover");
+        menu.classList.add("oa-popover-fallback");
+        menu.hidden = true;
+      }
+      if (!supportsFocusGroup) {
+        list.setAttribute("role", "menu");
+      }
+
+      let activeTrigger = null;
+      let anchoredTrigger = null;
+      let activeAlign = "end";
+      let dismissedTriggerOnPointerDown = null;
+      let enterOnOpen = false;
+
+      const isOpen = () =>
+        supportsPopover ? menu.matches(":popover-open") : menu.classList.contains("is-open");
+
+      const clearActiveState = () => {
+        if (activeTrigger) {
+          activeTrigger.setAttribute("aria-expanded", "false");
+        }
+        activeTrigger = null;
+        enterOnOpen = false;
+      };
+
+      const releaseAnchor = () => {
+        if (anchoredTrigger) {
+          anchoredTrigger.style.anchorName = "";
+          anchoredTrigger = null;
+        }
+        menu.classList.remove("is-align-start");
+      };
+
+      const positionFallback = () => {
+        if (supportsAnchor || !activeTrigger || !isOpen()) return;
+        menu.classList.add("is-js-positioned");
+        const triggerRect = activeTrigger.getBoundingClientRect();
+        const menuRect = menu.getBoundingClientRect();
+        const margin = 12;
+        const gap = 6;
+
+        let top = triggerRect.bottom + gap;
+        if (
+          top + menuRect.height > window.innerHeight - margin &&
+          triggerRect.top - menuRect.height - gap >= margin
+        ) {
+          top = triggerRect.top - menuRect.height - gap;
+        }
+        top = Math.max(margin, Math.min(top, window.innerHeight - menuRect.height - margin));
+
+        let left =
+          activeAlign === "start" ? triggerRect.left : triggerRect.right - menuRect.width;
+        left = Math.max(margin, Math.min(left, window.innerWidth - menuRect.width - margin));
+
+        menu.style.top = `${Math.round(top)}px`;
+        menu.style.left = `${Math.round(left)}px`;
+      };
+
+      const focusFirstItem = () => {
+        const first = list.querySelector("button:not(:disabled)");
+        first?.focus({ preventScroll: true });
+      };
+
+      const close = ({ restoreFocus = false } = {}) => {
+        const triggerToRestore = restoreFocus ? activeTrigger : null;
+        if (isOpen()) {
+          if (supportsPopover) {
+            menu.hidePopover();
+          } else {
+            menu.classList.remove("is-open");
+            menu.hidden = true;
+            clearActiveState();
+            releaseAnchor();
+          }
+        } else {
+          clearActiveState();
+          if (!supportsPopover) {
+            releaseAnchor();
+          }
+        }
+        if (triggerToRestore && triggerToRestore.isConnected) {
+          triggerToRestore.focus({ preventScroll: true });
+        }
+      };
+
+      const open = ({ trigger, items, align = "end", keyboard = false }) => {
+        if (!trigger || !Array.isArray(items) || items.length === 0) return;
+
+        if (isOpen()) {
+          close();
+        }
+
+        clearActiveState();
+        if (anchoredTrigger && anchoredTrigger !== trigger) {
+          anchoredTrigger.style.anchorName = "";
+          anchoredTrigger = null;
+        }
+
+        activeTrigger = trigger;
+        activeAlign = align;
+        enterOnOpen = keyboard;
+
+        list.innerHTML = "";
+        if (trigger.id) {
+          list.removeAttribute("aria-label");
+          list.setAttribute("aria-labelledby", trigger.id);
+        } else {
+          list.removeAttribute("aria-labelledby");
+          list.setAttribute("aria-label", trigger.getAttribute("aria-label") || "Aksi profil");
+        }
+
+        items.forEach((entry) => {
+          if (entry.separator) {
+            const hr = document.createElement("hr");
+            hr.className = "oa-action-menu-sep";
+            list.appendChild(hr);
+            return;
+          }
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = `oa-action-menu-item${entry.danger ? " is-danger" : ""}`;
+          if (!supportsFocusGroup) {
+            btn.setAttribute("role", "menuitem");
+          }
+          btn.innerHTML = `<span class="oa-action-menu-icon" aria-hidden="true">${entry.icon}</span><span>${escapeHtml(entry.label)}</span>`;
+          btn.addEventListener("click", () => {
+            close();
+            audio.playSfx("click");
+            entry.onSelect?.();
+          });
+          list.appendChild(btn);
+        });
+
+        activeTrigger.setAttribute("aria-expanded", "true");
+        if (supportsAnchor) {
+          activeTrigger.style.anchorName = "--oa-action-menu-anchor";
+          anchoredTrigger = activeTrigger;
+          menu.classList.toggle("is-align-start", align === "start");
+        }
+
+        if (supportsPopover) {
+          menu.showPopover();
+        } else {
+          menu.hidden = false;
+          menu.classList.add("is-open");
+          requestAnimationFrame(() => {
+            positionFallback();
+            if (enterOnOpen) {
+              enterOnOpen = false;
+              focusFirstItem();
+            }
+          });
+        }
+      };
+
+      const bindTrigger = (trigger, getConfig) => {
+        trigger.addEventListener("pointerdown", () => {
+          dismissedTriggerOnPointerDown = isOpen() && activeTrigger === trigger ? trigger : null;
+        });
+
+        trigger.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (dismissedTriggerOnPointerDown === trigger) {
+            dismissedTriggerOnPointerDown = null;
+            return;
+          }
+          dismissedTriggerOnPointerDown = null;
+          if (isOpen() && activeTrigger === trigger) {
+            close();
+            return;
+          }
+          const cfg = getConfig();
+          if (!cfg) return;
+          audio.playSfx("click");
+          open({ trigger, ...cfg, keyboard: e.detail === 0 });
+        });
+
+        trigger.addEventListener("keydown", (e) => {
+          if (e.key !== "ArrowDown") return;
+          e.preventDefault();
+          const cfg = getConfig();
+          if (!cfg) return;
+          if (!isOpen() || activeTrigger !== trigger) {
+            open({ trigger, ...cfg, keyboard: true });
+          } else {
+            focusFirstItem();
+          }
+        });
+      };
+
+      if (supportsPopover) {
+        menu.addEventListener("toggle", (e) => {
+          if (e.newState === "open") {
+            if (!supportsAnchor) {
+              requestAnimationFrame(positionFallback);
+            }
+            if (enterOnOpen) {
+              enterOnOpen = false;
+              requestAnimationFrame(focusFirstItem);
+            }
+          } else {
+            clearActiveState();
+          }
+        });
+
+        const handleTransitionDone = (e) => {
+          if (e.target !== menu || isOpen()) return;
+          releaseAnchor();
+        };
+        menu.addEventListener("transitionend", handleTransitionDone);
+        menu.addEventListener("transitioncancel", handleTransitionDone);
+      } else {
+        document.addEventListener("click", (e) => {
+          if (!isOpen()) return;
+          if (menu.contains(e.target) || activeTrigger?.contains(e.target)) return;
+          close();
+        });
+      }
+
+      list.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          e.stopPropagation();
+          close({ restoreFocus: true });
+          return;
+        }
+        if (e.key === "Tab") {
+          close();
+          return;
+        }
+        if (!supportsFocusGroup && ["ArrowDown", "ArrowUp", "Home", "End"].includes(e.key)) {
+          const items = Array.from(list.querySelectorAll("button:not(:disabled)"));
+          const current = items.indexOf(document.activeElement);
+          if (current < 0 || items.length === 0) return;
+          const next =
+            e.key === "Home"
+              ? 0
+              : e.key === "End"
+                ? items.length - 1
+                : (current + (e.key === "ArrowUp" ? -1 : 1) + items.length) % items.length;
+          e.preventDefault();
+          items[next].focus({ preventScroll: true });
+        }
+      });
+
+      $("profileDialogBody").addEventListener(
+        "scroll",
+        () => {
+          if (isOpen()) close();
+        },
+        { passive: true }
+      );
+
+      if (!supportsAnchor) {
+        window.addEventListener(
+          "resize",
+          () => {
+            if (isOpen()) positionFallback();
+          },
+          { passive: true }
+        );
+      }
+
+      return { bindTrigger, close };
+    })();
+
+    async function handleDeletePlayer(player) {
+      if (!player) return;
+      const isLastPlayer = store.getPlayers().length <= 1;
+      const confirmed = await confirmModal.confirm({
+        title: "Hapus Profil?",
+        message: `Hapus profil "${player.avatar} ${player.name}" beserta seluruh bintang dan skor terbaiknya?`,
+        detail: isLastPlayer
+          ? 'Ini adalah satu-satunya profil. Setelah dihapus, profil default baru "Juara Cilik" akan dibuat otomatis.'
+          : "Data progres profil ini akan dihapus permanen dari perangkat ini.",
+        confirmLabel: "Ya, Hapus",
+        cancelLabel: "Batal",
+        tone: "danger"
+      });
+      if (!confirmed) return;
+
+      const result = store.deletePlayer(player.id);
+      if (editingPlayerId === player.id) {
+        closePlayerForm();
+      }
+      renderHeaderAndStats();
+      renderProfileDialog();
+      if (result.recreatedDefault) {
+        openCreatePlayerForm({ focusInput: true });
+      }
+    }
+
+    async function handleDeleteAllPlayers() {
+      const totalPlayers = store.getPlayers().length;
+      const confirmed = await confirmModal.confirm({
+        title: "Hapus Semua Profil?",
+        message: `Hapus semua (${totalPlayers}) profil pemain beserta seluruh progres permainan di perangkat ini?`,
+        detail:
+          'Pengaturan aplikasi tetap dipertahankan, dan profil default baru "Juara Cilik" akan dibuat otomatis.',
+        confirmLabel: "Hapus Semua",
+        cancelLabel: "Batal",
+        tone: "danger"
+      });
+      if (!confirmed) return;
+
+      store.deleteAllPlayers();
+      closePlayerForm();
+      renderHeaderAndStats();
+      renderProfileDialog();
+      openCreatePlayerForm({ focusInput: true });
+    }
+
+    function openPlayerReportFromProfile(playerId) {
+      playerReportModal.open({
+        playerId,
+        catalog,
+        returnTo: {
+          dialog: $("profileDialog"),
+          reopen: () => {
+            renderProfileDialog();
+            openDialog($("profileDialog"));
+          }
+        }
+      });
+    }
+
+    function renderProfileDialog() {
+      profileActionMenu.close();
+      const cur = store.getCurrentPlayer();
+      const list = $("profileList");
+      list.innerHTML = "";
+
+      const players = [...store.getPlayers()].sort((a, b) => {
+        if (a.id === cur.id) return -1;
+        if (b.id === cur.id) return 1;
+        const aActivity = a.lastActiveAt || a.createdAt || 0;
+        const bActivity = b.lastActiveAt || b.createdAt || 0;
+        if (bActivity !== aActivity) return bActivity - aActivity;
+        return (b.createdAt || 0) - (a.createdAt || 0);
+      });
+
+      players.forEach((p) => {
+        const isCurrent = p.id === cur.id;
+        const item = document.createElement("div");
+        item.className = "profile-item";
+
+        const row = document.createElement("div");
+        row.className = `profile-row${isCurrent ? " active" : ""}`;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "profile-select";
+        if (isCurrent) btn.setAttribute("aria-current", "true");
+        const sum = store.getPlayerSummary(p);
+        btn.innerHTML = `
+          <span class="profile-main">
+            <span class="profile-avatar" aria-hidden="true">${p.avatar}</span>
+            <span class="profile-name">${escapeHtml(p.name)}</span>
+            ${isCurrent ? '<span class="profile-badge">Aktif</span>' : ""}
+          </span>
+          <span class="profile-stars">${sum.totalStars} ⭐</span>
+        `;
+        btn.onclick = () => {
+          profileActionMenu.close();
+          store.selectPlayer(p.id);
+          audio.playSfx("click");
+          renderHeaderAndStats();
+          $("profileDialog").close();
+        };
+        row.appendChild(btn);
+
+        const moreBtn = document.createElement("button");
+        moreBtn.type = "button";
+        moreBtn.className = "oa-gh profile-more-btn";
+        moreBtn.textContent = "⋯";
+        moreBtn.setAttribute("aria-haspopup", "menu");
+        moreBtn.setAttribute("aria-expanded", "false");
+        moreBtn.setAttribute("aria-controls", "profileActionMenu");
+        moreBtn.setAttribute("aria-label", `Aksi untuk ${p.name}`);
+        moreBtn.title = `Aksi untuk ${p.name}`;
+
+        profileActionMenu.bindTrigger(moreBtn, () => ({
+          align: "end",
+          items: [
+            {
+              icon: "📊",
+              label: "Lihat Laporan",
+              onSelect: () => openPlayerReportFromProfile(p.id)
+            },
+            {
+              icon: "✏️",
+              label: "Ubah Profil",
+              onSelect: () => openEditPlayerForm(p)
+            },
+            { separator: true },
+            {
+              icon: "🗑️",
+              label: "Hapus Profil",
+              danger: true,
+              onSelect: () => handleDeletePlayer(p)
+            }
+          ]
+        }));
+
+        item.appendChild(row);
+        item.appendChild(moreBtn);
+        list.appendChild(item);
+      });
+
+      renderAvatarPicker();
     }
 
     function renderBoardDialog() {
@@ -663,7 +1299,7 @@
       $("boardList").innerHTML = rows
         .map(
           (r, i) => `
-          <div class="lb-row" style="${r.player.id === curId ? "outline:3px solid var(--oa-gold)" : ""}">
+          <div class="lb-row${r.player.id === curId ? " active" : ""}">
             <span>#${i + 1} ${r.player.avatar} ${escapeHtml(r.player.name)}</span>
             <span>${r.totalStars} ⭐ · ${r.bestScore} pts</span>
           </div>`
@@ -676,11 +1312,51 @@
       wireDialogBackdrop($(id))
     );
 
+    $("profileDialog").addEventListener("close", () => {
+      profileActionMenu.close();
+      closePlayerForm();
+    });
+
+    profileActionMenu.bindTrigger($("profileHeaderMenuBtn"), () => ({
+      align: "start",
+      items: [
+        {
+          icon: "🗑️",
+          label: "Hapus Semua...",
+          danger: true,
+          onSelect: () => handleDeleteAllPlayers()
+        }
+      ]
+    }));
+
+    $("toggleAddPlayerBtn").onclick = () => {
+      audio.playSfx("click");
+      const panel = $("addPlayerPanel");
+      if (!panel.hidden && formMode === "create") {
+        closePlayerForm();
+      } else {
+        openCreatePlayerForm({ focusInput: true });
+      }
+    };
+
+    $("cancelPlayerFormBtn").onclick = () => {
+      audio.playSfx("click");
+      closePlayerForm();
+    };
+
     const audioMenu = mountAudioMenu({
       store,
       audio,
       triggers: [$("audioMenuBtn")],
       lang: "id-ID"
+    });
+
+    const confirmModal = mountConfirmDialog({ audio });
+
+    const playerReportModal = mountPlayerReportDialog({
+      store,
+      audio,
+      getCatalog: () => catalog
     });
 
     const settingsModal = mountSettingsDialog({
@@ -693,7 +1369,7 @@
       },
       onInstall: () => {
         $("nativeInstallWrap").style.display = deferredInstallPrompt ? "block" : "none";
-        $("installDialog").showModal();
+        openDialog($("installDialog"));
       }
     });
 
@@ -705,12 +1381,13 @@
     });
 
     $("profileBtn").onclick = () => {
+      closePlayerForm();
       renderProfileDialog();
-      $("profileDialog").showModal();
+      openDialog($("profileDialog"));
     };
     $("boardBtn").onclick = () => {
       renderBoardDialog();
-      $("boardDialog").showModal();
+      openDialog($("boardDialog"));
     };
     $("nativeInstallBtn").onclick = async () => {
       if (!deferredInstallPrompt) return;
@@ -722,9 +1399,24 @@
     $("newPlayerForm").onsubmit = (e) => {
       e.preventDefault();
       const input = $("newPlayerName");
-      if (!input.value.trim()) return;
-      store.createPlayer(input.value, selectedAvatar);
-      input.value = "";
+      const trimmed = input.value.trim();
+      if (!trimmed) return;
+
+      if (formMode === "edit" && editingPlayerId) {
+        const updated = store.updatePlayer(editingPlayerId, {
+          name: trimmed,
+          avatar: selectedAvatar
+        });
+        if (!updated) return;
+        audio.playSfx("click");
+        closePlayerForm();
+        renderHeaderAndStats();
+        renderProfileDialog();
+        return;
+      }
+
+      store.createPlayer(trimmed, selectedAvatar);
+      closePlayerForm();
       audio.playSfx("win");
       renderHeaderAndStats();
       $("profileDialog").close();

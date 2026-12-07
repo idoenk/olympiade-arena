@@ -87,12 +87,12 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
   ).join("");
 
   return `
-    <div class="settings-header">
+    <div class="oa-dialog-header settings-header oa-dialog-header-left-align">
       <h3 id="settingsTitle" tabindex="-1" autofocus>⚙️ Pengaturan</h3>
-      <button type="button" class="oa-gh settings-close-btn" data-close-dialog aria-label="Tutup pengaturan" title="Tutup">✕</button>
+      <button type="button" class="oa-gh oa-dialog-close settings-close-btn" data-close-dialog aria-label="Tutup pengaturan" title="Tutup">✕</button>
     </div>
     <form class="settings-form" id="settingsForm">
-      <div class="settings-body">
+      <div class="oa-dialog-body settings-body">
         <div class="setting-item">
         <div class="setting-row">
           <div class="setting-copy">
@@ -227,9 +227,9 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       ${installFooter}
       </div>
 
-      <div class="settings-actions">
+      <div class="oa-dialog-footer settings-actions">
         <button type="button" class="oa-gh" id="settingsResetBtn">↺ Default</button>
-        <div class="settings-actions-right">
+        <div class="oa-dialog-footer-end settings-actions-right">
           <button type="button" class="oa-gh" data-close-dialog>Batal</button>
           <button type="submit" class="oa-btn settings-save">Simpan</button>
         </div>
@@ -259,7 +259,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   if (!dialog) {
     dialog = document.createElement("dialog");
     dialog.id = "settingsDialog";
-    dialog.className = "oa-dialog";
+    dialog.className = "oa-dialog oa-dialog-shell";
     dialog.setAttribute("closedby", "any");
     dialog.setAttribute("aria-labelledby", "settingsTitle");
     dialog.innerHTML = buildDialogMarkup({
@@ -271,6 +271,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
 
   const byId = (id) => dialog.querySelector(`#${id}`);
   const form = byId("settingsForm");
+  const bodyEl = dialog.querySelector(".settings-body");
   const maxHeartsEl = byId("setMaxHearts");
   const showHintEl = byId("setShowHint");
   const soundEnabledEl = byId("setSoundEnabled");
@@ -392,7 +393,27 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     });
   });
   audio?.onSpeechStateChange?.(syncSpeakingTests);
-  dialog.addEventListener("close", stopDialogPreview);
+  let shouldScrollToUpdateStatus = false;
+
+  const scrollToUpdateStatus = () => {
+    if (!dialog.open || !bodyEl || !updateStatusMsg || updateStatusMsg.hidden) return;
+    const behavior = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches
+      ? "auto"
+      : "smooth";
+    window.requestAnimationFrame(() => {
+      if (!dialog.open || !bodyEl || !updateStatusMsg || updateStatusMsg.hidden) return;
+      if (typeof bodyEl.scrollTo === "function") {
+        bodyEl.scrollTo({ top: bodyEl.scrollHeight, behavior });
+      } else {
+        bodyEl.scrollTop = bodyEl.scrollHeight;
+      }
+    });
+  };
+
+  dialog.addEventListener("close", () => {
+    shouldScrollToUpdateStatus = false;
+    stopDialogPreview();
+  });
   questionsEl.addEventListener("input", syncTimerUi);
   timerPerQEl.addEventListener("input", syncTimerUi);
 
@@ -459,10 +480,17 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
       if (updState.message) {
         updateStatusMsg.textContent = updState.message;
         updateStatusMsg.hidden = false;
+        if (shouldScrollToUpdateStatus) {
+          scrollToUpdateStatus();
+        }
       } else {
         updateStatusMsg.textContent = "";
         updateStatusMsg.hidden = true;
       }
+    }
+
+    if (shouldScrollToUpdateStatus && updState.status !== "checking") {
+      shouldScrollToUpdateStatus = false;
     }
   };
 
@@ -470,11 +498,16 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     syncUpdateUi(pwaUpdater.getState());
     pwaUpdater.subscribe(syncUpdateUi);
     checkUpdateBtn.addEventListener("click", () => {
+      if (checkUpdateBtn.disabled) return;
+      shouldScrollToUpdateStatus = true;
       audio?.playSfx("click");
       if (pwaUpdater.getState().hasUpdate) {
         pwaUpdater.applyUpdate();
       } else {
         pwaUpdater.checkForUpdates({ manual: true });
+      }
+      if (updateStatusMsg && !updateStatusMsg.hidden) {
+        scrollToUpdateStatus();
       }
     });
   }
@@ -482,12 +515,12 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   return {
     dialog,
     open() {
+      shouldScrollToUpdateStatus = false;
       store.reload();
       populateForm(store.getSettings());
       if (hasUpdater) syncUpdateUi(pwaUpdater.getState());
       dialog.showModal();
       dialog.scrollTop = 0;
-      const bodyEl = dialog.querySelector(".settings-body");
       if (bodyEl) bodyEl.scrollTop = 0;
     },
     close() {

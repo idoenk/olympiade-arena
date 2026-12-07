@@ -102,6 +102,16 @@ img {
   box-shadow: 0 1px 0 var(--oa-gold-dark);
 }
 
+.oa-btn.oa-btn-danger {
+  background: #ff5c8a;
+  color: #ffffff;
+  box-shadow: 0 5px 0 #b82454, 0 10px 22px rgba(255, 92, 138, 0.28);
+}
+
+.oa-btn.oa-btn-danger:active {
+  box-shadow: 0 1px 0 #b82454;
+}
+
 .oa-alt {
   display: inline-flex;
   align-items: center;
@@ -175,7 +185,7 @@ dialog.oa-dialog::backdrop {
 }
 
 dialog.oa-dialog h3 {
-  font-size: clamp(22px, 4vw, 28px);
+  font-size: clamp(20px, 4vw, 24px);
   color: var(--oa-gold);
   text-align: center;
 }
@@ -188,6 +198,15 @@ dialog.oa-dialog .oa-gh {
   background: rgba(255, 255, 255, 0.15);
   color: #ffffff;
   border-color: rgba(255, 255, 255, 0.22);
+}
+
+dialog.oa-dialog .oa-gh.active,
+dialog.oa-dialog .oa-gh[aria-pressed="true"],
+dialog.oa-dialog .oa-gh[aria-expanded="true"] {
+  background: var(--oa-cyan);
+  color: var(--oa-ink);
+  border-color: transparent;
+  box-shadow: 0 3px 0 var(--oa-cyan-dark);
 }
 
 dialog.oa-dialog .oa-gh:disabled {
@@ -217,18 +236,21 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   margin: 0 0 18px;
 }
 
-/* Shared Settings Dialog Controls */
+/* Shared Fixed Header / Scrollable Body / Fixed Footer Dialog Shell */
+dialog.oa-dialog.oa-dialog-shell,
 #settingsDialog.oa-dialog {
   max-height: min(88dvh, 720px);
   padding: 0;
   overflow: hidden;
 }
 
+dialog.oa-dialog.oa-dialog-shell[open],
 #settingsDialog.oa-dialog[open] {
   display: flex;
   flex-direction: column;
 }
 
+.oa-dialog-header,
 .settings-header {
   position: relative;
   flex-shrink: 0;
@@ -238,14 +260,20 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   padding: 14px 56px 12px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
+.oa-dialog-header.oa-dialog-header-left-align {
+  justify-content: flex-start;
+  padding: 14px 18px 12px;
+}
 
+.oa-dialog-header h3,
 .settings-header h3 {
   margin: 0;
 }
 
+.oa-dialog-close,
 .settings-close-btn {
   position: absolute;
-  right: 12px;
+  right: 18px;
   top: 50%;
   transform: translateY(-50%);
   width: 44px;
@@ -256,6 +284,63 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   line-height: 1;
 }
 
+.oa-dialog-header-left-menu {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.oa-dialog-body,
+.settings-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  --scrollbar-thumb: #9d86d6;
+  --scrollbar-thumb-hover: #bdb0ea;
+  --scrollbar-track: transparent;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  overscroll-behavior: contain;
+}
+
+.oa-dialog-footer,
+.settings-actions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 18px 14px;
+  margin-top: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1f1754;
+}
+
+.oa-dialog-footer.oa-dialog-footer-center-align {
+  justify-content: center;
+}
+
+.oa-dialog-footer-end,
+.settings-actions-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+/* Shared Settings Dialog Controls */
 .settings-form {
   display: flex;
   flex-direction: column;
@@ -266,19 +351,8 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 }
 
 .settings-body {
-  flex: 1;
-  min-height: 0;
-  overflow-y: auto;
   padding: 12px 18px 14px;
-  display: flex;
-  flex-direction: column;
   gap: 11px;
-  --scrollbar-thumb: #9d86d6;
-  --scrollbar-thumb-hover: #bdb0ea;
-  --scrollbar-track: transparent;
-  scrollbar-width: thin;
-  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
-  overscroll-behavior: contain;
 }
 
 .setting-item {
@@ -604,26 +678,6 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 .speed-pill-test:disabled {
   opacity: 0.4;
-}
-
-.settings-actions {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-  padding: 12px 18px 14px;
-  margin-top: 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-  background: #1f1754;
-}
-
-.settings-actions-right {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-left: auto;
 }
 
 .settings-save {
@@ -1767,6 +1821,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 /* High-contrast and legacy WebKit scrollbar fallbacks (dialogs & passages only) */
 @media (prefers-contrast: more) {
   dialog.oa-dialog,
+  .oa-dialog-body,
   .settings-body {
     --scrollbar-thumb: #ffd84d;
     --scrollbar-thumb-hover: #fff1a8;
@@ -1782,12 +1837,14 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
 @supports not (scrollbar-color: auto) {
   dialog.oa-dialog,
+  .oa-dialog-body,
   .settings-body,
   .oa-passage {
     scrollbar-width: auto;
   }
 
   dialog.oa-dialog::-webkit-scrollbar,
+  .oa-dialog-body::-webkit-scrollbar,
   .settings-body::-webkit-scrollbar,
   .oa-passage::-webkit-scrollbar {
     width: 10px;
@@ -1795,6 +1852,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   }
 
   dialog.oa-dialog::-webkit-scrollbar-button,
+  .oa-dialog-body::-webkit-scrollbar-button,
   .settings-body::-webkit-scrollbar-button,
   .oa-passage::-webkit-scrollbar-button {
     width: 0;
@@ -1803,18 +1861,21 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   }
 
   dialog.oa-dialog::-webkit-scrollbar-corner,
+  .oa-dialog-body::-webkit-scrollbar-corner,
   .settings-body::-webkit-scrollbar-corner,
   .oa-passage::-webkit-scrollbar-corner {
     background: transparent;
   }
 
   dialog.oa-dialog::-webkit-scrollbar-track,
+  .oa-dialog-body::-webkit-scrollbar-track,
   .settings-body::-webkit-scrollbar-track,
   .oa-passage::-webkit-scrollbar-track {
     background: var(--scrollbar-track);
   }
 
   dialog.oa-dialog::-webkit-scrollbar-thumb,
+  .oa-dialog-body::-webkit-scrollbar-thumb,
   .settings-body::-webkit-scrollbar-thumb,
   .oa-passage::-webkit-scrollbar-thumb {
     background-color: var(--scrollbar-thumb);
@@ -1825,6 +1886,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   }
 
   dialog.oa-dialog::-webkit-scrollbar-thumb:hover,
+  .oa-dialog-body::-webkit-scrollbar-thumb:hover,
   .settings-body::-webkit-scrollbar-thumb:hover,
   .oa-passage::-webkit-scrollbar-thumb:hover {
     background-color: var(--scrollbar-thumb-hover);
@@ -2242,6 +2304,531 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
   font-weight: 700;
 }
 
+/* Shared Action Menu Popover (Popover API + CSS Anchor Positioning + offline fallbacks) */
+.oa-action-menu {
+  min-width: 196px;
+  max-width: min(250px, calc(100vw - 24px));
+  padding: 6px;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 216, 77, 0.72);
+  background: #1f1754;
+  color: #ffffff;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65);
+}
+
+.oa-action-menu[popover] {
+  opacity: 0;
+  transition: opacity 0.14s ease, translate 0.14s ease, display 0.14s ease, overlay 0.14s ease;
+  transition-behavior: allow-discrete;
+}
+
+@supports selector(:popover-open) {
+  .oa-action-menu[popover] {
+    translate: 0 -4px;
+  }
+}
+
+.oa-action-menu[popover]:popover-open {
+  display: block;
+  opacity: 1;
+  translate: 0 0;
+}
+
+@starting-style {
+  .oa-action-menu[popover]:popover-open {
+    opacity: 0;
+    translate: 0 -4px;
+  }
+}
+
+@supports (position-area: block-end) {
+  .oa-action-menu[popover] {
+    position-anchor: --oa-action-menu-anchor;
+    inset: auto;
+    margin: 6px 0 0;
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+
+  .oa-action-menu[popover].is-align-start {
+    position-area: block-end span-inline-end;
+  }
+}
+
+.oa-action-menu.is-js-positioned {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+}
+
+.oa-action-menu.oa-popover-fallback {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+}
+
+.oa-action-menu.oa-popover-fallback.is-open {
+  display: block;
+  opacity: 1;
+}
+
+.oa-action-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.oa-action-menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.oa-action-menu-item:hover,
+.oa-action-menu-item:focus-visible {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.oa-action-menu-item:focus-visible {
+  outline: 3px solid var(--oa-gold);
+  outline-offset: -2px;
+}
+
+.oa-action-menu-item.is-danger {
+  color: #ff9bbd;
+}
+
+.oa-action-menu-item.is-danger:hover,
+.oa-action-menu-item.is-danger:focus-visible {
+  background: rgba(255, 92, 138, 0.22);
+  color: #ffd0e0;
+}
+
+.oa-action-menu-icon {
+  flex: none;
+  width: 20px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.oa-action-menu-sep {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin: 4px 8px;
+}
+
+/* Shared Confirmation Dialog */
+dialog.oa-dialog.oa-confirm-dialog {
+  width: min(420px, calc(100vw - 24px));
+}
+
+.oa-confirm-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.oa-confirm-body {
+  gap: 10px;
+}
+
+.oa-confirm-msg {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.45;
+}
+
+.oa-confirm-detail {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 13px;
+  font-weight: 600;
+  color: #d7ceff;
+  line-height: 1.45;
+}
+
+.oa-confirm-dialog .oa-btn {
+  padding: 8px 20px;
+  font-size: 15px;
+}
+
+/* Shared Player Report Dialog */
+dialog.oa-dialog.oa-report-dialog {
+  width: min(580px, calc(100vw - 24px));
+}
+
+.oa-report-body {
+  gap: 16px;
+}
+
+.oa-report-hero {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 216, 77, 0.34);
+}
+
+.oa-report-avatar {
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: rgba(255, 216, 77, 0.16);
+  border: 2px solid rgba(255, 216, 77, 0.45);
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.oa-report-identity {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.oa-report-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.oa-report-name {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.oa-report-active-badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--oa-gold);
+  color: var(--oa-ink);
+}
+
+.oa-report-dates {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #cfc5f5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+}
+
+.oa-report-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.oa-report-kpi {
+  background: rgba(16, 10, 44, 0.62);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.oa-report-kpi-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #cfc5f5;
+}
+
+.oa-report-kpi-value {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--oa-gold);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.oa-report-kpi-sub {
+  font-size: 12px;
+  font-weight: 600;
+  color: #bdb3e8;
+}
+
+.oa-report-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oa-report-section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.oa-report-heading {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: #e2dbff;
+  letter-spacing: 0.01em;
+}
+
+.oa-report-subjects {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oa-report-subj {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oa-report-subj-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.oa-report-subj-name {
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.oa-report-subj-meta {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #d7ceff;
+  font-variant-numeric: tabular-nums;
+}
+
+.oa-report-progress {
+  width: 100%;
+  height: 9px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.oa-report-progress::-webkit-progress-bar {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+
+.oa-report-progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: var(--oa-gold);
+}
+
+.oa-report-progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: var(--oa-gold);
+}
+
+.oa-report-subj-science .oa-report-progress::-webkit-progress-value {
+  background: var(--oa-cyan);
+}
+
+.oa-report-subj-science .oa-report-progress::-moz-progress-bar {
+  background: var(--oa-cyan);
+}
+
+.oa-report-subj-english .oa-report-progress::-webkit-progress-value {
+  background: var(--oa-lime);
+}
+
+.oa-report-subj-english .oa-report-progress::-moz-progress-bar {
+  background: var(--oa-lime);
+}
+
+.oa-report-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.oa-report-filter-btn {
+  min-height: 34px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e2dbff;
+  font-size: 12.5px;
+  font-weight: 700;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.oa-report-filter-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.oa-report-filter-btn.active {
+  background: var(--oa-cyan);
+  color: var(--oa-ink);
+  border-color: transparent;
+  font-weight: 800;
+}
+
+.oa-report-packs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.oa-report-pack {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 4px solid var(--oa-gold);
+}
+
+.oa-report-pack-science {
+  border-left-color: var(--oa-cyan);
+}
+
+.oa-report-pack-english {
+  border-left-color: var(--oa-lime);
+}
+
+.oa-report-pack-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.oa-report-pack-icon {
+  flex: none;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.oa-report-pack-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.oa-report-pack-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.oa-report-pack-meta {
+  font-size: 12px;
+  font-weight: 600;
+  color: #cfc5f5;
+}
+
+.oa-report-pack-stats {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.oa-report-pack-stars {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.oa-report-pack-score {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--oa-gold);
+}
+
+.oa-report-empty {
+  margin: 0;
+  padding: 18px 14px;
+  border-radius: 16px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.05);
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #d7ceff;
+  line-height: 1.5;
+}
+
+@media (max-width: 440px) {
+  .oa-report-kpis {
+    gap: 8px;
+  }
+
+  .oa-report-kpi-value {
+    font-size: 17px;
+  }
+
+  .oa-report-pack {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .oa-report-pack-stats {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .timer-badge.warn,
   .oa-retry-shake,
@@ -2251,6 +2838,7 @@ dialog.oa-dialog .oa-alt.oa-alt-gh {
 
   .oa-update-toast,
   .oa-audio-popover[popover],
+  .oa-action-menu[popover],
   .oa-btn,
   .oa-alt,
   .oa-opt,
