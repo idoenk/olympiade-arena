@@ -722,10 +722,20 @@
         };
         let pressedOutside = false;
         dialog.addEventListener("pointerdown", (e) => {
-          pressedOutside = isOutside(e);
+          pressedOutside =
+            e.target === dialog &&
+            dialog.getAttribute("closedby") === "any" &&
+            isOutside(e);
         });
         dialog.addEventListener("pointerup", (e) => {
-          if (pressedOutside && isOutside(e)) dialog.close();
+          if (
+            pressedOutside &&
+            e.target === dialog &&
+            dialog.getAttribute("closedby") === "any" &&
+            isOutside(e)
+          ) {
+            dialog.close();
+          }
           pressedOutside = false;
         });
       }
@@ -889,11 +899,42 @@
         list.setAttribute("role", "menu");
       }
 
+      const hostDialog = $("profileDialog");
       let activeTrigger = null;
       let anchoredTrigger = null;
       let activeAlign = "end";
       let dismissedTriggerOnPointerDown = null;
       let enterOnOpen = false;
+      let restoreClosedByTimer = null;
+
+      const lockDialogLightDismiss = () => {
+        if (restoreClosedByTimer !== null) {
+          clearTimeout(restoreClosedByTimer);
+          restoreClosedByTimer = null;
+        }
+        if (hostDialog && hostDialog.getAttribute("closedby") !== "closerequest") {
+          hostDialog.setAttribute("closedby", "closerequest");
+        }
+      };
+
+      const unlockDialogLightDismiss = ({ immediate = false } = {}) => {
+        if (restoreClosedByTimer !== null) {
+          clearTimeout(restoreClosedByTimer);
+          restoreClosedByTimer = null;
+        }
+        if (!hostDialog) return;
+        const restore = () => {
+          restoreClosedByTimer = null;
+          if (!isOpen()) {
+            hostDialog.setAttribute("closedby", "any");
+          }
+        };
+        if (immediate) {
+          restore();
+        } else {
+          restoreClosedByTimer = setTimeout(restore, 0);
+        }
+      };
 
       const isOpen = () =>
         supportsPopover ? menu.matches(":popover-open") : menu.classList.contains("is-open");
@@ -954,12 +995,14 @@
             menu.hidden = true;
             clearActiveState();
             releaseAnchor();
+            unlockDialogLightDismiss({ immediate: !hostDialog?.open });
           }
         } else {
           clearActiveState();
           if (!supportsPopover) {
             releaseAnchor();
           }
+          unlockDialogLightDismiss({ immediate: !hostDialog?.open });
         }
         if (triggerToRestore && triggerToRestore.isConnected) {
           triggerToRestore.focus({ preventScroll: true });
@@ -1015,6 +1058,7 @@
         });
 
         activeTrigger.setAttribute("aria-expanded", "true");
+        lockDialogLightDismiss();
         if (supportsAnchor) {
           activeTrigger.style.anchorName = "--oa-action-menu-anchor";
           anchoredTrigger = activeTrigger;
@@ -1074,6 +1118,7 @@
       if (supportsPopover) {
         menu.addEventListener("toggle", (e) => {
           if (e.newState === "open") {
+            lockDialogLightDismiss();
             if (!supportsAnchor) {
               requestAnimationFrame(positionFallback);
             }
@@ -1083,6 +1128,7 @@
             }
           } else {
             clearActiveState();
+            unlockDialogLightDismiss({ immediate: !hostDialog?.open });
           }
         });
 
@@ -1096,9 +1142,16 @@
         document.addEventListener("click", (e) => {
           if (!isOpen()) return;
           if (menu.contains(e.target) || activeTrigger?.contains(e.target)) return;
+          e.stopPropagation();
           close();
         });
       }
+
+      hostDialog?.addEventListener("cancel", (e) => {
+        if (!isOpen()) return;
+        e.preventDefault();
+        close({ restoreFocus: true });
+      });
 
       list.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
