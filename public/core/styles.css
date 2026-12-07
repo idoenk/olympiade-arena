@@ -2394,8 +2394,8 @@ dialog.oa-dialog.oa-dialog-shell[open],
   transition: background 0.12s ease, color 0.12s ease;
 }
 
-.oa-action-menu-item:hover,
-.oa-action-menu-item:focus-visible {
+.oa-action-menu-item:not(:disabled):hover,
+.oa-action-menu-item:not(:disabled):focus-visible {
   background: rgba(255, 255, 255, 0.14);
 }
 
@@ -2408,10 +2408,15 @@ dialog.oa-dialog.oa-dialog-shell[open],
   color: #ff9bbd;
 }
 
-.oa-action-menu-item.is-danger:hover,
-.oa-action-menu-item.is-danger:focus-visible {
+.oa-action-menu-item.is-danger:not(:disabled):hover,
+.oa-action-menu-item.is-danger:not(:disabled):focus-visible {
   background: rgba(255, 92, 138, 0.22);
   color: #ffd0e0;
+}
+
+.oa-action-menu-item:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 
 .oa-action-menu-icon {
@@ -2476,6 +2481,22 @@ dialog.oa-dialog.oa-report-dialog {
 
 .oa-report-body {
   gap: 16px;
+}
+
+.oa-report-status {
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(34, 197, 94, 0.18);
+  border: 1px solid rgba(74, 222, 128, 0.4);
+  color: #dcfce7;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.oa-report-status[hidden] {
+  display: none;
 }
 
 .oa-report-hero {

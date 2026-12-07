@@ -8,6 +8,7 @@
 
 import { detectBasePath, loadShard } from "./data-loader.js";
 import { sanitizeRichHtmlToFragment } from "./quiz-engine.js";
+import { mountConfirmDialog } from "./confirm-dialog.js";
 
 const SUBJECT_META = {
   math: { label: "Matematika", icon: "🚀" },
@@ -540,11 +541,22 @@ function buildQuestionItemElement(item, index, questionMap) {
 
 function buildDialogMarkup() {
   return `
-    <div class="oa-dialog-header oa-dialog-header-left-align">
+    <div class="oa-dialog-header">
+      <button
+        type="button"
+        class="oa-gh oa-dialog-header-left-menu"
+        id="reportHeaderMenuBtn"
+        aria-haspopup="menu"
+        aria-expanded="false"
+        aria-controls="reportActionMenu"
+        aria-label="Menu laporan lainnya"
+        title="Menu lainnya"
+      >⋯</button>
       <h3 id="playerReportTitle" tabindex="-1" autofocus>📊 Laporan Pemain</h3>
       <button type="button" class="oa-gh oa-dialog-close" data-close-dialog aria-label="Tutup laporan pemain" title="Tutup">✕</button>
     </div>
     <div class="oa-dialog-body oa-report-body" id="playerReportBody">
+      <p class="oa-report-status" id="reportStatusMsg" role="status" aria-live="polite" hidden></p>
       <section class="oa-report-hero" id="reportPlayerHero" aria-label="Identitas pemain"></section>
       <section class="oa-report-kpis" id="reportKpis" aria-label="Ringkasan capaian"></section>
       <section class="oa-report-section" aria-labelledby="reportSubjectsHeading">
@@ -569,7 +581,240 @@ function buildDialogMarkup() {
     <div class="oa-dialog-footer oa-dialog-footer-center-align">
       <button type="button" class="oa-gh" id="reportCloseBtn" data-close-dialog>Tutup</button>
     </div>
+    <div id="reportActionMenu" class="oa-action-menu" popover="auto">
+      <div class="oa-action-menu-list" id="reportActionMenuList" focusgroup="menu nomemory"></div>
+    </div>
   `;
+}
+
+function createHeaderActionMenu({ menu, list, trigger, scrollContainer, audio, getItems }) {
+  const supportsPopover = typeof HTMLElement !== "undefined" && "popover" in HTMLElement.prototype;
+  const supportsAnchor =
+    typeof CSS !== "undefined" &&
+    typeof CSS.supports === "function" &&
+    CSS.supports("anchor-name: --a") &&
+    CSS.supports("position-area: block-end");
+  const supportsFocusGroup =
+    typeof HTMLElement !== "undefined" && "focusGroup" in HTMLElement.prototype;
+
+  if (!supportsPopover) {
+    menu.removeAttribute("popover");
+    menu.classList.add("oa-popover-fallback");
+    menu.hidden = true;
+  }
+  if (!supportsFocusGroup) {
+    list.setAttribute("role", "menu");
+  }
+
+  let dismissedOnPointerDown = false;
+  let enterOnOpen = false;
+
+  const isOpen = () =>
+    supportsPopover ? menu.matches(":popover-open") : menu.classList.contains("is-open");
+
+  const clearExpanded = () => {
+    trigger.setAttribute("aria-expanded", "false");
+    enterOnOpen = false;
+  };
+
+  const releaseAnchor = () => {
+    trigger.style.anchorName = "";
+    menu.classList.remove("is-align-start");
+  };
+
+  const positionFallback = () => {
+    if (supportsAnchor || !isOpen()) return;
+    menu.classList.add("is-js-positioned");
+    const triggerRect = trigger.getBoundingClientRect();
+    const menuRect = menu.getBoundingClientRect();
+    const margin = 12;
+    const gap = 6;
+
+    let top = triggerRect.bottom + gap;
+    if (
+      top + menuRect.height > window.innerHeight - margin &&
+      triggerRect.top - menuRect.height - gap >= margin
+    ) {
+      top = triggerRect.top - menuRect.height - gap;
+    }
+    top = Math.max(margin, Math.min(top, window.innerHeight - menuRect.height - margin));
+
+    let left = triggerRect.left;
+    left = Math.max(margin, Math.min(left, window.innerWidth - menuRect.width - margin));
+
+    menu.style.top = `${Math.round(top)}px`;
+    menu.style.left = `${Math.round(left)}px`;
+  };
+
+  const focusFirstItem = () => {
+    const first = list.querySelector("button:not(:disabled)") || list.querySelector("button");
+    first?.focus({ preventScroll: true });
+  };
+
+  const close = ({ restoreFocus = false } = {}) => {
+    if (isOpen()) {
+      if (supportsPopover) {
+        menu.hidePopover();
+      } else {
+        menu.classList.remove("is-open");
+        menu.hidden = true;
+        clearExpanded();
+        releaseAnchor();
+      }
+    } else {
+      clearExpanded();
+      if (!supportsPopover) {
+        releaseAnchor();
+      }
+    }
+    if (restoreFocus && trigger.isConnected) {
+      trigger.focus({ preventScroll: true });
+    }
+  };
+
+  const open = ({ keyboard = false } = {}) => {
+    const items = getItems();
+    if (!Array.isArray(items) || items.length === 0) return;
+
+    if (isOpen()) close();
+    enterOnOpen = keyboard;
+
+    list.innerHTML = "";
+    list.setAttribute("aria-labelledby", trigger.id);
+
+    items.forEach((entry) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `oa-action-menu-item${entry.danger ? " is-danger" : ""}`;
+      if (!supportsFocusGroup) {
+        btn.setAttribute("role", "menuitem");
+      }
+      if (entry.disabled) {
+        btn.disabled = true;
+      }
+      if (entry.title) {
+        btn.title = entry.title;
+      }
+      btn.innerHTML = `<span class="oa-action-menu-icon" aria-hidden="true">${entry.icon}</span><span>${escapeHtml(entry.label)}</span>`;
+      btn.addEventListener("click", () => {
+        if (btn.disabled) return;
+        close();
+        audio?.playSfx?.("click");
+        entry.onSelect?.();
+      });
+      list.appendChild(btn);
+    });
+
+    trigger.setAttribute("aria-expanded", "true");
+    if (supportsAnchor) {
+      trigger.style.anchorName = "--oa-action-menu-anchor";
+      menu.classList.add("is-align-start");
+    }
+
+    if (supportsPopover) {
+      menu.showPopover();
+    } else {
+      menu.hidden = false;
+      menu.classList.add("is-open");
+      requestAnimationFrame(() => {
+        positionFallback();
+        if (enterOnOpen) {
+          enterOnOpen = false;
+          focusFirstItem();
+        }
+      });
+    }
+  };
+
+  trigger.addEventListener("pointerdown", () => {
+    dismissedOnPointerDown = isOpen();
+  });
+
+  trigger.addEventListener("click", (e) => {
+    e.stopPropagation();
+    if (dismissedOnPointerDown) {
+      dismissedOnPointerDown = false;
+      return;
+    }
+    dismissedOnPointerDown = false;
+    if (isOpen()) {
+      close();
+      return;
+    }
+    audio?.playSfx?.("click");
+    open({ keyboard: e.detail === 0 });
+  });
+
+  trigger.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowDown") return;
+    e.preventDefault();
+    if (!isOpen()) {
+      open({ keyboard: true });
+    } else {
+      focusFirstItem();
+    }
+  });
+
+  if (supportsPopover) {
+    menu.addEventListener("toggle", (e) => {
+      if (e.newState === "open") {
+        if (!supportsAnchor) {
+          requestAnimationFrame(positionFallback);
+        }
+        if (enterOnOpen) {
+          enterOnOpen = false;
+          requestAnimationFrame(focusFirstItem);
+        }
+      } else {
+        clearExpanded();
+      }
+    });
+
+    const handleTransitionDone = (e) => {
+      if (e.target !== menu || isOpen()) return;
+      releaseAnchor();
+    };
+    menu.addEventListener("transitionend", handleTransitionDone);
+    menu.addEventListener("transitioncancel", handleTransitionDone);
+  } else {
+    document.addEventListener("click", (e) => {
+      if (!isOpen()) return;
+      if (menu.contains(e.target) || trigger.contains(e.target)) return;
+      close();
+    });
+  }
+
+  list.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      e.preventDefault();
+      e.stopPropagation();
+      close({ restoreFocus: true });
+      return;
+    }
+    if (e.key === "Tab") {
+      close();
+    }
+  });
+
+  scrollContainer?.addEventListener(
+    "scroll",
+    () => {
+      if (isOpen()) close();
+    },
+    { passive: true }
+  );
+
+  if (!supportsAnchor) {
+    window.addEventListener(
+      "resize",
+      () => {
+        if (isOpen()) positionFallback();
+      },
+      { passive: true }
+    );
+  }
+
+  return { close };
 }
 
 /**
@@ -580,13 +825,17 @@ function buildDialogMarkup() {
  * @param {object | null} [options.catalog]
  * @param {() => object | null} [options.getCatalog]
  * @param {string} [options.basePath]
+ * @param {{ confirm: (opts?: object) => Promise<boolean> } | null} [options.confirmDialog]
+ * @param {(info: { playerId: string }) => void} [options.onReset]
  */
 export function mountPlayerReportDialog({
   store,
   audio,
   catalog = null,
   getCatalog,
-  basePath
+  basePath,
+  confirmDialog = null,
+  onReset = null
 } = {}) {
   let dialog = document.getElementById("playerReportDialog");
   if (!dialog) {
@@ -600,6 +849,10 @@ export function mountPlayerReportDialog({
   }
 
   const bodyEl = dialog.querySelector("#playerReportBody");
+  const statusMsgEl = dialog.querySelector("#reportStatusMsg");
+  const headerMenuBtn = dialog.querySelector("#reportHeaderMenuBtn");
+  const actionMenuEl = dialog.querySelector("#reportActionMenu");
+  const actionMenuListEl = dialog.querySelector("#reportActionMenuList");
   const heroEl = dialog.querySelector("#reportPlayerHero");
   const kpisEl = dialog.querySelector("#reportKpis");
   const subjectsEl = dialog.querySelector("#reportSubjects");
@@ -616,8 +869,77 @@ export function mountPlayerReportDialog({
   let activeSubjectFilter = "all";
   let showAllRecent = false;
   let renderToken = 0;
+  let fallbackConfirmModal = null;
   const sessionById = new Map();
   const shardQuestionCache = new Map();
+
+  const clearStatusMessage = () => {
+    if (!statusMsgEl) return;
+    statusMsgEl.textContent = "";
+    statusMsgEl.hidden = true;
+  };
+
+  const showStatusMessage = (text) => {
+    if (!statusMsgEl) return;
+    statusMsgEl.textContent = text;
+    statusMsgEl.hidden = false;
+  };
+
+  const handleResetActivity = async () => {
+    if (!currentReport || !currentReport.summary?.hasActivity) return;
+    const { player } = currentReport;
+    const confirmApi = confirmDialog || (fallbackConfirmModal ||= mountConfirmDialog({ audio }));
+    const confirmed = await confirmApi.confirm({
+      title: "Reset Aktivitas?",
+      message: `Seluruh riwayat soal, bintang, skor, dan penguasaan untuk "${player.name}" akan dihapus.`,
+      detail: "Profil pemain tetap tersimpan. Tindakan ini tidak dapat dibatalkan.",
+      confirmLabel: "Ya, Reset",
+      cancelLabel: "Batal",
+      tone: "danger"
+    });
+    if (!confirmed) return;
+
+    const resetPlayer = store.resetPlayerActivity(player.id);
+    if (!resetPlayer) return;
+
+    activeSubjectFilter = "all";
+    showAllRecent = false;
+    renderToken += 1;
+
+    const resolvedCatalog =
+      activeSession?.catalog ?? (typeof getCatalog === "function" ? getCatalog() : catalog) ?? null;
+    const freshReport = store.getPlayerReport(player.id, resolvedCatalog);
+    if (freshReport) {
+      renderReport(freshReport);
+    }
+
+    showStatusMessage("Aktivitas pemain berhasil direset.");
+    if (bodyEl) bodyEl.scrollTop = 0;
+    onReset?.({ playerId: player.id });
+  };
+
+  const headerActionMenu = createHeaderActionMenu({
+    menu: actionMenuEl,
+    list: actionMenuListEl,
+    trigger: headerMenuBtn,
+    scrollContainer: bodyEl,
+    audio,
+    getItems: () => {
+      const hasActivity = Boolean(currentReport?.summary?.hasActivity);
+      return [
+        {
+          icon: "↺",
+          label: "Reset Aktivitas",
+          danger: true,
+          disabled: !hasActivity,
+          title: hasActivity
+            ? "Reset seluruh aktivitas pemain ini"
+            : "Belum ada aktivitas untuk direset",
+          onSelect: () => handleResetActivity()
+        }
+      ];
+    }
+  });
 
   const resolveShardQuestions = async (session) => {
     const key = session.shardKey;
@@ -992,6 +1314,8 @@ export function mountPlayerReportDialog({
   };
 
   dialog.addEventListener("close", () => {
+    headerActionMenu.close();
+    clearStatusMessage();
     const session = activeSession;
     activeSession = null;
     activeSubjectFilter = "all";
@@ -1038,12 +1362,15 @@ export function mountPlayerReportDialog({
       const normalizedReturn = normalizeReturnTo(returnTo);
       activeSession = {
         playerId: report.player.id,
+        catalog: resolvedCatalog,
         returnTo: normalizedReturn,
         onClose: typeof onClose === "function" ? onClose : null
       };
       activeSubjectFilter = "all";
       showAllRecent = false;
       renderToken += 1;
+      headerActionMenu.close();
+      clearStatusMessage();
 
       closeBtn.textContent = normalizedReturn ? "← Kembali" : "Tutup";
       renderReport(report);

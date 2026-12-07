@@ -426,6 +426,19 @@ export class ProgressStore {
     return player;
   }
 
+  resetPlayerActivity(id) {
+    this.reload();
+    if (typeof id !== "string" || !this.state.players[id]) return null;
+    const player = this.state.players[id];
+    player.bestByShard = {};
+    player.starsByShard = {};
+    player.mastery = {};
+    player.sessions = [];
+    player.lastActiveAt = player.createdAt;
+    this._save();
+    return player;
+  }
+
   deletePlayer(id) {
     this.reload();
     if (typeof id !== "string" || !this.state.players[id]) {
@@ -724,6 +737,8 @@ export class ProgressStore {
     const totalShardsCount = catalogShards.length || playedShards.length;
     const maxStars = Math.max(totalShardsCount, playedShards.length) * 3;
     const threeStarCount = playedShards.filter((shard) => shard.stars === 3).length;
+    const hasActivity =
+      playedShards.length > 0 || attemptedQuestions > 0 || recentSessions.length > 0;
 
     return {
       player,
@@ -740,7 +755,8 @@ export class ProgressStore {
         totalOk,
         totalMiss,
         accuracyPct,
-        recentSessionsCount: recentSessions.length
+        recentSessionsCount: recentSessions.length,
+        hasActivity
       },
       subjects,
       playedShards,

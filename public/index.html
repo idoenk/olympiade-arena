@@ -1356,7 +1356,14 @@
     const playerReportModal = mountPlayerReportDialog({
       store,
       audio,
-      getCatalog: () => catalog
+      getCatalog: () => catalog,
+      confirmDialog: confirmModal,
+      onReset: () => {
+        renderHeaderAndStats();
+        if ($("profileDialog").open) {
+          renderProfileDialog();
+        }
+      }
     });
 
     const settingsModal = mountSettingsDialog({
