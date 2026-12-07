@@ -27,15 +27,15 @@ export const SPEED_PREVIEW_TEXT = {
 export const SPEECH_PRESETS = {
   "id-ID": {
     correct: [
-      { text: "Benar!", sfx: "win" },
-      { text: "Kicau... kicau...", sfx: "chirp", pitch: 1.42, rate: 1.12 },
-      { text: "Mantap!", sfx: "win", pitch: 1.2 },
-      { text: "Pintar sekali!", sfx: "chirp", pitch: 1.24 }
+      { text: "benar!", sfx: "win" },
+      { text: "kicaau -kicau,-", sfx: "chirp", pitch: 1.42, rate: 1.12 },
+      { text: "mantab!!", sfx: "win", pitch: 1.2 },
+      { text: "pintar sekali!", sfx: "chirp", pitch: 1.24 }
     ],
     wrong: [
-      { text: "Ups, belum tepat.", sfx: "no" },
-      { text: "Wah, masih salah.", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
-      { text: "Hampir benar.", sfx: "no" }
+      { text: "whah, belum tepat!", sfx: "no" },
+      { text: "wah, masih salah!!", sfx: "tettoot", pitch: 0.94, rate: 1.02 },
+      { text: "hampir benar.", sfx: "no" }
     ]
   },
   "en-US": {
