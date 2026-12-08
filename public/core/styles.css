@@ -480,8 +480,8 @@ dialog.oa-dialog.oa-dialog-shell[open],
 
 .setting-num,
 .setting-select {
-  padding: 4px 10px;
-  min-height: 34px;
+  padding: 2px 8px;
+  min-height: 32px;
   border-radius: 12px;
   border: 2px solid #9d86d6;
   background: #ffffff;
@@ -542,7 +542,7 @@ dialog.oa-dialog.oa-dialog-shell[open],
   align-items: center;
   justify-content: center;
   text-align: center;
-  min-height: 40px;
+  min-height: 42px;
   padding: 8px 8px;
   border-radius: 12px;
   font-size: 13px;
@@ -560,6 +560,9 @@ dialog.oa-dialog.oa-dialog-shell[open],
   font-size: 20px;
   line-height: 1;
 }
+.hearts-pill-unlimited > span {
+  height: 22px;
+}
 
 .hearts-limited-pill {
   position: relative;
@@ -567,7 +570,7 @@ dialog.oa-dialog.oa-dialog-shell[open],
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  min-height: 40px;
+  min-height: 42px;
   padding: 4px 6px 4px 12px;
   border-radius: 12px;
   font-size: 13px;
@@ -589,6 +592,8 @@ dialog.oa-dialog.oa-dialog-shell[open],
 .hearts-select {
   min-height: 30px;
   padding: 2px 8px;
+  min-width: 70px;
+  text-align: center;
   transition: opacity 0.14s ease;
 }
 

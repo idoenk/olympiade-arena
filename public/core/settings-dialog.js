@@ -107,8 +107,12 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
             Ujian
           </label>
         </div>
-        <div class="setting-help" id="gameModeHelp">
-          Instan: langsung tahu benar/salah. Ujian: simulasi olimpiade, nilai di akhir.
+
+        <div class="setting-help" id="gameModeInstant" hidden>
+          Jawab soal, langsung tahu benar/salah.
+        </div>
+        <div class="setting-help" id="gameModeExam" hidden>
+          Simulasi olimpiade dengan penilaian di akhir.
         </div>
       </div>
 
@@ -159,7 +163,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
           <span class="setting-title" id="timerGroupLabel">⏱️ Batas Waktu</span>
         </div>
         <div class="timer-modes" role="radiogroup" aria-labelledby="timerGroupLabel">
-          <label class="timer-pill" data-timer-pill="off" title="Tanpa batas">
+          <label class="timer-pill hearts-pill-unlimited" data-timer-pill="off" title="Tanpa batas">
             <input type="radio" name="timerMode" value="off" class="visually-hidden" aria-label="Tanpa batas">
             <span aria-hidden="true">∞</span>
           </label>
@@ -190,7 +194,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
 
         <div class="timer-sub" id="timerFixedWrap" hidden>
           <div class="setting-row">
-            <label class="setting-title" for="setTimerSessionMin">Durasi per sesi</label>
+            <label class="setting-title setting-title-sub" for="setTimerSessionMin">Durasi per sesi</label>
             <div class="setting-num-wrap">
               <input id="setTimerSessionMin" name="timerSessionMin" class="setting-num" type="number" min="1" max="120" step="1" inputmode="numeric">
               <span class="setting-unit">menit</span>
@@ -237,7 +241,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
           <input id="setAutoSpeak" name="autoSpeak" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="autoSpeakHelp">
         </div>
         <div class="setting-help" id="autoSpeakHelp">
-          Bacakan soal dan petunjuk secara otomatis. Tombol speaker tetap bisa ditekan manual.
+          Bacakan soal dan petunjuk secara otomatis.
         </div>
       </div>
 
@@ -304,6 +308,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const heartsModeInputs = Array.from(form.querySelectorAll('input[name="heartsMode"]'));
   const maxHeartsEl = byId("setMaxHearts");
   const heartsUnlimited = byId("heartsUnlimited");
+  const gameModeInstant = byId("gameModeInstant");
+  const gameModeExam = byId("gameModeExam");
   const showHintEl = byId("setShowHint");
   const soundEnabledEl = byId("setSoundEnabled");
   const speedModesEl = byId("speedModes");
@@ -390,6 +396,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
       input.disabled = isExam;
     });
     maxHeartsEl.disabled = isExam;
+    gameModeExam.hidden = !isExam;
+    gameModeInstant.hidden = !!isExam;
   };
 
   const syncHeartsUi = () => {
