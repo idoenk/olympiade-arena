@@ -524,9 +524,9 @@ export class QuizSession {
           examRow.className = "oa-exam-actions";
           examRow.hidden = true;
           examRow.innerHTML = `
-            <button type="button" class="oa-gh oa-exam-prev-btn">← Sebelumnya</button>
-            <button type="button" class="oa-btn oa-exam-finish-btn">Selesai ✓</button>
-            <button type="button" class="oa-btn oa-exam-next-btn">Berikutnya →</button>
+            <button type="button" class="oa-btn oa-exam-prev-btn">⬅ Sebelumnya</button>
+            <button type="button" class="oa-btn oa-exam-finish-btn">Selesai ✔</button>
+            <button type="button" class="oa-btn oa-exam-next-btn">Berikutnya ➡</button>
           `;
           row.insertAdjacentElement("afterend", examRow);
         }
@@ -1631,9 +1631,9 @@ export class QuizSession {
 
     const isEnglish = q?.lang === "en-US";
     if (this._pendingFinish) {
-      this._nextBtn.textContent = isEnglish ? "See Results →" : "Lihat Hasil →";
+      this._nextBtn.textContent = (isEnglish ? "See Results" : "Lihat Hasil") + " ➡";
     } else {
-      this._nextBtn.textContent = isEnglish ? "Next →" : "Selanjutnya →";
+      this._nextBtn.textContent = (isEnglish ? "Next" : "Selanjutnya") + " ➡";
     }
     this._explainActionsRow.hidden = false;
   }
@@ -1711,15 +1711,15 @@ export class QuizSession {
     const currentAnswered = this.examAnswers[this.index] !== null;
 
     if (this._examPrevBtn) {
-      this._examPrevBtn.textContent = isEnglish ? "← Previous" : "← Sebelumnya";
+      this._examPrevBtn.textContent = "⬅ " + (isEnglish ? "Previous" : "Sebelumnya");
       this._examPrevBtn.disabled = this.index <= 0;
     }
     if (this._examFinishBtn) {
-      this._examFinishBtn.textContent = isEnglish ? "Finish ✓" : "Selesai ✓";
+      this._examFinishBtn.textContent = (isEnglish ? "Finish" : "Selesai") + " ✔";
       this._examFinishBtn.disabled = !allAnswered;
     }
     if (this._examNextBtn) {
-      this._examNextBtn.textContent = isEnglish ? "Next →" : "Berikutnya →";
+      this._examNextBtn.textContent = (isEnglish ? "Next" : "Berikutnya") + " ➡";
       this._examNextBtn.disabled = this.index >= total - 1 || !currentAnswered;
     }
     this._examActionsRow.hidden = false;
