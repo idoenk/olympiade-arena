@@ -93,22 +93,31 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
     </div>
     <form class="settings-form" id="settingsForm">
       <div class="oa-dialog-body settings-body">
-        <div class="setting-item">
-        <div class="setting-row">
-          <div class="setting-copy">
-            <label class="setting-title" for="setMaxHearts">❤️ Jumlah Nyawa</label>
-          </div>
-          <select id="setMaxHearts" name="maxHearts" class="setting-select" aria-describedby="maxHeartsHelp">
-            <option value="0">0 (∞)</option>
-            <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-            <option value="5">5</option>
-          </select>
+      <div class="setting-item">
+        <div class="setting-copy">
+          <span class="setting-title" id="heartsGroupLabel">❤️ Jumlah Nyawa</span>
         </div>
-        <div class="setting-help" id="maxHeartsHelp">
-          Pilih 0 untuk nyawa tanpa batas (mode latihan).
+        <div class="hearts-modes" role="radiogroup" aria-labelledby="heartsGroupLabel">
+          <label class="timer-pill hearts-pill-unlimited" data-hearts-pill="unlimited" title="Tanpa batas">
+            <input type="radio" name="heartsMode" value="unlimited" class="visually-hidden" aria-label="Tanpa batas">
+            <span aria-hidden="true">∞</span>
+          </label>
+          <div class="hearts-limited-pill" data-hearts-pill="limited">
+            <label class="hearts-limited-label">
+              <input type="radio" name="heartsMode" value="limited" class="visually-hidden">
+              <span>Terbatas</span>
+            </label>
+            <select id="setMaxHearts" name="maxHearts" class="setting-select hearts-select" aria-label="Jumlah nyawa terbatas">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+          </div>
+        </div>
+        <div class="setting-help" id="heartsUnlimited" hidden>
+          Tanpa Batas
         </div>
       </div>
 
@@ -273,6 +282,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const form = byId("settingsForm");
   const bodyEl = dialog.querySelector(".settings-body");
   const maxHeartsEl = byId("setMaxHearts");
+  const heartsUnlimited = byId("heartsUnlimited");
   const showHintEl = byId("setShowHint");
   const soundEnabledEl = byId("setSoundEnabled");
   const speedModesEl = byId("speedModes");
@@ -292,6 +302,11 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const speedTestBtns = Array.from(form.querySelectorAll("[data-speed-test]"));
 
   wireDialogDismiss(dialog);
+
+  const getSelectedHeartsMode = () => {
+    const checked = form.querySelector('input[name="heartsMode"]:checked');
+    return checked ? checked.value : "limited";
+  };
 
   const getSelectedTimerMode = () => {
     const checked = form.querySelector('input[name="timerMode"]:checked');
@@ -335,6 +350,16 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     syncSpeakingTests();
   };
 
+  const syncHeartsUi = () => {
+    const mode = getSelectedHeartsMode();
+    form.querySelectorAll("[data-hearts-pill]").forEach((pill) => {
+      pill.classList.toggle("active", pill.dataset.heartsPill === mode);
+    });
+    if (heartsUnlimited) {
+      heartsUnlimited.hidden = mode !== "unlimited";
+    }
+  };
+
   const syncTimerUi = () => {
     const mode = getSelectedTimerMode();
     form.querySelectorAll("[data-timer-pill]").forEach((pill) => {
@@ -354,7 +379,15 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   };
 
   const populateForm = (settings) => {
-    maxHeartsEl.value = String(settings.maxHearts ?? DEFAULT_QUIZ_SETTINGS.maxHearts);
+    const rawHearts = Number.parseInt(settings.maxHearts ?? DEFAULT_QUIZ_SETTINGS.maxHearts, 10);
+    const isUnlimitedHearts = !Number.isFinite(rawHearts) || rawHearts <= 0;
+    const heartsMode = isUnlimitedHearts ? "unlimited" : "limited";
+    const heartsRadio = form.querySelector(`input[name="heartsMode"][value="${heartsMode}"]`);
+    if (heartsRadio) heartsRadio.checked = true;
+    const limitedHeartsValue = isUnlimitedHearts
+      ? DEFAULT_QUIZ_SETTINGS.maxHearts
+      : Math.min(5, Math.max(1, rawHearts));
+    maxHeartsEl.value = String(limitedHeartsValue);
     showHintEl.checked = Boolean(settings.showHint);
     soundEnabledEl.checked = !settings.mute;
     autoSpeakEl.checked = settings.autoSpeak !== false;
@@ -370,10 +403,24 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
         : 0;
     const speedRadio = form.querySelector(`input[name="speedIdx"][value="${safeSpeedIdx}"]`);
     if (speedRadio) speedRadio.checked = true;
+    syncHeartsUi();
     syncTimerUi();
     syncAudioUi();
   };
 
+  const selectLimitedHeartsMode = () => {
+    const limitedRadio = form.querySelector('input[name="heartsMode"][value="limited"]');
+    if (limitedRadio && !limitedRadio.checked) {
+      limitedRadio.checked = true;
+    }
+    syncHeartsUi();
+  };
+
+  form.querySelectorAll('input[name="heartsMode"]').forEach((el) => {
+    el.addEventListener("change", syncHeartsUi);
+  });
+  maxHeartsEl.addEventListener("focus", selectLimitedHeartsMode);
+  maxHeartsEl.addEventListener("change", selectLimitedHeartsMode);
   form.querySelectorAll('input[name="timerMode"]').forEach((el) => {
     el.addEventListener("change", syncTimerUi);
   });
@@ -426,10 +473,12 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const nextMute = !soundEnabledEl.checked;
+    const nextMaxHearts =
+      getSelectedHeartsMode() === "unlimited" ? 0 : Number.parseInt(maxHeartsEl.value, 10);
     const updated = store.updateSettings({
       mute: nextMute,
       speedIdx: getSelectedSpeedIdx(),
-      maxHearts: Number.parseInt(maxHeartsEl.value, 10),
+      maxHearts: nextMaxHearts,
       showHint: showHintEl.checked,
       autoSpeak: autoSpeakEl.checked,
       questionsPerSession: questionsEl.value,

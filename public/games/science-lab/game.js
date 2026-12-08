@@ -172,7 +172,7 @@ function renderHearts(hearts, maxHearts, practiceMode) {
   const bar = $("playerHpFill");
   if (bar) bar.style.width = `${pct}%`;
   if (unlimited) {
-    $("heartsHud").textContent = "♾️ Latihan Bebas";
+    $("heartsHud").textContent = "♾️";
     return;
   }
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));

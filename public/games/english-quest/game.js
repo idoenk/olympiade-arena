@@ -152,7 +152,7 @@ function renderTrail(index, total, results) {
 
 function renderHearts(hearts, maxHearts, practiceMode) {
   if (practiceMode || maxHearts <= 0) {
-    $("heartsHud").textContent = "♾️ Practice";
+    $("heartsHud").textContent = "♾️";
     return;
   }
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));
