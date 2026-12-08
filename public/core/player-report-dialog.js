@@ -168,19 +168,20 @@ function normalizeReturnTo(returnTo) {
 
 function getItemStatusInfo(item) {
   const attempts = Math.max(1, Number(item?.att) || 1);
+  const xCobaan = attempts > 1 ? ` · ${attempts}× coba` : '';
   if (item?.ok) {
     if (attempts <= 1) {
       return { variant: "ok", label: "✓ Benar", hasIssue: false };
     }
-    return { variant: "retry", label: `↺ Benar · ${attempts}× coba`, hasIssue: true };
+    return { variant: "retry", label: `↺ Benar${xCobaan}`, hasIssue: true };
   }
   if (item?.g) {
-    return { variant: "wrong", label: `🏳️ Menyerah · ${attempts}× coba`, hasIssue: true };
+    return { variant: "wrong", label: `🏳️ Menyerah${xCobaan}`, hasIssue: true };
   }
   if (item?.to) {
-    return { variant: "wrong", label: `⏰ Waktu habis · ${attempts}× coba`, hasIssue: true };
+    return { variant: "wrong", label: `⏰ Waktu habis${xCobaan}`, hasIssue: true };
   }
-  return { variant: "wrong", label: `✕ Salah · ${attempts}× coba`, hasIssue: true };
+  return { variant: "wrong", label: `✕ Salah${xCobaan}`, hasIssue: true };
 }
 
 function buildSessionPillsHtml(session) {
