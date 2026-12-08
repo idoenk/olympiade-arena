@@ -508,7 +508,8 @@ dialog.oa-dialog.oa-dialog-shell[open],
 }
 
 .timer-modes,
-.hearts-modes {
+.hearts-modes,
+.gamemode-modes {
   display: grid;
   grid-template-columns: minmax(48px, auto) minmax(0, 1fr) minmax(0, 1fr);
   gap: 6px;
@@ -518,9 +519,19 @@ dialog.oa-dialog.oa-dialog-shell[open],
   grid-template-columns: minmax(48px, auto) minmax(0, 1fr);
 }
 
+.gamemode-modes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.setting-item.is-disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+
 @media (max-width: 330px) {
   .timer-modes,
-  .hearts-modes {
+  .hearts-modes,
+  .gamemode-modes {
     grid-template-columns: 1fr;
   }
 }
@@ -1182,15 +1193,32 @@ dialog.oa-dialog.oa-dialog-shell[open],
   flex: 1;
   min-width: 22px;
   height: 24px;
+  padding: 0;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   border: 1.5px solid rgba(255, 255, 255, 0.22);
   display: grid;
   place-items: center;
+  font-family: inherit;
   font-size: 11px;
   font-weight: 800;
   color: rgba(255, 255, 255, 0.78);
-  transition: transform 0.15s ease, background 0.15s ease;
+  transition: transform 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+}
+
+.step-bar button.stone {
+  cursor: pointer;
+}
+
+.step-bar button.stone:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.step-bar .stone.answered {
+  background: rgba(56, 242, 255, 0.28);
+  border-color: var(--oa-cyan);
+  color: #ffffff;
 }
 
 .step-bar .stone.cur {
@@ -1472,6 +1500,7 @@ dialog.oa-dialog.oa-dialog-shell[open],
 }
 
 .oa-explain-actions[hidden],
+.oa-exam-actions[hidden],
 .oa-qactions[hidden] {
   display: none;
 }
@@ -1479,6 +1508,32 @@ dialog.oa-dialog.oa-dialog-shell[open],
 .oa-next-btn {
   min-block-size: 44px;
   padding: 10px 28px;
+}
+
+.oa-exam-actions {
+  width: 100%;
+  max-width: 780px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.oa-exam-actions button {
+  flex: 1;
+  min-width: 0;
+  min-block-size: 44px;
+  padding: 10px 10px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.oa-exam-actions button:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
 }
 
 .oa-qactions {
@@ -3149,6 +3204,12 @@ dialog.oa-dialog.oa-report-dialog {
   background: rgba(167, 139, 250, 0.22);
   color: #e9d5ff;
   border-color: rgba(196, 181, 253, 0.35);
+}
+
+.oa-report-pill-exam {
+  background: rgba(255, 216, 77, 0.2);
+  color: #fde68a;
+  border-color: rgba(255, 216, 77, 0.38);
 }
 
 .oa-report-more-btn {

@@ -6,11 +6,13 @@
 const STORAGE_KEY = "olympiadArenaV1";
 export const AVATARS = ["🚀", "🧪", "🦉", "🦁", "🐼", "🦊", "🌟", "🤖"];
 export const TIMER_MODES = ["off", "auto", "fixed"];
+export const GAME_MODES = ["instant", "exam"];
 export const MAX_SESSIONS_PER_SHARD = 5;
 export const MAX_SESSIONS_PER_PLAYER = 40;
 const MAX_WRONG_INPUTS_PER_ITEM = 5;
 
 export const DEFAULT_QUIZ_SETTINGS = {
+  gameMode: "instant",
   mute: false,
   speedIdx: 0,
   maxHearts: 4,
@@ -139,6 +141,7 @@ function sanitizeSession(raw, idx = 0) {
     completed: Boolean(raw.completed),
     timedOut: Boolean(raw.timedOut),
     practice: Boolean(raw.practice),
+    gameMode: raw.gameMode === "exam" ? "exam" : "instant",
     elapsedMs,
     timeLimitMs,
     items
@@ -198,6 +201,7 @@ function sanitizeSettings(raw = {}) {
   const maxHearts = clampInt(raw.maxHearts, 0, 5, fallbackHearts);
 
   return {
+    gameMode: GAME_MODES.includes(raw.gameMode) ? raw.gameMode : DEFAULT_QUIZ_SETTINGS.gameMode,
     mute: Boolean(raw.mute),
     speedIdx: clampInt(raw.speedIdx, 0, 10, 0),
     maxHearts,
@@ -509,6 +513,7 @@ export class ProgressStore {
       completed = true,
       timedOut = false,
       practiceMode = false,
+      gameMode = "instant",
       elapsedMs = 0,
       timeLimitMs = 0
     } = {}
@@ -567,6 +572,7 @@ export class ProgressStore {
         completed: Boolean(completed),
         timedOut: Boolean(timedOut),
         practice: Boolean(practiceMode),
+        gameMode: gameMode === "exam" ? "exam" : "instant",
         elapsedMs: clampInt(elapsedMs, 0, 86400000, 0),
         timeLimitMs: clampInt(timeLimitMs, 0, 86400000, 0),
         items: sessionItems

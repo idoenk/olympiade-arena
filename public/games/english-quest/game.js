@@ -14,6 +14,7 @@ import {
 import { QuizSession, escapeHtml, computeSessionTimeLimitMs, renderStageCrumb, renderDifficultyBadge } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
 import { mountResultDialog } from "../../core/result-dialog.js";
+import { mountConfirmDialog } from "../../core/confirm-dialog.js";
 import { mountPlayerReportDialog } from "../../core/player-report-dialog.js";
 import { mountSettingsDialog } from "../../core/settings-dialog.js";
 import { initPwaUpdater } from "../../core/pwa-updater.js";
@@ -122,14 +123,17 @@ function renderMap() {
   grid.replaceChildren(frag);
 }
 
-function renderTrail(index, total, results) {
+function renderTrail(index, total, results, examState = null) {
   $("trailText").textContent = `Batu Langkah ${Math.min(index + 1, total)} dari ${total}`;
   const bar = $("stonesBar");
   if (!bar) return;
-  if (bar.children.length !== total) {
+  const isExam = Boolean(examState?.examMode);
+  const expectedTag = isExam ? "BUTTON" : "SPAN";
+  if (bar.children.length !== total || bar.children[0]?.tagName !== expectedTag) {
     const frag = document.createDocumentFragment();
     for (let i = 0; i < total; i++) {
-      const stone = document.createElement("span");
+      const stone = document.createElement(isExam ? "button" : "span");
+      if (isExam) stone.type = "button";
       stone.className = "stone";
       frag.appendChild(stone);
     }
@@ -137,7 +141,18 @@ function renderTrail(index, total, results) {
   }
   for (let i = 0; i < total; i++) {
     const stone = bar.children[i];
-    if (results[i]) {
+    if (isExam) {
+      const answered = Boolean(examState.examAnswers?.[i]);
+      const unlocked = i <= (examState.maxUnlockedIndex ?? 0);
+      stone.disabled = !unlocked;
+      stone.className = `stone${i === index ? " cur" : answered ? " answered" : ""}`;
+      stone.textContent = String(i + 1);
+      stone.setAttribute(
+        "aria-label",
+        `Soal ${i + 1}${answered ? ", sudah dijawab" : ""}${!unlocked ? ", terkunci" : ""}`
+      );
+      stone.onclick = () => session?.goToQuestion(i);
+    } else if (results[i]) {
       stone.className = `stone ${results[i].correct ? (results[i].retried ? "retry" : "ok") : "no"}`;
       stone.textContent = results[i].correct ? "✓" : "×";
     } else if (i === index) {
@@ -152,7 +167,7 @@ function renderTrail(index, total, results) {
 
 function renderHearts(hearts, maxHearts, practiceMode) {
   if (practiceMode || maxHearts <= 0) {
-    $("heartsHud").textContent = "♾️";
+    $("heartsHud").textContent = "💖..♾️..💖";
     return;
   }
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));
@@ -241,10 +256,13 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const shardCategory = shardMeta.category === "topic" ? "topic" : "olympiad";
   mapFilters.setActiveCategory(shardCategory, { silent: true });
   document.title = `${shardMeta.title} — ${BASE_TITLE}`;
+  const gameMode = settings.gameMode === "exam" ? "exam" : "instant";
+  const examMode = gameMode === "exam";
   const maxHearts = settings.maxHearts;
   const practiceMode = maxHearts === 0;
   const showHint = settings.showHint !== false;
   const autoSpeak = settings.autoSpeak !== false;
+  if ($("heartsHud")) $("heartsHud").hidden = examMode;
   const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
   renderTimerHud("", false, timeLimitMs > 0);
 
@@ -271,6 +289,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   session = new QuizSession({
     questions: queue,
     shardKey: shardMeta.id,
+    gameMode,
     practiceMode,
     showHint,
     autoSpeak,
@@ -288,11 +307,31 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
       hintBtn: $("hintBtn")
     },
     callbacks: {
-      onQuestionLoad({ question, index, total, score, hearts, previousCorrect, streak }) {
+      onQuestionLoad({
+        question,
+        index,
+        total,
+        score,
+        hearts,
+        previousCorrect,
+        streak,
+        maxUnlockedIndex,
+        examAnswers,
+        answeredCount
+      }) {
         renderDifficultyBadge($("diffBadge"), question?.difficulty);
-        renderTrail(index, total, session.results);
-        renderHearts(hearts, maxHearts, practiceMode);
-        $("scoreHud").textContent = `Skor ${score}`;
+        renderTrail(
+          index,
+          total,
+          session.results,
+          examMode ? { examMode: true, maxUnlockedIndex, examAnswers } : null
+        );
+        if (!examMode) {
+          renderHearts(hearts, maxHearts, practiceMode);
+          $("scoreHud").textContent = `Skor ${score}`;
+        } else {
+          $("scoreHud").textContent = `Terjawab ${answeredCount}/${total}`;
+        }
         currentQuestionSpeech = speech.forQuestionLoad({
           index,
           total,
@@ -301,7 +340,26 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         });
         $("explorerSpeech").textContent = currentQuestionSpeech;
       },
+      onExamAnswerChange({ index, total, answeredCount, maxUnlockedIndex, examAnswers }) {
+        renderTrail(index, total, session.results, {
+          examMode: true,
+          maxUnlockedIndex,
+          examAnswers
+        });
+        $("scoreHud").textContent = `Terjawab ${answeredCount}/${total}`;
+      },
+      onConfirmSubmit({ answeredCount, total }) {
+        return confirmModal.confirm({
+          title: "Kumpulkan Jawaban?",
+          message: "Semua soal sudah dijawab. Mau kumpulkan sekarang?",
+          detail: `${answeredCount} dari ${total} soal telah diisi.`,
+          confirmLabel: "Ya, Kumpulkan",
+          cancelLabel: "Periksa Lagi",
+          tone: "primary"
+        });
+      },
       onInputStateChange({ question, type, ready }) {
+        if (examMode) return;
         $("explorerSpeech").textContent = ready
           ? speech.forReadyToCheck({ type, lang: question.lang || "en-US" })
           : currentQuestionSpeech;
@@ -343,6 +401,8 @@ const audioMenu = mountAudioMenu({
   triggers: [$("mapAudioMenuBtn"), $("audioMenuBtn")],
   lang: "en-US"
 });
+
+const confirmModal = mountConfirmDialog({ audio });
 
 const settingsModal = mountSettingsDialog({
   store,

@@ -217,8 +217,10 @@ function buildSessionPillsHtml(session) {
     );
   }
 
-  if (session.practice) {
-    pills.push('<span class="oa-report-pill oa-report-pill-practice">♾️ Latihan</span>');
+  if (session.gameMode === "exam") {
+    pills.push('<span class="oa-report-pill oa-report-pill-exam">📝 Ujian</span>');
+  } else if (session.practice) {
+    pills.push('<span class="oa-report-pill oa-report-pill-practice">💖..♾️..💖 Latihan</span>');
   }
 
   return pills.join("");

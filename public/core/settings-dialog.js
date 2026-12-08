@@ -95,6 +95,25 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       <div class="oa-dialog-body settings-body">
       <div class="setting-item">
         <div class="setting-copy">
+          <span class="setting-title" id="gameModeGroupLabel">🎮 Mode Permainan</span>
+        </div>
+        <div class="gamemode-modes" role="radiogroup" aria-labelledby="gameModeGroupLabel">
+          <label class="timer-pill" data-gamemode-pill="instant">
+            <input type="radio" name="gameMode" value="instant" class="visually-hidden">
+            Instan
+          </label>
+          <label class="timer-pill" data-gamemode-pill="exam">
+            <input type="radio" name="gameMode" value="exam" class="visually-hidden">
+            Ujian
+          </label>
+        </div>
+        <div class="setting-help" id="gameModeHelp">
+          Instan: langsung tahu benar/salah. Ujian: simulasi olimpiade, nilai di akhir.
+        </div>
+      </div>
+
+      <div class="setting-item" id="heartsSettingItem">
+        <div class="setting-copy">
           <span class="setting-title" id="heartsGroupLabel">❤️ Jumlah Nyawa</span>
         </div>
         <div class="hearts-modes" role="radiogroup" aria-labelledby="heartsGroupLabel">
@@ -281,6 +300,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const byId = (id) => dialog.querySelector(`#${id}`);
   const form = byId("settingsForm");
   const bodyEl = dialog.querySelector(".settings-body");
+  const heartsSettingItem = byId("heartsSettingItem");
+  const heartsModeInputs = Array.from(form.querySelectorAll('input[name="heartsMode"]'));
   const maxHeartsEl = byId("setMaxHearts");
   const heartsUnlimited = byId("heartsUnlimited");
   const showHintEl = byId("setShowHint");
@@ -302,6 +323,11 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const speedTestBtns = Array.from(form.querySelectorAll("[data-speed-test]"));
 
   wireDialogDismiss(dialog);
+
+  const getSelectedGameMode = () => {
+    const checked = form.querySelector('input[name="gameMode"]:checked');
+    return checked ? checked.value : DEFAULT_QUIZ_SETTINGS.gameMode;
+  };
 
   const getSelectedHeartsMode = () => {
     const checked = form.querySelector('input[name="heartsMode"]:checked');
@@ -350,6 +376,22 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     syncSpeakingTests();
   };
 
+  const syncGameModeUi = () => {
+    const mode = getSelectedGameMode();
+    const isExam = mode === "exam";
+    form.querySelectorAll("[data-gamemode-pill]").forEach((pill) => {
+      pill.classList.toggle("active", pill.dataset.gamemodePill === mode);
+    });
+    if (heartsSettingItem) {
+      heartsSettingItem.classList.toggle("is-disabled", isExam);
+      heartsSettingItem.setAttribute("aria-disabled", String(isExam));
+    }
+    heartsModeInputs.forEach((input) => {
+      input.disabled = isExam;
+    });
+    maxHeartsEl.disabled = isExam;
+  };
+
   const syncHeartsUi = () => {
     const mode = getSelectedHeartsMode();
     form.querySelectorAll("[data-hearts-pill]").forEach((pill) => {
@@ -379,6 +421,9 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   };
 
   const populateForm = (settings) => {
+    const gameMode = settings.gameMode === "exam" ? "exam" : "instant";
+    const gameModeRadio = form.querySelector(`input[name="gameMode"][value="${gameMode}"]`);
+    if (gameModeRadio) gameModeRadio.checked = true;
     const rawHearts = Number.parseInt(settings.maxHearts ?? DEFAULT_QUIZ_SETTINGS.maxHearts, 10);
     const isUnlimitedHearts = !Number.isFinite(rawHearts) || rawHearts <= 0;
     const heartsMode = isUnlimitedHearts ? "unlimited" : "limited";
@@ -403,6 +448,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
         : 0;
     const speedRadio = form.querySelector(`input[name="speedIdx"][value="${safeSpeedIdx}"]`);
     if (speedRadio) speedRadio.checked = true;
+    syncGameModeUi();
     syncHeartsUi();
     syncTimerUi();
     syncAudioUi();
@@ -416,6 +462,9 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     syncHeartsUi();
   };
 
+  form.querySelectorAll('input[name="gameMode"]').forEach((el) => {
+    el.addEventListener("change", syncGameModeUi);
+  });
   form.querySelectorAll('input[name="heartsMode"]').forEach((el) => {
     el.addEventListener("change", syncHeartsUi);
   });
@@ -476,6 +525,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     const nextMaxHearts =
       getSelectedHeartsMode() === "unlimited" ? 0 : Number.parseInt(maxHeartsEl.value, 10);
     const updated = store.updateSettings({
+      gameMode: getSelectedGameMode(),
       mute: nextMute,
       speedIdx: getSelectedSpeedIdx(),
       maxHearts: nextMaxHearts,
