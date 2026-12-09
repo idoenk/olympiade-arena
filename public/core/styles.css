@@ -696,6 +696,9 @@ dialog.oa-dialog.oa-dialog-shell[open],
   .speed-modes {
     grid-template-columns: 1fr;
   }
+  .oa-row {
+    gap: 5px;
+  }
 }
 
 .speed-pill {
