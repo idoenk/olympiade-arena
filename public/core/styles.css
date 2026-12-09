@@ -1923,6 +1923,12 @@ dialog.oa-dialog.oa-dialog-shell[open],
   width: 100%;
 }
 
+.oa-seq-actions[hidden],
+.oa-seq-reset[hidden],
+.oa-seq-check[hidden] {
+  display: none;
+}
+
 .oa-seq-check[aria-disabled="true"] {
   opacity: 0.55;
   cursor: not-allowed;

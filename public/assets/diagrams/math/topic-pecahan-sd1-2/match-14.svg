@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 136" width="200" height="136" role="img">
+<rect x="0" y="0" width="200" height="136" rx="12" fill="#f8fafc"/>
+<path d="M 100.0 68.0 L 100.00 22.00 A 46.0 46.0 0 0 1 132.53 35.47 Z" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 132.53 35.47 A 46.0 46.0 0 0 1 146.00 68.00 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 146.00 68.00 A 46.0 46.0 0 0 1 132.53 100.53 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 132.53 100.53 A 46.0 46.0 0 0 1 100.00 114.00 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 100.00 114.00 A 46.0 46.0 0 0 1 67.47 100.53 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 67.47 100.53 A 46.0 46.0 0 0 1 54.00 68.00 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 54.00 68.00 A 46.0 46.0 0 0 1 67.47 35.47 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M 100.0 68.0 L 67.47 35.47 A 46.0 46.0 0 0 1 100.00 22.00 Z" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

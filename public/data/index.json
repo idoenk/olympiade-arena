@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "bfe70df6f602",
-  "totalQuestions": 1520,
-  "totalShards": 45,
+  "contentHash": "6c29d838a565",
+  "totalQuestions": 1568,
+  "totalShards": 47,
   "subjects": {
     "english": {
       "questionCount": 291,
@@ -24,10 +24,10 @@
       ]
     },
     "math": {
-      "questionCount": 747,
-      "shardCount": 22,
+      "questionCount": 795,
+      "shardCount": 24,
       "olympiadShardCount": 13,
-      "topicShardCount": 9,
+      "topicShardCount": 11,
       "gradeBands": [
         "tk",
         "sd-1",
@@ -968,6 +968,51 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "id": "math/topic-pecahan-sd1",
+      "shardId": "topic-pecahan-sd1",
+      "subject": "math",
+      "category": "topic",
+      "categoryLabel": "Topik",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "Pecahan (SD Kelas 1)",
+      "subtitle": "Mengenal bagian sama besar, setengah, seperempat, dan pecahan himpunan benda",
+      "path": "./data/math/topic-pecahan-sd1.json",
+      "questionCount": 28,
+      "competitions": [],
+      "topics": [
+        "counting",
+        "fractions",
+        "shapes"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "math/topic-pecahan-sd1-2",
+      "shardId": "topic-pecahan-sd1-2",
+      "subject": "math",
+      "category": "topic",
+      "categoryLabel": "Topik",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "Pecahan — Bagian 2 (SD Kelas 1)",
+      "subtitle": "Menentukan nilai pecahan dari bagian bangun datar yang diwarnai",
+      "path": "./data/math/topic-pecahan-sd1-2.json",
+      "questionCount": 20,
+      "competitions": [],
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulties": [
+        1,
+        2
       ]
     },
     {

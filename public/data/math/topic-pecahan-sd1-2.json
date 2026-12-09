@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "topic-pecahan-sd1-2",
+  "subject": "math",
+  "category": "topic",
+  "categoryLabel": "Topik",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "Pecahan — Bagian 2 (SD Kelas 1)",
+  "subtitle": "Menentukan nilai pecahan dari bagian bangun datar yang diwarnai",
+  "questions": [
+    {
+      "id": "math-topic-sd1-frac2-001",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-01.svg",
+          "alt": "Lingkaran dibagi 2 bagian dengan 1 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4/7",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">7</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 2 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/2."
+    },
+    {
+      "id": "math-topic-sd1-frac2-002",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-02.svg",
+          "alt": "Lingkaran dibagi 3 bagian dengan 1 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 3 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/3."
+    },
+    {
+      "id": "math-topic-sd1-frac2-003",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-03.svg",
+          "alt": "Lingkaran dibagi 4 bagian dengan 1 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 4 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/4."
+    },
+    {
+      "id": "math-topic-sd1-frac2-004",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-04.svg",
+          "alt": "Lingkaran dibagi 6 bagian dengan 1 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 6 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/6."
+    },
+    {
+      "id": "math-topic-sd1-frac2-005",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-05.svg",
+          "alt": "Lingkaran dibagi 4 bagian dengan 2 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 2 bagian yang diwarnai dari 4 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 2/4."
+    },
+    {
+      "id": "math-topic-sd1-frac2-006",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-06.svg",
+          "alt": "Lingkaran dibagi 3 bagian dengan 2 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 2 bagian yang diwarnai dari 3 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 2/3."
+    },
+    {
+      "id": "math-topic-sd1-frac2-007",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-07.svg",
+          "alt": "Lingkaran dibagi 6 bagian dengan 2 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 2 bagian yang diwarnai dari 6 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 2/6."
+    },
+    {
+      "id": "math-topic-sd1-frac2-008",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-08.svg",
+          "alt": "Lingkaran dibagi 6 bagian dengan 5 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">5</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 5 bagian yang diwarnai dari 6 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 5/6."
+    },
+    {
+      "id": "math-topic-sd1-frac2-009",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-09.svg",
+          "alt": "Lingkaran dibagi 4 bagian dengan 3 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 3 bagian yang diwarnai dari 4 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 3/4."
+    },
+    {
+      "id": "math-topic-sd1-frac2-010",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-10.svg",
+          "alt": "Lingkaran dibagi 6 bagian dengan 3 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 3 bagian yang diwarnai dari 6 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 3/6."
+    },
+    {
+      "id": "math-topic-sd1-frac2-011",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-04.svg",
+          "alt": "Lingkaran dibagi 6 bagian dengan 1 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 6 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/6."
+    },
+    {
+      "id": "math-topic-sd1-frac2-012",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-11.svg",
+          "alt": "Lingkaran dibagi 8 bagian dengan 5 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">5</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 5 bagian yang diwarnai dari 8 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 5/8."
+    },
+    {
+      "id": "math-topic-sd1-frac2-013",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-12.svg",
+          "alt": "Segitiga dibagi 2 bagian dengan 1 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 2 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/2."
+    },
+    {
+      "id": "math-topic-sd1-frac2-014",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-13.svg",
+          "alt": "Persegi panjang dibagi 8 kotak dengan 4 kotak berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 4 bagian yang diwarnai dari 8 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 4/8."
+    },
+    {
+      "id": "math-topic-sd1-frac2-015",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-14.svg",
+          "alt": "Lingkaran dibagi 8 bagian dengan 7 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/7",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">7</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">7</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">7</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 7 bagian yang diwarnai dari 8 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 7/8."
+    },
+    {
+      "id": "math-topic-sd1-frac2-016",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-15.svg",
+          "alt": "Segi lima dibagi 5 bagian dengan 3 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 3 bagian yang diwarnai dari 5 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 3/5."
+    },
+    {
+      "id": "math-topic-sd1-frac2-017",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-06.svg",
+          "alt": "Lingkaran dibagi 3 bagian dengan 2 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 2 bagian yang diwarnai dari 3 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 2/3."
+    },
+    {
+      "id": "math-topic-sd1-frac2-018",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-16.svg",
+          "alt": "Lingkaran dibagi 8 bagian dengan 1 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/7",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">7</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">7</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">7</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 1 bagian yang diwarnai dari 8 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 1/8."
+    },
+    {
+      "id": "math-topic-sd1-frac2-019",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-17.svg",
+          "alt": "Segi lima dibagi 5 bagian dengan 4 bagian berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">3</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 4 bagian yang diwarnai dari 5 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 4/5."
+    },
+    {
+      "id": "math-topic-sd1-frac2-020",
+      "type": "mcq",
+      "source": {
+        "type": "custom",
+        "paper": "Latihan Topik — Pecahan Bagian 2 (SD Kelas 1)"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "ttsText": "Berapa nilai pecahan bagian yang diwarnai pada bangun ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/topic-pecahan-sd1-2/match-18.svg",
+          "alt": "Segi enam dibagi 6 bagian dengan 4 bagian berwarna kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">2</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4/6",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">6</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/2",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">2</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4/5",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">4</span><span class=\"math-den\">5</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified"
+      },
+      "hint": "Hitung banyak bagian yang diwarnai sebagai pembilang, lalu total semua bagian sama besar sebagai penyebut.",
+      "explanation": "Ada 4 bagian yang diwarnai dari 6 bagian sama besar seluruhnya, sehingga nilai pecahannya adalah 4/6."
+    }
+  ]
+}

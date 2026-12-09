@@ -995,11 +995,13 @@ export class QuizSession {
 
     const actionsRow = document.createElement("div");
     actionsRow.className = "oa-seq-actions";
+    actionsRow.hidden = this.examMode;
 
     const resetBtn = document.createElement("button");
     resetBtn.type = "button";
     resetBtn.className = "oa-alt oa-seq-reset";
     resetBtn.textContent = isEnglish ? "↺ Reset" : "↺ Ulangi";
+    resetBtn.hidden = this.examMode;
     resetBtn.addEventListener("click", () => {
       if (this.locked || selected.size === 0) return;
       selected.clear();
@@ -1143,6 +1145,7 @@ export class QuizSession {
 
     const actionsRow = document.createElement("div");
     actionsRow.className = "oa-seq-actions";
+    actionsRow.hidden = this.examMode;
 
     const liveRegion = document.createElement("span");
     liveRegion.className = "visually-hidden";
@@ -1201,6 +1204,7 @@ export class QuizSession {
     resetBtn.type = "button";
     resetBtn.className = "oa-alt oa-seq-reset";
     resetBtn.textContent = isEnglish ? "↺ Reset" : "↺ Ulangi";
+    resetBtn.hidden = this.examMode;
     resetBtn.addEventListener("click", () => {
       if (this.locked) return;
       let changed = false;

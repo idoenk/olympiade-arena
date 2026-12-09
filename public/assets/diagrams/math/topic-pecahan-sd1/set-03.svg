@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 136" width="200" height="136" role="img">
+<rect x="0" y="0" width="200" height="136" rx="12" fill="#f8fafc"/>
+<polygon points="56,16 42,42 70,42" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="100,16 86,42 114,42" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="144,16 130,42 158,42" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="56,54 42,80 70,80" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="100,54 86,80 114,80" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="144,54 130,80 158,80" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="56,92 42,118 70,118" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="100,92 86,118 114,118" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="144,92 130,118 158,118" fill="#22c55e" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>
