@@ -145,16 +145,24 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
       </div>
 
       <div class="setting-item">
-        <div class="setting-row">
-          <div class="setting-copy">
-            <label class="setting-title" for="setQuestionsPerSession">🎯 Jumlah Soal per Sesi</label>
-          </div>
-          <div class="setting-num-wrap">
-            <input id="setQuestionsPerSession" name="questionsPerSession" class="setting-num" type="number" min="0" max="100" step="1" inputmode="numeric" aria-describedby="questionsPerSessionHelp" required>
+        <div class="setting-copy">
+          <span class="setting-title" id="questionsGroupLabel">🎯 Jumlah Soal per Sesi</span>
+        </div>
+        <div class="hearts-modes" role="radiogroup" aria-labelledby="questionsGroupLabel">
+          <label class="timer-pill" data-questions-pill="all">
+            <input type="radio" name="questionsMode" value="all" class="visually-hidden">
+            Semua
+          </label>
+          <div class="hearts-limited-pill" data-questions-pill="fixed">
+            <label class="hearts-limited-label">
+              <input type="radio" name="questionsMode" value="fixed" class="visually-hidden">
+              <span>Tetap</span>
+            </label>
+            <input id="setQuestionsPerSession" name="questionsPerSession" class="setting-num questions-num" type="number" min="1" max="100" step="1" inputmode="numeric" aria-label="Jumlah soal tetap per sesi" required>
           </div>
         </div>
-        <div class="setting-help" id="questionsPerSessionHelp">
-          Isi 0 untuk menampilkan semua soal.
+        <div class="setting-help" id="questionsAllHelp" hidden>
+          Menampilkan seluruh soal pada paket yang dipilih (jumlah soal tiap paket berbeda).
         </div>
       </div>
 
@@ -233,7 +241,7 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
         </div>
       </div>
 
-      <div class="setting-item">
+      <div class="setting-item" id="autoSpeakSettingItem">
         <div class="setting-row">
           <div class="setting-copy">
             <label class="setting-title" for="setAutoSpeak">📖 Bacakan teks otomatis</label>
@@ -313,8 +321,10 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const showHintEl = byId("setShowHint");
   const soundEnabledEl = byId("setSoundEnabled");
   const speedModesEl = byId("speedModes");
+  const autoSpeakSettingItem = byId("autoSpeakSettingItem");
   const autoSpeakEl = byId("setAutoSpeak");
   const questionsEl = byId("setQuestionsPerSession");
+  const questionsAllHelp = byId("questionsAllHelp");
   const showStageEl = byId("setShowStage");
   const timerPerQEl = byId("setTimerPerQuestionSec");
   const timerMinEl = byId("setTimerSessionMin");
@@ -338,6 +348,11 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const getSelectedHeartsMode = () => {
     const checked = form.querySelector('input[name="heartsMode"]:checked');
     return checked ? checked.value : "limited";
+  };
+
+  const getSelectedQuestionsMode = () => {
+    const checked = form.querySelector('input[name="questionsMode"]:checked');
+    return checked ? checked.value : "fixed";
   };
 
   const getSelectedTimerMode = () => {
@@ -378,6 +393,11 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     speedTestBtns.forEach((btn) => {
       btn.disabled = !soundOn;
     });
+    if (autoSpeakSettingItem) {
+      autoSpeakSettingItem.classList.toggle("is-disabled", !soundOn);
+      autoSpeakSettingItem.setAttribute("aria-disabled", String(!soundOn));
+    }
+    autoSpeakEl.disabled = !soundOn;
     if (!soundOn) stopDialogPreview();
     syncSpeakingTests();
   };
@@ -410,6 +430,18 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     }
   };
 
+  const syncQuestionsUi = () => {
+    const mode = getSelectedQuestionsMode();
+    const isFixed = mode === "fixed";
+    form.querySelectorAll("[data-questions-pill]").forEach((pill) => {
+      pill.classList.toggle("active", pill.dataset.questionsPill === mode);
+    });
+    questionsEl.required = isFixed;
+    if (questionsAllHelp) {
+      questionsAllHelp.hidden = mode !== "all";
+    }
+  };
+
   const syncTimerUi = () => {
     const mode = getSelectedTimerMode();
     form.querySelectorAll("[data-timer-pill]").forEach((pill) => {
@@ -424,7 +456,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     timerPerQEl.required = isAuto;
     timerMinEl.required = isFixed;
     if (isAuto) {
-      timerAutoEstimate.textContent = formatDurationEstimate(questionsEl.value, timerPerQEl.value);
+      const effectiveQuestions = getSelectedQuestionsMode() === "all" ? 0 : questionsEl.value;
+      timerAutoEstimate.textContent = formatDurationEstimate(effectiveQuestions, timerPerQEl.value);
     }
   };
 
@@ -444,7 +477,19 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     showHintEl.checked = Boolean(settings.showHint);
     soundEnabledEl.checked = !settings.mute;
     autoSpeakEl.checked = settings.autoSpeak !== false;
-    questionsEl.value = String(settings.questionsPerSession);
+    const rawQuestions = Number.parseInt(
+      settings.questionsPerSession ?? DEFAULT_QUIZ_SETTINGS.questionsPerSession,
+      10
+    );
+    const isAllQuestions = !Number.isFinite(rawQuestions) || rawQuestions <= 0;
+    const questionsMode = isAllQuestions ? "all" : "fixed";
+    const questionsRadio = form.querySelector(`input[name="questionsMode"][value="${questionsMode}"]`);
+    if (questionsRadio) questionsRadio.checked = true;
+    questionsEl.value = String(
+      isAllQuestions
+        ? DEFAULT_QUIZ_SETTINGS.questionsPerSession
+        : Math.min(100, Math.max(1, rawQuestions))
+    );
     showStageEl.checked = Boolean(settings.showStage);
     timerPerQEl.value = String(settings.timerPerQuestionSec);
     timerMinEl.value = String(settings.timerSessionMin);
@@ -458,6 +503,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     if (speedRadio) speedRadio.checked = true;
     syncGameModeUi();
     syncHeartsUi();
+    syncQuestionsUi();
     syncTimerUi();
     syncAudioUi();
   };
@@ -470,6 +516,15 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     syncHeartsUi();
   };
 
+  const selectFixedQuestionsMode = () => {
+    const fixedRadio = form.querySelector('input[name="questionsMode"][value="fixed"]');
+    if (fixedRadio && !fixedRadio.checked) {
+      fixedRadio.checked = true;
+    }
+    syncQuestionsUi();
+    syncTimerUi();
+  };
+
   form.querySelectorAll('input[name="gameMode"]').forEach((el) => {
     el.addEventListener("change", syncGameModeUi);
   });
@@ -478,6 +533,14 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   });
   maxHeartsEl.addEventListener("focus", selectLimitedHeartsMode);
   maxHeartsEl.addEventListener("change", selectLimitedHeartsMode);
+  form.querySelectorAll('input[name="questionsMode"]').forEach((el) => {
+    el.addEventListener("change", () => {
+      syncQuestionsUi();
+      syncTimerUi();
+    });
+  });
+  questionsEl.addEventListener("focus", selectFixedQuestionsMode);
+  questionsEl.addEventListener("change", selectFixedQuestionsMode);
   form.querySelectorAll('input[name="timerMode"]').forEach((el) => {
     el.addEventListener("change", syncTimerUi);
   });
@@ -532,6 +595,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     const nextMute = !soundEnabledEl.checked;
     const nextMaxHearts =
       getSelectedHeartsMode() === "unlimited" ? 0 : Number.parseInt(maxHeartsEl.value, 10);
+    const nextQuestionsPerSession =
+      getSelectedQuestionsMode() === "all" ? 0 : questionsEl.value;
     const updated = store.updateSettings({
       gameMode: getSelectedGameMode(),
       mute: nextMute,
@@ -539,7 +604,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
       maxHearts: nextMaxHearts,
       showHint: showHintEl.checked,
       autoSpeak: autoSpeakEl.checked,
-      questionsPerSession: questionsEl.value,
+      questionsPerSession: nextQuestionsPerSession,
       showStage: showStageEl.checked,
       timerMode: getSelectedTimerMode(),
       timerPerQuestionSec: timerPerQEl.value,

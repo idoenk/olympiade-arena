@@ -589,7 +589,8 @@ dialog.oa-dialog.oa-dialog-shell[open],
   cursor: pointer;
 }
 
-.hearts-select {
+.hearts-select,
+.questions-num {
   min-height: 30px;
   padding: 2px 8px;
   min-width: 70px;
@@ -597,7 +598,8 @@ dialog.oa-dialog.oa-dialog-shell[open],
   transition: opacity 0.14s ease;
 }
 
-.hearts-limited-pill:not(.active) .hearts-select {
+.hearts-limited-pill:not(.active) .hearts-select,
+.hearts-limited-pill:not(.active) .questions-num {
   opacity: 0.78;
 }
 
