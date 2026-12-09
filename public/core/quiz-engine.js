@@ -694,6 +694,8 @@ export class QuizSession {
     this._currentRevealFn = null;
     this._unbindSeqKeyboard();
     this._hideActionControls();
+    this._clearRetryBanner();
+    this._clearCelebrateFx();
     this._resumeActiveClock();
     this._emitTimerTick(true);
 
@@ -1453,7 +1455,160 @@ export class QuizSession {
       return;
     }
 
-    this._handleRetryableWrong(q, { remainingChoices });
+    this._handleRetryableWrong(q, { remainingChoices, lastOptionId: optionId });
+  }
+
+  _clearCelebrateFx() {
+    this.dom.optsBox?.querySelectorAll(".oa-burst-layer, .oa-gain-pop").forEach((el) => el.remove());
+  }
+
+  _spawnCelebrateBurst(gain, streak = 0) {
+    if (typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+      return;
+    }
+    const anchor =
+      this.dom.optsBox?.querySelector(".oa-opt.ok") ||
+      this.dom.optsBox?.querySelector(".oa-seq-check, .oa-multi-check") ||
+      this.dom.optsBox;
+    if (!anchor) return;
+
+    this._clearCelebrateFx();
+    const prevPos = getComputedStyle(anchor).position;
+    if (prevPos === "static") {
+      anchor.style.position = "relative";
+    }
+
+    const burst = document.createElement("span");
+    burst.className = "oa-burst-layer";
+    burst.setAttribute("aria-hidden", "true");
+    const colors = ["var(--oa-gold)", "var(--oa-cyan)", "var(--oa-lime)", "var(--oa-pink)"];
+    const count = 12;
+    for (let i = 0; i < count; i += 1) {
+      const dot = document.createElement("span");
+      dot.className = `oa-burst-dot${i % 3 === 0 ? " star" : ""}`;
+      const angle = (Math.PI * 2 * i) / count + (i % 2 === 0 ? 0.15 : -0.15);
+      const dist = 42 + (i % 3) * 18;
+      dot.style.setProperty("--tx", `${Math.round(Math.cos(angle) * dist)}px`);
+      dot.style.setProperty("--ty", `${Math.round(Math.sin(angle) * dist)}px`);
+      dot.style.setProperty("--rot", `${(i % 2 === 0 ? 1 : -1) * (90 + i * 15)}deg`);
+      dot.style.setProperty("--dot-color", colors[i % colors.length]);
+      burst.appendChild(dot);
+    }
+
+    const pop = document.createElement("span");
+    pop.className = "oa-gain-pop";
+    pop.setAttribute("aria-hidden", "true");
+    pop.textContent = `+${gain}${streak >= 2 ? ` 🔥x${streak}` : ""}`;
+
+    anchor.appendChild(burst);
+    anchor.appendChild(pop);
+
+    this.timers.set(() => {
+      burst.remove();
+      pop.remove();
+    }, 780);
+  }
+
+  _getRetryBannerHost() {
+    return this.dom.explainBox?.parentElement || this.dom.optsBox?.closest(".oa-qcard") || null;
+  }
+
+  _clearRetryBanner() {
+    const host = this._getRetryBannerHost();
+    const existing = host?.querySelector(".oa-retry-banner");
+    if (existing) {
+      existing.classList.remove("on");
+      existing.replaceChildren();
+    }
+  }
+
+  _showRetryBanner(q, lastOptionId = null) {
+    const allowHint = this.examMode
+      ? false
+      : this.store
+        ? this.store.getSettings().showHint !== false
+        : this.showHint;
+    if (!allowHint) {
+      this._clearRetryBanner();
+      return;
+    }
+    const host = this._getRetryBannerHost();
+    if (!host) return;
+    let banner = host.querySelector(".oa-retry-banner");
+    if (!banner) {
+      banner = document.createElement("div");
+      banner.className = "oa-retry-banner";
+      banner.setAttribute("role", "status");
+      banner.setAttribute("aria-live", "polite");
+      if (this._qActionsRow && this._qActionsRow.parentElement === host) {
+        this._qActionsRow.insertAdjacentElement("beforebegin", banner);
+      } else if (this.dom.optsBox && this.dom.optsBox.parentElement === host) {
+        this.dom.optsBox.insertAdjacentElement("afterend", banner);
+      } else if (this.dom.explainBox) {
+        this.dom.explainBox.insertAdjacentElement("beforebegin", banner);
+      } else {
+        host.appendChild(banner);
+      }
+    }
+
+    const isEnglish = q?.lang === "en-US";
+    const trapNote = lastOptionId ? q?.answerMeta?.trapNotes?.[lastOptionId] : null;
+    const msg =
+      trapNote ||
+      (isEnglish
+        ? "Almost! Watch out for the trap — try checking again 👀"
+        : "Belum tepat — hati-hati jebakan! Coba cek lagi pelan-pelan 👀");
+
+    banner.replaceChildren();
+    const head = document.createElement("div");
+    head.className = "oa-retry-head";
+
+    const tag = document.createElement("span");
+    tag.className = "oa-retry-tag";
+    tag.textContent = isEnglish ? "⚠️ Watch the Trap!" : "⚠️ Awas Jebakan!";
+    head.appendChild(tag);
+
+    if (this.showHint && q?.hint && !this.hintShown) {
+      const hintBtn = document.createElement("button");
+      hintBtn.type = "button";
+      hintBtn.className = "oa-quick-hint-btn";
+      hintBtn.textContent = isEnglish ? "💡 Show Hint" : "💡 Intip Petunjuk";
+      hintBtn.addEventListener("click", () => {
+        if (!this.hintShown) this.toggleHint();
+        hintBtn.remove();
+      });
+      head.appendChild(hintBtn);
+    }
+
+    const p = document.createElement("p");
+    p.className = "oa-retry-msg";
+    p.textContent = msg;
+
+    banner.appendChild(head);
+    banner.appendChild(p);
+    banner.classList.add("on");
+  }
+
+  _scrollRetryControlsIntoView() {
+    const target =
+      (this._qActionsRow && !this._qActionsRow.hidden && this._giveUpBtn) ||
+      this._getRetryBannerHost()?.querySelector(".oa-retry-banner.on") ||
+      null;
+    if (!target || typeof target.scrollIntoView !== "function") return;
+    const reduced =
+      typeof window !== "undefined" &&
+      window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+    const run = () => {
+      target.scrollIntoView({
+        behavior: reduced ? "auto" : "smooth",
+        block: "nearest"
+      });
+    };
+    if (typeof requestAnimationFrame === "function") {
+      requestAnimationFrame(run);
+    } else {
+      run();
+    }
   }
 
   _showExplanation(q, { isCorrect = false } = {}) {
@@ -1472,6 +1627,7 @@ export class QuizSession {
     this._pauseActiveClock();
     this.locked = true;
     this._hideGiveUpButton();
+    this._clearRetryBanner();
     this._currentRevealFn?.({ fillExpected: false });
     this._emitTimerTick(true);
 
@@ -1502,6 +1658,7 @@ export class QuizSession {
     });
     this.correctCount += 1;
     this.score += gain;
+    this._spawnCelebrateBurst(gain, this.streak);
     this.audio?.feedback("correct", { lang: q.lang });
     this.callbacks.onCorrect?.({
       question: q,
@@ -1534,6 +1691,8 @@ export class QuizSession {
       this.hearts = Math.max(0, this.hearts - 1);
     }
     this._showGiveUpButton(q);
+    this._showRetryBanner(q, extra?.lastOptionId ?? null);
+    this._scrollRetryControlsIntoView();
     this.audio?.feedback("wrong", { lang: q.lang });
     this.callbacks.onWrong?.({
       question: q,
@@ -1558,6 +1717,7 @@ export class QuizSession {
     }
     const finalOutOfHearts = outOfHearts || (!this.practiceMode && this.hearts <= 0);
     this._hideGiveUpButton();
+    this._clearRetryBanner();
     this._currentRevealFn?.({ fillExpected: false });
     this._emitTimerTick(true);
 
@@ -1598,6 +1758,7 @@ export class QuizSession {
     this.locked = true;
     this.streak = 0;
     this._hideGiveUpButton();
+    this._clearRetryBanner();
     this._currentRevealFn?.({ fillExpected: true });
     this._emitTimerTick(true);
 
