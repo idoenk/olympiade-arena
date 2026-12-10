@@ -218,54 +218,11 @@
       color: #d7ceff;
     }
 
-    #quickTryDialog {
-      width: min(680px, calc(100vw - 24px));
-    }
-
-    #quickTryDialog .oa-qcard {
-      padding: 16px 18px;
-    }
-
-    #quickTryDialog .oa-qtxt {
-      font-size: clamp(16px, 2.3vw, 19px);
-      font-weight: 800;
-      line-height: 1.38;
-    }
-
-    #quickTryDialog .oa-opt {
-      min-height: 64px;
-      padding: 30px 10px 10px;
-    }
-
-    #quickTryDialog .oa-opt .opt-label {
-      font-size: clamp(14px, 1.9vw, 16px);
-      font-weight: 700;
-    }
-
     .qt-done-btn {
       font-size: 14px;
       padding: 8px 18px;
       min-height: 38px;
       box-shadow: 0 4px 0 var(--oa-gold-dark);
-    }
-
-    @media (max-width: 520px) {
-      #quickTryDialog .oa-qcard {
-        padding: 12px;
-      }
-
-      #quickTryDialog .oa-qtxt {
-        font-size: 15px;
-      }
-
-      #quickTryDialog .oa-opt {
-        min-height: 58px;
-        padding: 28px 8px 9px;
-      }
-
-      #quickTryDialog .oa-opt .opt-label {
-        font-size: 14px;
-      }
     }
 
     .stats-strip {
@@ -859,7 +816,7 @@
   </dialog>
 
   <!-- Quick-Try 1-Question Warm-up Dialog -->
-  <dialog id="quickTryDialog" class="oa-dialog oa-dialog-shell" closedby="any" aria-labelledby="quickTryTitle">
+  <dialog id="quickTryDialog" class="oa-dialog oa-dialog-shell" closedby="closerequest" aria-labelledby="quickTryTitle">
     <div class="oa-dialog-header oa-dialog-header-left-align">
       <h3 id="quickTryTitle" tabindex="-1" autofocus>⚡ Tantangan Kilat</h3>
       <button type="button" class="oa-gh oa-dialog-close" data-close-dialog aria-label="Tutup tantangan kilat" title="Tutup">✕</button>
