@@ -5,8 +5,8 @@
  * SHELL_VERSION and DATA_VERSION are stamped automatically during CI builds
  * by scripts/stamp_sw.py; local dev keeps the "dev" defaults cleanly.
  */
-const SHELL_VERSION = "1aac4ded5de0";
-const DATA_VERSION = "6c29d838a565";
+const SHELL_VERSION = "dev";
+const DATA_VERSION = "dev";
 const MEDIA_VERSION = "v1";
 const AUDIO_VERSION = "v1";
 

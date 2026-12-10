@@ -232,24 +232,25 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
         </div>
       </div>
 
-      <div class="setting-item">
-        <div class="setting-copy">
-          <span class="setting-title" id="speedGroupLabel">🗣️ Kecepatan suara</span>
-        </div>
-        <div class="speed-modes" id="speedModes" role="radiogroup" aria-labelledby="speedGroupLabel">
-          ${speedPillsMarkup}
-        </div>
-      </div>
-
-      <div class="setting-item" id="autoSpeakSettingItem">
-        <div class="setting-row">
-          <div class="setting-copy">
-            <label class="setting-title" for="setAutoSpeak">📖 Bacakan teks otomatis</label>
+      <div class="setting-item setting-item-with-group" id="voiceSettingItem">
+        <div class="setting-item-group">
+          <div class="setting-row">
+            <div class="setting-copy">
+              <label class="setting-title" for="setAutoSpeak">📖 Bacakan teks otomatis</label>
+            </div>
+            <input id="setAutoSpeak" name="autoSpeak" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="autoSpeakHelp">
           </div>
-          <input id="setAutoSpeak" name="autoSpeak" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="autoSpeakHelp">
+          <div class="setting-help" id="autoSpeakHelp">
+            Bacakan soal dan petunjuk secara otomatis.
+          </div>
         </div>
-        <div class="setting-help" id="autoSpeakHelp">
-          Bacakan soal dan petunjuk secara otomatis.
+        <div class="setting-item-group">
+          <div class="setting-copy">
+            <span class="setting-title" id="speedGroupLabel">🗣️ Kecepatan suara</span>
+          </div>
+          <div class="speed-modes" id="speedModes" role="radiogroup" aria-labelledby="speedGroupLabel">
+            ${speedPillsMarkup}
+          </div>
         </div>
       </div>
 
@@ -321,7 +322,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const showHintEl = byId("setShowHint");
   const soundEnabledEl = byId("setSoundEnabled");
   const speedModesEl = byId("speedModes");
-  const autoSpeakSettingItem = byId("autoSpeakSettingItem");
+  const voiceSettingItem = byId("voiceSettingItem");
   const autoSpeakEl = byId("setAutoSpeak");
   const questionsEl = byId("setQuestionsPerSession");
   const questionsAllHelp = byId("questionsAllHelp");
@@ -393,9 +394,9 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     speedTestBtns.forEach((btn) => {
       btn.disabled = !soundOn;
     });
-    if (autoSpeakSettingItem) {
-      autoSpeakSettingItem.classList.toggle("is-disabled", !soundOn);
-      autoSpeakSettingItem.setAttribute("aria-disabled", String(!soundOn));
+    if (voiceSettingItem) {
+      voiceSettingItem.classList.toggle("is-disabled", !soundOn);
+      voiceSettingItem.setAttribute("aria-disabled", String(!soundOn));
     }
     autoSpeakEl.disabled = !soundOn;
     if (!soundOn) stopDialogPreview();

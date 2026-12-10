@@ -640,12 +640,13 @@ export class QuizSession {
     }
   }
 
-  speakCurrent() {
+  speakCurrent({ ignoreMute = false } = {}) {
     const q = this.currentQuestion();
     if (!q || !this.audio) return;
     this.audio.speak(q.prompt.ttsText || q.prompt.text, {
       lang: q.lang || "id-ID",
       source: "question",
+      ignoreMute,
       audioKey: q.id ? { questionId: q.id, field: "prompt" } : null
     });
   }
@@ -655,7 +656,7 @@ export class QuizSession {
       this.audio.stopSpeech();
       return;
     }
-    this.speakCurrent();
+    this.speakCurrent({ ignoreMute: true });
   }
 
   toggleHint() {

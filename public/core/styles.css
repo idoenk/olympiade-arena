@@ -63,7 +63,7 @@ body::before {
   background-size: 360px 360px;
 }
 
-body > * {
+body > *:not(dialog) {
   position: relative;
   z-index: 1;
 }
@@ -412,14 +412,20 @@ dialog.oa-dialog.oa-dialog-shell[open],
   gap: 11px;
 }
 
+.setting-item, .setting-item-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .setting-item {
   background: rgba(255, 255, 255, 0.08);
   border: 1.5px solid rgba(255, 255, 255, 0.16);
   border-radius: 16px;
   padding: 11px 13px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+}
+.setting-item.setting-item-with-group {
+  gap: 24px;
 }
 
 .setting-row {
@@ -555,7 +561,7 @@ dialog.oa-dialog.oa-dialog-shell[open],
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.setting-item.is-disabled {
+.setting-item.is-disabled, .setting-item-group.is-disabled {
   opacity: 0.45;
   pointer-events: none;
 }
@@ -2228,13 +2234,6 @@ dialog.oa-dialog .oa-gh.oa-giveup-btn:active {
     margin: 8px 0 0;
     position-area: block-end span-inline-start;
     position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
-  }
-
-  @media (max-width: 480px) {
-    .oa-audio-popover[popover] {
-      position-area: block-end center;
-      margin: 8px 12px;
-    }
   }
 }
 
