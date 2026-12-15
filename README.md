@@ -97,7 +97,7 @@ Open `http://localhost:8080/` in your browser.
 
 1. **Extract raw text, page PNGs, and embedded raster images:**
    ```bash
-   python3 scripts/01_extract_raw.py "bank-soal-pdfs/<paper>.pdf" --dpi 150 --embedded
+   python3 scripts/01_extract_raw.py "raw-pdfs/<paper>.pdf" --dpi 150 --embedded
    ```
    Outputs land in `staging/<slug>/text.md`, `staging/<slug>/pages/`, and `staging/<slug>/embedded/`.
 
