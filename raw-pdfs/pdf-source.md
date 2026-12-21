@@ -10,11 +10,11 @@ Download the source PDFs used to build the question bank from the shared Google 
 
 ## Scope
 
-The PDFs in the archive cover **all Olympiad question bank shards** (`28` shards / `1,125` questions across **Math**, **Science**, and **English**):
+The PDFs in the archive cover **all Olympiad question bank shards** (`33` shards / `1,489` questions across **Math**, **Science**, and **English**):
 
-- **Competitions included:** `CEO`, `COREXIS`, `JSO`, `KMSI`, `KOALA`, `SEAMO`, `WMI`, `YCM`
+- **Competitions included:** `CEO`, `COREXIS`, `JSO`, `KMSI`, `KOALA`, `OSI`, `SEAMO`, `WMI`, `YCM`
 - **Grade bands:** TK (Kindergarten) and SD Kelas 1–2 (Grades 1–2)
-- **Excluded:** Custom topic-based practice shards (`public/data/*/topic-*.json`, `18` shards / `435` questions) are authored separately and do not originate from these PDFs.
+- **Excluded:** Custom topic-based practice shards (`public/data/*/topic-*.json`, `20` shards / `483` questions) are authored separately and do not originate from these PDFs.
 
 ## Local Usage
 

@@ -1,0 +1,4370 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-osi-kota",
+  "subject": "english",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — OSI 3 Tingkat Kota",
+  "subtitle": "Omni Sains Indonesia (OSI) 3 Tingkat Kota — Opposites, Colors, Objects, Alphabet & Feelings",
+  "questions": [
+    {
+      "id": "eng-osi-kota-001",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of hot?",
+        "ttsText": "What is the opposite of hot?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cold",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wet",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Dry",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'hot' (panas) adalah dingin.",
+      "explanation": "The opposite of \"hot\" is \"Cold\"."
+    },
+    {
+      "id": "eng-osi-kota-002",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of up?",
+        "ttsText": "What is the opposite of up?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Out",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Right",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Down",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'up' (atas) adalah bawah.",
+      "explanation": "The opposite of \"up\" is \"Down\"."
+    },
+    {
+      "id": "eng-osi-kota-003",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of clean?",
+        "ttsText": "What is the opposite of clean?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dirty",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wash",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Clear",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'clean' (bersih) adalah kotor.",
+      "explanation": "The opposite of \"clean\" is \"Dirty\"."
+    },
+    {
+      "id": "eng-osi-kota-004",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of fast?",
+        "ttsText": "What is the opposite of fast?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Small",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Big",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Slow",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'fast' (cepat) adalah lambat.",
+      "explanation": "The opposite of \"fast\" is \"Slow\"."
+    },
+    {
+      "id": "eng-osi-kota-005",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of wet?",
+        "ttsText": "What is the opposite of wet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rain",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dry",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Water",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'wet' (basah) adalah kering.",
+      "explanation": "The opposite of \"wet\" is \"Dry\"."
+    },
+    {
+      "id": "eng-osi-kota-006",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of big?",
+        "ttsText": "What is the opposite of big?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Small",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Tall",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Large",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'big' (besar) adalah kecil.",
+      "explanation": "The opposite of \"big\" is \"Small\"."
+    },
+    {
+      "id": "eng-osi-kota-007",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of happy?",
+        "ttsText": "What is the opposite of happy?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Glad",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Smile",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sad",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'happy' (senang) adalah sedih.",
+      "explanation": "The opposite of \"happy\" is \"Sad\"."
+    },
+    {
+      "id": "eng-osi-kota-008",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of open?",
+        "ttsText": "What is the opposite of open?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Close",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Lock",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Window",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'open' (buka) adalah tutup.",
+      "explanation": "The opposite of \"open\" is \"Close\"."
+    },
+    {
+      "id": "eng-osi-kota-009",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of day?",
+        "ttsText": "What is the opposite of day?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sun",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Night",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Morning",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'day' (siang) adalah malam.",
+      "explanation": "The opposite of \"day\" is \"Night\"."
+    },
+    {
+      "id": "eng-osi-kota-010",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of tall?",
+        "ttsText": "What is the opposite of tall?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "High",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Long",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Short",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'tall' (tinggi) adalah pendek.",
+      "explanation": "The opposite of \"tall\" is \"Short\"."
+    },
+    {
+      "id": "eng-osi-kota-011",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of soft?",
+        "ttsText": "What is the opposite of soft?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hard",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Fluffy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Smooth",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'soft' (lembut/empuk) adalah keras.",
+      "explanation": "The opposite of \"soft\" is \"Hard\"."
+    },
+    {
+      "id": "eng-osi-kota-012",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of heavy?",
+        "ttsText": "What is the opposite of heavy?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Big",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Light",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Strong",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'heavy' (berat) adalah ringan.",
+      "explanation": "The opposite of \"heavy\" is \"Light\"."
+    },
+    {
+      "id": "eng-osi-kota-013",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of full?",
+        "ttsText": "What is the opposite of full?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Many",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Empty",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Glass",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'full' (penuh) adalah kosong.",
+      "explanation": "The opposite of \"full\" is \"Empty\"."
+    },
+    {
+      "id": "eng-osi-kota-014",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of black?",
+        "ttsText": "What is the opposite of black?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dark",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Grey",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "White",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'black' (hitam) adalah putih.",
+      "explanation": "The opposite of \"black\" is \"White\"."
+    },
+    {
+      "id": "eng-osi-kota-015",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of in?",
+        "ttsText": "What is the opposite of in?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Out",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "On",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Under",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'in' (di dalam) adalah di luar.",
+      "explanation": "The opposite of \"in\" is \"Out\"."
+    },
+    {
+      "id": "eng-osi-kota-016",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of sweet?",
+        "ttsText": "What is the opposite of sweet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Candy",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Sour",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tasty",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'sweet' (manis) adalah asam.",
+      "explanation": "The opposite of \"sweet\" is \"Sour\"."
+    },
+    {
+      "id": "eng-osi-kota-017",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of stop?",
+        "ttsText": "What is the opposite of stop?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Stand",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Go",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'stop' (berhenti) adalah jalan atau maju.",
+      "explanation": "The opposite of \"stop\" is \"Go\"."
+    },
+    {
+      "id": "eng-osi-kota-018",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of boy?",
+        "ttsText": "What is the opposite of boy?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Girl",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Man",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Baby",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'boy' (anak laki-laki) adalah anak perempuan.",
+      "explanation": "The opposite of \"boy\" is \"Girl\"."
+    },
+    {
+      "id": "eng-osi-kota-019",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of laugh?",
+        "ttsText": "What is the opposite of laugh?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Smile",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cry",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Giggle",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'laugh' (tertawa) adalah menangis.",
+      "explanation": "The opposite of \"laugh\" is \"Cry\"."
+    },
+    {
+      "id": "eng-osi-kota-020",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of front?",
+        "ttsText": "What is the opposite of front?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Side",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Top",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Back",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'front' (depan) adalah belakang.",
+      "explanation": "The opposite of \"front\" is \"Back\"."
+    },
+    {
+      "id": "eng-osi-kota-021",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of push?",
+        "ttsText": "What is the opposite of push?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pull",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Shove",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hold",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'push' (mendorong) adalah menarik.",
+      "explanation": "The opposite of \"push\" is \"Pull\"."
+    },
+    {
+      "id": "eng-osi-kota-022",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of sleep?",
+        "ttsText": "What is the opposite of sleep?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Wake",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dream",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bed",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'sleep' (tidur) adalah bangun.",
+      "explanation": "The opposite of \"sleep\" is \"Wake\"."
+    },
+    {
+      "id": "eng-osi-kota-023",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of no?",
+        "ttsText": "What is the opposite of no?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Never",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Yes",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Maybe",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'no' (tidak) adalah ya.",
+      "explanation": "The opposite of \"no\" is \"Yes\"."
+    },
+    {
+      "id": "eng-osi-kota-024",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of left?",
+        "ttsText": "What is the opposite of left?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Turn",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Straight",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Right",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'left' (kiri) adalah kanan.",
+      "explanation": "The opposite of \"left\" is \"Right\"."
+    },
+    {
+      "id": "eng-osi-kota-025",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of thick?",
+        "ttsText": "What is the opposite of thick?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Fat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Thin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Wide",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'thick' (tebal) adalah tipis.",
+      "explanation": "The opposite of \"thick\" is \"Thin\"."
+    },
+    {
+      "id": "eng-osi-kota-026",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the colour of an apple?",
+        "ttsText": "What is the colour of an apple?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Purple",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah apel yang matang umumnya berwarna merah.",
+      "explanation": "The correct color is \"Red\"."
+    },
+    {
+      "id": "eng-osi-kota-027",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the colour of a banana?",
+        "ttsText": "What is the colour of a banana?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pink",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah pisang yang matang berwarna kuning.",
+      "explanation": "The correct color is \"Yellow\"."
+    },
+    {
+      "id": "eng-osi-kota-028",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the colour of milk?",
+        "ttsText": "What is the colour of milk?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Black",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "White",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Susu segar berwarna putih.",
+      "explanation": "The correct color is \"White\"."
+    },
+    {
+      "id": "eng-osi-kota-029",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the color of the sky on a bright, sunny day?",
+        "ttsText": "What is the color of the sky on a bright, sunny day?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Red",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Langit di siang hari yang cerah berwarna biru.",
+      "explanation": "The correct color is \"Blue\"."
+    },
+    {
+      "id": "eng-osi-kota-030",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the color of most grass?",
+        "ttsText": "What is the color of most grass?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Brown",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Rumput yang sehat di taman berwarna hijau.",
+      "explanation": "The correct color is \"Green\"."
+    },
+    {
+      "id": "eng-osi-kota-031",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a carrot?",
+        "ttsText": "What color is a carrot?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Purple",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Blue",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sayur wortel berwarna oranye atau jingga.",
+      "explanation": "The correct color is \"Orange\"."
+    },
+    {
+      "id": "eng-osi-kota-032",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a crow?",
+        "ttsText": "What color is a crow?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "White",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pink",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Black",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Burung gagak ('crow') berbulu hitam pekat.",
+      "explanation": "The correct color is \"Black\"."
+    },
+    {
+      "id": "eng-osi-kota-033",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is chocolate?",
+        "ttsText": "What color is chocolate?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Brown",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Yellow",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cokelat berwarna cokelat.",
+      "explanation": "The correct color is \"Brown\"."
+    },
+    {
+      "id": "eng-osi-kota-034",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a flamingo?",
+        "ttsText": "What color is a flamingo?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pink",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Black",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Burung flamingo terkenal berbulu merah muda.",
+      "explanation": "The correct color is \"Pink\"."
+    },
+    {
+      "id": "eng-osi-kota-035",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color do you get if you mix red and yellow paint?",
+        "ttsText": "What color do you get if you mix red and yellow paint?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Purple",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Campuran cat merah dan kuning menghasilkan warna oranye.",
+      "explanation": "The correct color is \"Orange\"."
+    },
+    {
+      "id": "eng-osi-kota-036",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color do you get if you mix blue and yellow paint?",
+        "ttsText": "What color do you get if you mix blue and yellow paint?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pink",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Campuran cat biru dan kuning menghasilkan warna hijau.",
+      "explanation": "The correct color is \"Green\"."
+    },
+    {
+      "id": "eng-osi-kota-037",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color do you get if you mix red and blue paint?",
+        "ttsText": "What color do you get if you mix red and blue paint?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Brown",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "White",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Purple",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Campuran cat merah dan biru menghasilkan warna ungu.",
+      "explanation": "The correct color is \"Purple\"."
+    },
+    {
+      "id": "eng-osi-kota-038",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a lemon?",
+        "ttsText": "What color is a lemon?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q38.webp",
+          "alt": "Picture of yellow lemons"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Blue",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar buah lemon yang berwarna kuning.",
+      "explanation": "The correct color is \"Yellow\"."
+    },
+    {
+      "id": "eng-osi-kota-039",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a strawberry?",
+        "ttsText": "What color is a strawberry?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q39.webp",
+          "alt": "Picture of a red strawberry"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Green",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar buah stroberi yang berwarna merah.",
+      "explanation": "The correct color is \"Red\"."
+    },
+    {
+      "id": "eng-osi-kota-040",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a cloud before it rains?",
+        "ttsText": "What color is a cloud before it rains?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q40.webp",
+          "alt": "Picture of a dark grey rain cloud"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Grey",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pink",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Yellow",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar awan mendung sebelum hujan yang berwarna abu-abu.",
+      "explanation": "The correct color is \"Grey\"."
+    },
+    {
+      "id": "eng-osi-kota-041",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a basketball?",
+        "ttsText": "What color is a basketball?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q41.webp",
+          "alt": "Picture of an orange basketball"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Orange",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar bola basket yang berwarna oranye.",
+      "explanation": "The correct color is \"Orange\"."
+    },
+    {
+      "id": "eng-osi-kota-042",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is the school bus?",
+        "ttsText": "What color is the school bus?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q42.webp",
+          "alt": "Picture of a yellow school bus"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Red",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar bus sekolah yang berwarna kuning.",
+      "explanation": "The correct color is \"Yellow\"."
+    },
+    {
+      "id": "eng-osi-kota-043",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a frog?",
+        "ttsText": "What color is a frog?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q43.webp",
+          "alt": "Picture of a green frog"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pink",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Purple",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Green",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar katak yang berwarna hijau.",
+      "explanation": "The correct color is \"Green\"."
+    },
+    {
+      "id": "eng-osi-kota-044",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a sunflower?",
+        "ttsText": "What color is a sunflower?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q44.webp",
+          "alt": "Picture of a yellow sunflower"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Black",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar bunga matahari yang kelopaknya berwarna kuning.",
+      "explanation": "The correct color is \"Yellow\"."
+    },
+    {
+      "id": "eng-osi-kota-045",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is the trunk of a tree?",
+        "ttsText": "What color is the trunk of a tree?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q45.webp",
+          "alt": "Picture of a brown tree trunk"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Brown",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Red",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar batang pohon yang berwarna cokelat.",
+      "explanation": "The correct color is \"Brown\"."
+    },
+    {
+      "id": "eng-osi-kota-046",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a snowman?",
+        "ttsText": "What color is a snowman?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q46.webp",
+          "alt": "Picture of a white snowman"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Black",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "White",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Green",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar manusia salju yang berwarna putih.",
+      "explanation": "The correct color is \"White\"."
+    },
+    {
+      "id": "eng-osi-kota-047",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color are a ladybug's spots?",
+        "ttsText": "What color are a ladybug's spots?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q47.webp",
+          "alt": "Picture of a red ladybug with black spots"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "White",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Black",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar bintik-bintik di punggung kumbang koksi yang berwarna hitam.",
+      "explanation": "The correct color is \"Black\"."
+    },
+    {
+      "id": "eng-osi-kota-048",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is the night sky?",
+        "ttsText": "What color is the night sky?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yellow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dark Blue/Black",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pink",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Langit malam hari tampak gelap (biru tua atau hitam).",
+      "explanation": "The correct color is \"Dark Blue/Black\"."
+    },
+    {
+      "id": "eng-osi-kota-049",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a tomato?",
+        "ttsText": "What color is a tomato?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q49.webp",
+          "alt": "Picture of a red tomato"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Purple",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar buah tomat matang yang berwarna merah.",
+      "explanation": "The correct color is \"Red\"."
+    },
+    {
+      "id": "eng-osi-kota-050",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "colors",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What color is a goldfish?",
+        "ttsText": "What color is a goldfish?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-kota-q50.webp",
+          "alt": "Picture of an orange goldfish"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Orange",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Black",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat gambar ikan mas hias yang berwarna oranye keemasan.",
+      "explanation": "The correct color is \"Orange\"."
+    },
+    {
+      "id": "eng-osi-kota-051",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use for sleeping?",
+        "ttsText": "What do we use for sleeping?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Chair",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Table",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bed",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita tidur di atas tempat tidur ('bed').",
+      "explanation": "The correct answer is \"Bed\"."
+    },
+    {
+      "id": "eng-osi-kota-052",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "On what do we eat food?",
+        "ttsText": "On what do we eat food?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Plate",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Book",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Toy",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita meletakkan makanan di atas piring ('plate').",
+      "explanation": "The correct answer is \"Plate\"."
+    },
+    {
+      "id": "eng-osi-kota-053",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which thing is used to clean our teeth?",
+        "ttsText": "Which thing is used to clean our teeth?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Comb",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Toothbrush",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Spoon",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita membersihkan gigi menggunakan sikat gigi ('toothbrush').",
+      "explanation": "The correct answer is \"Toothbrush\"."
+    },
+    {
+      "id": "eng-osi-kota-054",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use for drinking something?",
+        "ttsText": "What do we use for drinking something?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bowl",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Glass or Cup",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Plate",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita minum air menggunakan gelas atau cangkir ('glass or cup').",
+      "explanation": "The correct answer is \"Glass or Cup\"."
+    },
+    {
+      "id": "eng-osi-kota-055",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to wipe our hands after washing?",
+        "ttsText": "What do we use to wipe our hands after washing?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blanket",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Towel",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Paper bag",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setelah mencuci tangan, kita mengelapnya dengan handuk ('towel').",
+      "explanation": "The correct answer is \"Towel\"."
+    },
+    {
+      "id": "eng-osi-kota-056",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we wear on our feet?",
+        "ttsText": "What do we wear on our feet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Socks and Shoes",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hats and Caps",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gloves",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita memakai kaus kaki dan sepatu ('socks and shoes') di kaki.",
+      "explanation": "The correct answer is \"Socks and Shoes\"."
+    },
+    {
+      "id": "eng-osi-kota-057",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to style or brush our hair?",
+        "ttsText": "What do we use to style or brush our hair?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Toothbrush",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Fork",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Comb",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita merapikan rambut menggunakan sisir ('comb').",
+      "explanation": "The correct answer is \"Comb\"."
+    },
+    {
+      "id": "eng-osi-kota-058",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to cut paper safely in class?",
+        "ttsText": "What do we use to cut paper safely in class?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Scissors",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Spoon",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pencil",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita memotong kertas dengan aman menggunakan gunting ('scissors').",
+      "explanation": "The correct answer is \"Scissors\"."
+    },
+    {
+      "id": "eng-osi-kota-059",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to write or draw on paper?",
+        "ttsText": "What do we use to write or draw on paper?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pencil",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Fork",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Eraser",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita menulis atau menggambar di kertas menggunakan pensil ('pencil').",
+      "explanation": "The correct answer is \"Pencil\"."
+    },
+    {
+      "id": "eng-osi-kota-060",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where do we go to learn and play with our teacher and classmates?",
+        "ttsText": "Where do we go to learn and play with our teacher and classmates?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Market",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "School",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kitchen",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita belajar dan bermain bersama guru dan teman di sekolah ('school').",
+      "explanation": "The correct answer is \"School\"."
+    },
+    {
+      "id": "eng-osi-kota-061",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to keep dry when it rains?",
+        "ttsText": "What do we use to keep dry when it rains?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hat",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Coat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Umbrella",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat hujan turun, kita memakai payung ('umbrella') agar tidak basah.",
+      "explanation": "The correct answer is \"Umbrella\"."
+    },
+    {
+      "id": "eng-osi-kota-062",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where does a bird live and keep its eggs?",
+        "ttsText": "Where does a bird live and keep its eggs?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Nest",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cave",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Stable",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Burung tinggal dan menyimpan telurnya di dalam sarang ('nest').",
+      "explanation": "The correct answer is \"Nest\"."
+    },
+    {
+      "id": "eng-osi-kota-063",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal gives us milk?",
+        "ttsText": "Which animal gives us milk?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dog",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cow",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cat",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan ternak yang menghasilkan susu untuk kita minum adalah sapi ('cow').",
+      "explanation": "The correct answer is \"Cow\"."
+    },
+    {
+      "id": "eng-osi-kota-064",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which object flies high in the sky with passengers?",
+        "ttsText": "Which object flies high in the sky with passengers?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Car",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Boat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Aeroplane",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kendaraan yang terbang tinggi di langit membawa penumpang adalah pesawat ('aeroplane').",
+      "explanation": "The correct answer is \"Aeroplane\"."
+    },
+    {
+      "id": "eng-osi-kota-065",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we do with a book?",
+        "ttsText": "What do we do with a book?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eat it",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Read it",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Wear it",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buku digunakan untuk dibaca ('read it').",
+      "explanation": "The correct answer is \"Read it\"."
+    },
+    {
+      "id": "eng-osi-kota-066",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we do with a ball?",
+        "ttsText": "What do we do with a ball?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Throw and catch it",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Drink it",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sleep on it",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bola dimainkan dengan cara dilempar dan ditangkap ('throw and catch it').",
+      "explanation": "The correct answer is \"Throw and catch it\"."
+    },
+    {
+      "id": "eng-osi-kota-067",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to wash our hands clean?",
+        "ttsText": "What do we use to wash our hands clean?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Soap and water",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Milk",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Juice",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita mencuci tangan agar bersih menggunakan sabun dan air ('soap and water').",
+      "explanation": "The correct answer is \"Soap and water\"."
+    },
+    {
+      "id": "eng-osi-kota-068",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which vehicle has two wheels and pedals?",
+        "ttsText": "Which vehicle has two wheels and pedals?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Car",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bicycle",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bus",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kendaraan beroda dua yang dikayuh dengan pedal adalah sepeda ('bicycle').",
+      "explanation": "The correct answer is \"Bicycle\"."
+    },
+    {
+      "id": "eng-osi-kota-069",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where does a chef or parent cook food in the house?",
+        "ttsText": "Where does a chef or parent cook food in the house?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bedroom",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bathroom",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kitchen",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Di rumah, makanan dimasak di dapur ('kitchen').",
+      "explanation": "The correct answer is \"Kitchen\"."
+    },
+    {
+      "id": "eng-osi-kota-070",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we wear when the weather is very cold?",
+        "ttsText": "What do we wear when the weather is very cold?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Swimsuit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jacket or Coat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Shorts",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat cuaca sangat dingin, kita memakai jaket atau mantel ('jacket or coat').",
+      "explanation": "The correct answer is \"Jacket or Coat\"."
+    },
+    {
+      "id": "eng-osi-kota-071",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do we use to unlock a door?",
+        "ttsText": "What do we use to unlock a door?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Key",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pen",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Spoon",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita membuka kunci pintu menggunakan kunci ('key').",
+      "explanation": "The correct answer is \"Key\"."
+    },
+    {
+      "id": "eng-osi-kota-072",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which object tells us what time it is?",
+        "ttsText": "Which object tells us what time it is?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mirror",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Clock",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Window",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Benda yang menunjukkan waktu adalah jam ('clock').",
+      "explanation": "The correct answer is \"Clock\"."
+    },
+    {
+      "id": "eng-osi-kota-073",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Where do we go to see animals like lions, monkeys, and giraffes?",
+        "ttsText": "Where do we go to see animals like lions, monkeys, and giraffes?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Zoo",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Library",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bank",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita pergi ke kebun binatang ('zoo') untuk melihat singa, monyet, dan jerapah.",
+      "explanation": "The correct answer is \"Zoo\"."
+    },
+    {
+      "id": "eng-osi-kota-074",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What sweet food do bees make?",
+        "ttsText": "What sweet food do bees make?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Milk",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Honey",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Juice",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Makanan manis yang dibuat oleh lebah adalah madu ('honey').",
+      "explanation": "The correct answer is \"Honey\"."
+    },
+    {
+      "id": "eng-osi-kota-075",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "objects",
+        "daily-life",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do you use to shield your eyes from the bright sun?",
+        "ttsText": "What do you use to shield your eyes from the bright sun?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sunglasses",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Watch",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ring",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita memakai kacamata hitam ('sunglasses') untuk melindungi mata dari silau matahari.",
+      "explanation": "The correct answer is \"Sunglasses\"."
+    },
+    {
+      "id": "eng-osi-kota-076",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the small letter for 'A':",
+        "ttsText": "Choose the small letter for capital A.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "b",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "m",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil dari huruf kapital 'A' adalah 'a'.",
+      "explanation": "The correct letter answer is \"a\"."
+    },
+    {
+      "id": "eng-osi-kota-077",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the capital letter for 'b':",
+        "ttsText": "Choose the capital letter for small b.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "P",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "B",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kapital dari huruf kecil 'b' adalah 'B'.",
+      "explanation": "The correct letter answer is \"B\"."
+    },
+    {
+      "id": "eng-osi-kota-078",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the capital letter for 'h':",
+        "ttsText": "Choose the capital letter for small h.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "H",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "N",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "M",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kapital dari huruf kecil 'h' adalah 'H'.",
+      "explanation": "The correct letter answer is \"H\"."
+    },
+    {
+      "id": "eng-osi-kota-079",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the small letter for 'R':",
+        "ttsText": "Choose the small letter for capital R.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "p",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "r",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "q",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil dari huruf kapital 'R' adalah 'r'.",
+      "explanation": "The correct letter answer is \"r\"."
+    },
+    {
+      "id": "eng-osi-kota-080",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the small letter for 'T':",
+        "ttsText": "Choose the small letter for capital T.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "t",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "f",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "l",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil dari huruf kapital 'T' adalah 't'.",
+      "explanation": "The correct letter answer is \"t\"."
+    },
+    {
+      "id": "eng-osi-kota-081",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which letter comes right after 'A' in the alphabet?",
+        "ttsText": "Which letter comes right after 'A' in the alphabet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "C",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Z",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "B",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan alfabet dimulai dari A, lalu B, C, D.",
+      "explanation": "The correct letter answer is \"B\"."
+    },
+    {
+      "id": "eng-osi-kota-082",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which letter comes right before 'Z'?",
+        "ttsText": "Which letter comes right before 'Z'?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Y",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "X",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "W",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Di akhir alfabet urutannya adalah W, X, Y, Z.",
+      "explanation": "The correct letter answer is \"Y\"."
+    },
+    {
+      "id": "eng-osi-kota-083",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these is a capital letter?",
+        "ttsText": "Which of these is a capital letter?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "g",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "G",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "e",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kapital ditulis dengan ukuran besar (seperti G).",
+      "explanation": "The correct letter answer is \"G\"."
+    },
+    {
+      "id": "eng-osi-kota-084",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which of these is a small letter?",
+        "ttsText": "Which of these is a small letter?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "M",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "K",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "m",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil ditulis dengan ukuran kecil (seperti m).",
+      "explanation": "The correct letter answer is \"m\"."
+    },
+    {
+      "id": "eng-osi-kota-085",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for 'E':",
+        "ttsText": "Choose the small letter for capital E.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "e",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "c",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "o",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil dari huruf kapital 'E' adalah 'e'.",
+      "explanation": "The correct letter answer is \"e\"."
+    },
+    {
+      "id": "eng-osi-kota-086",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the capital letter for 'f':",
+        "ttsText": "Choose the capital letter for small f.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "T",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "F",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "E",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kapital dari huruf kecil 'f' adalah 'F'.",
+      "explanation": "The correct letter answer is \"F\"."
+    },
+    {
+      "id": "eng-osi-kota-087",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which letter matches the sound and shape of 'D'?",
+        "ttsText": "Which small letter matches the sound and shape of capital D?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "d",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "b",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "p",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil yang berpasangan dengan 'D' adalah 'd' (perutnya menghadap ke kiri).",
+      "explanation": "The correct letter answer is \"d\"."
+    },
+    {
+      "id": "eng-osi-kota-088",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the very first letter of the alphabet?",
+        "ttsText": "What is the very first letter of the alphabet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Z",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "M",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "A",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf paling pertama dalam alfabet adalah 'A'.",
+      "explanation": "The correct letter answer is \"A\"."
+    },
+    {
+      "id": "eng-osi-kota-089",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the very last letter of the alphabet?",
+        "ttsText": "What is the very last letter of the alphabet?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Z",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "X",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf paling terakhir dalam alfabet adalah 'Z'.",
+      "explanation": "The correct letter answer is \"Z\"."
+    },
+    {
+      "id": "eng-osi-kota-090",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for 'Q':",
+        "ttsText": "Choose the small letter for capital Q.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "p",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "g",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "q",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecil dari huruf kapital 'Q' adalah 'q'.",
+      "explanation": "The correct letter answer is \"q\"."
+    },
+    {
+      "id": "eng-osi-kota-091",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which action shows that someone is happy?",
+        "ttsText": "Which action shows that someone is happy?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Crying",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Smiling and Laughing",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Frowning",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Orang yang merasa senang ('happy') akan tersenyum dan tertawa.",
+      "explanation": "The correct answer is \"Smiling and Laughing\"."
+    },
+    {
+      "id": "eng-osi-kota-092",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What do you usually do when you are sad?",
+        "ttsText": "What do you usually do when you are sad?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cry",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jump up and down",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sing loudly",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat merasa sedih ('sad'), biasanya seseorang menangis.",
+      "explanation": "The correct answer is \"Cry\"."
+    },
+    {
+      "id": "eng-osi-kota-093",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which action shows that someone is hungry?",
+        "ttsText": "Which action shows that someone is hungry?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rubbing their tummy and looking at food",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Closing their eyes to sleep",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Drinking a glass of water",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Orang yang lapar ('hungry') mengusap perutnya dan melihat makanan.",
+      "explanation": "The correct answer is \"Rubbing their tummy and looking at food\"."
+    },
+    {
+      "id": "eng-osi-kota-094",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How do you feel when you want to drink water?",
+        "ttsText": "How do you feel when you want to drink water?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hungry",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Thirsty",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sleepy",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat ingin minum air, kita merasa haus ('thirsty').",
+      "explanation": "The correct answer is \"Thirsty\"."
+    },
+    {
+      "id": "eng-osi-kota-095",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which face shows an angry expression?",
+        "ttsText": "Which face shows an angry expression?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A big happy smile",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cross eyebrows and a frown",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Open mouth yawning",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Wajah marah ('angry') ditunjukkan dengan alis berkerut dan cemberut.",
+      "explanation": "The correct answer is \"Cross eyebrows and a frown\"."
+    },
+    {
+      "id": "eng-osi-kota-096",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which face shows the feeling of being sleepy?",
+        "ttsText": "Which face shows the feeling of being sleepy?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Yawning and rubbing eyes",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Crying tears",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Smiling widely",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Orang yang mengantuk ('sleepy') akan menguap dan mengucek mata.",
+      "explanation": "The correct answer is \"Yawning and rubbing eyes\"."
+    },
+    {
+      "id": "eng-osi-kota-097",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What face do you make when someone gives you a wonderful, unexpected surprise?",
+        "ttsText": "What face do you make when someone gives you a wonderful, unexpected surprise?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Angry face",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wide eyes and an open \"Wow!\" mouth",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sad face",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat mendapat kejutan menyenangkan, mata terbuka lebar dan mulut berkata 'Wow!'.",
+      "explanation": "The correct answer is \"Wide eyes and an open \"Wow!\" mouth\"."
+    },
+    {
+      "id": "eng-osi-kota-098",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How do you feel if you hear a sudden, loud noise in the dark?",
+        "ttsText": "How do you feel if you hear a sudden, loud noise in the dark?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Scared or Afraid",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Happy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bored",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mendengar suara keras tiba-tiba di tempat gelap membuat kita merasa takut ('scared or afraid').",
+      "explanation": "The correct answer is \"Scared or Afraid\"."
+    },
+    {
+      "id": "eng-osi-kota-099",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When a child falls down, scrapes their knee, and gets hurt, they feel:",
+        "ttsText": "When a child falls down, scrapes their knee, and gets hurt, they feel:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pain and sadness",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Excited",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Silly",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat terjatuh dan lutut terluka, anak merasa sakit dan sedih ('pain and sadness').",
+      "explanation": "The correct answer is \"Pain and sadness\"."
+    },
+    {
+      "id": "eng-osi-kota-100",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Kota"
+      },
+      "topics": [
+        "feelings",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "When you share toys and play beautifully with your best friend, you feel:",
+        "ttsText": "When you share toys and play beautifully with your best friend, you feel:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lonely",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Happy",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Angry",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Saat berbagi mainan dan bermain bersama sahabat, kita merasa senang ('happy').",
+      "explanation": "The correct answer is \"Happy\"."
+    }
+  ]
+}

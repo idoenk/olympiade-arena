@@ -1,0 +1,4842 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-osi-provinsi",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — OSI 3 Tingkat Provinsi",
+  "subtitle": "Omni Sains Indonesia (OSI) 3 Berhitung TK Tingkat Provinsi (Bilangan, Operasi Hitung, Hari & Pola)",
+  "questions": [
+    {
+      "id": "math-osi-prov-001",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tiga puluh satu ditulis …",
+        "ttsText": "Tiga puluh satu ditulis berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tiga puluhan (3) dan satu satuan (1) ditulis 31.",
+      "explanation": "Tiga puluh satu ditulis dengan angka 31."
+    },
+    {
+      "id": "math-osi-prov-002",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Empat puluh lima ditulis …",
+        "ttsText": "Empat puluh lima ditulis berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "54",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "45",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "55",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "44",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Empat puluhan (4) dan lima satuan (5) ditulis 45.",
+      "explanation": "Empat puluh lima ditulis dengan angka 45."
+    },
+    {
+      "id": "math-osi-prov-003",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "52 dibaca …",
+        "ttsText": "Bilangan lima puluh dua dibaca apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Lima puluh dua",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dua puluh lima",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lima puluh",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Dua puluh",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Angka 5 di depan berarti lima puluh, dan angka 2 di belakang berarti dua.",
+      "explanation": "52 dibaca lima puluh dua."
+    },
+    {
+      "id": "math-osi-prov-004",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "68 dibaca …",
+        "ttsText": "Bilangan enam puluh delapan dibaca apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Delapan puluh enam",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Enam puluh delapan",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Delapan puluh",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Enam puluh",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Angka 6 di depan berarti enam puluh, dan angka 8 di belakang berarti delapan.",
+      "explanation": "68 dibaca enam puluh delapan."
+    },
+    {
+      "id": "math-osi-prov-005",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah seluruhnya adalah …",
+        "ttsText": "Hitung jumlah seluruh tongkat permen pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q05.webp",
+          "alt": "27 tongkat permen bergaris merah putih"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "29",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 2 baris penuh berisi masing-masing 10 tongkat permen (20), ditambah 7 di baris bawah!",
+      "explanation": "10 + 10 + 7 = 27 tongkat permen."
+    },
+    {
+      "id": "math-osi-prov-006",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "5 + 4 + 5 = …",
+        "ttsText": "lima ditambah empat ditambah lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 5 + 4 = 9, lalu + 5!",
+      "explanation": "5 + 4 = 9, kemudian 9 + 5 = 14."
+    },
+    {
+      "id": "math-osi-prov-007",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah seluruhnya adalah …",
+        "ttsText": "Hitung jumlah seluruh permen lolipop pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q07.webp",
+          "alt": "28 permen lolipop warna-warni"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 2 baris penuh berisi masing-masing 10 lolipop (20), ditambah 8 di baris bawah!",
+      "explanation": "10 + 10 + 8 = 28 permen lolipop."
+    },
+    {
+      "id": "math-osi-prov-008",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "7 + 3 + 6 = …",
+        "ttsText": "tujuh ditambah tiga ditambah enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 7 + 3 = 10, lalu + 6!",
+      "explanation": "7 + 3 = 10, kemudian 10 + 6 = 16."
+    },
+    {
+      "id": "math-osi-prov-009",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "8 + 3 + 6 = …",
+        "ttsText": "delapan ditambah tiga ditambah enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "16",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 8 + 3 = 11, lalu + 6!",
+      "explanation": "8 + 3 = 11, kemudian 11 + 6 = 17."
+    },
+    {
+      "id": "math-osi-prov-010",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "place-value",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan yang terdiri dari 2 puluhan dan 3 satuan adalah …",
+        "ttsText": "Bilangan yang terdiri dari 2 puluhan dan 3 satuan adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "32",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "2 puluhan = 20, ditambah 3 satuan = 23.",
+      "explanation": "2 puluhan dan 3 satuan membentuk bilangan 23."
+    },
+    {
+      "id": "math-osi-prov-011",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "place-value",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan yang terdiri dari 7 puluhan dan 4 satuan adalah …",
+        "ttsText": "Bilangan yang terdiri dari 7 puluhan dan 4 satuan adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "77",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "44",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "47",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "74",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "7 puluhan = 70, ditambah 4 satuan = 74.",
+      "explanation": "7 puluhan dan 4 satuan membentuk bilangan 74."
+    },
+    {
+      "id": "math-osi-prov-012",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "7 + 9 + 7 = …",
+        "ttsText": "tujuh ditambah sembilan ditambah tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "21",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 7 + 9 = 16, lalu + 7!",
+      "explanation": "7 + 9 = 16, kemudian 16 + 7 = 23."
+    },
+    {
+      "id": "math-osi-prov-013",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah seluruhnya adalah …",
+        "ttsText": "Hitung jumlah seluruh kue koin pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q13.webp",
+          "alt": "33 kue koin kuning tersusun rapi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 5 kolom berisi 6 kue (30), ditambah 3 kue di baris paling bawah!",
+      "explanation": "30 + 3 = 33 kue koin."
+    },
+    {
+      "id": "math-osi-prov-014",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "17 + 8 = …",
+        "ttsText": "tujuh belas ditambah delapan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 17, lalu hitung maju 8 langkah!",
+      "explanation": "17 + 8 = 25."
+    },
+    {
+      "id": "math-osi-prov-015",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "15 + 8 = …",
+        "ttsText": "lima belas ditambah delapan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "26",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 15, lalu hitung maju 8 langkah!",
+      "explanation": "15 + 8 = 23."
+    },
+    {
+      "id": "math-osi-prov-016",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "16 + 8 = …",
+        "ttsText": "enam belas ditambah delapan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "23",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 16, lalu hitung maju 8 langkah!",
+      "explanation": "16 + 8 = 24."
+    },
+    {
+      "id": "math-osi-prov-017",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 2 setelah 18 adalah …",
+        "ttsText": "Bilangan dua langkah setelah delapan belas adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung maju 2 langkah dari 18 (18 + 2)!",
+      "explanation": "2 bilangan setelah 18 adalah 18 + 2 = 20."
+    },
+    {
+      "id": "math-osi-prov-018",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 3 setelah 23 adalah …",
+        "ttsText": "Bilangan tiga langkah setelah dua puluh tiga adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "27",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung maju 3 langkah dari 23 (23 + 3)!",
+      "explanation": "3 bilangan setelah 23 adalah 23 + 3 = 26."
+    },
+    {
+      "id": "math-osi-prov-019",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers",
+        "addition"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 4 setelah 31 adalah …",
+        "ttsText": "Bilangan empat langkah setelah tiga puluh satu adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "35",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung maju 4 langkah dari 31 (31 + 4)!",
+      "explanation": "4 bilangan setelah 31 adalah 31 + 4 = 35."
+    },
+    {
+      "id": "math-osi-prov-020",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 2 sebelum 30 adalah …",
+        "ttsText": "Bilangan dua langkah sebelum tiga puluh adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung mundur 2 langkah dari 30 (30 − 2)!",
+      "explanation": "2 bilangan sebelum 30 adalah 30 − 2 = 28."
+    },
+    {
+      "id": "math-osi-prov-021",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 3 sebelum 27 adalah …",
+        "ttsText": "Bilangan tiga langkah sebelum dua puluh tujuh adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "31",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung mundur 3 langkah dari 27 (27 − 3)!",
+      "explanation": "3 bilangan sebelum 27 adalah 27 − 3 = 24."
+    },
+    {
+      "id": "math-osi-prov-022",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 4 sebelum 32 adalah …",
+        "ttsText": "Bilangan empat langkah sebelum tiga puluh dua adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "35",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung mundur 4 langkah dari 32 (32 − 4)!",
+      "explanation": "4 bilangan sebelum 32 adalah 32 − 4 = 28."
+    },
+    {
+      "id": "math-osi-prov-023",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "17 − 9 = …",
+        "ttsText": "tujuh belas dikurangi sembilan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 17, lalu hitung mundur 9 langkah!",
+      "explanation": "17 − 9 = 8."
+    },
+    {
+      "id": "math-osi-prov-024",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "21 − 3 = …",
+        "ttsText": "dua puluh satu dikurangi tiga sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 21, lalu hitung mundur 3 langkah!",
+      "explanation": "21 − 3 = 18."
+    },
+    {
+      "id": "math-osi-prov-025",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "23 − 7 = …",
+        "ttsText": "dua puluh tiga dikurangi tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 23, lalu hitung mundur 7 langkah!",
+      "explanation": "23 − 7 = 16."
+    },
+    {
+      "id": "math-osi-prov-026",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "32 − 8 = …",
+        "ttsText": "tiga puluh dua dikurangi delapan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 32, lalu hitung mundur 8 langkah!",
+      "explanation": "32 − 8 = 24."
+    },
+    {
+      "id": "math-osi-prov-027",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "24 + 9 = …",
+        "ttsText": "dua puluh empat ditambah sembilan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "35",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "36",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 24, lalu hitung maju 9 langkah!",
+      "explanation": "24 + 9 = 33."
+    },
+    {
+      "id": "math-osi-prov-028",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "27 + 4 = …",
+        "ttsText": "dua puluh tujuh ditambah empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "31",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 27, lalu hitung maju 4 langkah!",
+      "explanation": "27 + 4 = 31."
+    },
+    {
+      "id": "math-osi-prov-029",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "36 + 5 = …",
+        "ttsText": "tiga puluh enam ditambah lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "43",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "41",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari 36, lalu hitung maju 5 langkah!",
+      "explanation": "36 + 5 = 41."
+    },
+    {
+      "id": "math-osi-prov-030",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah seluruhnya adalah …",
+        "ttsText": "Hitung jumlah seluruh kue mangkuk pada gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q30.webp",
+          "alt": "35 kue mangkuk cokelat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "37",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "35",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 3 baris penuh berisi masing-masing 10 kue (30), ditambah 5 kue di baris bawah!",
+      "explanation": "10 + 10 + 10 + 5 = 35 kue mangkuk."
+    },
+    {
+      "id": "math-osi-prov-031",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 5 = 21",
+        "ttsText": "Kotak ditambah lima sama dengan dua puluh satu. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> + 5 = 21</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 21 − 5!",
+      "explanation": "16 + 5 = 21, sehingga nilai kotak adalah 21 − 5 = 16."
+    },
+    {
+      "id": "math-osi-prov-032",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 4 = 20",
+        "ttsText": "Kotak ditambah empat sama dengan dua puluh. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> + 4 = 20</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 20 − 4!",
+      "explanation": "16 + 4 = 20, sehingga nilai kotak adalah 20 − 4 = 16."
+    },
+    {
+      "id": "math-osi-prov-033",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 6 = 30",
+        "ttsText": "Kotak ditambah enam sama dengan tiga puluh. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> + 6 = 30</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "35",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 30 − 6!",
+      "explanation": "24 + 6 = 30, sehingga nilai kotak adalah 30 − 6 = 24."
+    },
+    {
+      "id": "math-osi-prov-034",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 5 = 22",
+        "ttsText": "Kotak ditambah lima sama dengan dua puluh dua. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> + 5 = 22</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "23",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 22 − 5!",
+      "explanation": "17 + 5 = 22, sehingga nilai kotak adalah 22 − 5 = 17."
+    },
+    {
+      "id": "math-osi-prov-035",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "11 + 4 + 5 = …",
+        "ttsText": "sebelas ditambah empat ditambah lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 11 + 4 = 15, lalu + 5!",
+      "explanation": "11 + 4 = 15, kemudian 15 + 5 = 20."
+    },
+    {
+      "id": "math-osi-prov-036",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 + 4 + 6 = …",
+        "ttsText": "dua belas ditambah empat ditambah enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 12 + 4 = 16, lalu + 6!",
+      "explanation": "12 + 4 = 16, kemudian 16 + 6 = 22."
+    },
+    {
+      "id": "math-osi-prov-037",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "13 + 7 + 4 = …",
+        "ttsText": "tiga belas ditambah tujuh ditambah empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "24",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 13 + 7 = 20, lalu + 4!",
+      "explanation": "13 + 7 = 20, kemudian 20 + 4 = 24."
+    },
+    {
+      "id": "math-osi-prov-038",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 + 6 + 7 = …",
+        "ttsText": "empat belas ditambah enam ditambah tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 14 + 6 = 20, lalu + 7!",
+      "explanation": "14 + 6 = 20, kemudian 20 + 7 = 27."
+    },
+    {
+      "id": "math-osi-prov-039",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 − 4 − 3 = …",
+        "ttsText": "dua belas dikurangi empat dikurangi tiga sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 12 − 4 = 8, lalu − 3!",
+      "explanation": "12 − 4 = 8, kemudian 8 − 3 = 5."
+    },
+    {
+      "id": "math-osi-prov-040",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "13 − 5 − 2 = …",
+        "ttsText": "tiga belas dikurangi lima dikurangi dua sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 13 − 5 = 8, lalu − 2!",
+      "explanation": "13 − 5 = 8, kemudian 8 − 2 = 6."
+    },
+    {
+      "id": "math-osi-prov-041",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 − 6 − 4 = …",
+        "ttsText": "empat belas dikurangi enam dikurangi empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 14 − 6 = 8, lalu − 4!",
+      "explanation": "14 − 6 = 8, kemudian 8 − 4 = 4."
+    },
+    {
+      "id": "math-osi-prov-042",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "15 − 7 − 6 = …",
+        "ttsText": "lima belas dikurangi tujuh dikurangi enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 15 − 7 = 8, lalu − 6!",
+      "explanation": "15 − 7 = 8, kemudian 8 − 6 = 2."
+    },
+    {
+      "id": "math-osi-prov-043",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "16 − 9 − 4 = …",
+        "ttsText": "enam belas dikurangi sembilan dikurangi empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 16 − 9 = 7, lalu − 4!",
+      "explanation": "16 − 9 = 7, kemudian 7 − 4 = 3."
+    },
+    {
+      "id": "math-osi-prov-044",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Banyak hari dalam seminggu adalah …",
+        "ttsText": "Banyak hari dalam seminggu adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari Senin sampai Minggu!",
+      "explanation": "Dalam satu minggu terdapat 7 hari (Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu)."
+    },
+    {
+      "id": "math-osi-prov-045",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setelah hari Minggu adalah hari …",
+        "ttsText": "Setelah hari Minggu adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Selasa",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Senin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Setelah hari Minggu adalah hari Senin."
+    },
+    {
+      "id": "math-osi-prov-046",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setelah hari Selasa adalah hari …",
+        "ttsText": "Setelah hari Selasa adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Setelah hari Selasa adalah hari Rabu."
+    },
+    {
+      "id": "math-osi-prov-047",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setelah hari Jumat adalah hari …",
+        "ttsText": "Setelah hari Jumat adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Senin",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kamis",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Setelah hari Jumat adalah hari Sabtu."
+    },
+    {
+      "id": "math-osi-prov-048",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setelah hari Rabu adalah hari …",
+        "ttsText": "Setelah hari Rabu adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Selasa",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Setelah hari Rabu adalah hari Kamis."
+    },
+    {
+      "id": "math-osi-prov-049",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 + 3 − 5 = …",
+        "ttsText": "dua belas ditambah tiga dikurangi lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 12 + 3 = 15, lalu − 5!",
+      "explanation": "12 + 3 = 15, kemudian 15 − 5 = 10."
+    },
+    {
+      "id": "math-osi-prov-050",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12 − 4 + 5 = …",
+        "ttsText": "dua belas dikurangi empat ditambah lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 12 − 4 = 8, lalu + 5!",
+      "explanation": "12 − 4 = 8, kemudian 8 + 5 = 13."
+    },
+    {
+      "id": "math-osi-prov-051",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "11 + 6 − 9 = …",
+        "ttsText": "sebelas ditambah enam dikurangi sembilan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 11 + 6 = 17, lalu − 9!",
+      "explanation": "11 + 6 = 17, kemudian 17 − 9 = 8."
+    },
+    {
+      "id": "math-osi-prov-052",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 + 4 − 9 = …",
+        "ttsText": "empat belas ditambah empat dikurangi sembilan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 14 + 4 = 18, lalu − 9!",
+      "explanation": "14 + 4 = 18, kemudian 18 − 9 = 9."
+    },
+    {
+      "id": "math-osi-prov-053",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "15 + 8 − 5 = …",
+        "ttsText": "lima belas ditambah delapan dikurangi lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "19",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 15 + 8 = 23, lalu − 5!",
+      "explanation": "15 + 8 = 23, kemudian 23 − 5 = 18."
+    },
+    {
+      "id": "math-osi-prov-054",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "16 + 5 − 7 = …",
+        "ttsText": "enam belas ditambah lima dikurangi tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 16 + 5 = 21, lalu − 7!",
+      "explanation": "16 + 5 = 21, kemudian 21 − 7 = 14."
+    },
+    {
+      "id": "math-osi-prov-055",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 − 6 + 5 = …",
+        "ttsText": "empat belas dikurangi enam ditambah lima sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 14 − 6 = 8, lalu + 5!",
+      "explanation": "14 − 6 = 8, kemudian 8 + 5 = 13."
+    },
+    {
+      "id": "math-osi-prov-056",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "15 − 8 + 7 = …",
+        "ttsText": "lima belas dikurangi delapan ditambah tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 15 − 8 = 7, lalu + 7!",
+      "explanation": "15 − 8 = 7, kemudian 7 + 7 = 14."
+    },
+    {
+      "id": "math-osi-prov-057",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "17 − 9 + 4 = …",
+        "ttsText": "tujuh belas dikurangi sembilan ditambah empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 17 − 9 = 8, lalu + 4!",
+      "explanation": "17 − 9 = 8, kemudian 8 + 4 = 12."
+    },
+    {
+      "id": "math-osi-prov-058",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "18 − 9 + 3 = …",
+        "ttsText": "delapan belas dikurangi sembilan ditambah tiga sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri dulu: 18 − 9 = 9, lalu + 3!",
+      "explanation": "18 − 9 = 9, kemudian 9 + 3 = 12."
+    },
+    {
+      "id": "math-osi-prov-059",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebelum hari Senin adalah hari …",
+        "ttsText": "Sebelum hari Senin adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Selasa",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Minggu",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Sebelum hari Senin adalah hari Minggu."
+    },
+    {
+      "id": "math-osi-prov-060",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebelum hari Selasa adalah hari …",
+        "ttsText": "Sebelum hari Selasa adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Senin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kamis",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Sebelum hari Selasa adalah hari Senin."
+    },
+    {
+      "id": "math-osi-prov-061",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebelum hari Jumat adalah hari …",
+        "ttsText": "Sebelum hari Jumat adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Minggu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kamis",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Sebelum hari Jumat adalah hari Kamis."
+    },
+    {
+      "id": "math-osi-prov-062",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebelum hari Kamis adalah hari …",
+        "ttsText": "Sebelum hari Kamis adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Selasa",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Sabtu",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat urutan hari: Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu!",
+      "explanation": "Sebelum hari Kamis adalah hari Rabu."
+    },
+    {
+      "id": "math-osi-prov-063",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ − 8 = 26",
+        "ttsText": "Kotak dikurangi delapan sama dengan dua puluh enam. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> − 8 = 26</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "35",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 26 + 8!",
+      "explanation": "34 − 8 = 26, sehingga nilai kotak adalah 26 + 8 = 34."
+    },
+    {
+      "id": "math-osi-prov-064",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ − 7 = 26",
+        "ttsText": "Kotak dikurangi tujuh sama dengan dua puluh enam. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> − 7 = 26</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "34",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "33",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 26 + 7!",
+      "explanation": "33 − 7 = 26, sehingga nilai kotak adalah 26 + 7 = 33."
+    },
+    {
+      "id": "math-osi-prov-065",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ − 6 = 30",
+        "ttsText": "Kotak dikurangi enam sama dengan tiga puluh. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> − 6 = 30</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "36",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "35",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "23",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 30 + 6!",
+      "explanation": "36 − 6 = 30, sehingga nilai kotak adalah 30 + 6 = 36."
+    },
+    {
+      "id": "math-osi-prov-066",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ − 9 = 30",
+        "ttsText": "Kotak dikurangi sembilan sama dengan tiga puluh. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> − 9 = 30</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "39",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "22",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari nilai kotak, hitung 30 + 9!",
+      "explanation": "39 − 9 = 30, sehingga nilai kotak adalah 30 + 9 = 39."
+    },
+    {
+      "id": "math-osi-prov-067",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "21, 23, 25, A, 29\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan dua puluh satu, dua puluh tiga, dua puluh lima, A, dua puluh sembilan. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan bertambah 2!",
+      "explanation": "Pola bertambah 2 setiap langkah, sehingga nilai A adalah 27."
+    },
+    {
+      "id": "math-osi-prov-068",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "26, 28, A, 32, 34\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan dua puluh enam, dua puluh delapan, A, tiga puluh dua, tiga puluh empat. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan bertambah 2!",
+      "explanation": "Pola bertambah 2 setiap langkah, sehingga nilai A adalah 30."
+    },
+    {
+      "id": "math-osi-prov-069",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "7, 10, 13, A, 19\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan tujuh, sepuluh, tiga belas, A, sembilan belas. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan bertambah 3!",
+      "explanation": "Pola bertambah 3 setiap langkah, sehingga nilai A adalah 16."
+    },
+    {
+      "id": "math-osi-prov-070",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "20, 23, 26, 29, A, 35\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan dua puluh, dua puluh tiga, dua puluh enam, dua puluh sembilan, A, tiga puluh lima. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "34",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan bertambah 3!",
+      "explanation": "Pola bertambah 3 setiap langkah, sehingga nilai A adalah 32."
+    },
+    {
+      "id": "math-osi-prov-071",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung banyak gambar ayam pada kotak!",
+        "ttsText": "Hitung ada berapa banyak gambar kepala ayam di dalam kotak!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q71.webp",
+          "alt": "Kotak berisi gambar kepala sapi, kelinci, babi, kuda, dan ayam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung kepala ayam putih berjengger merah satu per satu dari atas ke bawah!",
+      "explanation": "Terdapat 6 gambar kepala ayam di dalam kotak."
+    },
+    {
+      "id": "math-osi-prov-072",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan berikut yang terbesar adalah …",
+        "ttsText": "Manakah bilangan berikut yang paling besar?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "39",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "45",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "51",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan angka puluhannya terlebih dahulu untuk mencari yang paling besar!",
+      "explanation": "Di antara 39, 45, 28, 51, bilangan terbesar adalah 51."
+    },
+    {
+      "id": "math-osi-prov-073",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan berikut yang terbesar adalah …",
+        "ttsText": "Manakah bilangan berikut yang paling besar?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "49",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "50",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "38",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan angka puluhannya terlebih dahulu untuk mencari yang paling besar!",
+      "explanation": "Di antara 42, 49, 50, 38, bilangan terbesar adalah 50."
+    },
+    {
+      "id": "math-osi-prov-074",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan berikut yang terkecil adalah …",
+        "ttsText": "Manakah bilangan berikut yang paling kecil?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "65",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "51",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "39",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan angka puluhannya terlebih dahulu untuk mencari yang paling kecil!",
+      "explanation": "Di antara 42, 65, 51, 39, bilangan terkecil adalah 39."
+    },
+    {
+      "id": "math-osi-prov-075",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan berikut yang terkecil adalah …",
+        "ttsText": "Manakah bilangan berikut yang paling kecil?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "71",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "62",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "59",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "80",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan angka puluhannya terlebih dahulu untuk mencari yang paling kecil!",
+      "explanation": "Di antara 71, 62, 59, 80, bilangan terkecil adalah 59."
+    },
+    {
+      "id": "math-osi-prov-076",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 □ 9 = 23",
+        "ttsText": "Tanda operasi apa yang tepat untuk empat belas dan sembilan agar hasilnya dua puluh tiga?",
+        "media": null,
+        "html": "<span class=\"math-eq\">14 <span class=\"math-box\"></span> 9 = 23</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "−",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "+",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "×",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "÷",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hasilnya (23) lebih besar dari 14, jadi gunakan penjumlahan (+)!",
+      "explanation": "14 + 9 = 23, sehingga tanda yang tepat adalah +."
+    },
+    {
+      "id": "math-osi-prov-077",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "20 □ 5 = 15",
+        "ttsText": "Tanda operasi apa yang tepat untuk dua puluh dan lima agar hasilnya lima belas?",
+        "media": null,
+        "html": "<span class=\"math-eq\">20 <span class=\"math-box\"></span> 5 = 15</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "÷",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "×",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "−",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "+",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hasilnya (15) lebih kecil dari 20, jadi gunakan pengurangan (−)!",
+      "explanation": "20 − 5 = 15, sehingga tanda yang tepat adalah −."
+    },
+    {
+      "id": "math-osi-prov-078",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "29 □ 6 = 23",
+        "ttsText": "Tanda operasi apa yang tepat untuk dua puluh sembilan dan enam agar hasilnya dua puluh tiga?",
+        "media": null,
+        "html": "<span class=\"math-eq\">29 <span class=\"math-box\"></span> 6 = 23</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "×",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "÷",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "+",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "−",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hasilnya (23) lebih kecil dari 29, jadi gunakan pengurangan (−)!",
+      "explanation": "29 − 6 = 23, sehingga tanda yang tepat adalah −."
+    },
+    {
+      "id": "math-osi-prov-079",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "24 □ 8 = 32",
+        "ttsText": "Tanda operasi apa yang tepat untuk dua puluh empat dan delapan agar hasilnya tiga puluh dua?",
+        "media": null,
+        "html": "<span class=\"math-eq\">24 <span class=\"math-box\"></span> 8 = 32</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "÷",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "×",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "+",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "−",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hasilnya (32) lebih besar dari 24, jadi gunakan penjumlahan (+)!",
+      "explanation": "24 + 8 = 32, sehingga tanda yang tepat adalah +."
+    },
+    {
+      "id": "math-osi-prov-080",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lambang bilangan lima puluh tujuh adalah …",
+        "ttsText": "Lambang bilangan lima puluh tujuh adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "55",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "57",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "77",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "75",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lima puluhan (5) dan tujuh satuan (7) ditulis 57.",
+      "explanation": "Lima puluh tujuh ditulis dengan angka 57."
+    },
+    {
+      "id": "math-osi-prov-081",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "12, 10, A, 6, 4\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan dua belas, sepuluh, A, enam, empat. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan berkurang 2!",
+      "explanation": "Pola berkurang 2 setiap langkah, sehingga nilai A adalah 8."
+    },
+    {
+      "id": "math-osi-prov-082",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "17, 15, 13, A, 9\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan tujuh belas, lima belas, tiga belas, A, sembilan. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan berkurang 2!",
+      "explanation": "Pola berkurang 2 setiap langkah, sehingga nilai A adalah 11."
+    },
+    {
+      "id": "math-osi-prov-083",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "25, 22, A, 16, 13\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan dua puluh lima, dua puluh dua, A, enam belas, tiga belas. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan berkurang 3!",
+      "explanation": "Pola berkurang 3 setiap langkah, sehingga nilai A adalah 19."
+    },
+    {
+      "id": "math-osi-prov-084",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "32, 29, 26, A, 20\nNilai A adalah …",
+        "ttsText": "Perhatikan pola bilangan tiga puluh dua, dua puluh sembilan, dua puluh enam, A, dua puluh. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "23",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "21",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap langkah bilangan berkurang 3!",
+      "explanation": "Pola berkurang 3 setiap langkah, sehingga nilai A adalah 23."
+    },
+    {
+      "id": "math-osi-prov-085",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "4 + 4 + □ = 11",
+        "ttsText": "empat ditambah empat ditambah kotak sama dengan sebelas. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\">4 + 4 + <span class=\"math-box\"></span> = 11</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan 4 + 4 = 8 dulu, lalu hitung 11 − 8!",
+      "explanation": "4 + 4 = 8, sehingga nilai kotak adalah 11 − 8 = 3."
+    },
+    {
+      "id": "math-osi-prov-086",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "7 + 4 + □ = 16",
+        "ttsText": "tujuh ditambah empat ditambah kotak sama dengan enam belas. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\">7 + 4 + <span class=\"math-box\"></span> = 16</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "27",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan 7 + 4 = 11 dulu, lalu hitung 16 − 11!",
+      "explanation": "7 + 4 = 11, sehingga nilai kotak adalah 16 − 11 = 5."
+    },
+    {
+      "id": "math-osi-prov-087",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "8 + 5 + □ = 20",
+        "ttsText": "delapan ditambah lima ditambah kotak sama dengan dua puluh. Berapakah nilai kotak?",
+        "media": null,
+        "html": "<span class=\"math-eq\">8 + 5 + <span class=\"math-box\"></span> = 20</span>"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan 8 + 5 = 13 dulu, lalu hitung 20 − 13!",
+      "explanation": "8 + 5 = 13, sehingga nilai kotak adalah 20 − 13 = 7."
+    },
+    {
+      "id": "math-osi-prov-088",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "20 − 5 − A = 8",
+        "ttsText": "dua puluh dikurangi lima dikurangi A sama dengan delapan. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "33",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 20 − 5 = 15 dulu, lalu kurangi dengan 8!",
+      "explanation": "20 − 5 = 15, sehingga 15 − A = 8 dan nilai A = 15 − 8 = 7."
+    },
+    {
+      "id": "math-osi-prov-089",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "20 − 6 − A = 10",
+        "ttsText": "dua puluh dikurangi enam dikurangi A sama dengan sepuluh. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "36",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 20 − 6 = 14 dulu, lalu kurangi dengan 10!",
+      "explanation": "20 − 6 = 14, sehingga 14 − A = 10 dan nilai A = 14 − 10 = 4."
+    },
+    {
+      "id": "math-osi-prov-090",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "21 − 9 − A = 4",
+        "ttsText": "dua puluh satu dikurangi sembilan dikurangi A sama dengan empat. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "16",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 21 − 9 = 12 dulu, lalu kurangi dengan 4!",
+      "explanation": "21 − 9 = 12, sehingga 12 − A = 4 dan nilai A = 12 − 4 = 8."
+    },
+    {
+      "id": "math-osi-prov-091",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "22 − 8 − A = 5",
+        "ttsText": "dua puluh dua dikurangi delapan dikurangi A sama dengan lima. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "35",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 22 − 8 = 14 dulu, lalu kurangi dengan 5!",
+      "explanation": "22 − 8 = 14, sehingga 14 − A = 5 dan nilai A = 14 − 5 = 9."
+    },
+    {
+      "id": "math-osi-prov-092",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "23 − 8 − A = 10",
+        "ttsText": "dua puluh tiga dikurangi delapan dikurangi A sama dengan sepuluh. Berapakah nilai A?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "41",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 23 − 8 = 15 dulu, lalu kurangi dengan 10!",
+      "explanation": "23 − 8 = 15, sehingga 15 − A = 10 dan nilai A = 15 − 10 = 5."
+    },
+    {
+      "id": "math-osi-prov-093",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini adalah hari Kamis. Besok adalah hari …",
+        "ttsText": "Hari ini adalah hari Kamis. Besok adalah hari apa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rabu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Selasa",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jumat",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan hari: Rabu, Kamis, Jumat!",
+      "explanation": "Setelah hari Kamis adalah hari Jumat."
+    },
+    {
+      "id": "math-osi-prov-094",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung banyak gambar es krim biru-kuning-merah pada kotak!",
+        "ttsText": "Hitung ada berapa banyak gambar es krim warna biru, kuning, dan merah di dalam kotak!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q94.webp",
+          "alt": "Kotak berisi berbagai gambar es krim dan es loli"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari es loli tiga warna (biru di atas, kuning di tengah, merah di bawah), baik yang besar maupun yang kecil!",
+      "explanation": "Terdapat 7 gambar es loli biru-kuning-merah di dalam kotak."
+    },
+    {
+      "id": "math-osi-prov-095",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lanjutkan pola bangun datar berikut!",
+        "ttsText": "Amati urutan bangun datar pada gambar, lalu pilih bangun datar berikutnya!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-prov-q95.webp",
+          "alt": "Pola bangun datar: persegi panjang tinggi, persegi panjang tinggi, persegi kecil, segitiga siku-siku, lingkaran, persegi panjang tinggi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/osi-math-prov-q95-a.webp",
+            "alt": "Persegi kecil"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/osi-math-prov-q95-b.webp",
+            "alt": "Persegi panjang tinggi"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/osi-math-prov-q95-c.webp",
+            "alt": "Segitiga siku-siku"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/osi-math-prov-q95-d.webp",
+            "alt": "Lingkaran"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Polanya berulang setiap 5 bangun: persegi panjang tinggi, persegi panjang tinggi, persegi kecil, segitiga, lingkaran!",
+      "explanation": "Setelah persegi panjang tinggi pertama pada siklus kedua, bangun berikutnya adalah persegi panjang tinggi kedua (pilihan B)."
+    },
+    {
+      "id": "math-osi-prov-096",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Penjumlahan yang hasilnya 13 adalah …",
+        "ttsText": "Penjumlahan manakah yang hasilnya tiga belas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7 + 8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6 + 7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5 + 6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9 + 5",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung setiap pilihan penjumlahan satu per satu untuk mencari yang hasilnya 13!",
+      "explanation": "6 + 7 = 13."
+    },
+    {
+      "id": "math-osi-prov-097",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Penjumlahan yang hasilnya 15 adalah …",
+        "ttsText": "Penjumlahan manakah yang hasilnya lima belas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8 + 8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10 + 4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9 + 6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6 + 8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung setiap pilihan penjumlahan satu per satu untuk mencari yang hasilnya 15!",
+      "explanation": "9 + 6 = 15."
+    },
+    {
+      "id": "math-osi-prov-098",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pengurangan yang hasilnya 11 adalah …",
+        "ttsText": "Pengurangan manakah yang hasilnya sebelas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18 − 11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20 − 8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6 − 5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17 − 6",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung setiap pilihan pengurangan satu per satu untuk mencari yang hasilnya 11!",
+      "explanation": "17 − 6 = 11."
+    },
+    {
+      "id": "math-osi-prov-099",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pengurangan yang hasilnya 9 adalah …",
+        "ttsText": "Pengurangan manakah yang hasilnya sembilan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 − 11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20 − 9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5 − 4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17 − 7",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung setiap pilihan pengurangan satu per satu untuk mencari yang hasilnya 9!",
+      "explanation": "20 − 11 = 9."
+    },
+    {
+      "id": "math-osi-prov-100",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Berhitung TK Tingkat Provinsi"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan berikut yang lebih besar dari 38 adalah …",
+        "ttsText": "Bilangan berikut yang lebih besar dari tiga puluh delapan adalah berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "32",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "29",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari bilangan yang nilainya di atas 38!",
+      "explanation": "40 lebih besar daripada 38, sedangkan 32, 30, dan 29 lebih kecil dari 38."
+    }
+  ]
+}

@@ -25,6 +25,8 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | Math | `public/data/math/tk-corexis.json` | TK (Penyisihan 2026) | COREXIS | 20 | 15 WebP |
 | Math | `public/data/math/tk-jso-final.json` | TK (Final Provinsi) | JSO | 25 | 0 WebP |
 | Math | `public/data/math/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 40 | 19 WebP |
+| Math | `public/data/math/tk-osi-final.json` | TK (Grand Final 2025) | OSI | 30 | 2 WebP |
+| Math | `public/data/math/tk-osi-provinsi.json` | TK (Tingkat Provinsi) | OSI | 100 | 11 WebP |
 | Math | `public/data/math/tk-seamo.json` | TK (Paper K 2023–2025) | SEAMO | 44 | 63 WebP |
 | Math | `public/data/math/tk-wmi-final.json` | TK (Final 2024–2025) | WMI | 37 | 101 WebP |
 | Math | `public/data/math/tk-wmi-prelim.json` | TK (Prelim 2024–2025) | WMI | 50 | 177 WebP |
@@ -32,6 +34,7 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | Math | `public/data/math/sd-1.json` | SD Kelas 1 | CEO | 28 | 5 WebP |
 | Math | `public/data/math/sd-1-wmi-prelim.json` | SD Kelas 1 (Prelim 2025) | WMI | 15 | 18 WebP |
 | Math | `public/data/math/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Mock Test) | KOALA | 50 | 18 WebP |
+| Math | `public/data/math/sd-1-2-osi.json` | SD Kelas 1–2 (Final Provinsi) | OSI | 34 | 11 WebP |
 | Math | `public/data/math/sd-1-2-seamo.json` | SD Kelas 1–2 (Paper A 2023–2025) | SEAMO | 75 | 83 WebP |
 | Math | `public/data/math/sd-1-2-ycm.json` | SD Kelas 1–2 (Penyisihan) | YCM | 70 | 42 WebP |
 | Science | `public/data/science/tk.json` | TK | YCM | 30 | 31 WebP |
@@ -46,9 +49,11 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | English | `public/data/english/tk-corexis.json` | TK (Penyisihan 2026) | COREXIS | 30 | 27 WebP |
 | English | `public/data/english/tk-jso-final.json` | TK (Final Provinsi) | JSO | 25 | 18 WebP |
 | English | `public/data/english/tk-kmsi-final.json` | TK (Grand Final) | KMSI | 30 | 46 WebP |
+| English | `public/data/english/tk-osi-kota.json` | TK (Tingkat Kota) | OSI | 100 | 12 WebP |
+| English | `public/data/english/tk-osi-provinsi.json` | TK (Tingkat Provinsi) | OSI | 100 | 56 WebP |
 | English | `public/data/english/sd-1.json` | SD Kelas 1 | CEO | 37 | 10 WebP |
 | English | `public/data/english/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Trial) | KOALA | 50 | 18 WebP |
-| **Total** | **28 shards** | — | — | **1125** | **1141 WebP** |
+| **Total** | **33 shards** | — | — | **1489** | **1233 WebP** |
 
 ## Project Structure
 

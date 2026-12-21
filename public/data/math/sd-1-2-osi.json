@@ -1,0 +1,942 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-2-osi",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "sd-1-2",
+  "level": 3,
+  "title": "SD Kelas 1–2 — OSI Final Provinsi",
+  "subtitle": "Paket Latihan 01 Final Provinsi OSI Matematika Kelas 1–2 SD/MI (Bilangan, Geometri, Waktu & Logika)",
+  "questions": [
+    {
+      "id": "math-osi-sd12-001",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["place-value", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan 4.082 memiliki angka 8 pada tempat puluhan. Jika angka 8 dan 2 ditukar, bilangan baru adalah …",
+        "ttsText": "Bilangan empat ribu delapan puluh dua memiliki angka delapan pada tempat puluhan. Jika angka delapan dan dua ditukar, bilangan barunya adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "4.028", "media": null },
+        { "id": "B", "text": "4.208", "media": null },
+        { "id": "C", "text": "4.802", "media": null },
+        { "id": "D", "text": "4.280", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Angka 8 ada di puluhan dan angka 2 ada di satuan. Tukar posisi kedua angka terakhirnya saja!",
+      "explanation": "Pada 4.082, angka 8 (puluhan) dan 2 (satuan) ditukar posisinya sehingga menjadi 4.028."
+    },
+    {
+      "id": "math-osi-sd12-002",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["addition", "subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hasil dari 684 + 297 − 185 adalah …",
+        "ttsText": "Berapakah hasil dari enam ratus delapan puluh empat ditambah dua ratus sembilan puluh tujuh dikurangi seratus delapan puluh lima?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "786", "media": null },
+        { "id": "B", "text": "806", "media": null },
+        { "id": "C", "text": "796", "media": null },
+        { "id": "D", "text": "896", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 684 + 297 terlebih dahulu (981), lalu kurangi 185!",
+      "explanation": "684 + 297 = 981, kemudian 981 − 185 = 796."
+    },
+    {
+      "id": "math-osi-sd12-003",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["multiplication", "subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan mesin bilangan berikut. Bilangan yang keluar adalah …",
+        "ttsText": "Perhatikan mesin bilangan pada gambar: delapan belas dikali empat lalu dikurangi sembilan. Bilangan yang keluar adalah berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q03.webp",
+          "alt": "Mesin bilangan: 18 lalu dikali 4 lalu dikurangi 9 menghasilkan tanda tanya"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "54", "media": null },
+        { "id": "B", "text": "63", "media": null },
+        { "id": "C", "text": "66", "media": null },
+        { "id": "D", "text": "72", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Kalikan 18 × 4 terlebih dahulu, lalu hasilnya dikurangi 9!",
+      "explanation": "18 × 4 = 72, lalu 72 − 9 = 63."
+    },
+    {
+      "id": "math-osi-sd12-004",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["place-value", "numbers", "logic"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dari angka 0, 4, 6, dan 9, buat bilangan empat angka terkecil tanpa mengulang angka. Bilangan itu adalah …",
+        "ttsText": "Dari angka nol, empat, enam, dan sembilan, buatlah bilangan empat angka terkecil tanpa mengulang angka. Bilangan itu adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "0.469", "media": null },
+        { "id": "B", "text": "4.609", "media": null },
+        { "id": "C", "text": "4.096", "media": null },
+        { "id": "D", "text": "4.069", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Angka ribuan tidak boleh 0, jadi pilih angka terkecil selain 0 untuk ribuan (4), lalu letakkan 0 di ratusan!",
+      "explanation": "Bilangan 4 angka tidak boleh diawali 0, sehingga ribuan = 4, ratusan = 0, puluhan = 6, satuan = 9, yaitu 4.069."
+    },
+    {
+      "id": "math-osi-sd12-005",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["multiplication", "subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 7 kotak. Setiap kotak berisi 24 kartu. Sebanyak 19 kartu dipakai. Berapa kartu yang tersisa?",
+        "ttsText": "Ada tujuh kotak, setiap kotak berisi dua puluh empat kartu. Sebanyak sembilan belas kartu dipakai. Berapa kartu yang tersisa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "149", "media": null },
+        { "id": "B", "text": "159", "media": null },
+        { "id": "C", "text": "168", "media": null },
+        { "id": "D", "text": "139", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung total kartu mula-mula dengan 7 × 24, lalu kurangi 19!",
+      "explanation": "Total kartu = 7 × 24 = 168 kartu. Sisa kartu = 168 − 19 = 149 kartu."
+    },
+    {
+      "id": "math-osi-sd12-006",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["place-value", "counting"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada gambar, satu batang panjang bernilai 10 dan satu kotak kecil bernilai 1. Berapa jumlah nilainya?",
+        "ttsText": "Pada gambar, satu batang panjang bernilai sepuluh dan satu kotak kecil bernilai satu. Berapa jumlah nilainya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q06.webp",
+          "alt": "5 batang puluhan dan 6 kotak satuan"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "46", "media": null },
+        { "id": "B", "text": "64", "media": null },
+        { "id": "C", "text": "56", "media": null },
+        { "id": "D", "text": "65", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung banyak batang puluhan di kiri dan kotak satuan di kanan!",
+      "explanation": "Ada 5 batang puluhan (5 × 10 = 50) dan 6 kotak satuan (6 × 1 = 6), sehingga jumlahnya 50 + 6 = 56."
+    },
+    {
+      "id": "math-osi-sd12-007",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["algebra", "subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan yang tepat untuk mengisi kotak pada 840 − □ = 375 adalah …",
+        "html": "Bilangan yang tepat untuk mengisi kotak pada <span class=\"math-eq\">840 − <span class=\"math-box\"></span> = 375</span> adalah …",
+        "ttsText": "Bilangan yang tepat untuk mengisi kotak pada delapan ratus empat puluh dikurangi kotak sama dengan tiga ratus tujuh puluh lima adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "455", "media": null },
+        { "id": "B", "text": "465", "media": null },
+        { "id": "C", "text": "475", "media": null },
+        { "id": "D", "text": "1.215", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Untuk mencari pengurang, hitung 840 − 375!",
+      "explanation": "840 − 375 = 465, sehingga 840 − 465 = 375."
+    },
+    {
+      "id": "math-osi-sd12-008",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["division", "addition", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Nisa mempunyai 96 stiker. Ia membagikannya sama banyak kepada 8 teman. Setiap teman kemudian mendapat tambahan 3 stiker dari guru. Berapa stiker yang diterima setiap teman?",
+        "ttsText": "Nisa mempunyai sembilan puluh enam stiker dan membagikannya sama banyak kepada delapan teman. Setiap teman lalu mendapat tambahan tiga stiker dari guru. Berapa stiker yang diterima setiap teman?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "12", "media": null },
+        { "id": "B", "text": "14", "media": null },
+        { "id": "C", "text": "18", "media": null },
+        { "id": "D", "text": "15", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bagi 96 dengan 8 terlebih dahulu, lalu tambahkan 3!",
+      "explanation": "Dari Nisa: 96 ÷ 8 = 12 stiker. Ditambah 3 stiker dari guru menjadi 12 + 3 = 15 stiker."
+    },
+    {
+      "id": "math-osi-sd12-009",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["time", "addition"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan jam pada gambar. Pukul berapa 35 menit sesudah waktu tersebut?",
+        "ttsText": "Perhatikan jam pada gambar. Pukul berapa tiga puluh lima menit sesudah waktu tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q09.webp",
+          "alt": "Jam analog menunjukkan pukul 08.30"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "08.45", "media": null },
+        { "id": "B", "text": "09.05", "media": null },
+        { "id": "C", "text": "09.15", "media": null },
+        { "id": "D", "text": "08.55", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jam menunjukkan pukul 08.30. Tambah 30 menit menjadi 09.00, lalu tambah 5 menit lagi!",
+      "explanation": "Waktu pada jam adalah 08.30. Ditambah 35 menit menjadi pukul 09.05."
+    },
+    {
+      "id": "math-osi-sd12-010",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["patterns", "addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pola bilangan berikut bertambah 15, lalu berkurang 4, berulang terus: 40, 55, 51, 66, 62, …. Bilangan berikutnya adalah …",
+        "ttsText": "Pola bilangan berikut bertambah lima belas lalu berkurang empat secara berulang: empat puluh, lima puluh lima, lima puluh satu, enam puluh enam, enam puluh dua. Bilangan berikutnya adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "77", "media": null },
+        { "id": "B", "text": "73", "media": null },
+        { "id": "C", "text": "58", "media": null },
+        { "id": "D", "text": "76", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Dari 66 ke 62 sudah berkurang 4, jadi langkah berikutnya adalah bertambah 15!",
+      "explanation": "Polanya: 40 (+15) → 55 (−4) → 51 (+15) → 66 (−4) → 62 (+15) → 77."
+    },
+    {
+      "id": "math-osi-sd12-011",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["addition", "comparison", "observation"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tabel menunjukkan jumlah buku yang dipinjam. Berapa jumlah buku pada dua hari dengan peminjaman terbanyak?",
+        "ttsText": "Tabel menunjukkan jumlah buku yang dipinjam pada hari Senin, Rabu, dan Jumat. Berapa jumlah buku pada dua hari dengan peminjaman terbanyak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q11.webp",
+          "alt": "Tabel peminjaman buku: Senin 26, Rabu 34, Jumat 31"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "57", "media": null },
+        { "id": "B", "text": "63", "media": null },
+        { "id": "C", "text": "59", "media": null },
+        { "id": "D", "text": "65", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Dua hari terbanyak adalah Rabu (34) dan Jumat (31). Jumlahkan keduanya!",
+      "explanation": "Dua hari dengan peminjaman terbanyak adalah Rabu (34) dan Jumat (31), sehingga jumlahnya 34 + 31 = 65."
+    },
+    {
+      "id": "math-osi-sd12-012",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["measurement", "addition", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Raka berjalan 1 km 250 m. Setelah beristirahat, ia berjalan lagi 375 m. Jarak seluruhnya adalah … m.",
+        "ttsText": "Raka berjalan satu kilometer dua ratus lima puluh meter. Setelah beristirahat, ia berjalan lagi tiga ratus tujuh puluh lima meter. Jarak seluruhnya adalah berapa meter?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "1.525", "media": null },
+        { "id": "B", "text": "1.725", "media": null },
+        { "id": "C", "text": "1.625", "media": null },
+        { "id": "D", "text": "1.375", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Ingat 1 km = 1.000 m, jadi 1 km 250 m = 1.250 m. Lalu tambahkan 375 m!",
+      "explanation": "1 km 250 m = 1.250 m. Total jarak = 1.250 + 375 = 1.625 m."
+    },
+    {
+      "id": "math-osi-sd12-013",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["algebra", "division", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tiga kantong berisi jumlah kelereng yang sama. Setelah 8 kelereng ditambahkan, jumlah semuanya menjadi 53. Isi satu kantong mula-mula adalah …",
+        "ttsText": "Tiga kantong berisi jumlah kelereng yang sama. Setelah delapan kelereng ditambahkan, jumlah semuanya menjadi lima puluh tiga. Isi satu kantong mula-mula adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "15", "media": null },
+        { "id": "B", "text": "17", "media": null },
+        { "id": "C", "text": "18", "media": null },
+        { "id": "D", "text": "21", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Kurangi 53 dengan 8 untuk mendapat isi 3 kantong, lalu bagi 3!",
+      "explanation": "Isi 3 kantong mula-mula = 53 − 8 = 45 kelereng. Isi 1 kantong = 45 ÷ 3 = 15 kelereng."
+    },
+    {
+      "id": "math-osi-sd12-014",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["measurement", "subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan posisi kedua ujung pensil pada penggaris. Panjang pensil adalah … cm.",
+        "ttsText": "Perhatikan posisi kedua ujung pensil pada penggaris. Panjang pensil adalah berapa sentimeter?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q14.webp",
+          "alt": "Pensil di atas penggaris dari angka 3 cm sampai 14 cm"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "14", "media": null },
+        { "id": "B", "text": "17", "media": null },
+        { "id": "C", "text": "11", "media": null },
+        { "id": "D", "text": "12", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Ujung pensil tidak dimulai dari 0, melainkan dari angka 3 sampai 14. Kurangi 14 dengan 3!",
+      "explanation": "Panjang pensil = 14 − 3 = 11 cm."
+    },
+    {
+      "id": "math-osi-sd12-015",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["time", "subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah lomba dimulai pukul 09.45 dan berakhir pukul 11.10. Lama lomba adalah …",
+        "ttsText": "Sebuah lomba dimulai pukul sembilan lewat empat puluh lima dan berakhir pukul sebelas lewat sepuluh. Lama lomba adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "1 jam 15 menit", "media": null },
+        { "id": "B", "text": "1 jam 35 menit", "media": null },
+        { "id": "C", "text": "1 jam 5 menit", "media": null },
+        { "id": "D", "text": "1 jam 25 menit", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Dari 09.45 ke 10.45 adalah 1 jam. Hitung sisa menit dari 10.45 ke 11.10!",
+      "explanation": "09.45 ke 10.45 = 1 jam, lalu 10.45 ke 11.10 = 25 menit. Total lama lomba = 1 jam 25 menit."
+    },
+    {
+      "id": "math-osi-sd12-016",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["comparison", "subtraction", "numbers"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di antara bilangan 2.398, 2.893, 2.839, dan 2.983, berapa selisih bilangan terbesar dan terkecil?",
+        "ttsText": "Di antara bilangan dua ribu tiga ratus sembilan puluh delapan, dua ribu delapan ratus sembilan puluh tiga, dua ribu delapan ratus tiga puluh sembilan, dan dua ribu sembilan ratus delapan puluh tiga, berapa selisih bilangan terbesar dan terkecil?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "485", "media": null },
+        { "id": "B", "text": "585", "media": null },
+        { "id": "C", "text": "595", "media": null },
+        { "id": "D", "text": "685", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bilangan terbesar adalah 2.983 dan terkecil adalah 2.398. Hitung 2.983 − 2.398!",
+      "explanation": "Bilangan terbesar = 2.983 dan terkecil = 2.398. Selisihnya = 2.983 − 2.398 = 585."
+    },
+    {
+      "id": "math-osi-sd12-017",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["addition", "subtraction", "observation"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan diagram batang hasil pengumpulan botol. Berapa botol tambahan yang diperlukan kelompok B agar sama dengan jumlah kelompok A dan C?",
+        "ttsText": "Perhatikan diagram batang hasil pengumpulan botol. Berapa botol tambahan yang diperlukan kelompok B agar sama dengan jumlah kelompok A dan C?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q17.webp",
+          "alt": "Diagram batang botol: kelompok A 16, kelompok B 12, kelompok C 14"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "12", "media": null },
+        { "id": "B", "text": "14", "media": null },
+        { "id": "C", "text": "18", "media": null },
+        { "id": "D", "text": "22", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan kelompok A (16) dan C (14), lalu kurangi dengan kelompok B (12)!",
+      "explanation": "Jumlah A dan C = 16 + 14 = 30 botol. Kelompok B baru punya 12 botol, jadi perlu tambahan 30 − 12 = 18 botol."
+    },
+    {
+      "id": "math-osi-sd12-018",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["multiplication", "division", "algebra"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika 9 × 8 = 6 × □, angka yang tepat adalah …",
+        "html": "Jika <span class=\"math-eq\">9 × 8 = 6 × <span class=\"math-box\"></span></span>, angka yang tepat adalah …",
+        "ttsText": "Jika sembilan dikali delapan sama dengan enam dikali kotak, angka yang tepat untuk mengisi kotak adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "10", "media": null },
+        { "id": "B", "text": "12", "media": null },
+        { "id": "C", "text": "14", "media": null },
+        { "id": "D", "text": "16", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 9 × 8 = 72, lalu cari 72 ÷ 6!",
+      "explanation": "9 × 8 = 72, dan 72 ÷ 6 = 12, sehingga 6 × 12 = 72."
+    },
+    {
+      "id": "math-osi-sd12-019",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["measurement", "addition", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Dua pita masing-masing panjangnya 2 m 40 cm dan 1 m 75 cm. Jika disambung tanpa tumpang tindih, panjangnya adalah …",
+        "ttsText": "Dua pita masing-masing panjangnya dua meter empat puluh sentimeter dan satu meter tujuh puluh lima sentimeter. Jika disambung tanpa tumpang tindih, panjangnya adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "4 m 15 cm", "media": null },
+        { "id": "B", "text": "3 m 15 cm", "media": null },
+        { "id": "C", "text": "4 m 5 cm", "media": null },
+        { "id": "D", "text": "3 m 115 mm", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan sentimeternya: 40 + 75 = 115 cm = 1 m 15 cm, lalu tambahkan ke 2 m + 1 m!",
+      "explanation": "2 m 40 cm + 1 m 75 cm = 3 m 115 cm. Karena 100 cm = 1 m, hasilnya menjadi 4 m 15 cm."
+    },
+    {
+      "id": "math-osi-sd12-020",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["calendar", "logic", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini Kamis. Sebuah kegiatan akan dilaksanakan 25 hari lagi. Kegiatan itu jatuh pada hari …",
+        "ttsText": "Hari ini hari Kamis. Sebuah kegiatan akan dilaksanakan dua puluh lima hari lagi. Kegiatan itu jatuh pada hari apa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Sabtu", "media": null },
+        { "id": "B", "text": "Minggu", "media": null },
+        { "id": "C", "text": "Selasa", "media": null },
+        { "id": "D", "text": "Senin", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Setiap 7 hari kembali ke hari Kamis (21 hari lagi = Kamis). Hitung 4 hari setelah Kamis!",
+      "explanation": "25 hari = 3 minggu (21 hari) + 4 hari. 21 hari lagi tetap Kamis, lalu 4 hari setelah Kamis adalah Jumat, Sabtu, Minggu, Senin."
+    },
+    {
+      "id": "math-osi-sd12-021",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["multiplication", "addition", "counting"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar paket roti. Jika ada 4 paket besar dan 3 paket kecil, berapa jumlah roti seluruhnya?",
+        "ttsText": "Perhatikan gambar paket roti. Jika ada empat paket besar dan tiga paket kecil, berapa jumlah roti seluruhnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q21.webp",
+          "alt": "Paket besar berisi 9 roti dan paket kecil berisi 2 roti"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "39", "media": null },
+        { "id": "B", "text": "42", "media": null },
+        { "id": "C", "text": "45", "media": null },
+        { "id": "D", "text": "48", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung isi tiap paket: paket besar berisi 9 roti dan paket kecil berisi 2 roti!",
+      "explanation": "4 paket besar = 4 × 9 = 36 roti, dan 3 paket kecil = 3 × 2 = 6 roti. Total = 36 + 6 = 42 roti."
+    },
+    {
+      "id": "math-osi-sd12-022",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["algebra", "addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah bilangan ditambah 125 menghasilkan 602. Jika bilangan itu dikurangi 98, hasilnya adalah …",
+        "ttsText": "Sebuah bilangan ditambah seratus dua puluh lima menghasilkan enam ratus dua. Jika bilangan itu dikurangi sembilan puluh delapan, hasilnya adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "369", "media": null },
+        { "id": "B", "text": "389", "media": null },
+        { "id": "C", "text": "479", "media": null },
+        { "id": "D", "text": "379", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari bilangan awal dengan 602 − 125 = 477, lalu kurangi 98!",
+      "explanation": "Bilangan awal = 602 − 125 = 477. Kemudian 477 − 98 = 379."
+    },
+    {
+      "id": "math-osi-sd12-023",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["time", "patterns", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Satu bel berbunyi setiap 6 menit. Bel pertama berbunyi pukul 07.00. Pada pukul berapa bunyi yang ke-5?",
+        "ttsText": "Satu bel berbunyi setiap enam menit. Bel pertama berbunyi pukul tujuh tepat. Pada pukul berapa bunyi yang kelima?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "07.24", "media": null },
+        { "id": "B", "text": "07.30", "media": null },
+        { "id": "C", "text": "07.36", "media": null },
+        { "id": "D", "text": "07.18", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Dari bunyi ke-1 ke bunyi ke-5 ada 4 jeda waktu (4 × 6 menit), bukan 5 jeda!",
+      "explanation": "Bunyi ke-1: 07.00, ke-2: 07.06, ke-3: 07.12, ke-4: 07.18, ke-5: 07.24 (4 × 6 = 24 menit setelah 07.00)."
+    },
+    {
+      "id": "math-osi-sd12-024",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["measurement", "addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan denah jalur berikut. Dita berjalan dari rumah ke taman melalui toko, lalu pulang lewat jalan langsung. Jarak yang ditempuh adalah … m.",
+        "ttsText": "Perhatikan denah jalur berikut. Dita berjalan dari rumah ke taman melalui toko, lalu pulang lewat jalan langsung. Jarak yang ditempuh adalah berapa meter?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q24.webp",
+          "alt": "Denah segitiga: Rumah ke Toko 240 m, Toko ke Taman 310 m, Taman ke Rumah 350 m"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "800", "media": null },
+        { "id": "B", "text": "850", "media": null },
+        { "id": "C", "text": "900", "media": null },
+        { "id": "D", "text": "950", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan ketiga sisi jalur: 240 + 310 + 350!",
+      "explanation": "Berangkat (Rumah → Toko → Taman) = 240 + 310 = 550 m. Pulang langsung = 350 m. Total = 550 + 350 = 900 m."
+    },
+    {
+      "id": "math-osi-sd12-025",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["division", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 48 manik-manik. Setiap gelang membutuhkan 7 manik-manik. Setelah membuat gelang sebanyak mungkin, berapa manik-manik yang tersisa?",
+        "ttsText": "Ada empat puluh delapan manik-manik. Setiap gelang membutuhkan tujuh manik-manik. Setelah membuat gelang sebanyak mungkin, berapa manik-manik yang tersisa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "5", "media": null },
+        { "id": "B", "text": "6", "media": null },
+        { "id": "C", "text": "7", "media": null },
+        { "id": "D", "text": "8", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari kelipatan 7 yang paling dekat di bawah 48 (6 × 7 = 42), lalu hitung sisanya!",
+      "explanation": "Dapat dibuat 6 gelang (6 × 7 = 42 manik-manik), sehingga tersisa 48 − 42 = 6 manik-manik."
+    },
+    {
+      "id": "math-osi-sd12-026",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["multiplication", "addition", "subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan tabel harga. Tio membeli 2 penghapus dan 3 pensil. Ia membayar Rp20.000. Kembaliannya adalah …",
+        "ttsText": "Perhatikan tabel harga. Tio membeli dua penghapus dan tiga pensil. Ia membayar dua puluh ribu rupiah. Kembaliannya adalah berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q26.webp",
+          "alt": "Tabel harga: Pensil Rp2.000, Penghapus Rp1.500, Buku Rp4.000"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "Rp8.000", "media": null },
+        { "id": "B", "text": "Rp9.000", "media": null },
+        { "id": "C", "text": "Rp10.000", "media": null },
+        { "id": "D", "text": "Rp11.000", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 2 × Rp1.500 + 3 × Rp2.000, lalu kurangkan dari Rp20.000!",
+      "explanation": "Total belanja = (2 × Rp1.500) + (3 × Rp2.000) = Rp3.000 + Rp6.000 = Rp9.000. Kembalian = Rp20.000 − Rp9.000 = Rp11.000."
+    },
+    {
+      "id": "math-osi-sd12-027",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["logic", "addition", "numbers"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah 4 bilangan berurutan adalah 70. Bilangan terkecil adalah …",
+        "ttsText": "Jumlah empat bilangan berurutan adalah tujuh puluh. Bilangan terkecil adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "16", "media": null },
+        { "id": "B", "text": "17", "media": null },
+        { "id": "C", "text": "18", "media": null },
+        { "id": "D", "text": "19", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Coba jumlahkan 4 bilangan berurutan mulai dari pilihan yang ada, misalnya 16 + 17 + 18 + 19!",
+      "explanation": "16 + 17 + 18 + 19 = 70, sehingga bilangan terkecilnya adalah 16."
+    },
+    {
+      "id": "math-osi-sd12-028",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["division", "multiplication", "measurement", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Satu tali panjangnya 360 cm. Tali dipotong menjadi 6 bagian sama panjang. Dua bagian disambungkan tanpa tumpang tindih. Panjang sambungan adalah … cm.",
+        "ttsText": "Satu tali panjangnya tiga ratus enam puluh sentimeter. Tali dipotong menjadi enam bagian sama panjang. Dua bagian disambungkan tanpa tumpang tindih. Panjang sambungan adalah berapa sentimeter?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "60", "media": null },
+        { "id": "B", "text": "100", "media": null },
+        { "id": "C", "text": "120", "media": null },
+        { "id": "D", "text": "180", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari panjang 1 potongan dengan 360 ÷ 6, lalu kalikan 2!",
+      "explanation": "Panjang 1 bagian = 360 ÷ 6 = 60 cm. Panjang 2 bagian = 2 × 60 = 120 cm."
+    },
+    {
+      "id": "math-osi-sd12-029",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["ordering", "logic"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan gambar antrean. Lala bertukar tempat dengan Bimo. Sekarang Lala berada pada urutan ke berapa dari belakang?",
+        "ttsText": "Perhatikan gambar antrean. Lala bertukar tempat dengan Bimo. Sekarang Lala berada pada urutan ke berapa dari belakang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q29.webp",
+          "alt": "Antrean dari depan ke belakang: Rani, Lala, Ari, Doni, Bimo, Sari, Mira"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "2", "media": null },
+        { "id": "B", "text": "3", "media": null },
+        { "id": "C", "text": "4", "media": null },
+        { "id": "D", "text": "5", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Setelah bertukar dengan Bimo, Lala menempati posisi Bimo. Hitung dari Mira (belakang) ke posisi Bimo!",
+      "explanation": "Setelah bertukar, Lala berada di posisi Bimo. Dari belakang: Mira ke-1, Sari ke-2, dan Lala ke-3."
+    },
+    {
+      "id": "math-osi-sd12-030",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["time", "addition", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah jam terlambat 12 menit. Ketika jam itu menunjukkan pukul 10.53, waktu yang sebenarnya adalah …",
+        "ttsText": "Sebuah jam terlambat dua belas menit. Ketika jam itu menunjukkan pukul sepuluh lewat lima puluh tiga, waktu yang sebenarnya adalah pukul berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "10.41", "media": null },
+        { "id": "B", "text": "11.15", "media": null },
+        { "id": "C", "text": "10.59", "media": null },
+        { "id": "D", "text": "11.05", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Karena jam terlambat 12 menit, waktu sebenarnya lebih maju 12 menit dari 10.53!",
+      "explanation": "10.53 + 12 menit = 11.05 (7 menit ke 11.00, lalu tambah 5 menit lagi)."
+    },
+    {
+      "id": "math-osi-sd12-031",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["multiplication", "addition", "subtraction", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di rak ada 5 baris buku. Empat baris berisi masing-masing 18 buku. Baris terakhir berisi 11 buku lebih sedikit daripada satu baris lainnya. Jumlah buku di rak adalah …",
+        "ttsText": "Di rak ada lima baris buku. Empat baris berisi masing-masing delapan belas buku. Baris terakhir berisi sebelas buku lebih sedikit daripada satu baris lainnya. Jumlah buku di rak adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "79", "media": null },
+        { "id": "B", "text": "83", "media": null },
+        { "id": "C", "text": "90", "media": null },
+        { "id": "D", "text": "61", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Baris terakhir berisi 18 − 11 = 7 buku. Tambahkan dengan 4 × 18!",
+      "explanation": "4 baris pertama = 4 × 18 = 72 buku. Baris ke-5 = 18 − 11 = 7 buku. Total = 72 + 7 = 79 buku."
+    },
+    {
+      "id": "math-osi-sd12-032",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["patterns", "counting", "addition"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Lihat pola gambar. Banyak lingkaran pada gambar ke-5 jika pola diteruskan adalah …",
+        "ttsText": "Lihat pola gambar. Banyak lingkaran pada gambar kelima jika pola diteruskan adalah berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-sd12-q32.webp",
+          "alt": "Gambar 1 berisi 4 lingkaran, Gambar 2 berisi 7 lingkaran, Gambar 3 berisi 10 lingkaran"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "12", "media": null },
+        { "id": "B", "text": "14", "media": null },
+        { "id": "C", "text": "16", "media": null },
+        { "id": "D", "text": "18", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung banyak lingkaran tiap gambar: 4, 7, 10 (selalu bertambah 3)!",
+      "explanation": "Banyak lingkaran bertambah 3 setiap langkah: 4, 7, 10, 13 (ke-4), dan 16 (ke-5)."
+    },
+    {
+      "id": "math-osi-sd12-033",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["time", "multiplication", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seorang petugas menyiram tanaman selama 2 menit 15 detik di setiap pot. Ia menyiram 3 pot tanpa jeda. Waktu seluruhnya adalah …",
+        "ttsText": "Seorang petugas menyiram tanaman selama dua menit lima belas detik di setiap pot. Ia menyiram tiga pot tanpa jeda. Waktu seluruhnya adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "6 menit 15 detik", "media": null },
+        { "id": "B", "text": "6 menit 45 detik", "media": null },
+        { "id": "C", "text": "7 menit 15 detik", "media": null },
+        { "id": "D", "text": "6 menit 30 detik", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Kalikan menit dan detiknya masing-masing dengan 3: 3 × 2 menit dan 3 × 15 detik!",
+      "explanation": "3 × 2 menit = 6 menit, dan 3 × 15 detik = 45 detik, sehingga totalnya 6 menit 45 detik."
+    },
+    {
+      "id": "math-osi-sd12-034",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI Matematika 1-2 SD/MI Paket Latihan 01 Final Provinsi"
+      },
+      "topics": ["place-value", "logic", "numbers"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah bilangan tiga angka mempunyai angka ratusan 5. Angka puluhan 2 lebih besar daripada angka satuan. Jumlah ketiga angkanya 13. Bilangan itu adalah …",
+        "ttsText": "Sebuah bilangan tiga angka mempunyai angka ratusan lima. Angka puluhan dua lebih besar daripada angka satuan. Jumlah ketiga angkanya tiga belas. Bilangan itu adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "523", "media": null },
+        { "id": "B", "text": "536", "media": null },
+        { "id": "C", "text": "553", "media": null },
+        { "id": "D", "text": "563", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Ratusan = 5, jadi puluhan + satuan = 13 − 5 = 8. Cari dua angka berjumlah 8 yang selisihnya 2!",
+      "explanation": "Ratusan = 5, sehingga puluhan + satuan = 13 − 5 = 8. Karena puluhan 2 lebih besar dari satuan, puluhan = 5 dan satuan = 3 (5 + 3 = 8), membentuk 553."
+    }
+  ]
+}

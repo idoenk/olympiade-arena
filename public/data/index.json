@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "b336595c58f9",
-  "totalQuestions": 1608,
-  "totalShards": 48,
+  "contentHash": "4f0c5e9e1c9a",
+  "totalQuestions": 1972,
+  "totalShards": 53,
   "subjects": {
     "english": {
-      "questionCount": 291,
-      "shardCount": 7,
-      "olympiadShardCount": 7,
+      "questionCount": 491,
+      "shardCount": 9,
+      "olympiadShardCount": 9,
       "topicShardCount": 0,
       "gradeBands": [
         "tk",
@@ -20,13 +20,14 @@
         "JSO",
         "KMSI",
         "KOALA",
+        "OSI",
         "YCM"
       ]
     },
     "math": {
-      "questionCount": 835,
-      "shardCount": 25,
-      "olympiadShardCount": 14,
+      "questionCount": 999,
+      "shardCount": 28,
+      "olympiadShardCount": 17,
       "topicShardCount": 11,
       "gradeBands": [
         "tk",
@@ -39,6 +40,7 @@
         "JSO",
         "KMSI",
         "KOALA",
+        "OSI",
         "SEAMO",
         "WMI",
         "YCM"
@@ -243,6 +245,69 @@
         "spelling",
         "vocabulary",
         "weather"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "english/tk-osi-kota",
+      "shardId": "tk-osi-kota",
+      "subject": "english",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — OSI 3 Tingkat Kota",
+      "subtitle": "Omni Sains Indonesia (OSI) 3 Tingkat Kota — Opposites, Colors, Objects, Alphabet & Feelings",
+      "path": "./data/english/tk-osi-kota.json",
+      "questionCount": 100,
+      "competitions": [
+        "OSI"
+      ],
+      "topics": [
+        "adjectives",
+        "alphabet",
+        "colors",
+        "daily-life",
+        "feelings",
+        "objects",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "english/tk-osi-provinsi",
+      "shardId": "tk-osi-provinsi",
+      "subject": "english",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — OSI 3 Tingkat Provinsi",
+      "subtitle": "Omni Sains Indonesia (OSI) 3 Tingkat Provinsi — Letters, Prepositions, Articles, CVC Words, Patterns & Verbs",
+      "path": "./data/english/tk-osi-provinsi.json",
+      "questionCount": 100,
+      "competitions": [
+        "OSI"
+      ],
+      "topics": [
+        "adjectives",
+        "alphabet",
+        "colors",
+        "daily-life",
+        "grammar",
+        "patterns",
+        "phonics",
+        "prepositions",
+        "shapes",
+        "spelling",
+        "verbs",
+        "vocabulary"
       ],
       "difficulties": [
         1,
@@ -488,6 +553,77 @@
         "numbers",
         "observation",
         "patterns",
+        "shapes",
+        "subtraction"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "math/tk-osi-final",
+      "shardId": "tk-osi-final",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — OSI Nasional Grand Final 2025",
+      "subtitle": "Grand Final OSI Nasional 2025 Level TK (Pilihan Ganda & Essay Berhitung, Logika & Geometri)",
+      "path": "./data/math/tk-osi-final.json",
+      "questionCount": 30,
+      "competitions": [
+        "OSI"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "multiplication",
+        "numbers",
+        "observation",
+        "patterns",
+        "shapes",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/tk-osi-provinsi",
+      "shardId": "tk-osi-provinsi",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — OSI 3 Tingkat Provinsi",
+      "subtitle": "Omni Sains Indonesia (OSI) 3 Berhitung TK Tingkat Provinsi (Bilangan, Operasi Hitung, Hari & Pola)",
+      "path": "./data/math/tk-osi-provinsi.json",
+      "questionCount": 100,
+      "competitions": [
+        "OSI"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "logic",
+        "numbers",
+        "observation",
+        "patterns",
+        "place-value",
         "shapes",
         "subtraction"
       ],
@@ -747,6 +883,46 @@
         "ordering",
         "patterns",
         "shapes",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/sd-1-2-osi",
+      "shardId": "sd-1-2-osi",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "sd-1-2",
+      "level": 3,
+      "title": "SD Kelas 1–2 — OSI Final Provinsi",
+      "subtitle": "Paket Latihan 01 Final Provinsi OSI Matematika Kelas 1–2 SD/MI (Bilangan, Geometri, Waktu & Logika)",
+      "path": "./data/math/sd-1-2-osi.json",
+      "questionCount": 34,
+      "competitions": [
+        "OSI"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "division",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "ordering",
+        "patterns",
+        "place-value",
         "subtraction",
         "time",
         "word-problem"

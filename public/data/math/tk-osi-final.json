@@ -1,0 +1,804 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-osi-final",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — OSI Nasional Grand Final 2025",
+  "subtitle": "Grand Final OSI Nasional 2025 Level TK (Pilihan Ganda & Essay Berhitung, Logika & Geometri)",
+  "questions": [
+    {
+      "id": "math-osi-final-001",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tujuh puluh empat ditulis …",
+        "ttsText": "Bilangan tujuh puluh empat ditulis dengan angka berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "704", "media": null },
+        { "id": "B", "text": "74", "media": null },
+        { "id": "C", "text": "77", "media": null },
+        { "id": "D", "text": "47", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Tujuh puluhan (7) dan empat satuan (4) ditulis 74.",
+      "explanation": "Tujuh puluh empat ditulis dengan lambang bilangan 74."
+    },
+    {
+      "id": "math-osi-final-002",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition", "subtraction"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "14 − 9 + 2 = …",
+        "ttsText": "Empat belas dikurangi sembilan ditambah dua sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "3", "media": null },
+        { "id": "B", "text": "4", "media": null },
+        { "id": "C", "text": "7", "media": null },
+        { "id": "D", "text": "8", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 14 − 9 = 5 terlebih dahulu, lalu tambahkan 2!",
+      "explanation": "14 − 9 = 5, kemudian 5 + 2 = 7."
+    },
+    {
+      "id": "math-osi-final-003",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["algebra", "addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "□ + 5 = 17 − 8",
+        "html": "<span class=\"math-eq\"><span class=\"math-box\"></span> + 5 = 17 − 8</span>",
+        "ttsText": "Kotak ditambah lima sama dengan tujuh belas dikurangi delapan. Berapakah nilai kotak?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "9", "media": null },
+        { "id": "B", "text": "11", "media": null },
+        { "id": "C", "text": "4", "media": null },
+        { "id": "D", "text": "5", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung ruas kanan dulu: 17 − 8 = 9. Lalu cari bilangan yang ditambah 5 hasilnya 9!",
+      "explanation": "17 − 8 = 9, sehingga □ + 5 = 9 dan nilai □ = 9 − 5 = 4."
+    },
+    {
+      "id": "math-osi-final-004",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["patterns", "numbers"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "26, 29, A, 35, 38, B, 43\nNilai A dan B adalah …",
+        "ttsText": "Perhatikan pola bilangan dua puluh enam, dua puluh sembilan, A, tiga puluh lima, tiga puluh delapan, B, empat puluh tiga. Nilai A dan B adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "30 dan 39", "media": null },
+        { "id": "B", "text": "32 dan 41", "media": null },
+        { "id": "C", "text": "34 dan 42", "media": null },
+        { "id": "D", "text": "31 dan 40", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Dari 26 ke 29 bertambah 3, dan dari 35 ke 38 juga bertambah 3!",
+      "explanation": "Pola bilangan bertambah 3 setiap langkah: 26, 29, 32 (A), 35, 38, 41 (B) (catatan: angka terakhir 43 pada naskah asli merupakan salah cetak dari 44)."
+    },
+    {
+      "id": "math-osi-final-005",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "16 + 8 + 6 = …",
+        "ttsText": "Enam belas ditambah delapan ditambah enam sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "28", "media": null },
+        { "id": "B", "text": "29", "media": null },
+        { "id": "C", "text": "30", "media": null },
+        { "id": "D", "text": "31", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan 16 + 8 = 24, lalu tambah 6!",
+      "explanation": "16 + 8 = 24, dan 24 + 6 = 30."
+    },
+    {
+      "id": "math-osi-final-006",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["algebra", "addition"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "48 = … + 8",
+        "ttsText": "Empat puluh delapan sama dengan titik-titik ditambah delapan. Berapakah bilangan yang hilang?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "40", "media": null },
+        { "id": "B", "text": "56", "media": null },
+        { "id": "C", "text": "48", "media": null },
+        { "id": "D", "text": "50", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Pisahkan puluhan dan satuan dari 48: 40 + 8!",
+      "explanation": "48 = 40 + 8, sehingga bilangan yang tepat adalah 40."
+    },
+    {
+      "id": "math-osi-final-007",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["subtraction", "numbers"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tiga sebelum 31 adalah …",
+        "ttsText": "Bilangan tiga langkah sebelum tiga puluh satu adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "34", "media": null },
+        { "id": "B", "text": "33", "media": null },
+        { "id": "C", "text": "29", "media": null },
+        { "id": "D", "text": "28", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung mundur 3 langkah dari 31: 30, 29, 28!",
+      "explanation": "Tiga bilangan sebelum 31 adalah 31 − 3 = 28."
+    },
+    {
+      "id": "math-osi-final-008",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["algebra", "addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "18 + 5 = □ − 6",
+        "html": "<span class=\"math-eq\">18 + 5 = <span class=\"math-box\"></span> − 6</span>",
+        "ttsText": "Delapan belas ditambah lima sama dengan kotak dikurangi enam. Berapakah nilai kotak?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "23", "media": null },
+        { "id": "B", "text": "29", "media": null },
+        { "id": "C", "text": "17", "media": null },
+        { "id": "D", "text": "16", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 18 + 5 = 23 dulu. Bilangan berapa yang jika dikurangi 6 hasilnya 23?",
+      "explanation": "18 + 5 = 23, sehingga □ − 6 = 23 dan nilai □ = 23 + 6 = 29."
+    },
+    {
+      "id": "math-osi-final-009",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Yona mempunyai 15 permen. Diberikan kepada temannya 7 permen. Sisa permen Yona adalah …",
+        "ttsText": "Yona mempunyai lima belas permen, lalu diberikan kepada temannya tujuh permen. Sisa permen Yona adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "22 permen", "media": null },
+        { "id": "B", "text": "21 permen", "media": null },
+        { "id": "C", "text": "9 permen", "media": null },
+        { "id": "D", "text": "8 permen", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Karena diberikan kepada teman, hitung 15 − 7!",
+      "explanation": "Sisa permen Yona = 15 − 7 = 8 permen."
+    },
+    {
+      "id": "math-osi-final-010",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "28 + 18 = …",
+        "ttsText": "Dua puluh delapan ditambah delapan belas sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "36", "media": null },
+        { "id": "B", "text": "34", "media": null },
+        { "id": "C", "text": "44", "media": null },
+        { "id": "D", "text": "46", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan 28 + 10 = 38, lalu tambah 8 lagi!",
+      "explanation": "28 + 18 = 46."
+    },
+    {
+      "id": "math-osi-final-011",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["algebra", "addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "21 − □ + 15 = 20\nNilai □ adalah …",
+        "html": "<span class=\"math-eq\">21 − <span class=\"math-box\"></span> + 15 = 20</span><br>Nilai kotak adalah …",
+        "ttsText": "Dua puluh satu dikurangi kotak ditambah lima belas sama dengan dua puluh. Berapakah nilai kotak?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "14", "media": null },
+        { "id": "B", "text": "15", "media": null },
+        { "id": "C", "text": "16", "media": null },
+        { "id": "D", "text": "17", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Gabungkan 21 + 15 = 36 terlebih dahulu, lalu cari 36 − 20!",
+      "explanation": "21 + 15 = 36, sehingga 36 − □ = 20 dan nilai □ = 36 − 20 = 16."
+    },
+    {
+      "id": "math-osi-final-012",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "40 − 27 = …",
+        "ttsText": "Empat puluh dikurangi dua puluh tujuh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "67", "media": null },
+        { "id": "B", "text": "27", "media": null },
+        { "id": "C", "text": "13", "media": null },
+        { "id": "D", "text": "14", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Kurangi 40 − 20 = 20, lalu kurangi 7 lagi!",
+      "explanation": "40 − 27 = 13."
+    },
+    {
+      "id": "math-osi-final-013",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["comparison", "numbers"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah bilangan yang terkecil?",
+        "ttsText": "Manakah bilangan yang paling kecil di antara pilihan berikut?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "1028", "media": null },
+        { "id": "B", "text": "1802", "media": null },
+        { "id": "C", "text": "2018", "media": null },
+        { "id": "D", "text": "2108", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bandingkan angka ribuan terlebih dahulu (1 lebih kecil dari 2), lalu bandingkan ratusannya (0 lebih kecil dari 8)!",
+      "explanation": "1028 lebih kecil daripada 1802, 2018, dan 2108."
+    },
+    {
+      "id": "math-osi-final-014",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Andi mempunyai 10 apel. Benni mempunyai 8 apel. Chandra mempunyai 11 apel. Jumlah apel mereka seluruhnya adalah …",
+        "ttsText": "Andi mempunyai sepuluh apel, Benni mempunyai delapan apel, dan Chandra mempunyai sebelas apel. Jumlah apel mereka seluruhnya adalah berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "31 apel", "media": null },
+        { "id": "B", "text": "30 apel", "media": null },
+        { "id": "C", "text": "28 apel", "media": null },
+        { "id": "D", "text": "29 apel", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan 10 + 8 + 11!",
+      "explanation": "10 + 8 + 11 = 29 apel."
+    },
+    {
+      "id": "math-osi-final-015",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["numbers", "logic"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berikut ini yang merupakan bilangan genap adalah …",
+        "ttsText": "Manakah di antara bilangan berikut yang merupakan bilangan genap?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "35", "media": null },
+        { "id": "B", "text": "27", "media": null },
+        { "id": "C", "text": "19", "media": null },
+        { "id": "D", "text": "24", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Bilangan genap memiliki angka satuan 0, 2, 4, 6, atau 8!",
+      "explanation": "24 berakhiran angka 4 (habis dibagi 2), sehingga 24 adalah bilangan genap."
+    },
+    {
+      "id": "math-osi-final-016",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition", "subtraction", "patterns"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "21 − 19 + 22 − 20 + 23 − 21 + 24 − 22 = …",
+        "ttsText": "Dua puluh satu dikurangi sembilan belas ditambah dua puluh dua dikurangi dua puluh ditambah dua puluh tiga dikurangi dua puluh satu ditambah dua puluh empat dikurangi dua puluh dua sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "7", "media": null },
+        { "id": "B", "text": "8", "media": null },
+        { "id": "C", "text": "10", "media": null },
+        { "id": "D", "text": "11", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Kelompokkan berpasangan: (21 − 19) + (22 − 20) + (23 − 21) + (24 − 22)!",
+      "explanation": "Setiap pasangan bernilai 2: (21 − 19) + (22 − 20) + (23 − 21) + (24 − 22) = 2 + 2 + 2 + 2 = 8."
+    },
+    {
+      "id": "math-osi-final-017",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition", "subtraction"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "27 + 24 − 8 = …",
+        "ttsText": "Dua puluh tujuh ditambah dua puluh empat dikurangi delapan sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "59", "media": null },
+        { "id": "B", "text": "57", "media": null },
+        { "id": "C", "text": "43", "media": null },
+        { "id": "D", "text": "45", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 27 + 24 = 51 terlebih dahulu, lalu kurangi 8!",
+      "explanation": "27 + 24 = 51, kemudian 51 − 8 = 43."
+    },
+    {
+      "id": "math-osi-final-018",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["calendar", "multiplication", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika 1 minggu adalah 7 hari, maka 3 minggu adalah …",
+        "ttsText": "Jika satu minggu adalah tujuh hari, maka tiga minggu adalah berapa hari?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "21 hari", "media": null },
+        { "id": "B", "text": "30 hari", "media": null },
+        { "id": "C", "text": "24 hari", "media": null },
+        { "id": "D", "text": "27 hari", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 7 + 7 + 7 (atau 3 × 7)!",
+      "explanation": "3 minggu = 3 × 7 hari = 21 hari."
+    },
+    {
+      "id": "math-osi-final-019",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["subtraction", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Umur Ayah 42 tahun dan umur Ibu 37 tahun. Selisih umur Ayah dan Ibu adalah …",
+        "ttsText": "Umur Ayah empat puluh dua tahun dan umur Ibu tiga puluh tujuh tahun. Selisih umur Ayah dan Ibu adalah berapa tahun?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "3 tahun", "media": null },
+        { "id": "B", "text": "4 tahun", "media": null },
+        { "id": "C", "text": "5 tahun", "media": null },
+        { "id": "D", "text": "6 tahun", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Selisih artinya dikurangi: hitung 42 − 37!",
+      "explanation": "Selisih umur Ayah dan Ibu = 42 − 37 = 5 tahun."
+    },
+    {
+      "id": "math-osi-final-020",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["multiplication", "addition", "word-problem"],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seekor kelinci mempunyai 4 kaki. 5 kelinci mempunyai … kaki.",
+        "ttsText": "Seekor kelinci mempunyai empat kaki. Lima kelinci mempunyai berapa kaki?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "15", "media": null },
+        { "id": "B", "text": "18", "media": null },
+        { "id": "C", "text": "19", "media": null },
+        { "id": "D", "text": "20", "media": null }
+      ],
+      "answerId": "D",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jumlahkan 4 sebanyak 5 kali: 4 + 4 + 4 + 4 + 4!",
+      "explanation": "5 kelinci memiliki 5 × 4 = 20 kaki."
+    },
+    {
+      "id": "math-osi-final-021",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["logic", "addition", "word-problem"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jumlah umur Darren dan Chelsea adalah 11 tahun. Berapa tahun lagikah jumlah umur mereka menjadi 21 tahun?",
+        "ttsText": "Jumlah umur Darren dan Chelsea adalah sebelas tahun. Berapa tahun lagikah jumlah umur mereka menjadi dua puluh satu tahun?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "4 tahun lagi", "media": null },
+        { "id": "B", "text": "5 tahun lagi", "media": null },
+        { "id": "C", "text": "6 tahun lagi", "media": null },
+        { "id": "D", "text": "10 tahun lagi", "media": null }
+      ],
+      "answerId": "B",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Setiap 1 tahun berlalu, umur Darren dan Chelsea masing-masing bertambah 1 tahun (jumlahnya bertambah 2 tahun)!",
+      "explanation": "Selisih jumlah umur = 21 − 11 = 10 tahun. Karena ada 2 anak yang bertambah umur bersamaan, waktu yang dibutuhkan adalah 10 ÷ 2 = 5 tahun lagi."
+    },
+    {
+      "id": "math-osi-final-022",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["calendar", "logic"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kemarin adalah hari Rabu.\na) Besok adalah hari …\nb) 3 hari lagi adalah hari …",
+        "ttsText": "Kemarin adalah hari Rabu. Hari apakah besok dan tiga hari lagi?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Jumat dan Minggu", "media": null },
+        { "id": "B", "text": "Jumat dan Senin", "media": null },
+        { "id": "C", "text": "Kamis dan Minggu", "media": null },
+        { "id": "D", "text": "Sabtu dan Senin", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Jika kemarin Rabu, berarti hari ini Kamis! Hitung besok (1 hari lagi) dan 3 hari lagi dari Kamis.",
+      "explanation": "Kemarin Rabu berarti hari ini Kamis. Besok adalah Jumat, dan 3 hari lagi dari Kamis adalah Jumat (1), Sabtu (2), Minggu (3)."
+    },
+    {
+      "id": "math-osi-final-023",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["calendar", "logic"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sekarang bulan Juni.\na) 2 bulan yang lalu adalah bulan …\nb) 4 bulan lagi adalah bulan …",
+        "ttsText": "Sekarang bulan Juni. Bulan apakah dua bulan yang lalu dan empat bulan lagi?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "Mei dan September", "media": null },
+        { "id": "B", "text": "April dan September", "media": null },
+        { "id": "C", "text": "April dan Oktober", "media": null },
+        { "id": "D", "text": "Maret dan Oktober", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Juni adalah bulan ke-6. Hitung mundur 2 bulan (bulan ke-4) dan maju 4 bulan (bulan ke-10)!",
+      "explanation": "2 bulan sebelum Juni (bulan ke-6) adalah April (bulan ke-4), dan 4 bulan setelah Juni adalah Oktober (bulan ke-10)."
+    },
+    {
+      "id": "math-osi-final-024",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["counting", "numbers", "observation"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Terdapat bilangan dari 20 sampai 50. Berapa banyak angka 3 dari bilangan tersebut yang muncul?",
+        "ttsText": "Terdapat bilangan dari dua puluh sampai lima puluh. Berapa banyak angka tiga yang muncul pada bilangan-bilangan tersebut?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "11", "media": null },
+        { "id": "B", "text": "12", "media": null },
+        { "id": "C", "text": "13", "media": null },
+        { "id": "D", "text": "14", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Daftar semua bilangan yang punya angka 3: 23, 30 sampai 39, dan 43. Jangan lupa bilangan 33 punya dua angka 3!",
+      "explanation": "Angka 3 muncul pada 23 (1), 30–39 (11 kali karena 33 memiliki dua angka 3), dan 43 (1). Total = 1 + 11 + 1 = 13 kali."
+    },
+    {
+      "id": "math-osi-final-025",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["algebra", "addition", "subtraction", "logic"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Isilah kotak dengan tanda (+) dan (−) agar benar:\n12 □ 8 □ 1 □ 2 = 5",
+        "html": "Isilah kotak dengan tanda (+) dan (−) agar benar:<br><span class=\"math-eq\">12 <span class=\"math-box\"></span> 8 <span class=\"math-box\"></span> 1 <span class=\"math-box\"></span> 2 = 5</span>",
+        "ttsText": "Isilah tiga kotak dengan tanda tambah dan kurang agar dua belas, delapan, satu, dua menghasilkan lima!",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "−, −, +", "media": null },
+        { "id": "B", "text": "−, +, −", "media": null },
+        { "id": "C", "text": "+, −, −", "media": null },
+        { "id": "D", "text": "−, +, +", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Coba hitung 12 − 8 = 4. Dari 4, bagaimana cara mendapat 5 menggunakan angka 1 dan 2?",
+      "explanation": "12 − 8 − 1 + 2 = 4 − 1 + 2 = 5, sehingga urutan tandanya adalah −, −, +."
+    },
+    {
+      "id": "math-osi-final-026",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["geometry", "shapes", "counting"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa banyak sisi pada gambar di bawah ini?",
+        "ttsText": "Hitung ada berapa banyak sisi pada bangun datar di gambar!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-final-q26.webp",
+          "alt": "Bangun datar segi delapan berbentuk atap dan badan rumah"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "6", "media": null },
+        { "id": "B", "text": "7", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Telusuri setiap garis lurus tepi luar bangun searah jarum jam dari atas!",
+      "explanation": "Bangun tersebut memiliki 8 ruas garis sisi: 1 sisi atas, 2 sisi miring atap, 2 sisi bawah atap, 2 sisi tegak dinding, dan 1 sisi alas."
+    },
+    {
+      "id": "math-osi-final-027",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["multiplication", "addition", "word-problem"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah kotak besar berisi 8 kue. Sebuah kotak kecil berisi 4 kue. Berapa banyak kue yang terdapat pada 2 kotak besar dan 3 kotak kecil?",
+        "ttsText": "Sebuah kotak besar berisi delapan kue dan sebuah kotak kecil berisi empat kue. Berapa banyak kue pada dua kotak besar dan tiga kotak kecil?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "24 kue", "media": null },
+        { "id": "B", "text": "26 kue", "media": null },
+        { "id": "C", "text": "28 kue", "media": null },
+        { "id": "D", "text": "32 kue", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Hitung 2 kotak besar (8 + 8) ditambah 3 kotak kecil (4 + 4 + 4)!",
+      "explanation": "2 kotak besar = 2 × 8 = 16 kue, dan 3 kotak kecil = 3 × 4 = 12 kue. Total = 16 + 12 = 28 kue."
+    },
+    {
+      "id": "math-osi-final-028",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["algebra", "addition"],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "○ + ○ = 30\n△ + △ = 16\n○ + △ = …?",
+        "ttsText": "Lingkaran ditambah lingkaran sama dengan tiga puluh. Segitiga ditambah segitiga sama dengan enam belas. Berapakah lingkaran ditambah segitiga?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "21", "media": null },
+        { "id": "B", "text": "22", "media": null },
+        { "id": "C", "text": "23", "media": null },
+        { "id": "D", "text": "24", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari nilai satu lingkaran (setengah dari 30) dan satu segitiga (setengah dari 16), lalu jumlahkan!",
+      "explanation": "○ = 30 ÷ 2 = 15 dan △ = 16 ÷ 2 = 8, sehingga ○ + △ = 15 + 8 = 23."
+    },
+    {
+      "id": "math-osi-final-029",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["geometry", "shapes", "counting"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada berapa banyak jumlah persegi pada gambar?",
+        "ttsText": "Hitung ada berapa banyak seluruh persegi pada gambar kotak-kotak tersebut!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/osi-math-final-q29.webp",
+          "alt": "Kisi 2 kolom kali 3 baris persegi"
+        }
+      },
+      "options": [
+        { "id": "A", "text": "6", "media": null },
+        { "id": "B", "text": "7", "media": null },
+        { "id": "C", "text": "8", "media": null },
+        { "id": "D", "text": "9", "media": null }
+      ],
+      "answerId": "C",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Selain 6 persegi kecil, perhatikan juga persegi besar berukuran 2 × 2 yang terbentuk dari 4 kotak kecil!",
+      "explanation": "Ada 6 persegi kecil (1 × 1) dan 2 persegi besar (2 × 2, bagian atas dan bagian bawah), sehingga totalnya 6 + 2 = 8 persegi."
+    },
+    {
+      "id": "math-osi-final-030",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "Grand Final OSI Nasional 2025 Berhitung Level TK"
+      },
+      "topics": ["addition", "subtraction", "word-problem", "logic"],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Umur Ibu adalah 35 tahun. Umur Ayah 3 tahun lebih tua dari umur Ibu. Umur Andre 32 tahun lebih muda dari umur Ayah.\na) Berapakah umur Andre?\nb) Berapa jumlah umur Ayah, Ibu, dan Andre?",
+        "ttsText": "Umur Ibu tiga puluh lima tahun. Umur Ayah tiga tahun lebih tua dari Ibu. Umur Andre tiga puluh dua tahun lebih muda dari Ayah. Berapakah umur Andre dan jumlah umur mereka bertiga?",
+        "media": null
+      },
+      "options": [
+        { "id": "A", "text": "6 tahun dan 79 tahun", "media": null },
+        { "id": "B", "text": "6 tahun dan 73 tahun", "media": null },
+        { "id": "C", "text": "3 tahun dan 76 tahun", "media": null },
+        { "id": "D", "text": "8 tahun dan 81 tahun", "media": null }
+      ],
+      "answerId": "A",
+      "answerMeta": { "verified": true, "source": "model-derived" },
+      "hint": "Cari umur Ayah dulu (35 + 3 = 38), lalu umur Andre (38 − 32), kemudian jumlahkan ketiganya!",
+      "explanation": "Umur Ibu = 35 tahun, umur Ayah = 35 + 3 = 38 tahun, dan umur Andre = 38 − 32 = 6 tahun. Jumlah umur ketiganya = 35 + 38 + 6 = 79 tahun."
+    }
+  ]
+}

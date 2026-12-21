@@ -1,0 +1,4526 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-osi-provinsi",
+  "subject": "english",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — OSI 3 Tingkat Provinsi",
+  "subtitle": "Omni Sains Indonesia (OSI) 3 Tingkat Provinsi — Letters, Prepositions, Articles, CVC Words, Patterns & Verbs",
+  "questions": [
+    {
+      "id": "eng-osi-prov-001",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q01.webp",
+          "alt": "Capital letter A"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "e",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "u",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ini adalah huruf pertama dalam urutan alfabet.",
+      "explanation": "The lowercase letter \"a\" corresponds structurally to the capital letter \"A\"."
+    },
+    {
+      "id": "eng-osi-prov-002",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q02.webp",
+          "alt": "Capital letter G"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "j",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "g",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "p",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Huruf kecilnya memiliki ekor melengkung ke bawah garis.",
+      "explanation": "Lowercase \"g\" is the matching small letter form for capital \"G\"."
+    },
+    {
+      "id": "eng-osi-prov-003",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q03.webp",
+          "alt": "Capital letter M"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "m",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "n",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "h",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ingat huruf awal dari kata 'mother'.",
+      "explanation": "Lowercase \"m\" has two rounded humps, matching the capital \"M\"."
+    },
+    {
+      "id": "eng-osi-prov-004",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q04.webp",
+          "alt": "Capital letter Q"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "d",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "b",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "q",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lingkarannya menghadap ke kiri dan ekornya mengarah ke bawah.",
+      "explanation": "The lowercase letter \"q\" is the correct mirror-opposite companion to \"p\" and matches capital \"Q\"."
+    },
+    {
+      "id": "eng-osi-prov-005",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q05.webp",
+          "alt": "Capital letter R"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "r",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "v",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "m",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bentuknya seperti batang kecil dengan cabang pendek ke kanan.",
+      "explanation": "The small letter \"r\" matches uppercase \"R\"."
+    },
+    {
+      "id": "eng-osi-prov-006",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q06.webp",
+          "alt": "Capital letter E"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "c",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "e",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada garis mendatar di dalam lengkungan hurufnya.",
+      "explanation": "Lowercase \"e\" corresponds to uppercase \"E\"."
+    },
+    {
+      "id": "eng-osi-prov-007",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q07.webp",
+          "alt": "Capital letter B"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "b",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "p",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "q",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Garis tegak lurus di kiri, lalu perut bulatnya menghadap ke kanan.",
+      "explanation": "Capital \"B\" turns into lowercase \"b\" with a single bottom loop facing right."
+    },
+    {
+      "id": "eng-osi-prov-008",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q08.webp",
+          "alt": "Capital letter D"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "p",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "q",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "d",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kebalikan dari huruf 'b', perut bulatnya menghadap ke kiri.",
+      "explanation": "Lowercase \"d\" corresponds to capital \"D\", with its loop facing left."
+    },
+    {
+      "id": "eng-osi-prov-009",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q09.webp",
+          "alt": "Capital letter H"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "h",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "m",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "l",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bentuknya mirip kursi kecil dengan satu tiang tinggi.",
+      "explanation": "Lowercase \"h\" has a tall neck and one single hump, matching capital \"H\"."
+    },
+    {
+      "id": "eng-osi-prov-010",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Find the small letter for the given capital letter:",
+        "ttsText": "Find the small letter for the capital letter shown in the picture.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q10.webp",
+          "alt": "Capital letter T"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "l",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "t",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "i",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bentuknya seperti tanda tambah kecil atau gagang payung terbalik.",
+      "explanation": "Capital \"T\" matches lowercase \"t\", which features a small cross bar."
+    },
+    {
+      "id": "eng-osi-prov-011",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of an Apple:",
+        "ttsText": "Identify the beginning letter for a picture of an Apple:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q11.webp",
+          "alt": "Picture of a red apple"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "C",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "D",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah merah renyah ini dalam bahasa Inggris adalah 'Apple'.",
+      "explanation": "\"Apple\" starts with the short 'a' vowel sound, written with the letter A."
+    },
+    {
+      "id": "eng-osi-prov-012",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Cat:",
+        "ttsText": "Identify the beginning letter for a picture of a Cat:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q12.webp",
+          "alt": "Picture of an orange cat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "S",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "C",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "G",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan yang mengeong 'meow' ini dalam bahasa Inggris adalah 'Cat'.",
+      "explanation": "\"Cat\" begins with the hard 'c' consonant sound, represented by C."
+    },
+    {
+      "id": "eng-osi-prov-013",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Dog:",
+        "ttsText": "Identify the beginning letter for a picture of a Dog:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q13.webp",
+          "alt": "Picture of a dog"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "T",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "D",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan yang suka menggonggong ini dalam bahasa Inggris adalah 'Dog'.",
+      "explanation": "\"Dog\" begins with the 'd' sound, represented by the letter D."
+    },
+    {
+      "id": "eng-osi-prov-014",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Fish:",
+        "ttsText": "Identify the beginning letter for a picture of a Fish:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q14.webp",
+          "alt": "Picture of a fish"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "F",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "P",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "T",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan yang berenang di air ini dalam bahasa Inggris adalah 'Fish'.",
+      "explanation": "\"Fish\" starts with the soft blowing 'f' sound, represented by F."
+    },
+    {
+      "id": "eng-osi-prov-015",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Ball:",
+        "ttsText": "Identify the beginning letter for a picture of a Ball:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q15.webp",
+          "alt": "Picture of a soccer ball"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "P",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "B",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "V",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Benda bulat untuk ditendang ini dalam bahasa Inggris adalah 'Ball'.",
+      "explanation": "\"Ball\" starts with the bilabial plosive 'b' sound, written with B."
+    },
+    {
+      "id": "eng-osi-prov-016",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Sun:",
+        "ttsText": "Identify the beginning letter for a picture of a Sun:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q16.webp",
+          "alt": "Picture of a bright sun"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Z",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "X",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "S",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Benda langit yang bersinar terang di siang hari ini adalah 'Sun'.",
+      "explanation": "\"Sun\" begins with the sibilant hiss 's' sound, represented by S."
+    },
+    {
+      "id": "eng-osi-prov-017",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of an Umbrella:",
+        "ttsText": "Identify the beginning letter for a picture of an Umbrella:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q17.webp",
+          "alt": "Picture of a colorful umbrella"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "O",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "A",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "U",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Alat untuk melindungi diri dari hujan ini adalah 'Umbrella'.",
+      "explanation": "\"Umbrella\" starts with the short 'u' vowel sound, represented by U."
+    },
+    {
+      "id": "eng-osi-prov-018",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Kite:",
+        "ttsText": "Identify the beginning letter for a picture of a Kite:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q18.webp",
+          "alt": "Picture of a kite"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Q",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "K",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "G",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mainan yang terbang tinggi ditiup angin ini adalah 'Kite'.",
+      "explanation": "\"Kite\" begins with the hard 'k' sound, represented here by K."
+    },
+    {
+      "id": "eng-osi-prov-019",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Lion:",
+        "ttsText": "Identify the beginning letter for a picture of a Lion:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q19.webp",
+          "alt": "Picture of a lion"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "L",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "M",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "N",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Raja hutan ini dalam bahasa Inggris adalah 'Lion'.",
+      "explanation": "\"Lion\" starts with the liquid consonant 'l' sound, written with L."
+    },
+    {
+      "id": "eng-osi-prov-020",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "alphabet",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the beginning letter for a picture of a Nest:",
+        "ttsText": "Identify the beginning letter for a picture of a Nest:",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q20.webp",
+          "alt": "Picture of a bird nest with eggs"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "U",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "H",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "N",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Rumah burung dari ranting untuk menaruh telur ini adalah 'Nest'.",
+      "explanation": "\"Nest\" begins with the nasal 'n' sound, represented by N."
+    },
+    {
+      "id": "eng-osi-prov-021",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The book is ________ the table.",
+        "ttsText": "The book is blank the table.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q21.webp",
+          "alt": "A blue book on a wooden table"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "under",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "on",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "between",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian bawah buku menempel di permukaan atas meja ('on').",
+      "explanation": "\"On\" indicates that the book is supported by the upper surface of the table."
+    },
+    {
+      "id": "eng-osi-prov-022",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The fish is ________ the bowl.",
+        "ttsText": "The fish is blank the bowl.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q22.webp",
+          "alt": "An orange fish inside a fishbowl"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "in",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "under",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "between",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ikan berenang di dalam wadah mangkuk kaca ('in').",
+      "explanation": "\"In\" is used to show containment inside an enclosed environment like a bowl."
+    },
+    {
+      "id": "eng-osi-prov-023",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The dog is sleeping ________ the bed.",
+        "ttsText": "The dog is sleeping blank the bed.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q23.webp",
+          "alt": "A dog sleeping on a bed"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "between",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "on",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "in",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Anjing tidur di atas permukaan tempat tidur ('on').",
+      "explanation": "\"On\" shows that the dog is resting on top of the bed."
+    },
+    {
+      "id": "eng-osi-prov-024",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The pencil is ________ the book and the bag.",
+        "ttsText": "The pencil is blank the book and the bag.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q24.webp",
+          "alt": "A pencil between a school bag and a book"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "in",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "between",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "on",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pensil berada di tengah-tengah, diapit tas dan buku ('between').",
+      "explanation": "\"Between\" is the correct preposition when an object is located in the space separating two distinct entities."
+    },
+    {
+      "id": "eng-osi-prov-025",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The bird is sitting ________ the branch.",
+        "ttsText": "The bird is sitting blank the branch.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q25.webp",
+          "alt": "A bird sitting on a tree branch"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "in",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "on",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "between",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Burung bertengger tepat di atas dahan pohon ('on').",
+      "explanation": "\"On\" shows contact and positioning on top of a physical support like a branch."
+    },
+    {
+      "id": "eng-osi-prov-026",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The toys are ________ the big box.",
+        "ttsText": "The toys are blank the big box.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q26.webp",
+          "alt": "Toys inside a toy box"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "on",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "in",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "between",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mainan berada di dalam kotak mainan ('in').",
+      "explanation": "\"In\" demonstrates that the items are situated within the interior boundaries of the box."
+    },
+    {
+      "id": "eng-osi-prov-027",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The shoes are ________ the chair.",
+        "ttsText": "The shoes are blank the chair.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q27.webp",
+          "alt": "A pair of shoes under a chair"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "under",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "between",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "in",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sepatu berada di kolong atau di bawah kursi ('under').",
+      "explanation": "\"Under\" indicates that the position is below the seat level of the chair."
+    },
+    {
+      "id": "eng-osi-prov-028",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The apple is ________ the orange and banana.",
+        "ttsText": "The apple is blank the orange and banana.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q28.webp",
+          "alt": "An apple between a banana and an orange"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "in",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "under",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "between",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Apel berada di tengah-tengah, diapit pisang dan jeruk ('between').",
+      "explanation": "\"Between\" describes being bounded by two other physical objects on either side."
+    },
+    {
+      "id": "eng-osi-prov-029",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The frog jumped ________ the lily pad.",
+        "ttsText": "The frog jumped blank the lily pad.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q29.webp",
+          "alt": "A green frog sitting on a lily pad"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "on",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "under",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "between",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Katak duduk di atas permukaan daun teratai ('on').",
+      "explanation": "\"On\" accurately highlights that the frog is resting on the flat exterior surface of the pad."
+    },
+    {
+      "id": "eng-osi-prov-030",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "prepositions",
+        "grammar"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The milk is ________ the glass.",
+        "ttsText": "The milk is blank the glass.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q30.webp",
+          "alt": "Milk inside a glass"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "on",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "under",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "in",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Susu berada di dalam gelas ('in').",
+      "explanation": "\"In\" signifies that the substance is held inside the volume of the glass container."
+    },
+    {
+      "id": "eng-osi-prov-031",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I see ________ elephant at the zoo.",
+        "ttsText": "I see blank elephant at the zoo.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "in",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'elephant' diawali bunyi huruf vokal 'e', jadi gunakan 'an'.",
+      "explanation": "\"An\" must precede nouns starting with a vowel sound, such as \"elephant\"."
+    },
+    {
+      "id": "eng-osi-prov-032",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "She has ________ yellow balloon.",
+        "ttsText": "She has blank yellow balloon.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'yellow' diawali bunyi konsonan 'y', jadi gunakan 'a'.",
+      "explanation": "\"A\" is used before words that begin with a consonant sound (\"yellow\")."
+    },
+    {
+      "id": "eng-osi-prov-033",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "There is ________ owl in the old tree.",
+        "ttsText": "There is blank owl in the old tree.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'owl' diawali bunyi huruf vokal 'o', jadi gunakan 'an'.",
+      "explanation": "\"An\" is correct because \"owl\" begins with the vowel sound 'o'."
+    },
+    {
+      "id": "eng-osi-prov-034",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I want to eat ________ banana.",
+        "ttsText": "I want to eat blank banana.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'banana' diawali bunyi konsonan 'b', jadi gunakan 'a'.",
+      "explanation": "\"A\" is selected because \"banana\" starts with the consonant sound 'b'."
+    },
+    {
+      "id": "eng-osi-prov-035",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "He is holding ________ umbrella.",
+        "ttsText": "He is holding blank umbrella.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'umbrella' diawali bunyi vokal pendek 'u', jadi gunakan 'an'.",
+      "explanation": "\"An\" is required here because \"umbrella\" begins with the short 'u' vowel sound."
+    },
+    {
+      "id": "eng-osi-prov-036",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This is ________ bright star.",
+        "ttsText": "This is blank bright star.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata setelah titik-titik adalah 'bright' yang diawali huruf konsonan 'b'.",
+      "explanation": "\"A\" accompanies \"bright\" because it starts with the consonant sound 'b'."
+    },
+    {
+      "id": "eng-osi-prov-037",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Give me ________ orange crayon.",
+        "ttsText": "Give me blank orange crayon.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'orange' diawali bunyi huruf vokal 'o', jadi gunakan 'an'.",
+      "explanation": "\"An\" is the appropriate article for \"orange\" because it starts with a vowel sound."
+    },
+    {
+      "id": "eng-osi-prov-038",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "My friend has ________ friendly dog.",
+        "ttsText": "My friend has blank friendly dog.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'friendly' diawali huruf konsonan 'f', jadi gunakan 'a'.",
+      "explanation": "\"A\" is correct as \"friendly\" opens with a consonant sound ('f')."
+    },
+    {
+      "id": "eng-osi-prov-039",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "There is ________ airplane high up there!",
+        "ttsText": "There is blank airplane high up there!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "in",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'airplane' diawali bunyi huruf vokal 'a', jadi gunakan 'an'.",
+      "explanation": "\"An\" matches \"airplane\" due to its initial vowel sound 'a'."
+    },
+    {
+      "id": "eng-osi-prov-040",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I bought ________ small book.",
+        "ttsText": "I bought blank small book.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "an",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "a",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kata 'small' diawali huruf konsonan 's', jadi gunakan 'a'.",
+      "explanation": "\"A\" is appropriate since \"small\" begins with a consonant sound ('s')."
+    },
+    {
+      "id": "eng-osi-prov-041",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct vowel: c __ p.",
+        "ttsText": "Fill in the blank with the correct vowel to spell the picture: c, blank, p.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q41.webp",
+          "alt": "Picture of a blue striped cup"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "e",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "u",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "o",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cangkir dalam bahasa Inggris adalah 'cup' (berima dengan 'pup').",
+      "explanation": "Adding \"u\" forms the common CVC word \"cup\"."
+    },
+    {
+      "id": "eng-osi-prov-042",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct vowel: p __ n.",
+        "ttsText": "Fill in the blank with the correct vowel to spell the picture: p, blank, n.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q42.webp",
+          "alt": "Picture of a red pen"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "e",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "o",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "u",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pulpen dalam bahasa Inggris adalah 'pen' (berima dengan 'ten').",
+      "explanation": "Inserting \"e\" yields \"pen\", a tool used for writing ink onto paper."
+    },
+    {
+      "id": "eng-osi-prov-043",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct vowel: f __ n.",
+        "ttsText": "Fill in the blank with the correct vowel to spell the picture: f, blank, n.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q43.webp",
+          "alt": "Picture of a yellow fan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "i",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "o",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kipas angin dalam bahasa Inggris adalah 'fan' (berima dengan 'man').",
+      "explanation": "The vowel \"a\" builds the word \"fan\", an object that spins to circulate air."
+    },
+    {
+      "id": "eng-osi-prov-044",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct vowel: s __ n.",
+        "ttsText": "Fill in the blank with the correct vowel to spell the picture: s, blank, n.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q44.webp",
+          "alt": "Picture of a yellow sun"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "u",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "i",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Matahari dalam bahasa Inggris adalah 'sun' (berima dengan 'run').",
+      "explanation": "Placing \"u\" in the middle spell out \"sun\", our solar system's star."
+    },
+    {
+      "id": "eng-osi-prov-045",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct vowel: b __ g.",
+        "ttsText": "Fill in the blank with the correct vowel to spell the picture: b, blank, g.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q45.webp",
+          "alt": "Picture of a blue and yellow school bag"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "e",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "u",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tas dalam bahasa Inggris adalah 'bag' (berima dengan 'tag').",
+      "explanation": "The short vowel \"a\" completes the noun \"bag\"."
+    },
+    {
+      "id": "eng-osi-prov-046",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct consonant: __ eg.",
+        "ttsText": "Fill in the blank with the correct consonant to spell the picture: blank, e, g.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q46.webp",
+          "alt": "Picture of a human leg"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "b",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "m",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "l",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kaki dalam bahasa Inggris adalah 'leg' (diawali bunyi 'l').",
+      "explanation": "The letter \"l\" combines with \"-eg\" to make the anatomy term \"leg\"."
+    },
+    {
+      "id": "eng-osi-prov-047",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct consonant: __ at.",
+        "ttsText": "Fill in the blank with the correct consonant to spell the picture: blank, a, t.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q47.webp",
+          "alt": "Picture of a cute bat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "n",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "b",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "g",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kelelawar dalam bahasa Inggris adalah 'bat' (diawali bunyi 'b').",
+      "explanation": "The letter \"b\" joins \"-at\" to create \"bat\", a flying animal."
+    },
+    {
+      "id": "eng-osi-prov-048",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct consonant: __ ed.",
+        "ttsText": "Fill in the blank with the correct consonant to spell the picture: blank, e, d.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q48.webp",
+          "alt": "Picture of a bed"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "p",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "f",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "b",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tempat tidur dalam bahasa Inggris adalah 'bed' (diawali bunyi 'b').",
+      "explanation": "The consonant letter \"b\" forms \"bed\", a restful frame."
+    },
+    {
+      "id": "eng-osi-prov-049",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct consonant: ru __ (A soft floor covering)",
+        "ttsText": "Fill in the blank with the correct consonant to spell the picture: r, u, blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q49.webp",
+          "alt": "Picture of a colorful floor rug"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "p",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "g",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "m",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Karpet kecil dalam bahasa Inggris adalah 'rug' (diakhiri bunyi 'g').",
+      "explanation": "\"g\" provides the closing sound for \"rug\", a decorative textile mat."
+    },
+    {
+      "id": "eng-osi-prov-050",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "phonics",
+        "spelling"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Fill in the blank with the correct consonant: ne __",
+        "ttsText": "Fill in the blank with the correct consonant to spell the picture: n, e, blank.",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q50.webp",
+          "alt": "Picture of a catching net"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "t",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "m",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "d",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jaring dalam bahasa Inggris adalah 'net' (diakhiri bunyi 't').",
+      "explanation": "\"t\" finishes the spelling of \"net\", a webbed mesh tool."
+    },
+    {
+      "id": "eng-osi-prov-051",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is this?",
+        "ttsText": "What is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q51.webp",
+          "alt": "A straight horizontal line"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Horizontal line",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wavy line",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Vertical line",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Garis lurus mendatar seperti posisi tidur disebut 'horizontal line'.",
+      "explanation": "A flat, level path running left-to-right is defined as horizontal."
+    },
+    {
+      "id": "eng-osi-prov-052",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This line is like ocean waves, what is this?",
+        "ttsText": "This line is like ocean waves, what is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q52.webp",
+          "alt": "A wavy line like ocean waves"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Vertical line",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Wavy line",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Zigzag line",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Garis melengkung naik-turun seperti ombak laut disebut 'wavy line'.",
+      "explanation": "A fluid line that alternates rounded crests and troughs is called a wavy line."
+    },
+    {
+      "id": "eng-osi-prov-053",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What kind of line is this?",
+        "ttsText": "What kind of line is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q53.webp",
+          "alt": "A sharp zigzag line"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Zigzag line",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Horizontal line",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Straight line",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Garis patah-patah bersudut tajam seperti gigi gergaji disebut 'zigzag line'.",
+      "explanation": "Sharp alternating angles form a geometric zigzag line."
+    },
+    {
+      "id": "eng-osi-prov-054",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If a pattern shows star, heart, star, heart, what comes next?",
+        "ttsText": "If a pattern shows star, heart, star, heart, what comes next?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q54.webp",
+          "alt": "Pattern sequence: star, heart, star, heart, blank"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/osi-eng-prov-q54-a.webp",
+            "alt": "Blue heart"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/osi-eng-prov-q54-b.webp",
+            "alt": "Star"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/osi-eng-prov-q54-c.webp",
+            "alt": "Blue rectangle"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Polanya bergantian: bintang, hati, bintang, hati. Setelah hati kembali ke bintang!",
+      "explanation": "The core sequence alternates between a star and a heart, so after a heart comes a star."
+    },
+    {
+      "id": "eng-osi-prov-055",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If a pattern shows: what color comes next?",
+        "ttsText": "If a pattern shows green flag, red flag, green flag, red flag, what color comes next?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q55.webp",
+          "alt": "Pattern sequence: green flag, red flag, green flag, red flag"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Red",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Yellow",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Polanya bergantian: hijau, merah, hijau, merah. Setelah merah kembali ke hijau!",
+      "explanation": "This simple AB pattern alternates green and red, meaning green repeats next."
+    },
+    {
+      "id": "eng-osi-prov-056",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the pattern of the dress?",
+        "ttsText": "What is the pattern of the dress?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q56.webp",
+          "alt": "A girl wearing a white dress with black polka dots"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Animal pattern",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dotted pattern",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cartoon pattern",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Gaun tersebut dipenuhi motif titik-titik bulat ('dotted pattern').",
+      "explanation": "Designs composed of repeated points are classified as dotted patterns."
+    },
+    {
+      "id": "eng-osi-prov-057",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the pattern on the blanket?",
+        "ttsText": "What is the pattern on the blanket?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q57.webp",
+          "alt": "A pink blanket with white rabbit patterns"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Animal pattern",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Striped pattern",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Dotted pattern",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Selimut tersebut bergambar hewan kelinci ('animal pattern').",
+      "explanation": "Visual designs featuring motifs of rabbits represent animal patterns."
+    },
+    {
+      "id": "eng-osi-prov-058",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the pattern of this dress?",
+        "ttsText": "What is the pattern of this dress?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q58.webp",
+          "alt": "A pink dress decorated with rose flowers"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dotted pattern",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Flower pattern",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Animal pattern",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Gaun tersebut dihiasi motif bunga mawar ('flower pattern').",
+      "explanation": "Decorative themes repeating blossoms represent flower patterns."
+    },
+    {
+      "id": "eng-osi-prov-059",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "If a pattern shows these arrows, what comes next?",
+        "ttsText": "If a pattern shows down arrow, up arrow, down arrow, up arrow, what comes next?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q59.webp",
+          "alt": "Pattern sequence of arrows: down, up, down, up"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/osi-eng-prov-q59-a.webp",
+            "alt": "Up arrow"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/osi-eng-prov-q59-b.webp",
+            "alt": "Down arrow"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/english/osi-eng-prov-q59-c.webp",
+            "alt": "Right arrow"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Amati arah panah: bawah, atas, bawah, atas. Setelah panah atas, berikutnya panah ke bawah!",
+      "explanation": "The pattern alternates down, up, down, up, so the next arrow points down."
+    },
+    {
+      "id": "eng-osi-prov-060",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "patterns",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which description matches a line that goes straight up and down like a tree trunk?",
+        "ttsText": "Which description matches a line that goes straight up and down like a tree trunk?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/osi-eng-prov-q60.webp",
+          "alt": "Tall straight vertical tree trunks in a forest"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Horizontal line",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Vertical Line",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Curve line",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Garis yang berdiri tegak lurus dari atas ke bawah disebut 'vertical line'.",
+      "explanation": "A standing line running straight from top to bottom is vertical."
+    },
+    {
+      "id": "eng-osi-prov-061",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for more than one Cat:",
+        "ttsText": "Choose the correct word for more than one Cat:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cats",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cates",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Catts",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk benda lebih dari satu (jamak), tambahkan akhiran '-s' pada kata 'cat'.",
+      "explanation": "Adding an \"-s\" suffix is the standard method to convert regular nouns to plural."
+    },
+    {
+      "id": "eng-osi-prov-062",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for more than one Ball:",
+        "ttsText": "Choose the correct word for more than one Ball:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Balles",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ball",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Balls",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk bola lebih dari satu, tambahkan akhiran '-s' pada kata 'ball'.",
+      "explanation": "Regular pluralization appends an \"-s\" directly to form \"balls\"."
+    },
+    {
+      "id": "eng-osi-prov-063",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for one singular Bird:",
+        "ttsText": "Choose the correct word for one singular Bird:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Birdes",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bird",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Birding",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk satu ekor burung (tunggal), gunakan kata dasar tanpa akhiran '-s'.",
+      "explanation": "The singular form describes exactly one solitary specimen without suffixes."
+    },
+    {
+      "id": "eng-osi-prov-064",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for more than one Apple:",
+        "ttsText": "Choose the correct word for more than one Apple:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Apple",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Applese",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Apples",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk apel lebih dari satu, tambahkan akhiran '-s' pada kata 'apple'.",
+      "explanation": "Multiple apples are correctly labeled by adding \"-s\" to form \"apples\"."
+    },
+    {
+      "id": "eng-osi-prov-065",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for one singular Book:",
+        "ttsText": "Choose the correct word for one singular Book:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Book",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bookes",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Books",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk satu buah buku (tunggal), gunakan kata dasar tanpa akhiran '-s'.",
+      "explanation": "\"Book\" represents the uninflected base word signifying one single item."
+    },
+    {
+      "id": "eng-osi-prov-066",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for more than one Car:",
+        "ttsText": "Choose the correct word for more than one Car:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Car",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cars",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cares",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mobil lebih dari satu, tambahkan akhiran '-s' pada kata 'car'.",
+      "explanation": "The plural form for standard automotive vehicles adds an \"-s\" to become \"cars\"."
+    },
+    {
+      "id": "eng-osi-prov-067",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for more than one Tree:",
+        "ttsText": "Choose the correct word for more than one Tree:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Trees",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Treess",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tres",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk pohon lebih dari satu, tambahkan akhiran '-s' pada kata 'tree'.",
+      "explanation": "\"Trees\" correctly indicates the presence of multiple wooded structures."
+    },
+    {
+      "id": "eng-osi-prov-068",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for one singular Cup:",
+        "ttsText": "Choose the correct word for one singular Cup:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cupes",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cup",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cups",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk satu buah cangkir (tunggal), gunakan kata dasar tanpa akhiran '-s'.",
+      "explanation": "\"Cup\" is the baseline noun form indicating a single unit."
+    },
+    {
+      "id": "eng-osi-prov-069",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for more than one Duck:",
+        "ttsText": "Choose the correct word for more than one Duck:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ducks",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Duck",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Duckes",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk bebek lebih dari satu, tambahkan akhiran '-s' pada kata 'duck'.",
+      "explanation": "Plural pond birds are written as \"ducks\" by inserting the final consonant marker."
+    },
+    {
+      "id": "eng-osi-prov-070",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "grammar",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct word for one singular Frog:",
+        "ttsText": "Choose the correct word for one singular Frog:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Frog",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Frogs",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Froges",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk satu ekor katak (tunggal), gunakan kata dasar tanpa akhiran '-s'.",
+      "explanation": "The singular creature is represented simply by its root form \"frog\"."
+    },
+    {
+      "id": "eng-osi-prov-071",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: The bird is ________ in the sky.",
+        "ttsText": "Complete the sentence: The bird is blank in the sky.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "flying",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "swimming",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "sleeping",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Burung bergerak di langit dengan cara terbang ('flying').",
+      "explanation": "Birds travel through open air currents by flapping their wings to fly."
+    },
+    {
+      "id": "eng-osi-prov-072",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: The fish is ________ in the water.",
+        "ttsText": "Complete the sentence: The fish is blank in the water.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "walking",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "swimming",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "jumping",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ikan bergerak di dalam air dengan cara berenang ('swimming').",
+      "explanation": "Aquatic creatures use fins and tails to navigate fluidly via swimming."
+    },
+    {
+      "id": "eng-osi-prov-073",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: The happy boy is ________ a funny song.",
+        "ttsText": "Complete the sentence: The happy boy is blank a funny song.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "singing",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "jumping",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "sleeping",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lagu ('song') dinyanyikan dengan suara ('singing').",
+      "explanation": "Songs are articulated audibly through vocal performance called singing."
+    },
+    {
+      "id": "eng-osi-prov-074",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: A rabbit loves to ________ across the green grass.",
+        "ttsText": "Complete the sentence: A rabbit loves to blank across the green grass.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "fly",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "swim",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "hop",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kelinci bergerak di rumput dengan cara melompat ('hop').",
+      "explanation": "Lagomorphs jump with strong hind legs, which is described as hopping."
+    },
+    {
+      "id": "eng-osi-prov-075",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: We use our eyes for ________ beautiful pictures.",
+        "ttsText": "Complete the sentence: We use our eyes for blank beautiful pictures.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "tasting",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "seeing",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "smelling",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita menggunakan mata untuk melihat ('seeing') gambar yang indah.",
+      "explanation": "Visual sensory processes are managed by our eyes to look at or see things."
+    },
+    {
+      "id": "eng-osi-prov-076",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: The tired girl is ________ on her comfortable bed.",
+        "ttsText": "Complete the sentence: The tired girl is blank on her comfortable bed.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "sleeping",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "eating",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "cooking",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Anak yang lelah beristirahat di tempat tidur untuk tidur ('sleeping').",
+      "explanation": "Beds are resting furniture units optimized for slumbering or sleeping."
+    },
+    {
+      "id": "eng-osi-prov-077",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: The chef is ________ delicious food in the kitchen.",
+        "ttsText": "Complete the sentence: The chef is blank delicious food in the kitchen.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "flying",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "cooking",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "washing",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Koki di dapur sedang memasak ('cooking') makanan lezat.",
+      "explanation": "Preparing raw ingredients over thermal heat sources is known as cooking."
+    },
+    {
+      "id": "eng-osi-prov-078",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: I like to ________ stories from my schoolbook.",
+        "ttsText": "Complete the sentence: I like to blank stories from my schoolbook.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "swim",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "read",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "hop",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita membaca ('read') cerita dari buku sekolah.",
+      "explanation": "Reviewing written text visually to comprehend language is reading."
+    },
+    {
+      "id": "eng-osi-prov-079",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: The fast horse can ________ very quickly.",
+        "ttsText": "Complete the sentence: The fast horse can blank very quickly.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "run",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "swim",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "sleep",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kuda yang cepat dapat berlari ('run') dengan kencang.",
+      "explanation": "Four-legged mammals gallop across land at high speed by running."
+    },
+    {
+      "id": "eng-osi-prov-080",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "verbs",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: You can ________ a pencil to draw a picture.",
+        "ttsText": "Complete the sentence: You can blank a pencil to draw a picture.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "drink",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "use",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "fly",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kamu bisa menggunakan ('use') pensil untuk menggambar.",
+      "explanation": "Utilizing a drawing implement to execute a artistic task is called using it."
+    },
+    {
+      "id": "eng-osi-prov-081",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of Big?",
+        "ttsText": "What is the opposite of Big?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Small",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Large",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Heavy",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'big' (besar) adalah kecil ('small').",
+      "explanation": "\"Small\" is the direct antonym representing minimal physical size."
+    },
+    {
+      "id": "eng-osi-prov-082",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of Hot?",
+        "ttsText": "What is the opposite of Hot?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cold",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dry",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Bright",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'hot' (panas) adalah dingin ('cold').",
+      "explanation": "\"Cold\" is the thermal polar opposite to extreme heat."
+    },
+    {
+      "id": "eng-osi-prov-083",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of Happy?",
+        "ttsText": "What is the opposite of Happy?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Sad",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Good",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Nice",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'happy' (senang) adalah sedih ('sad').",
+      "explanation": "\"Sad\" describes a sorrowful state of emotion, opposing joy."
+    },
+    {
+      "id": "eng-osi-prov-084",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of Tall?",
+        "ttsText": "What is the opposite of Tall?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "High",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Long",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Short",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'tall' (tinggi) adalah pendek ('short').",
+      "explanation": "\"Short\" represents a small vertical measurement, countering tall heights."
+    },
+    {
+      "id": "eng-osi-prov-085",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the opposite of Fast?",
+        "ttsText": "What is the opposite of Fast?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Slow",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "High",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Loud",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lawan kata dari 'fast' (cepat) adalah lambat ('slow').",
+      "explanation": "\"Slow\" represents a low rate of physical velocity, contrasting with speed."
+    },
+    {
+      "id": "eng-osi-prov-086",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A massive elephant is very ________.",
+        "ttsText": "A massive elephant is very blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "big",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "short",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "thin",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Gajah yang sangat besar itu bersifat 'big' (besar).",
+      "explanation": "Elephants are naturally huge terrestrial creatures."
+    },
+    {
+      "id": "eng-osi-prov-087",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Ice cream is very ________.",
+        "ttsText": "Ice cream is very blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "cold",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "dry",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "spicy",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Es krim terasa sangat dingin ('cold').",
+      "explanation": "Frozen confections require low temperatures to remain solid and chilly."
+    },
+    {
+      "id": "eng-osi-prov-088",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "The shining sun is extremely ________.",
+        "ttsText": "The shining sun is extremely blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "bright",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "cold",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "wet",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Matahari yang bersinar sangat terang ('bright').",
+      "explanation": "Solar radiation creates immense visual illumination known as brightness."
+    },
+    {
+      "id": "eng-osi-prov-089",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A brand-new feather is very ________.",
+        "ttsText": "A brand-new feather is very blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "light",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "hard",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "dark",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sehelai bulu sangat ringan ('light') dan mudah tertiup angin.",
+      "explanation": "Feathers have minimal mass, making them inherently light to carry."
+    },
+    {
+      "id": "eng-osi-prov-090",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "adjectives",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A strong stone wall is very ________.",
+        "ttsText": "A strong stone wall is very blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "hard",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "weak",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "fluffy",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Dinding batu yang kuat terasa sangat keras ('hard').",
+      "explanation": "Solid mineral rock structures provide durable, firm, hard external resistance."
+    },
+    {
+      "id": "eng-osi-prov-091",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which animal makes the distinct sound \"Woof\"?",
+        "ttsText": "Which animal makes the distinct sound \"Woof\"?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dog",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bird",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cow",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan peliharaan yang menggonggong 'Woof' adalah anjing ('dog').",
+      "explanation": "Canines express themselves phonetically through barking sounds like \"woof\"."
+    },
+    {
+      "id": "eng-osi-prov-092",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which color matches the shade of grass?",
+        "ttsText": "Which color matches the shade of grass?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Green",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Yellow",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Rumput dan daun di taman berwarna hijau ('green').",
+      "explanation": "Chlorophyll gives healthy lawn turf its classic green coloration."
+    },
+    {
+      "id": "eng-osi-prov-093",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Identify the missing letter in this order: A, B, C, __, E.",
+        "ttsText": "Identify the missing letter in this order: A, B, C, blank, E.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "D",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "G",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "M",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutan alfabet: A, B, C, lalu D, lalu E.",
+      "explanation": "The standard Latin alphabet arranges letters sequentially: A, B, C, D, E."
+    },
+    {
+      "id": "eng-osi-prov-094",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which option represents a healthy fruit?",
+        "ttsText": "Which option represents a healthy fruit?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Apple",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cookie",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cake",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Di antara apel, kue kering, dan kue tart, yang termasuk buah sehat adalah apel ('apple').",
+      "explanation": "An apple is a natural pomaceous fruit grown on orchard branches."
+    },
+    {
+      "id": "eng-osi-prov-095",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Select the letter pair that matches correctly:",
+        "ttsText": "Select the letter pair that matches correctly:",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "K and k",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "P and q",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "B and d",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari pasangan huruf besar dan huruf kecil dari huruf yang sama!",
+      "explanation": "Uppercase \"K\" and lowercase \"k\" maintain identical glyph structures at different sizes."
+    },
+    {
+      "id": "eng-osi-prov-096",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "How many items are there in a standard pair of shoes?",
+        "ttsText": "How many items are there in a standard pair of shoes?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Two",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Three",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Four",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sepasang sepatu ('a pair of shoes') berisi dua buah sepatu ('two').",
+      "explanation": "A \"pair\" inherently denotes a quantity of exactly two matched items."
+    },
+    {
+      "id": "eng-osi-prov-097",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: I have two ________ to hear sounds.",
+        "ttsText": "Complete the sentence: I have two blank to hear sounds.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "ears",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "hands",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "feet",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kita memiliki dua telinga ('ears') di sisi kepala untuk mendengar suara.",
+      "explanation": "The auditory sensory system depends on dual external structures called ears."
+    },
+    {
+      "id": "eng-osi-prov-098",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Complete the sentence: A clock tells us the ________.",
+        "ttsText": "Complete the sentence: A clock tells us the blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "time",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "color",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "name",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jam memberi tahu kita waktu ('time').",
+      "explanation": "Horological devices track hourly increments to inform us of the time."
+    },
+    {
+      "id": "eng-osi-prov-099",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Which pair is structurally mismatched?",
+        "ttsText": "Which pair is structurally mismatched?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "O and o",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "T and x",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "S and s",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari pasangan huruf besar dan huruf kecil yang berbeda huruf!",
+      "explanation": "Capital \"T\" cannot be paired with lowercase \"x\" because they represent completely different letters."
+    },
+    {
+      "id": "eng-osi-prov-100",
+      "source": {
+        "competition": "OSI",
+        "year": 2025,
+        "paper": "OSI 3 Bahasa Inggris TK Tingkat Provinsi"
+      },
+      "topics": [
+        "vocabulary",
+        "daily-life"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Choose the correct concluding word: A young baby cat is called a ________.",
+        "ttsText": "Choose the correct concluding word: A young baby cat is called a blank.",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "kitten",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "chick",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "piglet",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Anak kucing yang masih kecil disebut 'kitten'.",
+      "explanation": "The proper vocabulary designation for a juvenile feline creature is a kitten."
+    }
+  ]
+}
