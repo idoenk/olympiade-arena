@@ -1,0 +1,823 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-wmi-prelim",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "SD Kelas 1 — WMI 2025 Preliminary",
+  "subtitle": "World Mathematics Invitational 2025 Grade 1 Preliminary (Booklet A)",
+  "questions": [
+    {
+      "id": "math-wmi-2025-g1-prelim-a01",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah operasi hitung yang hasilnya BUKAN 8?",
+        "ttsText": "Manakah operasi hitung berikut yang hasilnya bukan delapan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 + 4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1 + 7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5 + 3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12 − 7",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung hasil setiap pilihan satu per satu, lalu cari yang tidak sama dengan 8!",
+      "explanation": "4 + 4 = 8, 1 + 7 = 8, dan 5 + 3 = 8, sedangkan 12 − 7 = 5 (bukan 8)."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a02",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "fractions",
+        "shapes"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pecahan manakah yang menyatakan bagian yang diarsir pada gambar?",
+        "ttsText": "Pecahan manakah yang menyatakan bagian yang diarsir pada gambar persegi tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q02.webp",
+          "alt": "Persegi dibagi menjadi 4 bagian sama besar dengan 1 bagian kiri atas diarsir ungu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1/4",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">4</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1/7",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">7</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1/8",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">8</span></span></span>",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1/3",
+          "html": "<span class=\"math-eq\"><span class=\"math-frac\"><span class=\"math-num\">1</span><span class=\"math-den\">3</span></span></span>",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Persegi besar terbagi menjadi 4 kotak persegi kecil yang sama besar, dan 1 kotak diarsir!",
+      "explanation": "Ada 1 dari 4 bagian persegi yang sama besar yang diarsir (atau 2 dari 8 segitiga sama besar), sehingga pecahannya adalah 1/4."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a03",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "counting",
+        "shapes",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika dihitung dari sebelah kiri, bangun ke berapakah yang berbentuk bola?",
+        "ttsText": "Jika dihitung dari sebelah kiri, bangun urutan ke berapakah yang berbentuk bola?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q03.webp",
+          "alt": "Deretan 13 bangun ruang dari kiri ke kanan dengan bola ungu di tengah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung teliti satu per satu dari paling kiri, jangan lewatkan kubus kecil hijau dan kuning di tengah!",
+      "explanation": "Dari kiri: 1 (keping kuning), 2 (balok merah muda), 3 (balok kuning), 4 (tabung miring), 5 (kubus kecil hijau), 6 (kubus kuning), 7 (balok merah muda), dan ke-8 adalah bola ungu."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a04",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "place-value",
+        "counting",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Molly membeli kue ulang tahun untuk Nenek. Satu lilin panjang bernilai 10 tahun dan satu lilin pendek bernilai 1 tahun. Berapakah usia Nenek?",
+        "ttsText": "Satu lilin panjang bernilai sepuluh tahun dan satu lilin pendek bernilai satu tahun. Berapakah usia Nenek pada kue tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q04.webp",
+          "alt": "Kue ulang tahun dengan 6 lilin panjang dan 4 lilin pendek"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "46",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "54",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "76",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "64",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah lilin panjang (puluhan) dan lilin pendek (satuan) secara terpisah!",
+      "explanation": "Terdapat 6 lilin panjang (6 × 10 = 60) dan 4 lilin pendek (4 × 1 = 4), sehingga usia Nenek adalah 60 + 4 = 64 tahun."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a05",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "addition",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Amati susunan 7 angka di bawah ini. Berapakah jumlah dua angka yang berada tepat di sebelah angka 5?",
+        "ttsText": "Amati susunan tujuh angka pada gambar beruang. Berapakah jumlah dua angka yang berada tepat di sebelah angka lima?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q05.webp",
+          "alt": "Tujuh beruang memegang angka 6, 0, 3, 2, 5, 7, 8"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat angka tepat di sebelah kiri dan kanan angka 5!",
+      "explanation": "Dua angka yang bersebelahan dengan angka 5 adalah 2 dan 7. Jumlahnya adalah 2 + 7 = 9."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a06",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "measurement",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Danny mengukur panjang 2 pensil menggunakan penggaris seperti pada gambar. Berapakah jumlah panjang kedua pensil tersebut dalam cm?",
+        "ttsText": "Danny mengukur dua pensil dengan penggaris. Berapakah jumlah panjang kedua pensil tersebut dalam sentimeter?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q06.webp",
+          "alt": "Penggaris cm dengan pensil pertama dari angka 2 ke 9 dan pensil kedua dari angka 11 ke 14"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan titik awal masing-masing pensil tidak dimulai dari angka 0! Kurangi angka ujung dengan angka pangkalnya.",
+      "explanation": "Pensil pertama dari 2 cm ke 9 cm panjangnya 9 − 2 = 7 cm. Pensil kedua dari 11 cm ke 14 cm panjangnya 14 − 11 = 3 cm. Total panjang = 7 + 3 = 10 cm."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a07",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "ordering",
+        "word-problem",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Macus mengantre membeli roti. Awalnya ada 12 orang dalam antrean dan Macus berada di urutan ke-8 dari depan. Jika datang 3 orang lagi ikut mengantre di belakang, di urutan ke berapakah Macus jika dihitung dari belakang?",
+        "ttsText": "Ada dua belas orang mengantre dan Macus urutan kedelapan dari depan. Jika datang tiga orang lagi mengantre di belakang, urutan ke berapakah Macus dari belakang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Total orang sekarang menjadi 12 + 3 = 15 orang. Hitung ada berapa orang di belakang Macus!",
+      "explanation": "Total pengantre menjadi 12 + 3 = 15 orang. Karena Macus ke-8 dari depan, ada 15 − 8 = 7 orang di belakangnya, sehingga Macus berada di urutan ke-8 dari belakang."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a08",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "ordering",
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Urutkan kartu angka 9, 13, 6, 20, 16, 10, dan 8 dari yang terbesar ke yang terkecil. Kartu manakah yang berada tepat di tengah?",
+        "ttsText": "Urutkan kartu angka sembilan, tiga belas, enam, dua puluh, enam belas, sepuluh, dan delapan dari terbesar ke terkecil. Kartu mana yang di tengah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q08.webp",
+          "alt": "Tujuh kartu angka: 9, 13, 6, 20, 16, 10, 8"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Susun ketujuh angka dari paling besar ke paling kecil, lalu ambil kartu urutan ke-4!",
+      "explanation": "Urutan dari terbesar ke terkecil adalah 20, 16, 13, 10, 9, 8, 6. Kartu yang berada tepat di tengah (urutan ke-4) adalah 10."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a09",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bilangan kecil lebih sedikit 20 daripada bilangan besar. Jika bilangan besar adalah 50, berapakah jumlah bilangan besar dan bilangan kecil tersebut?",
+        "ttsText": "Bilangan kecil lebih sedikit dua puluh daripada bilangan besar. Jika bilangan besar adalah lima puluh, berapakah jumlah kedua bilangan itu?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "60",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "70",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "80",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari dulu bilangan kecil dengan menghitung 50 − 20, lalu jumlahkan dengan 50!",
+      "explanation": "Bilangan kecil = 50 − 20 = 30. Jumlah kedua bilangan = 50 + 30 = 80."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a10",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "multiplication",
+        "addition",
+        "counting",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah kelompok terdiri dari 2 anak laki-laki dan 3 anak perempuan. Guru memberi setiap anak laki-laki 2 permen dan setiap anak perempuan 3 permen. Kantong permen manakah yang jumlahnya pas?",
+        "ttsText": "Ada dua anak laki-laki masing-masing mendapat dua permen, dan tiga anak perempuan masing-masing mendapat tiga permen. Kantong permen mana yang jumlahnya pas?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q10-a.webp",
+            "alt": "Kantong berisi 11 permen"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q10-b.webp",
+            "alt": "Kantong berisi 13 permen"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q10-c.webp",
+            "alt": "Kantong berisi 14 permen"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q10-d.webp",
+            "alt": "Kantong berisi 12 permen"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung total permen yang dibutuhkan: (2 × 2) + (3 × 3), lalu hitung isi tiap kantong!",
+      "explanation": "Permen untuk anak laki-laki = 2 × 2 = 4, dan untuk anak perempuan = 3 × 3 = 9. Total = 4 + 9 = 13 permen (kantong B)."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a11",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "shapes",
+        "observation",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Amati gambar dengan teliti. Ada berapa jenis bangun datar yang berbeda pada gambar tersebut?",
+        "ttsText": "Amati gambar dengan teliti. Ada berapa jenis bangun datar yang berbeda pada gambar tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q11.webp",
+          "alt": "Kumpulan bangun datar bertumpuk: segitiga, persegi, persegi panjang, lingkaran, oval, dan segienam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bedakan persegi dengan persegi panjang, serta lingkaran dengan oval, lalu cek bangun bersisi enam!",
+      "explanation": "Ada 6 jenis bangun datar: segitiga, persegi, persegi panjang, lingkaran, oval, dan segienam."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a12",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "word-problem",
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tahun ini usia Ayah 40 tahun dan usia Ibu 37 tahun. Ketika jumlah usia mereka berdua menjadi 91 tahun, berapakah usia Ayah saat itu?",
+        "ttsText": "Tahun ini usia Ayah empat puluh tahun dan Ibu tiga puluh tujuh tahun. Saat jumlah usia mereka sembilan puluh satu tahun, berapakah usia Ayah?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "42",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "49",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "55",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "47",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlah usia sekarang adalah 40 + 37 = 77. Untuk mencapai 91, jumlah usia bertambah 14 tahun (masing-masing bertambah setengahnya)!",
+      "explanation": "Jumlah usia sekarang = 40 + 37 = 77 tahun. Selisih ke 91 adalah 91 − 77 = 14 tahun, artinya waktu berlalu 14 ÷ 2 = 7 tahun. Usia Ayah saat itu = 40 + 7 = 47 tahun."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a13",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun pada gambar tersusun dari beberapa persegi kecil. Tanpa mengubah susunan awal, paling sedikit berapa persegi kecil lagi yang harus ditambahkan agar membentuk satu persegi besar?",
+        "ttsText": "Paling sedikit berapa persegi kecil lagi yang harus ditambahkan pada gambar agar membentuk satu persegi besar yang utuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q13.webp",
+          "alt": "Susunan 7 persegi kecil berbentuk tangga dengan alas 4 persegi dan tinggi 3 persegi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Alasnya sudah sepanjang 4 persegi, jadi persegi besar terkecil yang bisa dibuat berukuran 4 × 4 = 16 persegi!",
+      "explanation": "Susunan awal memiliki 7 persegi dengan lebar 4 persegi. Untuk membentuk persegi besar 4 × 4 (16 persegi), dibutuhkan 16 − 7 = 9 persegi tambahan."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a14",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "logic",
+        "word-problem",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di kelas, baris 1 ada 5 kursi, baris 2 ada 13 kursi, dan baris 3 ada 6 kursi. Agar jumlah kursi di ketiga baris sama banyak dengan memindahkan kursi sesedikit mungkin, berapa kursi yang harus dipindahkan dari baris 2 ke baris 1?",
+        "ttsText": "Baris satu ada lima kursi, baris dua ada tiga belas kursi, dan baris tiga ada enam kursi. Agar sama banyak, berapa kursi yang dipindahkan dari baris dua ke baris satu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q14.webp",
+          "alt": "Baris 1 berisi 5 kursi, Baris 2 berisi 13 kursi, Baris 3 berisi 6 kursi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung total semua kursi (5 + 13 + 6 = 24), lalu bagi rata ke 3 baris!",
+      "explanation": "Total kursi = 5 + 13 + 6 = 24 kursi, sehingga tiap baris harus berisi 24 ÷ 3 = 8 kursi. Baris 1 baru punya 5 kursi, jadi perlu dipindahkan 8 − 5 = 3 kursi dari baris 2 ke baris 1."
+    },
+    {
+      "id": "math-wmi-2025-g1-prelim-a15",
+      "source": {
+        "competition": "WMI",
+        "year": 2025,
+        "paper": "WMI 2025 Preliminary Grade 1 Booklet A"
+      },
+      "topics": [
+        "addition",
+        "comparison",
+        "logic",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ally dan Luka bermain lempar panah (masing-masing 5 kali). Lingkaran dalam bernilai 10, tengah 5, luar 1, dan meleset 0. Gambar menunjukkan hasil Ally. Jika Ally menang pada babak ini, gambar manakah yang TIDAK mungkin menjadi hasil Luka?",
+        "ttsText": "Lingkaran dalam bernilai sepuluh, tengah lima, luar satu, dan meleset nol. Jika Ally menang, gambar manakah yang tidak mungkin menjadi hasil Luka?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/wmi25p-g1-a-q15.webp",
+          "alt": "Papan panah Ally: 2 panah di lingkaran 10 dan 2 panah di lingkaran 1"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q15-a.webp",
+            "alt": "Papan panah A: 1 di 10, 1 di 5, 1 di 1"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q15-b.webp",
+            "alt": "Papan panah B: 2 di 10, 1 di 1"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q15-c.webp",
+            "alt": "Papan panah C: 2 di 5, 3 di 1"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/wmi25p-g1-a-q15-d.webp",
+            "alt": "Papan panah D: 1 di 10, 3 di 5"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung skor Ally dulu (10 + 10 + 1 + 1 = 22). Karena Ally menang, skor Luka harus kurang dari 22!",
+      "explanation": "Skor Ally = 10 + 10 + 1 + 1 = 22. Pilihan A = 16, B = 21, C = 13, sedangkan D = 10 + 5 + 5 + 5 = 25 (lebih besar dari 22, sehingga Ally tidak mungkin menang)."
+    }
+  ]
+}

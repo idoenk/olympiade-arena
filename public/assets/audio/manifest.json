@@ -7,8 +7,8 @@
     "en-US": "en-US-AnaNeural",
     "id-ID": "id-ID-GadisNeural"
   },
-  "clipCount": 2072,
-  "questionCount": 1085,
+  "clipCount": 2152,
+  "questionCount": 1125,
   "feedbackCount": 14,
   "feedback": {
     "en-US": {
@@ -2781,6 +2781,106 @@
       "prompt": "clips/id-ID/3893676c5bdf.mp3",
       "hint": "clips/id-ID/259325eaa161.mp3"
     },
+    "math-wmi-2024-prelim-a01": {
+      "prompt": "clips/id-ID/306c71bfb7dd.mp3",
+      "hint": "clips/id-ID/ec3ddf7c853e.mp3"
+    },
+    "math-wmi-2024-prelim-a02": {
+      "prompt": "clips/id-ID/17553848f090.mp3",
+      "hint": "clips/id-ID/21dff04ebeef.mp3"
+    },
+    "math-wmi-2024-prelim-a03": {
+      "prompt": "clips/id-ID/28a0b3d0e064.mp3",
+      "hint": "clips/id-ID/826ef6ff3fde.mp3"
+    },
+    "math-wmi-2024-prelim-a04": {
+      "prompt": "clips/id-ID/6b2db89dd312.mp3",
+      "hint": "clips/id-ID/c03fd9fe60a6.mp3"
+    },
+    "math-wmi-2024-prelim-a05": {
+      "prompt": "clips/id-ID/ec5e143fd29c.mp3",
+      "hint": "clips/id-ID/2e9e44cea545.mp3"
+    },
+    "math-wmi-2024-prelim-a06": {
+      "prompt": "clips/id-ID/6194743f52d5.mp3",
+      "hint": "clips/id-ID/5bf477a61114.mp3"
+    },
+    "math-wmi-2024-prelim-a07": {
+      "prompt": "clips/id-ID/a0850a5b17b1.mp3",
+      "hint": "clips/id-ID/e0b4cc52507f.mp3"
+    },
+    "math-wmi-2024-prelim-a08": {
+      "prompt": "clips/id-ID/73267d1a8cf3.mp3",
+      "hint": "clips/id-ID/93c86d860d59.mp3"
+    },
+    "math-wmi-2024-prelim-a09": {
+      "prompt": "clips/id-ID/9b2307688527.mp3",
+      "hint": "clips/id-ID/038d6250b406.mp3"
+    },
+    "math-wmi-2024-prelim-a10": {
+      "prompt": "clips/id-ID/03a6cb862e52.mp3",
+      "hint": "clips/id-ID/275038d1bb6d.mp3"
+    },
+    "math-wmi-2024-prelim-a11": {
+      "prompt": "clips/id-ID/c250a14bb054.mp3",
+      "hint": "clips/id-ID/d35b4c4b619a.mp3"
+    },
+    "math-wmi-2024-prelim-a12": {
+      "prompt": "clips/id-ID/a0709bb04b95.mp3",
+      "hint": "clips/id-ID/834e758c192c.mp3"
+    },
+    "math-wmi-2024-prelim-a13": {
+      "prompt": "clips/id-ID/35c126ceccba.mp3",
+      "hint": "clips/id-ID/c79cb2b6e082.mp3"
+    },
+    "math-wmi-2024-prelim-a14": {
+      "prompt": "clips/id-ID/1d5098088238.mp3",
+      "hint": "clips/id-ID/0c51233a826c.mp3"
+    },
+    "math-wmi-2024-prelim-a15": {
+      "prompt": "clips/id-ID/36a0d0cf0475.mp3",
+      "hint": "clips/id-ID/db4e91a95053.mp3"
+    },
+    "math-wmi-2024-prelim-b01": {
+      "prompt": "clips/id-ID/b7b9ba24a937.mp3",
+      "hint": "clips/id-ID/1abe6114b069.mp3"
+    },
+    "math-wmi-2024-prelim-b02": {
+      "prompt": "clips/id-ID/c7563a513474.mp3",
+      "hint": "clips/id-ID/c1a4f4c12b0c.mp3"
+    },
+    "math-wmi-2024-prelim-b03": {
+      "prompt": "clips/id-ID/1d25035a62be.mp3",
+      "hint": "clips/id-ID/82093d7ef02f.mp3"
+    },
+    "math-wmi-2024-prelim-b04": {
+      "prompt": "clips/id-ID/8d39e6ec6f8d.mp3",
+      "hint": "clips/id-ID/fc421974ec66.mp3"
+    },
+    "math-wmi-2024-prelim-b05": {
+      "prompt": "clips/id-ID/5916b82f6e5f.mp3",
+      "hint": "clips/id-ID/1c1f0b6000e7.mp3"
+    },
+    "math-wmi-2024-prelim-b06": {
+      "prompt": "clips/id-ID/7a1be783e933.mp3",
+      "hint": "clips/id-ID/aa479178b629.mp3"
+    },
+    "math-wmi-2024-prelim-b07": {
+      "prompt": "clips/id-ID/ec6bc3b1e95e.mp3",
+      "hint": "clips/id-ID/d28bbad02852.mp3"
+    },
+    "math-wmi-2024-prelim-b08": {
+      "prompt": "clips/id-ID/cfcf9fa6494d.mp3",
+      "hint": "clips/id-ID/7cdbe0760004.mp3"
+    },
+    "math-wmi-2024-prelim-b09": {
+      "prompt": "clips/id-ID/a09c41e8f2eb.mp3",
+      "hint": "clips/id-ID/3f07bbb6c5c4.mp3"
+    },
+    "math-wmi-2024-prelim-b10": {
+      "prompt": "clips/id-ID/b0ee24484b30.mp3",
+      "hint": "clips/id-ID/f42f836fadd7.mp3"
+    },
     "math-wmi-2025-final-a01": {
       "prompt": "clips/id-ID/0edd6220536a.mp3",
       "hint": "clips/id-ID/9cda443d9d9a.mp3"
@@ -2868,6 +2968,66 @@
     "math-wmi-2025-final-b09d": {
       "prompt": "clips/id-ID/3bc15e786b74.mp3",
       "hint": "clips/id-ID/b5b0857b0a0e.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a01": {
+      "prompt": "clips/id-ID/cfc780193be5.mp3",
+      "hint": "clips/id-ID/5e780c0896bf.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a02": {
+      "prompt": "clips/id-ID/b7c53ad2a603.mp3",
+      "hint": "clips/id-ID/86b53e583c79.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a03": {
+      "prompt": "clips/id-ID/dac9e5b7be07.mp3",
+      "hint": "clips/id-ID/ded71308cc2e.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a04": {
+      "prompt": "clips/id-ID/d70b32d03278.mp3",
+      "hint": "clips/id-ID/68feee42df7c.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a05": {
+      "prompt": "clips/id-ID/131874c6d048.mp3",
+      "hint": "clips/id-ID/cc9ed5e23325.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a06": {
+      "prompt": "clips/id-ID/b668337fd130.mp3",
+      "hint": "clips/id-ID/9c05bdc5114c.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a07": {
+      "prompt": "clips/id-ID/5a2cbccfea9b.mp3",
+      "hint": "clips/id-ID/edb27896242a.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a08": {
+      "prompt": "clips/id-ID/1ea6c0031937.mp3",
+      "hint": "clips/id-ID/474827743f73.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a09": {
+      "prompt": "clips/id-ID/cac39eaae65c.mp3",
+      "hint": "clips/id-ID/8d46edbeb615.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a10": {
+      "prompt": "clips/id-ID/05e3cfd6610e.mp3",
+      "hint": "clips/id-ID/17154eb87a8b.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a11": {
+      "prompt": "clips/id-ID/30825c689bc5.mp3",
+      "hint": "clips/id-ID/892e172fecd0.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a12": {
+      "prompt": "clips/id-ID/f7ca272a8c89.mp3",
+      "hint": "clips/id-ID/221cbe7d62b0.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a13": {
+      "prompt": "clips/id-ID/48dbf63decc6.mp3",
+      "hint": "clips/id-ID/1db5b5a19b06.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a14": {
+      "prompt": "clips/id-ID/be016c3033f7.mp3",
+      "hint": "clips/id-ID/7289e03531fa.mp3"
+    },
+    "math-wmi-2025-g1-prelim-a15": {
+      "prompt": "clips/id-ID/cce92e87926a.mp3",
+      "hint": "clips/id-ID/d986b59ec187.mp3"
     },
     "math-wmi-2025-prelim-a01": {
       "prompt": "clips/id-ID/34a2a604c9ba.mp3",

@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "6c29d838a565",
-  "totalQuestions": 1568,
-  "totalShards": 47,
+  "contentHash": "b336595c58f9",
+  "totalQuestions": 1608,
+  "totalShards": 48,
   "subjects": {
     "english": {
       "questionCount": 291,
@@ -24,9 +24,9 @@
       ]
     },
     "math": {
-      "questionCount": 795,
-      "shardCount": 24,
-      "olympiadShardCount": 13,
+      "questionCount": 835,
+      "shardCount": 25,
+      "olympiadShardCount": 14,
       "topicShardCount": 11,
       "gradeBands": [
         "tk",
@@ -576,10 +576,10 @@
       "categoryLabel": "Olimpiade",
       "gradeBand": "tk",
       "level": 1,
-      "title": "TK — WMI 2025 Preliminary",
-      "subtitle": "World Mathematics Invitational 2025 Grade K Preliminary (Paper A & Paper B)",
+      "title": "TK — WMI 2024–2025 Preliminary",
+      "subtitle": "World Mathematics Invitational Preliminary Round Grade K (2025 Paper A & B, 2024 Booklet A & B)",
       "path": "./data/math/tk-wmi-prelim.json",
-      "questionCount": 25,
+      "questionCount": 50,
       "competitions": [
         "WMI"
       ],
@@ -593,9 +593,12 @@
         "measurement",
         "numbers",
         "observation",
+        "ordering",
         "patterns",
         "shapes",
-        "subtraction"
+        "subtraction",
+        "ten-frame",
+        "time"
       ],
       "difficulties": [
         1,
@@ -667,6 +670,45 @@
         "place-value",
         "subtraction",
         "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/sd-1-wmi-prelim",
+      "shardId": "sd-1-wmi-prelim",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "SD Kelas 1 — WMI 2025 Preliminary",
+      "subtitle": "World Mathematics Invitational 2025 Grade 1 Preliminary (Booklet A)",
+      "path": "./data/math/sd-1-wmi-prelim.json",
+      "questionCount": 15,
+      "competitions": [
+        "WMI"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "comparison",
+        "counting",
+        "fractions",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "ordering",
+        "place-value",
+        "shapes",
+        "subtraction",
         "word-problem"
       ],
       "difficulties": [
