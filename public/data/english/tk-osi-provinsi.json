@@ -482,12 +482,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of an Apple:",
-        "ttsText": "Identify the beginning letter for a picture of an Apple:",
+        "text": "Identify the beginning letter for a picture. It is a crisp red fruit.",
+        "ttsText": "Identify the beginning letter for a picture. It is a crisp red fruit.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q11.webp",
-          "alt": "Picture of a red apple"
+          "alt": "Illustration of a crisp red fruit"
         }
       },
       "options": [
@@ -512,7 +512,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Buah merah renyah ini dalam bahasa Inggris adalah 'Apple'.",
+      "hint": "Buah berwarna merah yang renyah ini tumbuh di pohon — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Apple\" starts with the short 'a' vowel sound, written with the letter A."
     },
     {
@@ -529,12 +529,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Cat:",
-        "ttsText": "Identify the beginning letter for a picture of a Cat:",
+        "text": "Identify the beginning letter for a picture. This animal says \"meow\".",
+        "ttsText": "Identify the beginning letter for a picture. This animal says \"meow\".",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q12.webp",
-          "alt": "Picture of an orange cat"
+          "alt": "Illustration of a furry pet that says meow"
         }
       },
       "options": [
@@ -559,7 +559,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Hewan yang mengeong 'meow' ini dalam bahasa Inggris adalah 'Cat'.",
+      "hint": "Hewan berbulu lucu ini suka mengeong 'meow' — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Cat\" begins with the hard 'c' consonant sound, represented by C."
     },
     {
@@ -576,12 +576,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Dog:",
-        "ttsText": "Identify the beginning letter for a picture of a Dog:",
+        "text": "Identify the beginning letter for a picture. This animal loves to bark and wag its tail.",
+        "ttsText": "Identify the beginning letter for a picture. This animal loves to bark and wag its tail.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q13.webp",
-          "alt": "Picture of a dog"
+          "alt": "Illustration of a friendly pet that barks"
         }
       },
       "options": [
@@ -606,7 +606,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Hewan yang suka menggonggong ini dalam bahasa Inggris adalah 'Dog'.",
+      "hint": "Hewan peliharaan ini suka menggonggong dan mengibaskan ekornya — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Dog\" begins with the 'd' sound, represented by the letter D."
     },
     {
@@ -623,12 +623,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Fish:",
-        "ttsText": "Identify the beginning letter for a picture of a Fish:",
+        "text": "Identify the beginning letter for a picture. This creature swims underwater using fins.",
+        "ttsText": "Identify the beginning letter for a picture. This creature swims underwater using fins.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q14.webp",
-          "alt": "Picture of a fish"
+          "alt": "Illustration of an orange sea creature with fins"
         }
       },
       "options": [
@@ -653,7 +653,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Hewan yang berenang di air ini dalam bahasa Inggris adalah 'Fish'.",
+      "hint": "Makhluk air ini berenang di dalam air menggunakan siripnya — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Fish\" starts with the soft blowing 'f' sound, represented by F."
     },
     {
@@ -670,12 +670,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Ball:",
-        "ttsText": "Identify the beginning letter for a picture of a Ball:",
+        "text": "Identify the beginning letter for a picture. It is a round object you bounce or kick.",
+        "ttsText": "Identify the beginning letter for a picture. It is a round object you bounce or kick.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q15.webp",
-          "alt": "Picture of a soccer ball"
+          "alt": "Illustration of a round black-and-white sports object"
         }
       },
       "options": [
@@ -700,7 +700,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Benda bulat untuk ditendang ini dalam bahasa Inggris adalah 'Ball'.",
+      "hint": "Benda berbentuk bulat ini bisa dipantulkan atau ditendang saat bermain — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Ball\" starts with the bilabial plosive 'b' sound, written with B."
     },
     {
@@ -717,12 +717,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Sun:",
-        "ttsText": "Identify the beginning letter for a picture of a Sun:",
+        "text": "Identify the beginning letter for a picture. It shines brightly in the sky during the day.",
+        "ttsText": "Identify the beginning letter for a picture. It shines brightly in the sky during the day.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q16.webp",
-          "alt": "Picture of a bright sun"
+          "alt": "Illustration of a bright yellow object in the daytime sky"
         }
       },
       "options": [
@@ -747,7 +747,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Benda langit yang bersinar terang di siang hari ini adalah 'Sun'.",
+      "hint": "Benda langit ini bersinar terang di siang hari — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Sun\" begins with the sibilant hiss 's' sound, represented by S."
     },
     {
@@ -764,12 +764,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of an Umbrella:",
-        "ttsText": "Identify the beginning letter for a picture of an Umbrella:",
+        "text": "Identify the beginning letter for a picture. You open this object to stay dry when it rains.",
+        "ttsText": "Identify the beginning letter for a picture. You open this object to stay dry when it rains.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q17.webp",
-          "alt": "Picture of a colorful umbrella"
+          "alt": "Illustration of a colorful rain shelter with a curved handle"
         }
       },
       "options": [
@@ -794,7 +794,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Alat untuk melindungi diri dari hujan ini adalah 'Umbrella'.",
+      "hint": "Benda ini dibuka di atas kepala agar tidak kehujanan — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Umbrella\" starts with the short 'u' vowel sound, represented by U."
     },
     {
@@ -811,12 +811,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Kite:",
-        "ttsText": "Identify the beginning letter for a picture of a Kite:",
+        "text": "Identify the beginning letter for a picture. It flies high in the wind on a long string.",
+        "ttsText": "Identify the beginning letter for a picture. It flies high in the wind on a long string.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q18.webp",
-          "alt": "Picture of a kite"
+          "alt": "Illustration of a colorful diamond-shaped flying toy on a string"
         }
       },
       "options": [
@@ -841,7 +841,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Mainan yang terbang tinggi ditiup angin ini adalah 'Kite'.",
+      "hint": "Mainan ini terbang tinggi tertiup angin dengan tali panjang — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Kite\" begins with the hard 'k' sound, represented here by K."
     },
     {
@@ -858,12 +858,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Lion:",
-        "ttsText": "Identify the beginning letter for a picture of a Lion:",
+        "text": "Identify the beginning letter for a picture. This big wild cat is known as the king of the jungle.",
+        "ttsText": "Identify the beginning letter for a picture. This big wild cat is known as the king of the jungle.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q19.webp",
-          "alt": "Picture of a lion"
+          "alt": "Illustration of a big wild cat with a thick mane"
         }
       },
       "options": [
@@ -888,7 +888,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Raja hutan ini dalam bahasa Inggris adalah 'Lion'.",
+      "hint": "Kucing besar berbulu lebat di leher ini dijuluki raja hutan — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Lion\" starts with the liquid consonant 'l' sound, written with L."
     },
     {
@@ -905,12 +905,12 @@
       "difficulty": 1,
       "lang": "en-US",
       "prompt": {
-        "text": "Identify the beginning letter for a picture of a Nest:",
-        "ttsText": "Identify the beginning letter for a picture of a Nest:",
+        "text": "Identify the beginning letter for a picture. Birds build this home out of twigs to hold their eggs.",
+        "ttsText": "Identify the beginning letter for a picture. Birds build this home out of twigs to hold their eggs.",
         "media": {
           "type": "image",
           "src": "./assets/diagrams/english/osi-eng-prov-q20.webp",
-          "alt": "Picture of a bird nest with eggs"
+          "alt": "Illustration of a twig home holding three eggs"
         }
       },
       "options": [
@@ -935,7 +935,7 @@
         "verified": true,
         "source": "pdf-key"
       },
-      "hint": "Rumah burung dari ranting untuk menaruh telur ini adalah 'Nest'.",
+      "hint": "Rumah burung dari ranting ini dipakai untuk menaruh telur — ingat nama bahasa Inggrisnya!",
       "explanation": "\"Nest\" begins with the nasal 'n' sound, represented by N."
     },
     {
