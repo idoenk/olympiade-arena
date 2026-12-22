@@ -33,6 +33,7 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | Math | `public/data/math/tk-wmi-prelim.json` | TK (Prelim 2024–2025) | WMI | 50 | 177 WebP |
 | Math | `public/data/math/tk-ycm.json` | TK (Penyisihan) | YCM | 30 | 20 WebP |
 | Math | `public/data/math/sd-1.json` | SD Kelas 1 | CEO | 28 | 5 WebP |
+| Math | `public/data/math/sd-1-jismo.json` | SD Kelas 1 (Spring 2026) | JISMO | 25 | 25 WebP |
 | Math | `public/data/math/sd-1-wmi-prelim.json` | SD Kelas 1 (Prelim 2025) | WMI | 15 | 18 WebP |
 | Math | `public/data/math/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Mock Test) | KOALA | 50 | 18 WebP |
 | Math | `public/data/math/sd-1-2-osi.json` | SD Kelas 1–2 (Final Provinsi) | OSI | 34 | 11 WebP |
@@ -55,7 +56,7 @@ An offline-first, zero-CDN **Single Hub Progressive Web App (PWA)** for early-ch
 | English | `public/data/english/tk-osi-provinsi.json` | TK (Tingkat Provinsi) | OSI | 100 | 56 WebP |
 | English | `public/data/english/sd-1.json` | SD Kelas 1 | CEO | 37 | 10 WebP |
 | English | `public/data/english/sd-1-2-koala.json` | SD Kelas 1–2 (Prelim & Trial) | KOALA | 50 | 18 WebP |
-| **Total** | **35 shards** | — | — | **1539** | **1249 WebP** |
+| **Total** | **36 shards** | — | — | **1564** | **1274 WebP** |
 
 ## Project Structure
 

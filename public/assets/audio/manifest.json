@@ -7,8 +7,8 @@
     "en-US": "en-US-AnaNeural",
     "id-ID": "id-ID-GadisNeural"
   },
-  "clipCount": 2954,
-  "questionCount": 1539,
+  "clipCount": 3004,
+  "questionCount": 1564,
   "feedbackCount": 14,
   "feedback": {
     "en-US": {
@@ -2884,6 +2884,106 @@
     "math-cosmii-2026-025": {
       "prompt": "clips/en-US/d1174d854a60.mp3",
       "hint": "clips/id-ID/386fd778c0ff.mp3"
+    },
+    "math-jismo-2026-m1-001": {
+      "prompt": "clips/id-ID/9b9da3960af6.mp3",
+      "hint": "clips/id-ID/dd8453679e04.mp3"
+    },
+    "math-jismo-2026-m1-002": {
+      "prompt": "clips/id-ID/034b218300c1.mp3",
+      "hint": "clips/id-ID/1889e603f444.mp3"
+    },
+    "math-jismo-2026-m1-003": {
+      "prompt": "clips/id-ID/2b78e14479db.mp3",
+      "hint": "clips/id-ID/3d8ed29bd508.mp3"
+    },
+    "math-jismo-2026-m1-004": {
+      "prompt": "clips/id-ID/99827715862f.mp3",
+      "hint": "clips/id-ID/4868bf9848ec.mp3"
+    },
+    "math-jismo-2026-m1-005": {
+      "prompt": "clips/id-ID/946d6c967d9b.mp3",
+      "hint": "clips/id-ID/f4fe2a9b6f07.mp3"
+    },
+    "math-jismo-2026-m1-006": {
+      "prompt": "clips/id-ID/590d1edb2baf.mp3",
+      "hint": "clips/id-ID/e4dbf221cd58.mp3"
+    },
+    "math-jismo-2026-m1-007": {
+      "prompt": "clips/id-ID/9f11b28d0b33.mp3",
+      "hint": "clips/id-ID/4bca477c7ef5.mp3"
+    },
+    "math-jismo-2026-m1-008": {
+      "prompt": "clips/id-ID/a5704f0d62b0.mp3",
+      "hint": "clips/id-ID/af33f6c54f07.mp3"
+    },
+    "math-jismo-2026-m1-009": {
+      "prompt": "clips/id-ID/034fe1fde608.mp3",
+      "hint": "clips/id-ID/d71f8287b75b.mp3"
+    },
+    "math-jismo-2026-m1-010": {
+      "prompt": "clips/id-ID/da8d96da7d5a.mp3",
+      "hint": "clips/id-ID/4329a3eee545.mp3"
+    },
+    "math-jismo-2026-m1-011": {
+      "prompt": "clips/id-ID/c975f9fa4e3f.mp3",
+      "hint": "clips/id-ID/ceb0ebbaebf2.mp3"
+    },
+    "math-jismo-2026-m1-012": {
+      "prompt": "clips/id-ID/367e53caba0f.mp3",
+      "hint": "clips/id-ID/d12441e28c9b.mp3"
+    },
+    "math-jismo-2026-m1-013": {
+      "prompt": "clips/id-ID/83e7f1952418.mp3",
+      "hint": "clips/id-ID/53ba8bd118f5.mp3"
+    },
+    "math-jismo-2026-m1-014": {
+      "prompt": "clips/id-ID/5a3eaf29d40d.mp3",
+      "hint": "clips/id-ID/e8e6a85b1b0d.mp3"
+    },
+    "math-jismo-2026-m1-015": {
+      "prompt": "clips/id-ID/b20e08e2e739.mp3",
+      "hint": "clips/id-ID/5382c17f79cd.mp3"
+    },
+    "math-jismo-2026-m1-016": {
+      "prompt": "clips/id-ID/7d741d1b4c61.mp3",
+      "hint": "clips/id-ID/0c9d32f32e65.mp3"
+    },
+    "math-jismo-2026-m1-017": {
+      "prompt": "clips/id-ID/3fd3bfaac2f2.mp3",
+      "hint": "clips/id-ID/670cd91cc2cb.mp3"
+    },
+    "math-jismo-2026-m1-018": {
+      "prompt": "clips/id-ID/6c81b7079d9d.mp3",
+      "hint": "clips/id-ID/252018c5c94a.mp3"
+    },
+    "math-jismo-2026-m1-019": {
+      "prompt": "clips/id-ID/eebd73cce3b8.mp3",
+      "hint": "clips/id-ID/b5c458ab22c9.mp3"
+    },
+    "math-jismo-2026-m1-020": {
+      "prompt": "clips/id-ID/09080b6d1035.mp3",
+      "hint": "clips/id-ID/c74b8c590072.mp3"
+    },
+    "math-jismo-2026-m1-021": {
+      "prompt": "clips/id-ID/5f07f94f75ad.mp3",
+      "hint": "clips/id-ID/9ab8fcc93cd2.mp3"
+    },
+    "math-jismo-2026-m1-022": {
+      "prompt": "clips/id-ID/763d95378d58.mp3",
+      "hint": "clips/id-ID/203a88fb4939.mp3"
+    },
+    "math-jismo-2026-m1-023": {
+      "prompt": "clips/id-ID/f575445b44e0.mp3",
+      "hint": "clips/id-ID/53951cb82ef8.mp3"
+    },
+    "math-jismo-2026-m1-024": {
+      "prompt": "clips/id-ID/11c00894ad7a.mp3",
+      "hint": "clips/id-ID/a117050a28a6.mp3"
+    },
+    "math-jismo-2026-m1-025": {
+      "prompt": "clips/id-ID/3b1292e095b9.mp3",
+      "hint": "clips/id-ID/710d8ae16068.mp3"
     },
     "math-kmsi-2025-tk-001": {
       "prompt": "clips/id-ID/e6eb80e4d4af.mp3",

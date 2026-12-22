@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "f8a45d76151d",
-  "totalQuestions": 2022,
-  "totalShards": 55,
+  "contentHash": "d60954524aca",
+  "totalQuestions": 2047,
+  "totalShards": 56,
   "subjects": {
     "english": {
       "questionCount": 516,
@@ -26,9 +26,9 @@
       ]
     },
     "math": {
-      "questionCount": 1024,
-      "shardCount": 29,
-      "olympiadShardCount": 18,
+      "questionCount": 1049,
+      "shardCount": 30,
+      "olympiadShardCount": 19,
       "topicShardCount": 11,
       "gradeBands": [
         "tk",
@@ -39,6 +39,7 @@
         "CEO",
         "COREXIS",
         "COSMII",
+        "JISMO",
         "JSO",
         "KMSI",
         "KOALA",
@@ -873,6 +874,47 @@
         "observation",
         "patterns",
         "place-value",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "math/sd-1-jismo",
+      "shardId": "sd-1-jismo",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "sd-1",
+      "level": 2,
+      "title": "SD Kelas 1 — JISMO Spring 2026",
+      "subtitle": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper (Pola, Nilai Tempat, Geometri, Waktu & Logika)",
+      "path": "./data/math/sd-1-jismo.json",
+      "questionCount": 25,
+      "competitions": [
+        "JISMO"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "ordering",
+        "patterns",
+        "place-value",
+        "shapes",
         "subtraction",
         "time",
         "word-problem"

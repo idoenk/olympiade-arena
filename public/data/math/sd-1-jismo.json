@@ -1,0 +1,1378 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "sd-1-jismo",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "sd-1",
+  "level": 2,
+  "title": "SD Kelas 1 — JISMO Spring 2026",
+  "subtitle": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper (Pola, Nilai Tempat, Geometri, Waktu & Logika)",
+  "questions": [
+    {
+      "id": "math-jismo-2026-m1-001",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Angka apa yang dapat menggantikan A?",
+        "ttsText": "Perhatikan deretan angka pada gambar apel: satu, dua, lima, sepuluh, A, dua puluh enam, tiga puluh tujuh. Angka apa yang dapat menggantikan A?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q01.webp",
+          "alt": "Tujuh gambar apel bertuliskan angka 1, 2, 5, 10, A, 26, dan 37"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "19",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat selisih antar angka: dari 1 ke 2 (+1), 2 ke 5 (+3), 5 ke 10 (+5). Selisihnya selalu bertambah 2!",
+      "explanation": "Pola penambahannya adalah bilangan ganjil berurutan: +1, +3, +5, +7, +9, +11. Jadi A = 10 + 7 = 17 (cek: 17 + 9 = 26 dan 26 + 11 = 37)."
+    },
+    {
+      "id": "math-jismo-2026-m1-002",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "place-value",
+        "counting",
+        "comparison",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bandingkan gambar (1) dan (2). Gambar manakah yang memiliki lebih banyak pensil, dan ada berapa pensil lebih banyak?",
+        "ttsText": "Bandingkan gambar satu dan gambar dua. Gambar manakah yang memiliki lebih banyak pensil, dan ada berapa pensil lebih banyak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q02.webp",
+          "alt": "Gambar (1) berisi 9 ikat 10 pensil dan 15 pensil satuan; Gambar (2) berisi 11 ikat 10 pensil dan 2 pensil satuan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gambar (1) lebih banyak sebanyak 7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gambar (1) lebih banyak sebanyak 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gambar (2) lebih banyak sebanyak 7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gambar (2) lebih banyak sebanyak 17",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung ikat puluhan (10) dan pensil satuan di masing-masing kotak: Gambar (1) ada 9 ikat + 15 satuan, Gambar (2) ada 11 ikat + 2 satuan!",
+      "explanation": "Gambar (1) memiliki 9 × 10 + 15 = 105 pensil. Gambar (2) memiliki 11 × 10 + 2 = 112 pensil. Jadi Gambar (2) lebih banyak sebanyak 112 − 105 = 7 pensil."
+    },
+    {
+      "id": "math-jismo-2026-m1-003",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "patterns",
+        "multiplication",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Angka-angka pada kaca jendela mengikuti aturan yang sama. Angka berapakah yang seharusnya menggantikan A?",
+        "ttsText": "Angka-angka pada kaca jendela mengikuti aturan yang sama: tiga puluh dan lima belas, A dan lima puluh, empat belas dan tujuh. Angka berapakah yang seharusnya menggantikan A?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q03.webp",
+          "alt": "Tiga jendela dengan pasangan angka: 30 dan 15, A dan 50, serta 14 dan 7"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "70",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "100",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan angka kiri dan kanan pada jendela pertama dan ketiga: 30 adalah dua kali 15, dan 14 adalah dua kali 7!",
+      "explanation": "Aturannya adalah angka di kaca kiri sama dengan dua kali angka di kaca kanan (15 × 2 = 30 dan 7 × 2 = 14). Maka A = 50 × 2 = 100."
+    },
+    {
+      "id": "math-jismo-2026-m1-004",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "numbers",
+        "place-value",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Beberapa bilangan memiliki angka 8 pada satuan. Ada berapa bilangan seperti itu yang lebih besar dari 29 tetapi kurang dari 75?",
+        "ttsText": "Beberapa bilangan memiliki angka delapan pada satuan. Ada berapa bilangan seperti itu yang lebih besar dari dua puluh sembilan tetapi kurang dari tujuh puluh lima?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sebutkan semua bilangan berakhiran 8 antara 29 dan 75: 38, 48, ...",
+      "explanation": "Bilangan dengan angka satuan 8 yang lebih besar dari 29 dan kurang dari 75 adalah 38, 48, 58, dan 68. Jadi ada 4 bilangan."
+    },
+    {
+      "id": "math-jismo-2026-m1-005",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "place-value",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "200 sama dengan □ puluhan. Angka berapa yang seharusnya diisi di dalam kotak?",
+        "html": "<span class=\"math-eq\">200 = <span class=\"math-box\"></span> puluhan</span><br>Angka berapa yang seharusnya diisi di dalam kotak?",
+        "ttsText": "Dua ratus sama dengan berapa puluhan? Angka berapa yang seharusnya diisi di dalam kotak?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "200",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2000",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "10 puluhan sama dengan 100. Kalau 200, ada berapa puluhan?",
+      "explanation": "Karena 1 puluhan = 10, maka 200 = 20 × 10, sehingga 200 sama dengan 20 puluhan."
+    },
+    {
+      "id": "math-jismo-2026-m1-006",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk-bentuk berikut disusun dalam suatu pola tertentu. Bentuk apa yang akan berada pada posisi ke-20?",
+        "ttsText": "Bentuk-bentuk berikut disusun dalam suatu pola tertentu: persegi, bintang, segitiga, lingkaran, lalu berulang lagi. Bentuk apa yang akan berada pada posisi kedua puluh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q06.webp",
+          "alt": "Pola bentuk berulang: persegi, bintang, segitiga, lingkaran, persegi, bintang, segitiga, lingkaran, persegi, bintang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q06-a.webp",
+            "alt": "Persegi"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q06-b.webp",
+            "alt": "Bintang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q06-c.webp",
+            "alt": "Segitiga"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q06-d.webp",
+            "alt": "Lingkaran"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Polanya berulang setiap 4 bentuk (persegi, bintang, segitiga, lingkaran). Posisi ke-4, ke-8, ke-12, ke-16, dan ke-20 selalu bentuk ke-4!",
+      "explanation": "Satu kelompok pola terdiri dari 4 bentuk: (1) persegi, (2) bintang, (3) segitiga, (4) lingkaran. Karena 20 habis dibagi 4 (20 ÷ 4 = 5), posisi ke-20 adalah bentuk ke-4 yaitu lingkaran (pilihan D)."
+    },
+    {
+      "id": "math-jismo-2026-m1-007",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "shapes",
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah dari bangun-bangun berikut yang bukan lingkaran, segitiga, persegi, atau persegi panjang?",
+        "ttsText": "Manakah dari bangun-bangun berlabel a sampai h berikut yang bukan lingkaran, segitiga, persegi, atau persegi panjang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q07.webp",
+          "alt": "Delapan bangun datar berlabel a sampai h"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "a dan c",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "f dan g",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "g dan h",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "h dan e",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan bangun yang sisinya melengkung atau memiliki 5 sisi! Bangun d adalah persegi yang diputar dan f adalah segitiga.",
+      "explanation": "Bangun a dan f adalah segitiga, b adalah persegi panjang, c adalah lingkaran, serta d dan e adalah persegi. Bangun g memiliki sisi melengkung dan h memiliki 5 sisi (segilima), sehingga g dan h bukan keempat bangun tersebut."
+    },
+    {
+      "id": "math-jismo-2026-m1-008",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "counting",
+        "shapes",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kate membuat tiga bangun berikut menggunakan batang bambu dan bola tanah liat. Berapa banyak bola tanah liat yang dibutuhkan Kate untuk membuat 2 segitiga A dan 1 persegi B?",
+        "ttsText": "Kate membuat tiga bangun menggunakan batang bambu dan bola tanah liat. Berapa banyak bola tanah liat yang dibutuhkan Kate untuk membuat dua segitiga A dan satu bangun B?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q08-09.webp",
+          "alt": "Tiga bangun dari batang bambu dan bola tanah liat: A segitiga, B persegi panjang, C persegi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung bola tanah liat di sudut tiap bangun: segitiga A butuh 3 bola, bangun B butuh 4 bola!",
+      "explanation": "1 segitiga A membutuhkan 3 bola tanah liat, jadi 2 segitiga A membutuhkan 2 × 3 = 6 bola. 1 bangun B membutuhkan 4 bola. Total = 6 + 4 = 10 bola tanah liat."
+    },
+    {
+      "id": "math-jismo-2026-m1-009",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "counting",
+        "shapes",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kate membuat tiga bangun berikut menggunakan batang bambu dan bola tanah liat. Berapa banyak batang yang dibutuhkan Kate untuk membuat 2 set dari tiga bangun A, B, dan C?",
+        "ttsText": "Kate membuat tiga bangun menggunakan batang bambu dan bola tanah liat. Berapa banyak batang yang dibutuhkan Kate untuk membuat dua set dari tiga bangun A, B, dan C?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q08-09.webp",
+          "alt": "Tiga bangun dari batang bambu dan bola tanah liat: A segitiga, B persegi panjang, C persegi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah batang untuk 1 set (A + B + C = 3 + 4 + 4), lalu kalikan 2!",
+      "explanation": "1 set bangun A, B, dan C membutuhkan 3 + 4 + 4 = 11 batang bambu. Untuk 2 set dibutuhkan 2 × 11 = 22 batang."
+    },
+    {
+      "id": "math-jismo-2026-m1-010",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa banyak segitiga kecil (seperti yang diarsir di pojok kiri bawah kisi) yang digunakan untuk membuat bangun A?",
+        "ttsText": "Berapa banyak segitiga kecil seperti yang diarsir di pojok kiri bawah kisi yang digunakan untuk membuat bangun A?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q10.webp",
+          "alt": "Kisi kotak dengan satu segitiga siku-siku kecil di pojok kiri bawah dan persegi panjang miring A"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap 1 kotak persegi pada kisi terdiri dari 2 segitiga kecil. Hitung berapa kotak persegi yang membentuk bangun A!",
+      "explanation": "Bangun A terdiri dari 4 bagian miring yang masing-masing luasnya sama dengan 1 kotak persegi (2 segitiga kecil), atau 2 persegi miring yang masing-masing berisi 4 segitiga kecil. Totalnya adalah 8 segitiga kecil."
+    },
+    {
+      "id": "math-jismo-2026-m1-011",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika Noah membuat 5 set dari bangun yang ditunjukkan di bawah ini, berapa banyak kertas berbentuk segitiga yang dibutuhkan seluruhnya?",
+        "ttsText": "Jika Noah membuat lima set dari bangun berbentuk rumah yang ditunjukkan pada gambar, berapa banyak kertas berbentuk segitiga yang dibutuhkan seluruhnya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q11.webp",
+          "alt": "Bangun rumah tersusun dari 1 segitiga atap dan 4 segitiga di dalam persegi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung banyak segitiga pada 1 set bangun: 1 segitiga di atap dan 4 segitiga di bagian bawah!",
+      "explanation": "1 set bangun tersusun dari 1 + 4 = 5 kertas segitiga. Untuk 5 set dibutuhkan 5 × 5 = 25 kertas segitiga."
+    },
+    {
+      "id": "math-jismo-2026-m1-012",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "measurement",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah dari berikut ini yang paling mungkin merupakan panjang sebuah wortel asli?",
+        "ttsText": "Manakah dari ukuran berikut ini yang paling mungkin merupakan panjang sebuah wortel asli?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q12.webp",
+          "alt": "Ilustrasi sebuah wortel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 m",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20 cm",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2 cm",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20 mm",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "2 m lebih tinggi dari orang dewasa, sedangkan 2 cm (sama dengan 20 mm) hanya selebar kuku jari!",
+      "explanation": "Panjang wortel asli yang wajar adalah sekitar 20 cm (2 m terlalu panjang, sedangkan 2 cm dan 20 mm terlalu kecil)."
+    },
+    {
+      "id": "math-jismo-2026-m1-013",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "addition",
+        "ordering",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Siswa-siswi Kelas 1 A sedang berdiri dalam satu barisan. Ada 7 anak di sebelah kanan Richard dan 11 anak di sebelah kiri Richard. Berapa jumlah seluruh siswa di Kelas 1 A?",
+        "ttsText": "Siswa-siswi Kelas satu A sedang berdiri dalam satu barisan. Ada tujuh anak di sebelah kanan Richard dan sebelas anak di sebelah kiri Richard. Berapa jumlah seluruh siswa di Kelas satu A?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q13.webp",
+          "alt": "Barisan anak-anak dengan titik-titik di sebelah kiri dan kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "17",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jangan lupa ikut menghitung Richard sendiri di tengah barisan!",
+      "explanation": "Jumlah seluruh siswa = 7 anak di kanan + 1 (Richard) + 11 anak di kiri = 19 siswa."
+    },
+    {
+      "id": "math-jismo-2026-m1-014",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 13 anak laki-laki di sebuah taman. Jumlah anak perempuan adalah 5 lebih banyak daripada jumlah anak laki-laki, dan jumlah orang dewasa adalah 9 lebih sedikit daripada jumlah anak perempuan. Berapa jumlah anak-anak yang ada di taman tersebut?",
+        "ttsText": "Ada tiga belas anak laki-laki di sebuah taman. Jumlah anak perempuan adalah lima lebih banyak daripada jumlah anak laki-laki, dan jumlah orang dewasa adalah sembilan lebih sedikit daripada jumlah anak perempuan. Berapa jumlah anak-anak yang ada di taman tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q14-15.webp",
+          "alt": "Ilustrasi anak-anak dan orang dewasa bermain di taman"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "31",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari jumlah anak perempuan dulu (13 + 5 = 18), lalu jumlahkan anak laki-laki dan anak perempuan!",
+      "explanation": "Anak laki-laki = 13, anak perempuan = 13 + 5 = 18. Jumlah anak-anak = 13 + 18 = 31 anak."
+    },
+    {
+      "id": "math-jismo-2026-m1-015",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 13 anak laki-laki di sebuah taman. Jumlah anak perempuan adalah 5 lebih banyak daripada jumlah anak laki-laki, dan jumlah orang dewasa adalah 9 lebih sedikit daripada jumlah anak perempuan. Berapa jumlah seluruh orang yang ada di taman tersebut?",
+        "ttsText": "Ada tiga belas anak laki-laki di sebuah taman. Jumlah anak perempuan adalah lima lebih banyak daripada jumlah anak laki-laki, dan jumlah orang dewasa adalah sembilan lebih sedikit daripada jumlah anak perempuan. Berapa jumlah seluruh orang yang ada di taman tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q14-15.webp",
+          "alt": "Ilustrasi anak-anak dan orang dewasa bermain di taman"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "29",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "39",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "40",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Anak perempuan ada 18, jadi orang dewasa ada 18 − 9 = 9 orang. Jumlahkan anak laki-laki, anak perempuan, dan orang dewasa!",
+      "explanation": "Anak laki-laki = 13, anak perempuan = 18, dan orang dewasa = 18 − 9 = 9. Jumlah seluruh orang = 13 + 18 + 9 = 40 orang."
+    },
+    {
+      "id": "math-jismo-2026-m1-016",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "time",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Chris meninggalkan perpustakaan kota pada pukul 2.15 sore dan membutuhkan waktu 35 menit untuk sampai ke rumah. Pukul berapa ia tiba di rumah?",
+        "ttsText": "Chris meninggalkan perpustakaan kota pada pukul dua lewat lima belas sore dan membutuhkan waktu tiga puluh lima menit untuk sampai ke rumah. Pukul berapa ia tiba di rumah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q16.webp",
+          "alt": "Jam analog menunjukkan pukul 2.15"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3:00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2:45",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3:10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2:50",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tambahkan 35 menit ke menit 15: 15 + 35 = 50 menit!",
+      "explanation": "Pukul 2:15 ditambah 35 menit menjadi pukul 2:50 (karena 15 + 35 = 50 menit)."
+    },
+    {
+      "id": "math-jismo-2026-m1-017",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "calendar",
+        "subtraction",
+        "time"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "22 hari sama dengan 2 minggu dan ____ hari.",
+        "ttsText": "Dua puluh dua hari sama dengan dua minggu dan berapa hari?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20 hari",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18 hari",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12 hari",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8 hari",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "1 minggu = 7 hari, jadi 2 minggu = 14 hari. Hitung 22 − 14!",
+      "explanation": "2 minggu = 2 × 7 = 14 hari. Sisanya adalah 22 − 14 = 8 hari."
+    },
+    {
+      "id": "math-jismo-2026-m1-018",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "addition",
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seorang anak menggambar 4 gambar setiap hari, sedangkan anak yang lain menggambar 3 gambar setiap hari. Berapa banyak gambar yang akan mereka buat dalam 3 hari seluruhnya?",
+        "ttsText": "Seorang anak menggambar empat gambar setiap hari, sedangkan anak yang lain menggambar tiga gambar setiap hari. Berapa banyak gambar yang akan mereka buat dalam tiga hari seluruhnya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7 gambar",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14 gambar",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "21 gambar",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "28 gambar",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Dalam 1 hari mereka berdua membuat 4 + 3 = 7 gambar. Kalikan dengan 3 hari!",
+      "explanation": "Setiap hari mereka membuat 4 + 3 = 7 gambar. Dalam 3 hari, totalnya adalah 7 × 3 = 21 gambar."
+    },
+    {
+      "id": "math-jismo-2026-m1-019",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "geometry",
+        "observation",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bagaimana Issac melihat bentuk-bentuk tersebut?",
+        "ttsText": "Empat anak duduk mengelilingi meja dengan tabung dan prisma segitiga di tengahnya. Bagaimana Issac melihat bentuk-bentuk tersebut dari tempat duduknya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q19.webp",
+          "alt": "Marina, Issac, Michael, dan Joanna duduk mengelilingi meja dengan tabung dan prisma segitiga di tengah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q19-a.webp",
+            "alt": "Persegi panjang abu-abu lebar di depan dan persegi panjang merah muda tinggi di belakangnya"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q19-b.webp",
+            "alt": "Persegi panjang merah muda tinggi di kiri dan segitiga abu-abu di kanan"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q19-c.webp",
+            "alt": "Segitiga abu-abu di kiri dan persegi panjang merah muda tinggi di kanan"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/jismo-m1-q19-d.webp",
+            "alt": "Persegi panjang merah muda tinggi di depan menutupi bagian tengah persegi panjang abu-abu lebar"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Dari posisi Issac di kanan atas, sisi panjang prisma segitiga berada di depan dan tabung berdiri di belakangnya!",
+      "explanation": "Dari arah pandang Issac, sisi miring prisma segitiga tampak sebagai persegi panjang lebar di depan, sedangkan tabung yang lebih tinggi tampak di belakang bagian tengahnya (pilihan A)."
+    },
+    {
+      "id": "math-jismo-2026-m1-020",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "subtraction",
+        "ordering",
+        "logic",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 20 orang yang berdiri dalam satu barisan untuk membeli tiket di sebuah taman hiburan. Nathan berada di urutan ke-3 dari depan barisan, dan Emma berada di urutan ke-4 dari belakang. Berapa banyak orang yang berdiri di antara Nathan dan Emma?",
+        "ttsText": "Ada dua puluh orang yang berdiri dalam satu barisan untuk membeli tiket di sebuah taman hiburan. Nathan berada di urutan ketiga dari depan barisan, dan Emma berada di urutan keempat dari belakang. Berapa banyak orang yang berdiri di antara Nathan dan Emma?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q20.webp",
+          "alt": "Ilustrasi orang-orang mengantre dalam satu barisan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12 orang",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "13 orang",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14 orang",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15 orang",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Dari 20 orang, kurangi 3 orang di depan (termasuk Nathan) dan 4 orang di belakang (termasuk Emma)!",
+      "explanation": "Ada 3 orang dari depan sampai Nathan dan 4 orang dari Emma sampai belakang. Jadi banyak orang di antara mereka adalah 20 − 3 − 4 = 13 orang."
+    },
+    {
+      "id": "math-jismo-2026-m1-021",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "algebra",
+        "observation",
+        "logic",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Tabel di bawah ini menunjukkan jumlah makhluk hidup di dalam dan di sekitar sebuah kolam. Jika jumlah katak adalah satu lebih banyak dari dua kali jumlah lobster, berapa banyak lobster yang ada?",
+        "ttsText": "Tabel menunjukkan jumlah makhluk hidup di dalam dan di sekitar sebuah kolam. Jika jumlah katak adalah satu lebih banyak dari dua kali jumlah lobster, berapa banyak lobster yang ada?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q21.webp",
+          "alt": "Tabel jumlah makhluk hidup: Burung 4 titik, Kodok 7 titik, Lobster kosong, Ikan 6 titik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung titik pada kolom Kodok (katak) yaitu 7. Kurangi 1 menjadi 6, lalu bagi 2!",
+      "explanation": "Pada tabel, jumlah kodok (katak) ada 7. Karena 7 adalah 1 lebih banyak dari dua kali jumlah lobster, maka dua kali jumlah lobster = 7 − 1 = 6, sehingga jumlah lobster = 6 ÷ 2 = 3."
+    },
+    {
+      "id": "math-jismo-2026-m1-022",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "subtraction",
+        "observation",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di ruang penyimpanan gym di Sekolah Dasar Kent, terdapat lima jenis bola. Ilustrasi di bawah ini menunjukkan jumlah empat jenis bola. Jika jumlah seluruh bola adalah 24, berapa banyak bola tenis meja yang ada?",
+        "ttsText": "Di ruang penyimpanan gym terdapat lima jenis bola. Ilustrasi menunjukkan jumlah empat jenis bola. Jika jumlah seluruh bola adalah dua puluh empat, berapa banyak bola tenis meja yang ada?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q22.webp",
+          "alt": "Kotak berisi 4 bola basket, 2 bola sepak, 4 bola tenis, dan 5 bola merah muda, serta tabel 5 jenis bola termasuk bola tenis meja"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung keempat jenis bola di kotak: 4 bola basket + 2 bola sepak + 4 bola tenis + 5 bola merah muda = 15. Lalu kurangi dari 24!",
+      "explanation": "Jumlah empat jenis bola pada gambar adalah 4 + 2 + 4 + 5 = 15 bola. Karena total seluruh bola ada 24, maka banyak bola tenis meja adalah 24 − 15 = 9 bola."
+    },
+    {
+      "id": "math-jismo-2026-m1-023",
+      "type": "multi-select",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "comparison",
+        "place-value",
+        "numbers",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buat bilangan di sebelah kiri menjadi lebih besar dari 172. Pilih semua angka di bawah ini yang dapat dimasukkan ke dalam kotak! (Bisa pilih lebih dari 1)",
+        "html": "<p>Buat bilangan di sebelah kiri menjadi lebih besar. Pilih <b>semua</b> angka di bawah ini yang dapat dimasukkan ke dalam kotak!</p><div class=\"math-eq math-block\">1<span class=\"math-box\"></span>3 &gt; 172</div>",
+        "ttsText": "Buat bilangan di sebelah kiri menjadi lebih besar dari seratus tujuh puluh dua. Pilih semua angka di bawah ini yang dapat dimasukkan ke dalam kotak pada bilangan satu kotak tiga!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "E",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "F",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "G",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "H",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerIds": [
+        "F",
+        "G",
+        "H"
+      ],
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coba masukkan angka satu per satu: 163 masih lebih kecil dari 172, bagaimana dengan 173, 183, dan 193?",
+      "explanation": "Agar 1□3 lebih besar dari 172, angka puluhan yang memenuhi adalah 7 (173 > 172), 8 (183 > 172), dan 9 (193 > 172)."
+    },
+    {
+      "id": "math-jismo-2026-m1-024",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "place-value",
+        "numbers",
+        "comparison",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gunakan tiga kartu angka 1, 7, dan 0 untuk membentuk sebuah bilangan 3 angka. Berapakah bilangan terkecil dan bilangan terbesar?",
+        "ttsText": "Gunakan tiga kartu angka satu, tujuh, dan nol untuk membentuk sebuah bilangan tiga angka. Berapakah bilangan terkecil dan bilangan terbesar?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q24-25.webp",
+          "alt": "Tiga kartu angka bertuliskan 1, 7, dan 0"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "107 dan 710",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "017 dan 710",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "170 dan 701",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "107 dan 701",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key",
+        "trapNotes": {
+          "B": "Hati-hati! Bilangan 3 angka tidak boleh diawali angka 0 (017 hanya bernilai 17, yaitu 2 angka)."
+        }
+      },
+      "hint": "Angka ratusan tidak boleh 0! Pilih angka terkecil selain 0 untuk ratusan pada bilangan terkecil, dan angka terbesar untuk ratusan pada bilangan terbesar.",
+      "explanation": "Bilangan 3 angka tidak boleh diawali 0, sehingga bilangan terkecil adalah 107 dan bilangan terbesar adalah 710."
+    },
+    {
+      "id": "math-jismo-2026-m1-025",
+      "type": "sequence",
+      "source": {
+        "competition": "JISMO",
+        "year": 2026,
+        "paper": "JISMO M-1 (Math Primary 1) Spring 2026 Practice Paper"
+      },
+      "topics": [
+        "place-value",
+        "numbers",
+        "ordering",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Gunakan tiga kartu angka 1, 7, dan 0 untuk membentuk sebuah bilangan 3 angka. Susun kartu untuk membentuk bilangan terkecil ke-2!",
+        "ttsText": "Gunakan tiga kartu angka satu, tujuh, dan nol untuk membentuk sebuah bilangan tiga angka. Susun kartu untuk membentuk bilangan terkecil kedua!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/jismo-m1-q24-25.webp",
+          "alt": "Tiga kartu angka bertuliskan 1, 7, dan 0"
+        }
+      },
+      "sequence": {
+        "tokens": [
+          "1",
+          "7",
+          "0"
+        ],
+        "bank": [
+          "0",
+          "1",
+          "7"
+        ],
+        "joiner": ""
+      },
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Daftar semua bilangan 3 angka yang bisa dibuat dari 1, 7, dan 0: 107, 170, 701, 710. Mana yang urutan ke-2 dari yang terkecil?",
+      "explanation": "Semua bilangan 3 angka yang dapat dibentuk adalah 107, 170, 701, dan 710. Jadi bilangan terkecil ke-2 adalah 170."
+    }
+  ]
+}
