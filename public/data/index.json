@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "3669e594f10a",
-  "totalQuestions": 1972,
-  "totalShards": 53,
+  "contentHash": "f8a45d76151d",
+  "totalQuestions": 2022,
+  "totalShards": 55,
   "subjects": {
     "english": {
-      "questionCount": 491,
-      "shardCount": 9,
-      "olympiadShardCount": 9,
+      "questionCount": 516,
+      "shardCount": 10,
+      "olympiadShardCount": 10,
       "topicShardCount": 0,
       "gradeBands": [
         "tk",
@@ -17,6 +17,7 @@
       "competitions": [
         "CEO",
         "COREXIS",
+        "COSMII",
         "JSO",
         "KMSI",
         "KOALA",
@@ -25,9 +26,9 @@
       ]
     },
     "math": {
-      "questionCount": 999,
-      "shardCount": 28,
-      "olympiadShardCount": 17,
+      "questionCount": 1024,
+      "shardCount": 29,
+      "olympiadShardCount": 18,
       "topicShardCount": 11,
       "gradeBands": [
         "tk",
@@ -37,6 +38,7 @@
       "competitions": [
         "CEO",
         "COREXIS",
+        "COSMII",
         "JSO",
         "KMSI",
         "KOALA",
@@ -185,6 +187,39 @@
         "spelling",
         "vehicles",
         "verbs",
+        "vocabulary"
+      ],
+      "difficulties": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "english/tk-cosmii",
+      "shardId": "tk-cosmii",
+      "subject": "english",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — COSMII Penyisihan 2026",
+      "subtitle": "Babak Penyisihan Wilayah COSMII 2026 Level A (Professions, Body Parts, Animals, Counting, Places & Fruits)",
+      "path": "./data/english/tk-cosmii.json",
+      "questionCount": 25,
+      "competitions": [
+        "COSMII"
+      ],
+      "topics": [
+        "addition",
+        "animals",
+        "body-parts",
+        "counting",
+        "fruits",
+        "numbers",
+        "observation",
+        "places",
+        "professions",
+        "subtraction",
         "vocabulary"
       ],
       "difficulties": [
@@ -501,6 +536,40 @@
         1,
         2,
         3
+      ]
+    },
+    {
+      "id": "math/tk-cosmii",
+      "shardId": "tk-cosmii",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — COSMII Penyisihan 2026",
+      "subtitle": "Babak Penyisihan Wilayah COSMII 2026 Level A (Berhitung, Perbandingan, Aljabar Gambar, Waktu & Soal Cerita)",
+      "path": "./data/math/tk-cosmii.json",
+      "questionCount": 25,
+      "competitions": [
+        "COSMII"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "comparison",
+        "counting",
+        "logic",
+        "multiplication",
+        "numbers",
+        "observation",
+        "subtraction",
+        "time",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2
       ]
     },
     {

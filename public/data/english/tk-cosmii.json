@@ -1,0 +1,1268 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-cosmii",
+  "subject": "english",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — COSMII Penyisihan 2026",
+  "subtitle": "Babak Penyisihan Wilayah COSMII 2026 Level A (Professions, Body Parts, Animals, Counting, Places & Fruits)",
+  "questions": [
+    {
+      "id": "eng-cosmii-2026-001",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "A person whose job is to put out fires and save people from burning buildings is a…",
+        "ttsText": "A person whose job is to put out fires and save people from burning buildings is a what?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Police Officer",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Firefighter",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Construction Worker",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Painter",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Profesi ini bertugas memadamkan api (fire) dan menyelamatkan orang dari kebakaran.",
+      "explanation": "A firefighter puts out fires and rescues people from burning buildings."
+    },
+    {
+      "id": "eng-cosmii-2026-002",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I work high up in the sky. I wear a uniform with stripes on the sleeves. I sit in a small room with many buttons and a steering wheel that is not for a car. What am I...",
+        "ttsText": "I work high up in the sky. I wear a uniform with stripes on the sleeves. I sit in a small room with many buttons and a steering wheel that is not for a car. What am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Astronaut",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pilot",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Chef",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Farmer",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Orang ini bekerja di langit mengemudikan pesawat terbang.",
+      "explanation": "A pilot flies an airplane high in the sky from the cockpit."
+    },
+    {
+      "id": "eng-cosmii-2026-003",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This person helps the doctor. This person also wears a white uniform but not a white coat. They bring you a blanket and a thermometer. They write down how you feel. Who are they ...",
+        "ttsText": "This person helps the doctor. This person also wears a white uniform but not a white coat. They bring you a blanket and a thermometer. They write down how you feel. Who are they?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Tailor",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dentist",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Nurse",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Farmer",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Profesi ini adalah perawat yang membantu dokter merawat pasien.",
+      "explanation": "A nurse assists the doctor, checks patients with a thermometer, and cares for how they feel."
+    },
+    {
+      "id": "eng-cosmii-2026-004",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nThe woman wears a white coat and a mask. She holds a tiny round mirror on a stick. The child opens their mouth wide. Who is this woman…",
+        "ttsText": "Look at the picture. The woman wears a white coat and a mask. She holds a tiny round mirror on a stick. The child opens their mouth wide. Who is this woman?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q04.webp",
+          "alt": "A woman in a white coat and mask checking a child's open mouth with a small round mirror"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Doctor",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dentist",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Police Officer",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Nurse",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ia memeriksa mulut dan gigi anak menggunakan kaca mulut kecil.",
+      "explanation": "A dentist uses a small round mouth mirror to check teeth inside a patient's open mouth."
+    },
+    {
+      "id": "eng-cosmii-2026-005",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nThe child covers something with the palms of the hands. Because of this, the child cannot see the birthday cake and candles. Which body part is covered...",
+        "ttsText": "Look at the picture. The child covers something with the palms of the hands. Because of this, the child cannot see the birthday cake and candles. Which body part is covered?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q05.webp",
+          "alt": "A birthday child covering their eyes with both hands in front of a birthday cake"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mouth",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Eyes",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hand",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Nose",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian tubuh yang digunakan untuk melihat (see) adalah mata.",
+      "explanation": "We use our eyes to see, so covering the eyes keeps the child from seeing the cake."
+    },
+    {
+      "id": "eng-cosmii-2026-006",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nThe boy beats a drum and shouts very loudly. The woman holds headphones and points to the part of her head that hears the loud noise. Which body part is it...",
+        "ttsText": "Look at the picture. The boy beats a drum and shouts very loudly. The woman holds headphones and points to the part of her head that hears the loud noise. Which body part is it?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q06.webp",
+          "alt": "A woman holding headphones and pointing to her ear while a boy loudly beats a drum"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Mouth",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Ears",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Nose",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Knee",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian tubuh yang digunakan untuk mendengar suara keras adalah telinga.",
+      "explanation": "We hear sounds with our ears, and the woman is pointing to her ear."
+    },
+    {
+      "id": "eng-cosmii-2026-007",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "professions",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "You go to a big building full of books. A person there knows exactly where every story lives. They put a finger on their lips and say \"Shhh.\" Who is that person…",
+        "ttsText": "You go to a big building full of books. A person there knows exactly where every story lives. They put a finger on their lips and say Shhh. Who is that person?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teacher",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Librarian",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Principal",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Student",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Orang yang menjaga buku dan ketenangan di perpustakaan (library) disebut pustakawan.",
+      "explanation": "A librarian works in a library, helps people find books, and keeps the room quiet."
+    },
+    {
+      "id": "eng-cosmii-2026-008",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am at the very top of your body. I am round. I have two eyes, one nose, and one mouth. You wear a hat on me. What am I…",
+        "ttsText": "I am at the very top of your body. I am round. I have two eyes, one nose, and one mouth. You wear a hat on me. What am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Teeth",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Head",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lip",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hand",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian paling atas tubuh tempat kita memakai topi (hat) adalah kepala.",
+      "explanation": "Your head is at the top of your body, holds your face, and is where you wear a hat."
+    },
+    {
+      "id": "eng-cosmii-2026-009",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "body-parts",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am the bridge between your head and your body. I help you turn your head left and right, up and down. You wear a necklace on me. What am I...",
+        "ttsText": "I am the bridge between your head and your body. I help you turn your head left and right, up and down. You wear a necklace on me. What am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Arm",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Shoulder",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Neck",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Wrist",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bagian tubuh yang menghubungkan kepala dan badan serta tempat memakai kalung (necklace) adalah leher.",
+      "explanation": "The neck connects your head to your body and is where you wear a necklace."
+    },
+    {
+      "id": "eng-cosmii-2026-010",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "animals",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the figure below.\nA huge animal comes to the surface of the blue ocean. Water sprays up from the top of its head like a fountain. Its wide tail lifts a little. What animal is it...",
+        "ttsText": "Look at the figure below. A huge animal comes to the surface of the blue ocean. Water sprays up from the top of its head like a fountain. Its wide tail lifts a little. What animal is it?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q10.webp",
+          "alt": "A huge whale at the ocean surface spraying water from its blowhole"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Shark",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Dolphin",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Whale",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Octopus",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan laut raksasa yang menyemburkan air dari atas kepalanya adalah paus.",
+      "explanation": "A whale is a huge ocean mammal that sprays water from the blowhole on top of its head."
+    },
+    {
+      "id": "eng-cosmii-2026-011",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "animals",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am very small. I have six legs and two antennae on my head. I work together with my friends to carry food. We live in a big colony underground. What am I …",
+        "ttsText": "I am very small. I have six legs and two antennae on my head. I work together with my friends to carry food. We live in a big colony underground. What am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bee",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Butterfly",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ant",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Spider",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Serangga kecil yang hidup berkoloni di bawah tanah dan suka membawa makanan bersama adalah semut.",
+      "explanation": "An ant is a small six-legged insect that lives in underground colonies and carries food with its group."
+    },
+    {
+      "id": "eng-cosmii-2026-012",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "animals",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nA tall brown animal with a long neck walks across the hot, dry desert under the bright sun. It carries heavy bags and bundles on its back. What animal is it...",
+        "ttsText": "Look at the picture. A tall brown animal with a long neck walks across the hot, dry desert under the bright sun. It carries heavy bags and bundles on its back. What animal is it?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q12.webp",
+          "alt": "A camel carrying bags across a sunny desert"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Horse",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Donkey",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Camel",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Cow",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan yang berjalan di gurun pasir panas sambil membawa barang di punggungnya adalah unta.",
+      "explanation": "The picture shows a camel walking across the desert carrying bundles on its back."
+    },
+    {
+      "id": "eng-cosmii-2026-013",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Lucy has three red balloons. Her mother gives her two more blue balloons. How many balloons does Lucy have now...",
+        "ttsText": "Lucy has three red balloons. Her mother gives her two more blue balloons. How many balloons does Lucy have now?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Seven",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Four",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Five",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Six",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Three (3) ditambah two (2) sama dengan berapa dalam bahasa Inggris?",
+      "explanation": "3 red balloons + 2 blue balloons = 5 balloons (Five)."
+    },
+    {
+      "id": "eng-cosmii-2026-014",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "counting",
+        "subtraction",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "There are twelve eggs in one box. Mother uses four eggs to bake a cake. How many eggs are left in the box …",
+        "ttsText": "There are twelve eggs in one box. Mother uses four eggs to bake a cake. How many eggs are left in the box?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Six",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Three",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Eight",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Nine",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Twelve (12) dikurangi four (4) sama dengan berapa dalam bahasa Inggris?",
+      "explanation": "12 eggs − 4 eggs = 8 eggs left (Eight)."
+    },
+    {
+      "id": "eng-cosmii-2026-015",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nHow many pencils are there in both boxes …",
+        "ttsText": "Look at the picture. How many pencils are there in both boxes?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q15.webp",
+          "alt": "A boy sitting behind two open pencil cases, each holding 6 colored pencils"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eight",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Twelve",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Ten",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Six",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung pensil di dalam kedua kotak pensil (kiri dan kanan), bukan jari anak!",
+      "explanation": "There are 6 colored pencils in the left pencil case and 6 in the right pencil case, making 6 + 6 = 12 pencils (Twelve)."
+    },
+    {
+      "id": "eng-cosmii-2026-016",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nHow many good eggs are left inside the basket …",
+        "ttsText": "Look at the picture. How many good eggs are left inside the basket?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q16.webp",
+          "alt": "A woven basket holding 8 whole eggs and 1 cracked egg, with 2 cracked eggs on the table"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Eight",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Five",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Six",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Four",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung hanya telur yang masih utuh (tidak retak) di dalam keranjang, termasuk yang terlihat di barisan belakang!",
+      "explanation": "Inside the basket there is 1 cracked egg and 8 whole (good) eggs (4 in the back row and 4 in the front row), while the 2 cracked eggs on the table are outside the basket."
+    },
+    {
+      "id": "eng-cosmii-2026-017",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "places",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This place has many books on shelves. It is very quiet inside. People come here to read and borrow books. You must not make noise here. What place is this …",
+        "ttsText": "This place has many books on shelves. It is very quiet inside. People come here to read and borrow books. You must not make noise here. What place is this?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Museum",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Bookstore",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Classroom",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Library",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tempat yang tenang untuk membaca dan meminjam buku (borrow books) adalah perpustakaan.",
+      "explanation": "A library is a quiet place with shelves of books where people read and borrow books."
+    },
+    {
+      "id": "eng-cosmii-2026-018",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "places",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "This place is very big and open. It has green grass, trees, flowers, and sometimes a pond with ducks. Families come here to picnic, play, and run around on weekends. What place is this …",
+        "ttsText": "This place is very big and open. It has green grass, trees, flowers, and sometimes a pond with ducks. Families come here to picnic, play, and run around on weekends. What place is this?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Garden",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pool",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Park",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Zoo",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tempat terbuka yang luas dengan rumput hijau, pohon, dan kolam bebek untuk piknik keluarga adalah taman kota.",
+      "explanation": "A park is a large open public area with grass, trees, and ponds where families picnic and play."
+    },
+    {
+      "id": "eng-cosmii-2026-019",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "places",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nWhat place is this …",
+        "ttsText": "Look at the picture. What place is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q19.webp",
+          "alt": "A sandy shore by the blue sea with a beach umbrella and a child building a sandcastle"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pool",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Park",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Beach",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Waiting Room",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada pasir, ombak laut, dan istana pasir. Tempat ini adalah pantai.",
+      "explanation": "The picture shows sand, ocean waves, a beach umbrella, and a sandcastle at the beach."
+    },
+    {
+      "id": "eng-cosmii-2026-020",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "places",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nWhat place is this …",
+        "ttsText": "Look at the picture. What place is this?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q20.webp",
+          "alt": "A dining room with tables, a menu board, and a server carrying bowls of food"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Supermarket",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kitchen",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Restaurant",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bakery",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada pelayan membawa makanan, papan menu, dan meja makan untuk tamu. Tempat ini adalah restoran.",
+      "explanation": "The picture shows customers seated at tables, a menu board, and a server bringing meals in a restaurant."
+    },
+    {
+      "id": "eng-cosmii-2026-021",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am long and curved. I wear a yellow coat that you must peel before eating. Monkeys love me very much. I am soft and sweet inside. What fruit am I…",
+        "ttsText": "I am long and curved. I wear a yellow coat that you must peel before eating. Monkeys love me very much. I am soft and sweet inside. What fruit am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Pineapple",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Corn",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Cherry",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Banana",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah panjang melengkung berkulit kuning yang disukai monyet adalah pisang.",
+      "explanation": "A banana is long, curved, yellow on the outside, soft and sweet inside, and loved by monkeys."
+    },
+    {
+      "id": "eng-cosmii-2026-022",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am very big and heavy. My skin is green with stripes. Inside, I am red and full of black seeds. People love to eat me in summer because I am so refreshing and juicy. What fruit am I …",
+        "ttsText": "I am very big and heavy. My skin is green with stripes. Inside, I am red and full of black seeds. People love to eat me in summer because I am so refreshing and juicy. What fruit am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Melon",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Cucumber",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Watermelon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Guava",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah besar berkulit hijau bergaris dengan daging merah berbiji hitam adalah semangka.",
+      "explanation": "A watermelon has green striped skin and juicy red flesh with black seeds."
+    },
+    {
+      "id": "eng-cosmii-2026-023",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "I am brown and fuzzy on the outside. Some people say I look like a small brown egg covered in hair. Inside, I am bright green with tiny black seeds in a circle. I taste sweet and a little sour. What fruit am I …",
+        "ttsText": "I am brown and fuzzy on the outside. Some people say I look like a small brown egg covered in hair. Inside, I am bright green with tiny black seeds in a circle. I taste sweet and a little sour. What fruit am I?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Avocado",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kiwi",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Lime",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Guava",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah kecil berkulit cokelat berbulu halus dengan daging hijau cerah dan biji hitam kecil melingkar adalah kiwi.",
+      "explanation": "A kiwi has fuzzy brown skin and bright green flesh with a ring of tiny black seeds."
+    },
+    {
+      "id": "eng-cosmii-2026-024",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nWhat fruit is it...",
+        "ttsText": "Look at the picture. What fruit is it?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q24.webp",
+          "alt": "A whole pineapple with green spiky leaves and a yellow slice on a wooden board"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Jackfruit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Durian",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Pineapple",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Coconut",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Gambar menunjukkan buah nanas. Apa bahasa Inggrisnya nanas?",
+      "explanation": "The picture shows a pineapple."
+    },
+    {
+      "id": "eng-cosmii-2026-025",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Bahasa Inggris Level A (TK)"
+      },
+      "topics": [
+        "fruits",
+        "vocabulary",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Look at the picture.\nWhat fruit is it…",
+        "ttsText": "Look at the picture. What fruit is it?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/english/cosmii-eng-q25.webp",
+          "alt": "A whole red pomegranate and two halves filled with ruby-red seeds"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Dragon Fruit",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Pomegranate",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Watermelon",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Melon",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Buah merah berisi banyak biji merah mengilap ini adalah delima (pomegranate).",
+      "explanation": "The picture shows a pomegranate cut open to reveal its ruby-red seeds."
+    }
+  ]
+}

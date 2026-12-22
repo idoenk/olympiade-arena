@@ -1,0 +1,1249 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-cosmii",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — COSMII Penyisihan 2026",
+  "subtitle": "Babak Penyisihan Wilayah COSMII 2026 Level A (Berhitung, Perbandingan, Aljabar Gambar, Waktu & Soal Cerita)",
+  "questions": [
+    {
+      "id": "math-cosmii-2026-001",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "numbers",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Buku cerita ditempatkan di rak nomor 2 dari kiri. Dito memindahkan buku tersebut sejauh 4 rak ke arah kanan. Di rak nomor berapakah buku cerita itu berada sekarang?",
+        "ttsText": "Buku cerita ditempatkan di rak nomor 2 dari kiri. Dito memindahkan buku tersebut sejauh 4 rak ke arah kanan. Di rak nomor berapakah buku cerita itu berada sekarang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Rak nomor 5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rak nomor 6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Rak nomor 7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Rak nomor 8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari rak nomor 2, lalu hitung maju 4 langkah ke kanan: 3, 4, 5, ...",
+      "explanation": "Dari rak nomor 2 digeser 4 rak ke kanan menjadi 2 + 4 = rak nomor 6."
+    },
+    {
+      "id": "math-cosmii-2026-002",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "comparison",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "en-US",
+      "prompt": {
+        "text": "27 … 74\nThe appropriate sign to fill in the dots above is ...",
+        "html": "<div class=\"math-eq math-block\">27 <span class=\"math-box\"></span> 74</div><p>The appropriate sign to fill in the dots above is …</p>",
+        "ttsText": "27 blank 74. What is the appropriate sign to fill in the blank?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": ">",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "<",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "=",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "≥",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan angka puluhannya: 27 lebih kecil daripada 74, jadi gunakan tanda '<'.",
+      "explanation": "27 is less than 74, so the correct comparison sign is <."
+    },
+    {
+      "id": "math-cosmii-2026-003",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Andi membawa 8 buah apel di dalam keranjang. Saat berjalan, ada 3 buah apel yang jatuh. Berapa sisa apel di dalam keranjang?",
+        "ttsText": "Andi membawa 8 buah apel di dalam keranjang. Saat berjalan, ada 3 buah apel yang jatuh. Berapa sisa apel di dalam keranjang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/cosmii-math-q03.webp",
+          "alt": "Andi berjalan sambil membawa keranjang berisi apel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kurangkan jumlah apel awal dengan apel yang jatuh: 8 − 3.",
+      "explanation": "8 buah apel dikurangi 3 buah apel yang jatuh menyisakan 8 − 3 = 5 buah apel."
+    },
+    {
+      "id": "math-cosmii-2026-004",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "algebra",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "56 − … = 38",
+        "html": "<span class=\"math-eq\">56 − <span class=\"math-box\"></span> = 38</span>",
+        "ttsText": "Lima puluh enam dikurangi berapa sama dengan tiga puluh delapan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "19",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Untuk mencari pengurangnya, hitung 56 − 38!",
+      "explanation": "56 − 38 = 18, sehingga 56 − 18 = 38."
+    },
+    {
+      "id": "math-cosmii-2026-005",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "time",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Siti mengikuti lomba mewarnai di sekolahnya. Panitia mengumumkan bahwa seluruh peserta selesai mewarnai tepat pada pukul 11.00 siang. Jika panitia memberikan durasi waktu menggambar dan mewarnai selama 2 jam, pukul berapakah lomba mewarnai tersebut dimulai?",
+        "ttsText": "Siti mengikuti lomba mewarnai di sekolahnya. Panitia mengumumkan bahwa seluruh peserta selesai mewarnai tepat pada pukul 11 siang. Jika panitia memberikan durasi waktu menggambar dan mewarnai selama 2 jam, pukul berapakah lomba mewarnai tersebut dimulai?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "09.00",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10.00",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11.00",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12.00",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung mundur 2 jam dari pukul 11.00!",
+      "explanation": "11.00 dikurangi 2 jam adalah pukul 09.00."
+    },
+    {
+      "id": "math-cosmii-2026-006",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the result of this consecutive subtraction calculation: 38 − 12 − 6?",
+        "ttsText": "What is the result of this consecutive subtraction calculation: 38 minus 12 minus 6?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "22",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung bertahap dari kiri: 38 − 12 = 26, lalu kurangi 6!",
+      "explanation": "38 − 12 = 26, and 26 − 6 = 20."
+    },
+    {
+      "id": "math-cosmii-2026-007",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Siti memegang 11 balon warna-warni. Tiba-tiba, 3 balon meletus.\nBerapa sisa balon yang masih dipegang Siti?",
+        "ttsText": "Siti memegang 11 balon warna-warni. Tiba-tiba, 3 balon meletus. Berapa sisa balon yang masih dipegang Siti?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung mundur 3 langkah dari 11: 10, 9, ...",
+      "explanation": "11 balon dikurangi 3 balon yang meletus menyisakan 11 − 3 = 8 balon."
+    },
+    {
+      "id": "math-cosmii-2026-008",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ayah memelihara 22 ikan koi dan 18 ikan mas. Sebanyak □ ikan dipindahkan ke kolam lain, sehingga sisa ikan tinggal 30 ekor. Berapa ikan yang dipindahkan? (22 + 18 − □ = 30)",
+        "html": "<p>Ayah memelihara 22 ikan koi dan 18 ikan mas. Sebanyak <span class=\"math-box\"></span> ikan dipindahkan ke kolam lain, sehingga sisa ikan tinggal 30 ekor. Berapa ikan yang dipindahkan?</p><div class=\"math-eq math-block\">22 + 18 − <span class=\"math-box\"></span> = 30</div>",
+        "ttsText": "Ayah memelihara 22 ikan koi dan 18 ikan mas. Sebanyak kotak ikan dipindahkan ke kolam lain, sehingga sisa ikan tinggal 30 ekor. Berapa ikan yang dipindahkan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "19",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan dulu semua ikan: 22 + 18 = 40. Lalu cari berapa yang harus dikurangi agar tersisa 30!",
+      "explanation": "Total ikan mula-mula adalah 22 + 18 = 40 ekor. Karena tersisa 30 ekor, ikan yang dipindahkan adalah 40 − 30 = 10 ekor."
+    },
+    {
+      "id": "math-cosmii-2026-009",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "15 + □ − 4 = 20 + 3",
+        "html": "<span class=\"math-eq\">15 + <span class=\"math-box\"></span> − 4 = 20 + 3</span>",
+        "ttsText": "Lima belas ditambah kotak dikurangi empat sama dengan dua puluh ditambah tiga. Berapakah nilai kotak?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung ruas kanan dulu: 20 + 3 = 23. Di ruas kiri, 15 − 4 = 11, jadi 11 + kotak = 23!",
+      "explanation": "20 + 3 = 23 dan 15 − 4 = 11, sehingga 11 + □ = 23 dan nilai □ = 23 − 11 = 12."
+    },
+    {
+      "id": "math-cosmii-2026-010",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "calendar",
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hari ini adalah hari Selasa. Hari apakah 3 hari setelah hari ini?",
+        "ttsText": "Hari ini adalah hari Selasa. Hari apakah 3 hari setelah hari ini?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Hari Kamis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Hari Jumat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Hari Sabtu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Hari Minggu",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 3 hari setelah Selasa: 1 hari = Rabu, 2 hari = Kamis, 3 hari = ...",
+      "explanation": "Tiga hari setelah hari Selasa adalah Rabu (1), Kamis (2), dan Jumat (3)."
+    },
+    {
+      "id": "math-cosmii-2026-011",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan persamaan gambar berikut:\nBerapakah nilai dari segitiga?",
+        "ttsText": "Perhatikan persamaan gambar berikut. Bintang ditambah bintang sama dengan dua belas. Bintang ditambah segitiga sama dengan sepuluh. Berapakah nilai dari segitiga?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/cosmii-math-q11.webp",
+          "alt": "Persamaan gambar: bintang + bintang = 12, dan bintang + segitiga = 10"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari nilai satu bintang dulu dari bintang + bintang = 12, lalu masukkan ke persamaan kedua!",
+      "explanation": "Karena bintang + bintang = 12, maka 1 bintang = 6. Lalu 6 + segitiga = 10, sehingga nilai segitiga = 10 − 6 = 4."
+    },
+    {
+      "id": "math-cosmii-2026-012",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "50 − 40 + 30 − 20 + 10 = …",
+        "ttsText": "Lima puluh dikurangi empat puluh ditambah tiga puluh dikurangi dua puluh ditambah sepuluh sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "50",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung berurutan dari kiri ke kanan: 50 − 40 = 10, lalu + 30 = 40, lalu − 20, lalu + 10!",
+      "explanation": "50 − 40 = 10, 10 + 30 = 40, 40 − 20 = 20, dan 20 + 10 = 30."
+    },
+    {
+      "id": "math-cosmii-2026-013",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di kandangnya, Paman mempunyai 14 ekor ayam jantan dan 11 ekor ayam betina. Hari ini, Paman menjual 5 ekor ayamnya ke pasar. Berapa jumlah seluruh ayam yang dipegang Paman sekarang?",
+        "ttsText": "Di kandangnya, Paman mempunyai 14 ekor ayam jantan dan 11 ekor ayam betina. Hari ini, Paman menjual 5 ekor ayamnya ke pasar. Berapa jumlah seluruh ayam yang dipegang Paman sekarang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "17 ekor",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18 ekor",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "19 ekor",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20 ekor",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan dulu ayam jantan dan betina (14 + 11), lalu kurangi 5 ekor yang dijual!",
+      "explanation": "Total ayam mula-mula adalah 14 + 11 = 25 ekor. Setelah dijual 5 ekor, tersisa 25 − 5 = 20 ekor."
+    },
+    {
+      "id": "math-cosmii-2026-014",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "In box A there are 20 toy cars, in box B there are 15 toy cars. Brother takes 10 cars away. How many cars are left?",
+        "ttsText": "In box A there are 20 toy cars, in box B there are 15 toy cars. Brother takes 10 cars away. How many cars are left?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "30",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "35",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan mobil di kotak A dan B (20 + 15), lalu kurangi 10 mobil yang diambil!",
+      "explanation": "20 + 15 = 35 toy cars in total, and 35 − 10 = 25 toy cars left."
+    },
+    {
+      "id": "math-cosmii-2026-015",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "comparison",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "(35 − 15) … (12 + 9)",
+        "html": "<span class=\"math-eq\">(35 − 15) <span class=\"math-box\"></span> (12 + 9)</span>",
+        "ttsText": "Bandingkan hasil tiga puluh lima dikurangi lima belas dengan dua belas ditambah sembilan. Tanda perbandingan apa yang tepat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "<",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": ">",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "=",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "≥",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung masing-masing sisi: 35 − 15 = 20 dan 12 + 9 = 21. Bandingkan 20 dan 21!",
+      "explanation": "35 − 15 = 20 dan 12 + 9 = 21. Karena 20 lebih kecil dari 21, tanda yang tepat adalah <."
+    },
+    {
+      "id": "math-cosmii-2026-016",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "What is the result of 12 + 53 − 21?",
+        "ttsText": "What is the result of 12 plus 53 minus 21?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "43",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "45",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "44",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "46",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan 12 + 53 = 65 terlebih dahulu, lalu kurangi 21!",
+      "explanation": "12 + 53 = 65, and 65 − 21 = 44."
+    },
+    {
+      "id": "math-cosmii-2026-017",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan timbangan angka matematika ini:\n16 − 2 = 9 + □\nAngka berapakah yang harus berada di dalam kotak □?",
+        "html": "<p>Perhatikan timbangan angka matematika ini:</p><div class=\"math-eq math-block\">16 − 2 = 9 + <span class=\"math-box\"></span></div><p>Angka berapakah yang harus berada di dalam kotak?</p>",
+        "ttsText": "Perhatikan timbangan angka matematika ini: enam belas dikurangi dua sama dengan sembilan ditambah kotak. Angka berapakah yang harus berada di dalam kotak?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung sisi kiri dulu: 16 − 2 = 14. Lalu cari 9 ditambah berapa agar hasilnya 14!",
+      "explanation": "16 − 2 = 14, sehingga 9 + □ = 14 dan angka di dalam kotak adalah 14 − 9 = 5."
+    },
+    {
+      "id": "math-cosmii-2026-018",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "multiplication",
+        "addition",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Setiap burung pada gambar memiliki 2 sayap. Jika pada gambar terdapat 3 ekor burung, berapa jumlah seluruh sayap burung jika digabungkan?",
+        "ttsText": "Setiap burung pada gambar memiliki 2 sayap. Jika pada gambar terdapat 3 ekor burung, berapa jumlah seluruh sayap burung jika digabungkan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/cosmii-math-q18.webp",
+          "alt": "Tiga ekor burung berwarna cokelat, biru, dan hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan sayap dari 3 burung: 2 + 2 + 2.",
+      "explanation": "3 ekor burung × 2 sayap = 2 + 2 + 2 = 6 sayap."
+    },
+    {
+      "id": "math-cosmii-2026-019",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Umur Andi 2 tahun lebih tua dari Budi. Jika umur Budi saat ini adalah 6 tahun, berapakah jumlah umur Andi dan Budi jika digabungkan?",
+        "ttsText": "Umur Andi 2 tahun lebih tua dari Budi. Jika umur Budi saat ini adalah 6 tahun, berapakah jumlah umur Andi dan Budi jika digabungkan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12 tahun",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14 tahun",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15 tahun",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "16 tahun",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari umur Andi dulu (6 + 2 = 8 tahun), lalu jumlahkan dengan umur Budi (6 tahun)!",
+      "explanation": "Umur Andi = 6 + 2 = 8 tahun. Jumlah umur Andi dan Budi = 8 + 6 = 14 tahun."
+    },
+    {
+      "id": "math-cosmii-2026-020",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berdasarkan gambar, berapa jumlah seluruh hewan yang berada di dalam air sungai?",
+        "ttsText": "Berdasarkan gambar ini, berapa jumlah seluruh hewan yang berada di dalam air sungai?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/cosmii-math-q20.webp",
+          "alt": "Pemandangan sungai dengan 2 bangau dan 3 bebek di air, 2 jerapah, kura-kura, burung kecil di darat, dan burung hantu terbang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4 ekor",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7 ekor",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6 ekor",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5 ekor",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung hanya hewan yang berdiri atau berenang di dalam air sungai (bangau dan bebek), jangan hitung yang di darat atau terbang!",
+      "explanation": "Hewan di dalam air sungai terdiri dari 2 bangau abu-abu yang berdiri di air + 2 bebek cokelat + 1 bebek hitam = 5 ekor (2 jerapah, kura-kura, burung kecil di rumput, dan burung hantu terbang tidak dihitung)."
+    },
+    {
+      "id": "math-cosmii-2026-021",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "time",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Your mom baked a cake at 08:00 AM. The cake needs to cool down for 2 hours. After that, you need 1 more hour to decorate it. At what time will the cake be completely ready to eat?",
+        "ttsText": "Your mom baked a cake at 8 o'clock in the morning. The cake needs to cool down for 2 hours. After that, you need 1 more hour to decorate it. At what time will the cake be completely ready to eat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11:00 AM",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10:00 AM",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "09:00 AM",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12:00 AM",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Tambahkan 2 jam + 1 jam = 3 jam setelah pukul 08:00 AM!",
+      "explanation": "08:00 AM + 2 hours (cooling) + 1 hour (decorating) = 11:00 AM."
+    },
+    {
+      "id": "math-cosmii-2026-022",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu memetik 5 bunga mawar merah dan 4 bunga mawar putih. Berapakah jumlah seluruh bunga mawar yang dipetik Ibu?",
+        "ttsText": "Ibu memetik 5 bunga mawar merah dan 4 bunga mawar putih. Berapakah jumlah seluruh bunga mawar yang dipetik Ibu?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7 bunga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8 bunga",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9 bunga",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10 bunga",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan 5 bunga merah dan 4 bunga putih!",
+      "explanation": "5 + 4 = 9 bunga mawar."
+    },
+    {
+      "id": "math-cosmii-2026-023",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Burung kuning membawa 6 potong cacing. Bayi-bayi burung di sarang yang lapar memakan 4 potong cacing sampai habis.\nBerapa sisa cacing yang belum dimakan?",
+        "ttsText": "Burung kuning membawa 6 potong cacing. Bayi-bayi burung di sarang yang lapar memakan 4 potong cacing sampai habis. Berapa sisa cacing yang belum dimakan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/cosmii-math-q23.webp",
+          "alt": "Burung kuning dan bayi-bayi burung di sarang di atas pohon"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1 potong",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2 potong",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3 potong",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4 potong",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kurangkan 6 potong cacing dengan 4 potong yang sudah dimakan!",
+      "explanation": "6 − 4 = 2 potong cacing yang belum dimakan."
+    },
+    {
+      "id": "math-cosmii-2026-024",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "algebra",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "20 + 10 + □ + 10 = 50",
+        "html": "<span class=\"math-eq\">20 + 10 + <span class=\"math-box\"></span> + 10 = 50</span>",
+        "ttsText": "Dua puluh ditambah sepuluh ditambah kotak ditambah sepuluh sama dengan lima puluh. Berapakah nilai kotak?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "20",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan angka yang sudah ada: 20 + 10 + 10 = 40. Berapa lagi agar menjadi 50?",
+      "explanation": "20 + 10 + 10 = 40, sehingga nilai □ = 50 − 40 = 10."
+    },
+    {
+      "id": "math-cosmii-2026-025",
+      "source": {
+        "competition": "COSMII",
+        "year": 2026,
+        "paper": "Babak Penyisihan Wilayah COSMII 2026 Matematika Level A (TK)"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "en-US",
+      "prompt": {
+        "text": "Kevin has 30 colored pencils in his box. First, he gives 7 pencils to his sister. Later, he lends 5 pencils to his friend. How many colored pencils does Kevin have left?",
+        "ttsText": "Kevin has 30 colored pencils in his box. First, he gives 7 pencils to his sister. Later, he lends 5 pencils to his friend. How many colored pencils does Kevin have left?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kurangi 30 dengan 7, lalu kurangi lagi dengan 5 (atau kurangi 30 dengan 7 + 5 = 12)!",
+      "explanation": "30 − 7 = 23, and 23 − 5 = 18 colored pencils left."
+    }
+  ]
+}

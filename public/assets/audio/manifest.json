@@ -7,8 +7,8 @@
     "en-US": "en-US-AnaNeural",
     "id-ID": "id-ID-GadisNeural"
   },
-  "clipCount": 2856,
-  "questionCount": 1489,
+  "clipCount": 2954,
+  "questionCount": 1539,
   "feedbackCount": 14,
   "feedback": {
     "en-US": {
@@ -654,6 +654,106 @@
     "eng-corexis-2026-tk-030": {
       "prompt": "clips/en-US/f26673a456f7.mp3",
       "hint": "clips/id-ID/57777b5bf106.mp3"
+    },
+    "eng-cosmii-2026-001": {
+      "prompt": "clips/en-US/e1f5f5d5a63a.mp3",
+      "hint": "clips/id-ID/7d8761dac300.mp3"
+    },
+    "eng-cosmii-2026-002": {
+      "prompt": "clips/en-US/49fd334bfd55.mp3",
+      "hint": "clips/id-ID/03eea52d02dc.mp3"
+    },
+    "eng-cosmii-2026-003": {
+      "prompt": "clips/en-US/045dd2cfe24c.mp3",
+      "hint": "clips/id-ID/cda186981212.mp3"
+    },
+    "eng-cosmii-2026-004": {
+      "prompt": "clips/en-US/4c27a5273768.mp3",
+      "hint": "clips/id-ID/3ed45deeabfd.mp3"
+    },
+    "eng-cosmii-2026-005": {
+      "prompt": "clips/en-US/9e590c700698.mp3",
+      "hint": "clips/id-ID/8e0b938b8aed.mp3"
+    },
+    "eng-cosmii-2026-006": {
+      "prompt": "clips/en-US/d3d7d9e7e724.mp3",
+      "hint": "clips/id-ID/ba4f131e875b.mp3"
+    },
+    "eng-cosmii-2026-007": {
+      "prompt": "clips/en-US/1f09d9b32219.mp3",
+      "hint": "clips/id-ID/3292d219e080.mp3"
+    },
+    "eng-cosmii-2026-008": {
+      "prompt": "clips/en-US/e526059b2890.mp3",
+      "hint": "clips/id-ID/ad95e79500c9.mp3"
+    },
+    "eng-cosmii-2026-009": {
+      "prompt": "clips/en-US/87867253397f.mp3",
+      "hint": "clips/id-ID/901291419b5e.mp3"
+    },
+    "eng-cosmii-2026-010": {
+      "prompt": "clips/en-US/5955e62ef521.mp3",
+      "hint": "clips/id-ID/b7f973e5546e.mp3"
+    },
+    "eng-cosmii-2026-011": {
+      "prompt": "clips/en-US/4d4d27104d3c.mp3",
+      "hint": "clips/id-ID/95460ec83106.mp3"
+    },
+    "eng-cosmii-2026-012": {
+      "prompt": "clips/en-US/58c7d4b3bf8d.mp3",
+      "hint": "clips/id-ID/358ad1aba9ee.mp3"
+    },
+    "eng-cosmii-2026-013": {
+      "prompt": "clips/en-US/910618a7311b.mp3",
+      "hint": "clips/id-ID/7d873240d673.mp3"
+    },
+    "eng-cosmii-2026-014": {
+      "prompt": "clips/en-US/fa7898bb22cb.mp3",
+      "hint": "clips/id-ID/13c365e8a149.mp3"
+    },
+    "eng-cosmii-2026-015": {
+      "prompt": "clips/en-US/b489db551e15.mp3",
+      "hint": "clips/id-ID/f4bd8d8ae149.mp3"
+    },
+    "eng-cosmii-2026-016": {
+      "prompt": "clips/en-US/ad82dcf8ecac.mp3",
+      "hint": "clips/id-ID/5b2c86ad9df5.mp3"
+    },
+    "eng-cosmii-2026-017": {
+      "prompt": "clips/en-US/7fa54d6e7f97.mp3",
+      "hint": "clips/id-ID/689b85e0670d.mp3"
+    },
+    "eng-cosmii-2026-018": {
+      "prompt": "clips/en-US/cca090a7a0ec.mp3",
+      "hint": "clips/id-ID/68304fc54ad5.mp3"
+    },
+    "eng-cosmii-2026-019": {
+      "prompt": "clips/en-US/987e27beee34.mp3",
+      "hint": "clips/id-ID/48a1d2eb7b5b.mp3"
+    },
+    "eng-cosmii-2026-020": {
+      "prompt": "clips/en-US/987e27beee34.mp3",
+      "hint": "clips/id-ID/e3d32ebd9dc7.mp3"
+    },
+    "eng-cosmii-2026-021": {
+      "prompt": "clips/en-US/d71e1495c7c6.mp3",
+      "hint": "clips/id-ID/ee68fe211805.mp3"
+    },
+    "eng-cosmii-2026-022": {
+      "prompt": "clips/en-US/25bec1f7f36d.mp3",
+      "hint": "clips/id-ID/4d154bf2f3ad.mp3"
+    },
+    "eng-cosmii-2026-023": {
+      "prompt": "clips/en-US/a6c4319d49aa.mp3",
+      "hint": "clips/id-ID/cafdf728cb8b.mp3"
+    },
+    "eng-cosmii-2026-024": {
+      "prompt": "clips/en-US/d3d1ab815a55.mp3",
+      "hint": "clips/id-ID/287c80d3418f.mp3"
+    },
+    "eng-cosmii-2026-025": {
+      "prompt": "clips/en-US/d3d1ab815a55.mp3",
+      "hint": "clips/id-ID/dd7972379deb.mp3"
     },
     "eng-kmsi-2025-tk-001": {
       "prompt": "clips/en-US/e7ddcc9868d6.mp3",
@@ -2684,6 +2784,106 @@
     "math-corexis-2026-tk-020": {
       "prompt": "clips/id-ID/05db911368ab.mp3",
       "hint": "clips/id-ID/7b280c51a10b.mp3"
+    },
+    "math-cosmii-2026-001": {
+      "prompt": "clips/id-ID/9faea33f7143.mp3",
+      "hint": "clips/id-ID/53b269c43890.mp3"
+    },
+    "math-cosmii-2026-002": {
+      "prompt": "clips/en-US/70b2ee14f2c8.mp3",
+      "hint": "clips/id-ID/6da0d3008212.mp3"
+    },
+    "math-cosmii-2026-003": {
+      "prompt": "clips/id-ID/4cb662af78b0.mp3",
+      "hint": "clips/id-ID/7c0e24a6e3a5.mp3"
+    },
+    "math-cosmii-2026-004": {
+      "prompt": "clips/id-ID/3e86f32b5331.mp3",
+      "hint": "clips/id-ID/eec8b8528a89.mp3"
+    },
+    "math-cosmii-2026-005": {
+      "prompt": "clips/id-ID/35f89e57035c.mp3",
+      "hint": "clips/id-ID/875aa06b4e1e.mp3"
+    },
+    "math-cosmii-2026-006": {
+      "prompt": "clips/en-US/603b8b5772d6.mp3",
+      "hint": "clips/id-ID/9cd6998b464f.mp3"
+    },
+    "math-cosmii-2026-007": {
+      "prompt": "clips/id-ID/f46b90e52a3a.mp3",
+      "hint": "clips/id-ID/4ec6cd4d14a4.mp3"
+    },
+    "math-cosmii-2026-008": {
+      "prompt": "clips/id-ID/3ddd124e8aba.mp3",
+      "hint": "clips/id-ID/0a42e08fa507.mp3"
+    },
+    "math-cosmii-2026-009": {
+      "prompt": "clips/id-ID/c6938159485b.mp3",
+      "hint": "clips/id-ID/1e293effd700.mp3"
+    },
+    "math-cosmii-2026-010": {
+      "prompt": "clips/id-ID/bb711e25a75a.mp3",
+      "hint": "clips/id-ID/c91d07bc9d2d.mp3"
+    },
+    "math-cosmii-2026-011": {
+      "prompt": "clips/id-ID/83a424c75d8e.mp3",
+      "hint": "clips/id-ID/5aa2d68f9b7a.mp3"
+    },
+    "math-cosmii-2026-012": {
+      "prompt": "clips/id-ID/a08a3c8e5f2d.mp3",
+      "hint": "clips/id-ID/395fe2c4f474.mp3"
+    },
+    "math-cosmii-2026-013": {
+      "prompt": "clips/id-ID/6f50cc8ed52b.mp3",
+      "hint": "clips/id-ID/a3775e4dc095.mp3"
+    },
+    "math-cosmii-2026-014": {
+      "prompt": "clips/en-US/d8dd66c449e0.mp3",
+      "hint": "clips/id-ID/f5f45c47761e.mp3"
+    },
+    "math-cosmii-2026-015": {
+      "prompt": "clips/id-ID/8487bec06252.mp3",
+      "hint": "clips/id-ID/938c3ab09530.mp3"
+    },
+    "math-cosmii-2026-016": {
+      "prompt": "clips/en-US/793832209ce9.mp3",
+      "hint": "clips/id-ID/98ffd191e70e.mp3"
+    },
+    "math-cosmii-2026-017": {
+      "prompt": "clips/id-ID/5e56cbbd42c7.mp3",
+      "hint": "clips/id-ID/9eaadbbfcb63.mp3"
+    },
+    "math-cosmii-2026-018": {
+      "prompt": "clips/id-ID/3004558fef5b.mp3",
+      "hint": "clips/id-ID/360d62a8d6f5.mp3"
+    },
+    "math-cosmii-2026-019": {
+      "prompt": "clips/id-ID/e92daa36982d.mp3",
+      "hint": "clips/id-ID/202e12d9a58d.mp3"
+    },
+    "math-cosmii-2026-020": {
+      "prompt": "clips/id-ID/ef647975c8af.mp3",
+      "hint": "clips/id-ID/64fa8027cdec.mp3"
+    },
+    "math-cosmii-2026-021": {
+      "prompt": "clips/en-US/e9752e0b3981.mp3",
+      "hint": "clips/id-ID/31bcecf51921.mp3"
+    },
+    "math-cosmii-2026-022": {
+      "prompt": "clips/id-ID/9013381090c2.mp3",
+      "hint": "clips/id-ID/dbfa56562e28.mp3"
+    },
+    "math-cosmii-2026-023": {
+      "prompt": "clips/id-ID/c47c19b258c3.mp3",
+      "hint": "clips/id-ID/22e9851d5b2c.mp3"
+    },
+    "math-cosmii-2026-024": {
+      "prompt": "clips/id-ID/14992ac6fc16.mp3",
+      "hint": "clips/id-ID/edf1fe44e80e.mp3"
+    },
+    "math-cosmii-2026-025": {
+      "prompt": "clips/en-US/d1174d854a60.mp3",
+      "hint": "clips/id-ID/386fd778c0ff.mp3"
     },
     "math-kmsi-2025-tk-001": {
       "prompt": "clips/id-ID/e6eb80e4d4af.mp3",
