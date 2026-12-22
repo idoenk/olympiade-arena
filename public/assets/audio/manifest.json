@@ -7,8 +7,8 @@
     "en-US": "en-US-AnaNeural",
     "id-ID": "id-ID-GadisNeural"
   },
-  "clipCount": 3004,
-  "questionCount": 1564,
+  "clipCount": 3204,
+  "questionCount": 1664,
   "feedbackCount": 14,
   "feedback": {
     "en-US": {
@@ -2884,6 +2884,406 @@
     "math-cosmii-2026-025": {
       "prompt": "clips/en-US/d1174d854a60.mp3",
       "hint": "clips/id-ID/386fd778c0ff.mp3"
+    },
+    "math-iob-2026-ch-001": {
+      "prompt": "clips/id-ID/d786ed4c8dd6.mp3",
+      "hint": "clips/id-ID/0f1b5e591261.mp3"
+    },
+    "math-iob-2026-ch-002": {
+      "prompt": "clips/id-ID/96edd769443c.mp3",
+      "hint": "clips/id-ID/1906066e7468.mp3"
+    },
+    "math-iob-2026-ch-003": {
+      "prompt": "clips/id-ID/39dc654f16f7.mp3",
+      "hint": "clips/id-ID/b59b708e321e.mp3"
+    },
+    "math-iob-2026-ch-004": {
+      "prompt": "clips/id-ID/302542aae2fd.mp3",
+      "hint": "clips/id-ID/0a58775b029a.mp3"
+    },
+    "math-iob-2026-ch-005": {
+      "prompt": "clips/id-ID/3224aa13f2d1.mp3",
+      "hint": "clips/id-ID/6a3fbe4df4bc.mp3"
+    },
+    "math-iob-2026-ch-006": {
+      "prompt": "clips/id-ID/f5d535aa6cfa.mp3",
+      "hint": "clips/id-ID/1e53751a50c7.mp3"
+    },
+    "math-iob-2026-ch-007": {
+      "prompt": "clips/id-ID/edd0b77ec3f9.mp3",
+      "hint": "clips/id-ID/4184011ad467.mp3"
+    },
+    "math-iob-2026-ch-008": {
+      "prompt": "clips/id-ID/882db552e28c.mp3",
+      "hint": "clips/id-ID/949b483ba8ba.mp3"
+    },
+    "math-iob-2026-ch-009": {
+      "prompt": "clips/id-ID/06d87d5db16b.mp3",
+      "hint": "clips/id-ID/73539bcbf17d.mp3"
+    },
+    "math-iob-2026-ch-010": {
+      "prompt": "clips/id-ID/ad1db458f4df.mp3",
+      "hint": "clips/id-ID/cba1cf0e5652.mp3"
+    },
+    "math-iob-2026-ch-011": {
+      "prompt": "clips/id-ID/641200221296.mp3",
+      "hint": "clips/id-ID/b08647848660.mp3"
+    },
+    "math-iob-2026-ch-012": {
+      "prompt": "clips/id-ID/1e65ae9c462b.mp3",
+      "hint": "clips/id-ID/14acc7536513.mp3"
+    },
+    "math-iob-2026-ch-013": {
+      "prompt": "clips/id-ID/2d6e78865233.mp3",
+      "hint": "clips/id-ID/8c649630cfd6.mp3"
+    },
+    "math-iob-2026-ch-014": {
+      "prompt": "clips/id-ID/3fa1b49a990b.mp3",
+      "hint": "clips/id-ID/744539928b34.mp3"
+    },
+    "math-iob-2026-ch-015": {
+      "prompt": "clips/id-ID/e70dbcce23ff.mp3",
+      "hint": "clips/id-ID/a0372af182d5.mp3"
+    },
+    "math-iob-2026-ch-016": {
+      "prompt": "clips/id-ID/04642fe77aa3.mp3",
+      "hint": "clips/id-ID/f0025afa5a7b.mp3"
+    },
+    "math-iob-2026-ch-017": {
+      "prompt": "clips/id-ID/8bd155a272b5.mp3",
+      "hint": "clips/id-ID/f3772bbcb98f.mp3"
+    },
+    "math-iob-2026-ch-018": {
+      "prompt": "clips/id-ID/49baf116b6fa.mp3",
+      "hint": "clips/id-ID/e5f4bc34fbec.mp3"
+    },
+    "math-iob-2026-ch-019": {
+      "prompt": "clips/id-ID/eab4fde7f7ba.mp3",
+      "hint": "clips/id-ID/e9b2cc54c9ce.mp3"
+    },
+    "math-iob-2026-ch-020": {
+      "prompt": "clips/id-ID/5ab54b26a4b5.mp3",
+      "hint": "clips/id-ID/0c8ce14acd07.mp3"
+    },
+    "math-iob-2026-rs-001": {
+      "prompt": "clips/id-ID/163490b17906.mp3",
+      "hint": "clips/id-ID/ad5d431b8e08.mp3"
+    },
+    "math-iob-2026-rs-002": {
+      "prompt": "clips/id-ID/286d7afbf05a.mp3",
+      "hint": "clips/id-ID/312a0a53e3ed.mp3"
+    },
+    "math-iob-2026-rs-003": {
+      "prompt": "clips/id-ID/420fb54013a6.mp3",
+      "hint": "clips/id-ID/ca33dfe36fd6.mp3"
+    },
+    "math-iob-2026-rs-004": {
+      "prompt": "clips/id-ID/6110ffe1724d.mp3",
+      "hint": "clips/id-ID/d8a24e90f40a.mp3"
+    },
+    "math-iob-2026-rs-005": {
+      "prompt": "clips/id-ID/f384ff8b9006.mp3",
+      "hint": "clips/id-ID/3084965ddcfe.mp3"
+    },
+    "math-iob-2026-rs-006": {
+      "prompt": "clips/id-ID/b822b549a9ca.mp3",
+      "hint": "clips/id-ID/d5df91ad2d3f.mp3"
+    },
+    "math-iob-2026-rs-007": {
+      "prompt": "clips/id-ID/96dee3cffc9b.mp3",
+      "hint": "clips/id-ID/ea01b4cc8f4c.mp3"
+    },
+    "math-iob-2026-rs-008": {
+      "prompt": "clips/id-ID/064324b5ed6b.mp3",
+      "hint": "clips/id-ID/54c2dc4bc100.mp3"
+    },
+    "math-iob-2026-rs-009": {
+      "prompt": "clips/id-ID/08cfc184c22e.mp3",
+      "hint": "clips/id-ID/3bfad2d0917f.mp3"
+    },
+    "math-iob-2026-rs-010": {
+      "prompt": "clips/id-ID/a709a67828b7.mp3",
+      "hint": "clips/id-ID/f35c24044e86.mp3"
+    },
+    "math-iob-2026-rs-011": {
+      "prompt": "clips/id-ID/e8e7de51f8eb.mp3",
+      "hint": "clips/id-ID/0d849681433e.mp3"
+    },
+    "math-iob-2026-rs-012": {
+      "prompt": "clips/id-ID/e760ceea27b1.mp3",
+      "hint": "clips/id-ID/8b9c281b35a0.mp3"
+    },
+    "math-iob-2026-rs-013": {
+      "prompt": "clips/id-ID/cdd18e4d3360.mp3",
+      "hint": "clips/id-ID/35206f1e27e1.mp3"
+    },
+    "math-iob-2026-rs-014": {
+      "prompt": "clips/id-ID/5ca2d1e64c09.mp3",
+      "hint": "clips/id-ID/b45dd6c04dee.mp3"
+    },
+    "math-iob-2026-rs-015": {
+      "prompt": "clips/id-ID/9d31bd1e7b90.mp3",
+      "hint": "clips/id-ID/c2c53f632698.mp3"
+    },
+    "math-iob-2026-rs-016": {
+      "prompt": "clips/id-ID/f8e95d105fd3.mp3",
+      "hint": "clips/id-ID/91833439b495.mp3"
+    },
+    "math-iob-2026-rs-017": {
+      "prompt": "clips/id-ID/ffd575cff7fd.mp3",
+      "hint": "clips/id-ID/9ca8bce52f04.mp3"
+    },
+    "math-iob-2026-rs-018": {
+      "prompt": "clips/id-ID/c82b3925f744.mp3",
+      "hint": "clips/id-ID/21e531cf8b9d.mp3"
+    },
+    "math-iob-2026-rs-019": {
+      "prompt": "clips/id-ID/2e1e88767fdb.mp3",
+      "hint": "clips/id-ID/f058f7022011.mp3"
+    },
+    "math-iob-2026-rs-020": {
+      "prompt": "clips/id-ID/6a4e75e6f486.mp3",
+      "hint": "clips/id-ID/d8f3c10d38e8.mp3"
+    },
+    "math-iob-tk-final-001": {
+      "prompt": "clips/id-ID/026104cad1f8.mp3",
+      "hint": "clips/id-ID/4975831e291d.mp3"
+    },
+    "math-iob-tk-final-002": {
+      "prompt": "clips/id-ID/6d6c8ceaccf0.mp3",
+      "hint": "clips/id-ID/b9aa5f6f2910.mp3"
+    },
+    "math-iob-tk-final-003": {
+      "prompt": "clips/id-ID/e62508dddd3c.mp3",
+      "hint": "clips/id-ID/6e2fcf9a4397.mp3"
+    },
+    "math-iob-tk-final-004": {
+      "prompt": "clips/id-ID/2265f76a3dfe.mp3",
+      "hint": "clips/id-ID/21226e256990.mp3"
+    },
+    "math-iob-tk-final-005": {
+      "prompt": "clips/id-ID/2d8aa2e9ea84.mp3",
+      "hint": "clips/id-ID/c917c7091931.mp3"
+    },
+    "math-iob-tk-final-006": {
+      "prompt": "clips/id-ID/f45220cd922d.mp3",
+      "hint": "clips/id-ID/68018229b51e.mp3"
+    },
+    "math-iob-tk-final-007": {
+      "prompt": "clips/id-ID/04ed6887652f.mp3",
+      "hint": "clips/id-ID/0a81fd7e14c2.mp3"
+    },
+    "math-iob-tk-final-008": {
+      "prompt": "clips/id-ID/c955cacc4500.mp3",
+      "hint": "clips/id-ID/cdb3a53444e6.mp3"
+    },
+    "math-iob-tk-final-009": {
+      "prompt": "clips/id-ID/e0737b08381d.mp3",
+      "hint": "clips/id-ID/4f64118eff38.mp3"
+    },
+    "math-iob-tk-final-010": {
+      "prompt": "clips/id-ID/fdf973a9a343.mp3",
+      "hint": "clips/id-ID/a87c51d7d85a.mp3"
+    },
+    "math-iob-tk-final-011": {
+      "prompt": "clips/id-ID/441c1886ba31.mp3",
+      "hint": "clips/id-ID/45db84a90056.mp3"
+    },
+    "math-iob-tk-final-012": {
+      "prompt": "clips/id-ID/5ce7d8554bb1.mp3",
+      "hint": "clips/id-ID/785c889096d3.mp3"
+    },
+    "math-iob-tk-final-013": {
+      "prompt": "clips/id-ID/07b0a0a3e285.mp3",
+      "hint": "clips/id-ID/08147b8d5eaf.mp3"
+    },
+    "math-iob-tk-final-014": {
+      "prompt": "clips/id-ID/06cb349754cd.mp3",
+      "hint": "clips/id-ID/3d1bbd97e9bd.mp3"
+    },
+    "math-iob-tk-final-015": {
+      "prompt": "clips/id-ID/0f46d59213c6.mp3",
+      "hint": "clips/id-ID/821eb1b89eff.mp3"
+    },
+    "math-iob-tk-final-016": {
+      "prompt": "clips/id-ID/1c6cae9aca49.mp3",
+      "hint": "clips/id-ID/40f80ce3c235.mp3"
+    },
+    "math-iob-tk-final-017": {
+      "prompt": "clips/id-ID/c3b80df7e566.mp3",
+      "hint": "clips/id-ID/d9dd9a929609.mp3"
+    },
+    "math-iob-tk-final-018": {
+      "prompt": "clips/id-ID/4768d0952814.mp3",
+      "hint": "clips/id-ID/14d0f4634bc8.mp3"
+    },
+    "math-iob-tk-final-019": {
+      "prompt": "clips/id-ID/692cde123f16.mp3",
+      "hint": "clips/id-ID/bb9bcf9bcd83.mp3"
+    },
+    "math-iob-tk-final-020": {
+      "prompt": "clips/id-ID/3a3c5d693cb6.mp3",
+      "hint": "clips/id-ID/52a92d3d1eca.mp3"
+    },
+    "math-iob-tk-p2-001": {
+      "prompt": "clips/id-ID/c3e600a23787.mp3",
+      "hint": "clips/id-ID/7b83d3f16e1d.mp3"
+    },
+    "math-iob-tk-p2-002": {
+      "prompt": "clips/id-ID/5a88572a246a.mp3",
+      "hint": "clips/id-ID/c07aea576a26.mp3"
+    },
+    "math-iob-tk-p2-003": {
+      "prompt": "clips/id-ID/4c7d04905989.mp3",
+      "hint": "clips/id-ID/990fb7543ea1.mp3"
+    },
+    "math-iob-tk-p2-004": {
+      "prompt": "clips/id-ID/861b6d1ce0a8.mp3",
+      "hint": "clips/id-ID/1f76e768cbf8.mp3"
+    },
+    "math-iob-tk-p2-005": {
+      "prompt": "clips/id-ID/7dce5defe502.mp3",
+      "hint": "clips/id-ID/565f81ad0300.mp3"
+    },
+    "math-iob-tk-p2-006": {
+      "prompt": "clips/id-ID/8a3e873509b4.mp3",
+      "hint": "clips/id-ID/2f058ed4e17e.mp3"
+    },
+    "math-iob-tk-p2-007": {
+      "prompt": "clips/id-ID/eac35cf2cce4.mp3",
+      "hint": "clips/id-ID/cace20deac8e.mp3"
+    },
+    "math-iob-tk-p2-008": {
+      "prompt": "clips/id-ID/0e890021402b.mp3",
+      "hint": "clips/id-ID/a91bb81420d1.mp3"
+    },
+    "math-iob-tk-p2-009": {
+      "prompt": "clips/id-ID/e1b0026eb861.mp3",
+      "hint": "clips/id-ID/aa8a5d2ec79b.mp3"
+    },
+    "math-iob-tk-p2-010": {
+      "prompt": "clips/id-ID/8fc78493a1c5.mp3",
+      "hint": "clips/id-ID/44c37d9caf4c.mp3"
+    },
+    "math-iob-tk-p2-011": {
+      "prompt": "clips/id-ID/82f23de67c57.mp3",
+      "hint": "clips/id-ID/7bec098e0b13.mp3"
+    },
+    "math-iob-tk-p2-012": {
+      "prompt": "clips/id-ID/b0aaf6416546.mp3",
+      "hint": "clips/id-ID/0f692a1a050d.mp3"
+    },
+    "math-iob-tk-p2-013": {
+      "prompt": "clips/id-ID/7c38795cb115.mp3",
+      "hint": "clips/id-ID/b9c8351bf5c7.mp3"
+    },
+    "math-iob-tk-p2-014": {
+      "prompt": "clips/id-ID/06ea3a871811.mp3",
+      "hint": "clips/id-ID/2f3ceb5dd468.mp3"
+    },
+    "math-iob-tk-p2-015": {
+      "prompt": "clips/id-ID/3b84177dc2d7.mp3",
+      "hint": "clips/id-ID/ca0c4a3e55aa.mp3"
+    },
+    "math-iob-tk-p2-016": {
+      "prompt": "clips/id-ID/ce15b7cc92d7.mp3",
+      "hint": "clips/id-ID/823bcb2df7ad.mp3"
+    },
+    "math-iob-tk-p2-017": {
+      "prompt": "clips/id-ID/a0e012cb059e.mp3",
+      "hint": "clips/id-ID/e5e0e7fa4f35.mp3"
+    },
+    "math-iob-tk-p2-018": {
+      "prompt": "clips/id-ID/c261879c4c1f.mp3",
+      "hint": "clips/id-ID/bec2c9f7220a.mp3"
+    },
+    "math-iob-tk-p2-019": {
+      "prompt": "clips/id-ID/8648af0ff822.mp3",
+      "hint": "clips/id-ID/ed01853909d1.mp3"
+    },
+    "math-iob-tk-p2-020": {
+      "prompt": "clips/id-ID/3075328467b3.mp3",
+      "hint": "clips/id-ID/9c72eb12f539.mp3"
+    },
+    "math-iob-tk-p3-001": {
+      "prompt": "clips/id-ID/8fdd9bbef320.mp3",
+      "hint": "clips/id-ID/0b5bf2a6605d.mp3"
+    },
+    "math-iob-tk-p3-002": {
+      "prompt": "clips/id-ID/6b2b0991a20b.mp3",
+      "hint": "clips/id-ID/5426673705ac.mp3"
+    },
+    "math-iob-tk-p3-003": {
+      "prompt": "clips/id-ID/eb1271a2ea86.mp3",
+      "hint": "clips/id-ID/ec02a61a1a59.mp3"
+    },
+    "math-iob-tk-p3-004": {
+      "prompt": "clips/id-ID/7c423f9c75eb.mp3",
+      "hint": "clips/id-ID/1881f8e55b73.mp3"
+    },
+    "math-iob-tk-p3-005": {
+      "prompt": "clips/id-ID/2b4e3929c99c.mp3",
+      "hint": "clips/id-ID/9672f4d8a3d6.mp3"
+    },
+    "math-iob-tk-p3-006": {
+      "prompt": "clips/id-ID/ea7751789e8f.mp3",
+      "hint": "clips/id-ID/6ec1c8c329ba.mp3"
+    },
+    "math-iob-tk-p3-007": {
+      "prompt": "clips/id-ID/7bb55920d94a.mp3",
+      "hint": "clips/id-ID/628f548d8ab9.mp3"
+    },
+    "math-iob-tk-p3-008": {
+      "prompt": "clips/id-ID/4eee21110621.mp3",
+      "hint": "clips/id-ID/14e58f27e523.mp3"
+    },
+    "math-iob-tk-p3-009": {
+      "prompt": "clips/id-ID/ca7db5cb0088.mp3",
+      "hint": "clips/id-ID/a5d466d7fee1.mp3"
+    },
+    "math-iob-tk-p3-010": {
+      "prompt": "clips/id-ID/0afbb10c34ce.mp3",
+      "hint": "clips/id-ID/76f2ae0aa767.mp3"
+    },
+    "math-iob-tk-p3-011": {
+      "prompt": "clips/id-ID/dcd7deff476c.mp3",
+      "hint": "clips/id-ID/1a08315d06ba.mp3"
+    },
+    "math-iob-tk-p3-012": {
+      "prompt": "clips/id-ID/4d05473768ae.mp3",
+      "hint": "clips/id-ID/a6e0fb5b4b24.mp3"
+    },
+    "math-iob-tk-p3-013": {
+      "prompt": "clips/id-ID/a621cbe6fd5a.mp3",
+      "hint": "clips/id-ID/7cf76e3545d1.mp3"
+    },
+    "math-iob-tk-p3-014": {
+      "prompt": "clips/id-ID/d9a25bd0725d.mp3",
+      "hint": "clips/id-ID/def08255fe28.mp3"
+    },
+    "math-iob-tk-p3-015": {
+      "prompt": "clips/id-ID/7a91d2041d92.mp3",
+      "hint": "clips/id-ID/741c85c20813.mp3"
+    },
+    "math-iob-tk-p3-016": {
+      "prompt": "clips/id-ID/e2d0e5fac0d0.mp3",
+      "hint": "clips/id-ID/460bcf104a69.mp3"
+    },
+    "math-iob-tk-p3-017": {
+      "prompt": "clips/id-ID/26d447986578.mp3",
+      "hint": "clips/id-ID/c59d6116e9e5.mp3"
+    },
+    "math-iob-tk-p3-018": {
+      "prompt": "clips/id-ID/2dab67b6aa1c.mp3",
+      "hint": "clips/id-ID/f27c55072bf7.mp3"
+    },
+    "math-iob-tk-p3-019": {
+      "prompt": "clips/id-ID/ae257589b2ec.mp3",
+      "hint": "clips/id-ID/19fd51fcb198.mp3"
+    },
+    "math-iob-tk-p3-020": {
+      "prompt": "clips/id-ID/ff91f255b66a.mp3",
+      "hint": "clips/id-ID/ffe9941c511c.mp3"
     },
     "math-jismo-2026-m1-001": {
       "prompt": "clips/id-ID/9b9da3960af6.mp3",

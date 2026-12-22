@@ -1,0 +1,5431 @@
+{
+  "schemaVersion": "1.0",
+  "shardId": "tk-iob",
+  "subject": "math",
+  "category": "olympiad",
+  "gradeBand": "tk",
+  "level": 1,
+  "title": "TK — IOB Matematika (2026)",
+  "subtitle": "Indonesian Olympiad Battle (Rising Star, Challenge, Preliminary 2–3 & Final TK)",
+  "questions": [
+    {
+      "id": "math-iob-2026-rs-001",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah operasi penjumlahan dan pengurangan gambar jari tangan berikut!",
+        "ttsText": "Perhatikan gambar jari tangan berikut: lima dikurangi tiga ditambah satu sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q01.webp",
+          "alt": "Gambar jari tangan menunjukkan 5 dikurangi 3 ditambah 1 sama dengan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q01-a.webp",
+            "alt": "Gambar tangan menunjukkan 2 jari"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q01-b.webp",
+            "alt": "Gambar tangan menunjukkan 3 jari"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q01-c.webp",
+            "alt": "Gambar tangan menunjukkan 4 jari"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q01-d.webp",
+            "alt": "Gambar tangan menunjukkan 5 jari"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah jari yang terangkat pada setiap gambar tangan, lalu kurangkan dan jumlahkan secara berurutan!",
+      "explanation": "Gambar pertama menunjukkan 5 jari, dikurangi 3 jari menjadi 2 jari, lalu ditambah 1 jari menjadi 3 jari (pilihan B)."
+    },
+    {
+      "id": "math-iob-2026-rs-002",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "counting",
+        "subtraction",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pengurangan gambar burung di dalam kotak! Gambar manakah yang tepat untuk mengisi kotak tanda tanya?",
+        "ttsText": "Perhatikan pengurangan gambar burung di dalam kotak! Gambar manakah yang tepat untuk mengisi kotak tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q02.webp",
+          "alt": "Kotak berisi 4 burung biru dan 2 burung cokelat dikurangi kotak berisi 1 burung cokelat dan 1 burung biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q02-a.webp",
+            "alt": "Kelompok 2 burung biru, 1 burung hijau, dan 1 burung cokelat"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q02-b.webp",
+            "alt": "Kelompok 2 burung biru dan 2 burung cokelat"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q02-c.webp",
+            "alt": "Kelompok 3 burung biru dan 1 burung cokelat"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q02-d.webp",
+            "alt": "Kelompok 1 burung biru, 2 burung cokelat, dan 1 burung hijau"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung sisa burung biru dan sisa burung cokelat secara terpisah setelah dikurangi!",
+      "explanation": "Kotak pertama berisi 4 burung biru dan 2 burung cokelat. Setelah dikurangi 1 burung cokelat dan 1 burung biru, tersisa 3 burung biru dan 1 burung cokelat (pilihan C)."
+    },
+    {
+      "id": "math-iob-2026-rs-003",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "observation",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola penambahan garis berikut! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "ttsText": "Perhatikan pola penambahan garis berikut! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q03.webp",
+          "alt": "Pola garis berujung belah ketupat: 1 garis, lalu 2 garis bersilang, lalu 3 garis bersilang, lalu tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q03-a.webp",
+            "alt": "Dua garis sejajar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q03-b.webp",
+            "alt": "Lima garis saling bersilang"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q03-c.webp",
+            "alt": "Tiga garis dengan dua garis sejajar dan satu garis menyilang"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q03-d.webp",
+            "alt": "Empat garis saling bersilang di satu titik tengah"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah garis yang saling bersilang di setiap langkah: 1 garis, 2 garis, 3 garis, lalu berapa garis?",
+      "explanation": "Setiap langkah bertambah 1 garis yang bersilang di tengah: 1 garis, 2 garis, 3 garis, sehingga berikutnya adalah 4 garis saling bersilang (pilihan D)."
+    },
+    {
+      "id": "math-iob-2026-rs-004",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "counting",
+        "subtraction",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitung banyak sepatu biru, merah, dan hijau di dalam kotak, lalu hitung hasil pengurangannya!",
+        "ttsText": "Hitung banyak sepatu biru, merah, dan hijau di dalam kotak, lalu hitung jumlah sepatu biru dikurangi sepatu merah dikurangi sepatu hijau!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q04.webp",
+          "alt": "Kotak berisi 14 sepatu berwarna biru, merah, dan hijau, diikuti operasi sepatu biru dikurangi sepatu merah dikurangi sepatu hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung satu per satu jumlah sepatu biru, sepatu merah, dan sepatu hijau di dalam kotak!",
+      "explanation": "Di dalam kotak terdapat 9 sepatu biru, 2 sepatu merah, dan 3 sepatu hijau. Jadi 9 − 2 − 3 = 4."
+    },
+    {
+      "id": "math-iob-2026-rs-005",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "observation",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola penggabungan dua huruf biru menjadi bentuk hijau! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "ttsText": "Perhatikan pola penggabungan dua huruf biru menjadi bentuk hijau! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q05.webp",
+          "alt": "Pola penggabungan huruf D terbalik dan D, huruf E terbalik dan E, serta huruf H dan H"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q05-a.webp",
+            "alt": "Bentuk tiga garis tegak berwarna hijau zaitun"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q05-b.webp",
+            "alt": "Bentuk tiga garis tegak berwarna hijau cerah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q05-c.webp",
+            "alt": "Bentuk huruf H berwarna hijau cerah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q05-d.webp",
+            "alt": "Bentuk huruf H berwarna hijau zaitun"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan bagaimana kedua huruf ditumpuk menjadi satu dan perhatikan juga warna hijau hasilnya!",
+      "explanation": "Dua huruf biru digabungkan dengan menumpuk bagian yang sama dan berubah menjadi warna hijau cerah. Huruf H ditumpuk dengan huruf H tetap berbentuk huruf H berwarna hijau cerah (pilihan C)."
+    },
+    {
+      "id": "math-iob-2026-rs-006",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "ordering",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan urutan huruf dan ukurannya! Pilihan manakah yang melanjutkan pola tersebut?",
+        "ttsText": "Perhatikan urutan huruf A, B, C, D, E, F beserta ukurannya! Pilihan manakah yang melanjutkan pola tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q06.webp",
+          "alt": "Deretan huruf A B C D E F dengan ukuran kecil, sedang, besar, kecil, sedang, besar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q06-a.webp",
+            "alt": "Huruf E F G dengan ukuran besar, sedang, besar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q06-b.webp",
+            "alt": "Huruf G H I dengan ukuran kecil, sedang, besar"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q06-c.webp",
+            "alt": "Huruf E F G dengan ukuran kecil, sedang, kecil"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q06-d.webp",
+            "alt": "Huruf G H I dengan ukuran sama besar"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Selain urutan abjad setelah F, perhatikan juga pola ukurannya: kecil, sedang, besar!",
+      "explanation": "Setelah A B C D E F adalah G H I, dan pola ukurannya berulang kecil, sedang, besar. Jadi jawabannya adalah G kecil, H sedang, I besar (pilihan B)."
+    },
+    {
+      "id": "math-iob-2026-rs-007",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola ukuran bangun berikut! Kelompok gambar manakah yang melanjutkan pola tersebut?",
+        "ttsText": "Perhatikan pola ukuran bangun berikut! Kelompok gambar manakah yang melanjutkan pola tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q07.webp",
+          "alt": "Tiga segitiga biru dari kecil ke besar, lalu tiga persegi hijau dari kecil ke besar, diikuti titik-titik"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q07-a.webp",
+            "alt": "Tiga bentuk bintang tebal berukuran besar, kecil, besar"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q07-b.webp",
+            "alt": "Tiga bentuk bunga empat kelopak berukuran kecil, sedang, besar"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q07-c.webp",
+            "alt": "Tiga bentuk persegi tumpul berukuran besar, sedang, kecil"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q07-d.webp",
+            "alt": "Tiga bentuk bintang garis berukuran sedang, besar, kecil"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat urutan ukuran di setiap kelompok: selalu dimulai dari yang paling kecil hingga paling besar!",
+      "explanation": "Setiap kelompok terdiri dari 3 bentuk yang sama dengan urutan ukuran kecil, sedang, besar. Pilihan yang berurutan dari kecil ke besar adalah pilihan B."
+    },
+    {
+      "id": "math-iob-2026-rs-008",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "addition",
+        "counting",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan penjumlahan permen di dalam kotak! Permen apa saja yang harus ada di kotak tanda tanya agar hasilnya sesuai gambar di bawah?",
+        "ttsText": "Perhatikan penjumlahan permen di dalam kotak! Permen apa saja yang harus ada di kotak tanda tanya agar hasilnya sesuai gambar di bawah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q08.webp",
+          "alt": "Kotak berisi 6 permen ditambah kotak berisi 4 permen ditambah kotak tanda tanya menghasilkan 12 permen berwarna merah muda, hijau, dan biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q08-a.webp",
+            "alt": "Satu permen hijau dan satu permen biru"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q08-b.webp",
+            "alt": "Satu permen hijau dan satu permen merah muda"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q08-c.webp",
+            "alt": "Satu permen biru dan satu permen merah muda"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q08-d.webp",
+            "alt": "Dua permen biru"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah permen merah muda, hijau, dan biru pada dua kotak pertama, lalu bandingkan dengan kotak hasil di bawah!",
+      "explanation": "Dua kotak pertama berisi 3 permen merah muda, 3 hijau, dan 4 biru. Kotak hasil berisi 4 merah muda, 3 hijau, dan 5 biru. Jadi yang kurang adalah 1 permen biru dan 1 permen merah muda (pilihan C)."
+    },
+    {
+      "id": "math-iob-2026-rs-009",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan persamaan gambar apel berikut! Kotak apel manakah yang tepat untuk menggantikan tanda tanya?",
+        "ttsText": "Empat apel ditambah tiga apel sama dengan dua apel ditambah berapa apel?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q09.webp",
+          "alt": "Kotak berisi 4 apel ditambah kotak berisi 3 apel sama dengan kotak berisi 2 apel ditambah kotak tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q09-a.webp",
+            "alt": "Kotak berisi 2 apel"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q09-b.webp",
+            "alt": "Kotak berisi 4 apel"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q09-c.webp",
+            "alt": "Kotak berisi 3 apel"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q09-d.webp",
+            "alt": "Kotak berisi 5 apel"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan apel di sebelah kiri tanda sama dengan dulu, lalu cari berapa apel lagi yang dibutuhkan di sebelah kanan!",
+      "explanation": "Di sebelah kiri ada 4 + 3 = 7 apel. Di sebelah kanan sudah ada 2 apel, sehingga kotak tanda tanya harus berisi 7 − 2 = 5 apel (pilihan D)."
+    },
+    {
+      "id": "math-iob-2026-rs-010",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "observation",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola perputaran dua buah manggis di dalam kotak! Gambar manakah yang tepat untuk mengisi kotak tanda tanya?",
+        "ttsText": "Perhatikan pola perputaran dua buah manggis di dalam kotak! Gambar manakah yang tepat untuk mengisi kotak tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q10.webp",
+          "alt": "Tiga kotak berisi dua manggis bertangkai hijau dan merah yang posisinya berputar searah jarum jam, diikuti kotak tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q10-a.webp",
+            "alt": "Manggis bertangkai hijau di kanan atas dan manggis bertangkai merah di kiri bawah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q10-b.webp",
+            "alt": "Manggis bertangkai merah di kanan atas dan manggis bertangkai hijau di kiri bawah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q10-c.webp",
+            "alt": "Dua manggis bertangkai hijau di kanan atas dan kiri bawah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q10-d.webp",
+            "alt": "Manggis bertangkai merah di kanan atas dan manggis bertangkai biru di kiri bawah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ikuti perpindahan manggis bertangkai merah dan hijau searah jarum jam dari satu kotak ke kotak berikutnya!",
+      "explanation": "Setiap langkah, kedua manggis berputar 90 derajat searah jarum jam. Pada kotak ketiga, manggis merah di kiri atas dan hijau di kanan bawah, sehingga berikutnya manggis merah di kanan atas dan hijau di kiri bawah (pilihan B)."
+    },
+    {
+      "id": "math-iob-2026-rs-011",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola urutan buah berikut! Dua buah apakah yang tepat untuk melanjutkan pola tersebut?",
+        "ttsText": "Perhatikan pola urutan buah pir, nanas, anggur, pir, nanas, anggur, pir. Dua buah apakah yang tepat untuk melanjutkan pola tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q11.webp",
+          "alt": "Deretan buah pir, nanas, anggur, pir, nanas, anggur, pir, diikuti kotak tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q11-a.webp",
+            "alt": "Buah anggur dan nanas"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q11-b.webp",
+            "alt": "Buah anggur dan pir"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q11-c.webp",
+            "alt": "Buah nanas dan pir"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q11-d.webp",
+            "alt": "Buah nanas dan anggur"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Polanya berulang setiap 3 buah: pir, nanas, anggur. Setelah buah pir, buah apa saja yang muncul?",
+      "explanation": "Urutan pola berulang adalah pir, nanas, anggur. Setelah buah pir terakhir, dua buah berikutnya adalah nanas dan anggur (pilihan D)."
+    },
+    {
+      "id": "math-iob-2026-rs-012",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "measurement",
+        "counting"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika panjang pensil biru adalah 7 kotak, berapakah panjang pensil cokelat?",
+        "ttsText": "Perhatikan gambar pensil di atas kotak satuan! Jika panjang pensil biru adalah tujuh, berapakah panjang pensil cokelat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q12.webp",
+          "alt": "Pensil biru sepanjang 7 kotak dan pensil cokelat di atas petak satuan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah kotak dari ujung runcing hingga ujung belakang pensil cokelat!",
+      "explanation": "Pensil biru membentang sepanjang 7 kotak, sedangkan pensil cokelat membentang dari kotak pertama hingga kotak kesepuluh, jadi panjangnya 10."
+    },
+    {
+      "id": "math-iob-2026-rs-013",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "colors",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan perubahan posisi warna pada kotak 2×2 di atas! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "ttsText": "Perhatikan perubahan posisi warna pada kotak dua kali dua di atas! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q13.webp",
+          "alt": "Contoh kotak 2x2 yang bertukar posisi kiri dan kanan, diikuti soal kotak 2x2 menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q13-a.webp",
+            "alt": "Kotak 2x2 dengan hijau di kiri atas, kuning di kanan atas, biru di kiri bawah, merah di kanan bawah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q13-b.webp",
+            "alt": "Kotak 2x2 dengan hijau di kiri atas, merah di kanan atas, biru di kiri bawah, kuning di kanan bawah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q13-c.webp",
+            "alt": "Kotak 2x2 dengan biru di kiri atas, kuning di kanan atas, hijau di kiri bawah, merah di kanan bawah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q13-d.webp",
+            "alt": "Kotak 2x2 dengan biru di kiri atas, merah di kanan atas, hijau di kiri bawah, kuning di kanan bawah"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat contoh di baris atas: kotak sebelah kiri dan sebelah kanan saling bertukar tempat (dicerminkan kiri-kanan)!",
+      "explanation": "Aturannya adalah menukar kolom kiri dan kolom kanan. Kuning-hijau di baris atas menjadi hijau-kuning, dan merah-biru di baris bawah menjadi biru-merah (pilihan A)."
+    },
+    {
+      "id": "math-iob-2026-rs-014",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "shapes",
+        "addition",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika bangun biru bernilai 4 dan segitiga kuning bernilai 3, berapakah nilai gabungan bangun di bawah ini?",
+        "ttsText": "Jika bangun biru bernilai empat dan segitiga kuning bernilai tiga, berapakah nilai gabungan bangun di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q14.webp",
+          "alt": "Trapesium biru bernilai 4, segitiga kuning bernilai 3, dan persegi panjang gabungan dua trapesium biru dan satu segitiga kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung ada berapa bangun biru dan berapa segitiga kuning yang menyusun persegi panjang tersebut!",
+      "explanation": "Persegi panjang tersusun dari 2 bangun biru (masing-masing bernilai 4) dan 1 segitiga kuning (bernilai 3). Jadi nilainya adalah 4 + 3 + 4 = 11."
+    },
+    {
+      "id": "math-iob-2026-rs-015",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola perputaran gambar rumah biru berikut! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "ttsText": "Perhatikan pola perputaran gambar rumah biru berikut! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q15.webp",
+          "alt": "Gambar rumah biru berputar searah jarum jam: tegak, menghadap kanan, terbalik ke bawah, lalu tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q15-a.webp",
+            "alt": "Rumah menghadap kiri dengan cerobong di bawah dan pintu di atas"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q15-b.webp",
+            "alt": "Rumah menghadap kiri dengan cerobong di bawah dan pintu di bawah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q15-c.webp",
+            "alt": "Rumah menghadap kiri dengan cerobong di atas dan pintu di atas"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q15-d.webp",
+            "alt": "Rumah menghadap kiri dengan cerobong di atas dan pintu di bawah"
+          }
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Putar gambar rumah searah jarum jam! Perhatikan posisi cerobong asap dan pintu rumah saat diputar!",
+      "explanation": "Rumah berputar 90 derajat searah jarum jam di setiap langkah. Setelah menghadap ke bawah, rumah menghadap ke kiri dengan cerobong asap di sisi atas dan pintu di sisi bawah (pilihan D)."
+    },
+    {
+      "id": "math-iob-2026-rs-016",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "shapes",
+        "observation",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Potongan gambar manakah yang tepat untuk melengkapi kotak berlubang bintang agar menjadi kotak penuh?",
+        "ttsText": "Potongan gambar manakah yang tepat untuk melengkapi kotak berlubang bintang agar menjadi kotak penuh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q16.webp",
+          "alt": "Kotak berwarna persik dengan dua lubang bintang putih ditambah kotak tanda tanya sama dengan kotak persik penuh"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q16-a.webp",
+            "alt": "Kotak dengan bintang kecil di kiri atas dan bintang besar di kanan bawah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q16-b.webp",
+            "alt": "Kotak dengan bintang kecil di kiri atas dan bintang besar di tengah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q16-c.webp",
+            "alt": "Kotak dengan bintang besar di tengah dan bintang kecil di kanan bawah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q16-d.webp",
+            "alt": "Kotak dengan tiga bintang"
+          }
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan ukuran dan letak kedua lubang bintang putih pada kotak pertama!",
+      "explanation": "Kotak pertama memiliki 1 lubang bintang besar di tengah dan 1 lubang bintang kecil di pojok kanan bawah. Potongan yang tepat untuk menutup kedua lubang tersebut adalah pilihan C."
+    },
+    {
+      "id": "math-iob-2026-rs-017",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "patterns",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan perpindahan bintang biru kecil di sekitar bintang kuning! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "ttsText": "Perhatikan perpindahan bintang biru kecil di sekitar bintang kuning! Gambar manakah yang tepat untuk menggantikan tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q17.webp",
+          "alt": "Empat bintang kuning dengan bintang biru kecil berpindah posisi di lekukan bintang, diikuti tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q17-a.webp",
+            "alt": "Bintang biru kecil di lekukan kanan bawah"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q17-b.webp",
+            "alt": "Bintang biru kecil di lekukan paling bawah"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q17-c.webp",
+            "alt": "Bintang biru kecil di lekukan kiri bawah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q17-d.webp",
+            "alt": "Bintang biru kecil di lekukan kiri atas"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung berapa lekukan bintang yang dilewati bintang biru kecil searah jarum jam di setiap langkah!",
+      "explanation": "Bintang biru kecil melompat 2 lekukan searah jarum jam setiap langkah: kiri atas → kanan bawah → kiri bawah → kanan atas → paling bawah (pilihan B)."
+    },
+    {
+      "id": "math-iob-2026-rs-018",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "shapes",
+        "geometry",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan cara menggabungkan bangun hijau di atas! Bentuk manakah yang dihasilkan pada tanda tanya?",
+        "ttsText": "Perhatikan cara menggabungkan bangun hijau di atas! Bentuk manakah yang dihasilkan pada tanda tanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q18.webp",
+          "alt": "Contoh persegi panjang dan segitiga digabung menjadi panah, diikuti susunan segitiga atas, persegi panjang, segitiga bawah digabung dengan segitiga kanan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q18-a.webp",
+            "alt": "Gabungan bangun dengan sisi kiri rata lurus"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q18-b.webp",
+            "alt": "Gabungan bangun dengan lekukan di sisi kiri"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q18-c.webp",
+            "alt": "Gabungan bangun dengan segitiga atas bergeser ke kiri"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q18-d.webp",
+            "alt": "Gabungan bangun dengan persegi panjang menonjol ke kiri"
+          }
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan sisi kiri ketiga bangun yang ditumpuk: semuanya sejajar lurus di sebelah kiri!",
+      "explanation": "Segitiga atas, persegi panjang tengah, dan segitiga bawah memiliki sisi kiri yang sejajar rata, lalu segitiga kanan menempel di sisi kanan persegi panjang. Hasil gabungannya adalah pilihan A."
+    },
+    {
+      "id": "math-iob-2026-rs-019",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "logic",
+        "numbers",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan kode angka dari susunan kotak merah pada tombol telepon! Angka berapakah yang sesuai untuk susunan kotak merah di bawah?",
+        "ttsText": "Perhatikan kode angka dari susunan kotak merah pada tombol telepon! Angka berapakah yang sesuai untuk susunan kotak merah di bawah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q19.webp",
+          "alt": "Bentuk T terbalik menutupi tombol 2, 4, 5, 6 menjadi 2456, diikuti bentuk T menghadap ke bawah menuju tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4562",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1238",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7895",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7890",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Letakkan bentuk T menghadap ke bawah di atas tombol telepon! Tombol angka apa saja yang tertutup?",
+      "explanation": "Bentuk T menghadap ke bawah memiliki 3 kotak di baris atas dan 1 kotak di tengah bawah. Pada tombol telepon, posisi tersebut tepat menutupi angka 7, 8, 9, dan 0, sehingga kodenya adalah 7890."
+    },
+    {
+      "id": "math-iob-2026-rs-020",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Rising Star – September 2026"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan cara menghitung kotak biru dan kotak hijau pada gambar di atas! Penjumlahan manakah yang sesuai untuk gambar di bawah?",
+        "ttsText": "Perhatikan cara menghitung kotak biru dan kotak hijau pada gambar di atas! Penjumlahan manakah yang sesuai untuk gambar di bawah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-rs-q20.webp",
+          "alt": "Contoh kotak 3x3 dengan 7 biru dan 2 hijau ditulis 7 biru tambah 2 hijau, diikuti soal kotak 3x3 dengan 5 biru dan 4 hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q20-a.webp",
+            "alt": "4 biru ditambah 5 hijau"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q20-b.webp",
+            "alt": "5 biru ditambah 4 hijau"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q20-c.webp",
+            "alt": "5 biru ditambah 3 hijau"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-rs-q20-d.webp",
+            "alt": "5 biru ditambah 5 hijau"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung banyak kotak berwarna biru dan banyak kotak berwarna hijau pada gambar kedua!",
+      "explanation": "Pada kotak 3×3 kedua terdapat 5 kotak biru dan 4 kotak hijau, sehingga penulisannya adalah 5 biru + 4 hijau (pilihan B)."
+    },
+    {
+      "id": "math-iob-tk-final-001",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "logic",
+        "ordering",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 3 topi berwarna Biru, Merah, dan Hijau. Topi biru bukan di urutan pertama. Topi hijau berada setelah topi biru. Bagaimanakah urutan semua topi tersebut?",
+        "ttsText": "Ada tiga topi berwarna biru, merah, dan hijau. Topi biru bukan di urutan pertama. Topi hijau berada setelah topi biru. Bagaimanakah urutan semua topi tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q01.webp",
+          "alt": "Tiga topi berwarna biru, merah, dan hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Biru, Hijau, Merah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Merah, Biru, Hijau",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Biru, Merah, Hijau",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Merah, Hijau, Biru",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Karena topi biru bukan yang pertama dan topi hijau ada setelah topi biru, topi biru pasti di urutan kedua!",
+      "explanation": "Topi biru bukan di urutan ke-1 dan topi hijau berada setelah topi biru, sehingga topi biru di urutan ke-2, topi hijau di urutan ke-3, dan topi merah di urutan ke-1: Merah, Biru, Hijau."
+    },
+    {
+      "id": "math-iob-tk-final-002",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka untuk mengisi kotak merah dan hijau?",
+        "ttsText": "Enam ditambah tujuh dikurangi kotak merah sama dengan delapan dikurangi kotak hijau ditambah empat. Berapakah angka untuk mengisi kotak merah dan hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q02.webp",
+          "alt": "Persamaan 6 + 7 - kotak merah = 8 - kotak hijau + 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2 dan 3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3 dan 1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1 dan 3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3 dan 2",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coba masukkan pasangan angka dari pilihan ke kotak merah dan kotak hijau, lalu cek apakah hasil kiri dan kanan sama!",
+      "explanation": "Jika kotak merah = 3 dan kotak hijau = 2, maka sisi kiri 6 + 7 − 3 = 10 dan sisi kanan 8 − 2 + 4 = 10. Keduanya sama!"
+    },
+    {
+      "id": "math-iob-tk-final-003",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "shapes",
+        "geometry"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa banyak sudut jika salah satu sudut segitiga dipotong dengan satu garis lurus?",
+        "ttsText": "Berapa banyak sudut jika salah satu sudut segitiga dipotong dengan satu garis lurus?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q03.webp",
+          "alt": "Ilustrasi bangun segitiga"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bayangkan memotong ujung atas segitiga secara lurus! Satu sudut yang terpotong berubah menjadi dua sudut baru.",
+      "explanation": "Segitiga awalnya memiliki 3 sudut. Ketika 1 sudut dipotong lurus, 1 sudut itu hilang dan digantikan oleh 2 sudut baru di ujung garis potong, sehingga totalnya menjadi 3 − 1 + 2 = 4 sudut."
+    },
+    {
+      "id": "math-iob-tk-final-004",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah jawaban yang paling tepat untuk perhitungan berikut ini?",
+        "ttsText": "Enam ditambah lima dikurangi tiga sama dengan berapa? Pilih jawaban yang paling tepat!",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q04.webp",
+          "alt": "Operasi hitung 6 + 5 - 3 ="
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 + 4 + 1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4 + 5 − 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6 + 3 − 1",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Jawaban A dan C benar",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung hasil 6 + 5 − 3 terlebih dahulu, lalu periksa semua pilihan A, B, dan C!",
+      "explanation": "6 + 5 − 3 = 8. Pilihan A (3 + 4 + 1 = 8) dan pilihan C (6 + 3 − 1 = 8) sama-sama bernilai 8, sedangkan B bernilai 7. Jadi jawaban yang paling tepat adalah D."
+    },
+    {
+      "id": "math-iob-tk-final-005",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "subtraction",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah banyaknya (selisih) apel merah dibandingkan dengan apel hijau di semua keranjang?",
+        "ttsText": "Berapakah selisih banyak apel merah dibandingkan dengan apel hijau di semua keranjang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q05.webp",
+          "alt": "Tiga keranjang berisi apel merah, apel hijau, dan apel kuning"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah apel merah dan apel hijau di setiap keranjang (apel kuning tidak ikut dihitung), lalu kurangkan!",
+      "explanation": "Keranjang 1: 4 merah, 2 hijau. Keranjang 2: 4 merah, 3 hijau. Keranjang 3: 4 merah, 2 hijau. Total apel merah = 12 dan apel hijau = 7, sehingga selisihnya 12 − 7 = 5."
+    },
+    {
+      "id": "math-iob-tk-final-006",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah jumlah persegi panjang atau persegi semuanya pada gambar di bawah ini?",
+        "ttsText": "Berapakah jumlah persegi panjang atau persegi semuanya pada gambar di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q06.webp",
+          "alt": "Satu persegi panjang besar di tengah dengan empat pasang kotak kecil di keempat sisinya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jangan lupa menghitung gabungan dua kotak kecil di setiap sisi sebagai satu persegi panjang tambahan!",
+      "explanation": "Ada 1 persegi panjang besar di tengah. Di masing-masing dari 4 sisi terdapat 2 kotak kecil dan 1 persegi panjang gabungan keduanya (3 bangun per sisi × 4 sisi = 12). Totalnya 1 + 12 = 13."
+    },
+    {
+      "id": "math-iob-tk-final-007",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "multiplication",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada permainan catur, Pion bisa bergerak maju 1 atau 2 langkah. Berapa banyak cara untuk memajukan satu pion pada gambar di bawah ini?",
+        "ttsText": "Pada permainan catur, pion bisa bergerak maju satu atau dua langkah. Berapa banyak cara untuk memajukan satu pion pada gambar di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q07.webp",
+          "alt": "Papan catur dengan 8 pion putih berjajar di baris awal"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "16",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung ada berapa pion di papan catur, lalu ingat bahwa setiap pion punya 2 pilihan langkah (maju 1 atau maju 2)!",
+      "explanation": "Ada 8 pion di papan catur. Masing-masing pion dapat digerakkan maju 1 langkah atau 2 langkah (2 cara per pion), sehingga totalnya ada 8 × 2 = 16 cara."
+    },
+    {
+      "id": "math-iob-tk-final-008",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "geometry",
+        "logic",
+        "multiplication"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Selembar kertas dilipat menjadi dua, lalu dilipat lagi. Jika dibuat satu lubang pada kertas yang terlipat, berapa banyak lubang terlihat saat kertas dibuka?",
+        "ttsText": "Selembar kertas dilipat menjadi dua, lalu dilipat lagi. Jika dibuat satu lubang pada kertas yang terlipat, berapa banyak lubang terlihat saat kertas dibuka?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lipatan pertama membuat 2 lapis kertas, lalu lipatan kedua menggandakannya lagi menjadi berapa lapis?",
+      "explanation": "Dilipat menjadi dua menghasilkan 2 lapis kertas, lalu dilipat lagi menjadi 2 × 2 = 4 lapis kertas. Satu lubang menembus keempat lapis tersebut, sehingga saat dibuka terlihat 4 lubang."
+    },
+    {
+      "id": "math-iob-tk-final-009",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "ordering",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Terdapat 10 anak di dalam barisan. Sam berada pada posisi ke-4 dari depan. Pada posisi berapakah Sam jika dihitung dari urutan belakang?",
+        "ttsText": "Terdapat sepuluh anak di dalam barisan. Sam berada pada posisi keempat dari depan. Pada posisi berapakah Sam jika dihitung dari urutan belakang?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q09.webp",
+          "alt": "Barisan 10 anak dengan Sam ditandai di posisi ke-4 dari depan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ada 6 anak di belakang Sam (10 − 4 = 6). Jadi Sam berada di urutan ke berapa dari belakang?",
+      "explanation": "Di belakang Sam ada 10 − 4 = 6 anak, sehingga jika dihitung dari belakang, Sam berada di posisi ke-6 + 1 = 7."
+    },
+    {
+      "id": "math-iob-tk-final-010",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola angka berikut ini. Berapakah angka untuk mengisi kotak biru?",
+        "ttsText": "Perhatikan pola angka satu, dua, empat, tujuh, sebelas, lalu kotak biru. Berapakah angka untuk mengisi kotak biru?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q10.webp",
+          "alt": "Deretan angka 1, 2, 4, 7, 11, diikuti kotak biru kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lihat selisih antar angka: 1 ke 2 (+1), 2 ke 4 (+2), 4 ke 7 (+3), 7 ke 11 (+4). Berikutnya ditambah berapa?",
+      "explanation": "Penambahannya bertambah 1 setiap langkah: +1, +2, +3, +4, lalu +5. Jadi angka di kotak biru adalah 11 + 5 = 16."
+    },
+    {
+      "id": "math-iob-tk-final-011",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kamu memiliki satu baris berisi 9 pohon dan kamu menempatkan sebuah rumah burung di antara setiap dua pohon yang bersebelahan, berapa banyak rumah burung yang kamu butuhkan?",
+        "ttsText": "Jika kamu memiliki satu baris berisi sembilan pohon dan kamu menempatkan sebuah rumah burung di antara setiap dua pohon yang bersebelahan, berapa banyak rumah burung yang kamu butuhkan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q11.webp",
+          "alt": "Barisan pohon cemara dengan rumah burung di antara setiap dua pohon"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coba hitung untuk 3 pohon: ada 2 celah di antaranya. Kalau ada 9 pohon, ada berapa celah di antaranya?",
+      "explanation": "Di antara 9 pohon yang berbaris lurus terdapat 9 − 1 = 8 celah, sehingga dibutuhkan 8 rumah burung."
+    },
+    {
+      "id": "math-iob-tk-final-012",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "logic",
+        "comparison"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Satu kotak memiliki 3 mobil mainan berwarna merah dan 2 berwarna hijau. Jika kamu mengambil 4 mobil tanpa melihat, mobil apakah yang pasti kamu dapat?",
+        "ttsText": "Satu kotak memiliki tiga mobil mainan berwarna merah dan dua berwarna hijau. Jika kamu mengambil empat mobil tanpa melihat, mobil apakah yang pasti kamu dapat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q12.webp",
+          "alt": "Kotak berisi 3 mobil merah dan 2 mobil hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3 mobil merah",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Paling sedikit 2 mobil merah",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada mobil merah",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Semua mobil hijau",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bayangkan kemungkinan paling sedikit mendapat mobil merah: misalnya kedua mobil hijau terambil semua, sisanya pasti mobil merah!",
+      "explanation": "Karena hanya ada 2 mobil hijau, jika kita mengambil 4 mobil, paling banyak hanya 2 mobil hijau yang bisa terambil. Sisanya (4 − 2 = 2 mobil) pasti berwarna merah, jadi kita pasti mendapat paling sedikit 2 mobil merah."
+    },
+    {
+      "id": "math-iob-tk-final-013",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "subtraction",
+        "counting",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah buku memiliki 15 halaman. Kamu sudah membaca dari awal halaman 3 sampai akhir halaman 12. Berapakah banyaknya halaman yang belum kamu baca?",
+        "ttsText": "Sebuah buku memiliki lima belas halaman. Kamu sudah membaca dari awal halaman tiga sampai akhir halaman dua belas. Berapakah banyaknya halaman yang belum kamu baca?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sebutkan nomor halaman sebelum halaman 3 dan nomor halaman setelah halaman 12 hingga halaman 15!",
+      "explanation": "Halaman yang belum dibaca adalah halaman 1, 2 (sebelum halaman 3) serta halaman 13, 14, 15 (setelah halaman 12). Totalnya ada 2 + 3 = 5 halaman."
+    },
+    {
+      "id": "math-iob-tk-final-014",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "ordering",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Terdapat 4 kotak: A, B, C, dan D. Kotak A lebih berat dari kotak B. Kotak C lebih berat dari kotak A. Kotak D paling ringan. Kotak manakah yang paling berat?",
+        "ttsText": "Terdapat empat kotak: A, B, C, dan D. Kotak A lebih berat dari kotak B. Kotak C lebih berat dari kotak A. Kotak D paling ringan. Kotak manakah yang paling berat?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kotak A",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kotak B",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kotak C",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kotak D",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Urutkan dari yang paling berat: C lebih berat dari A, dan A lebih berat dari B!",
+      "explanation": "Urutan dari yang paling berat ke paling ringan adalah C > A > B > D. Jadi kotak yang paling berat adalah Kotak C."
+    },
+    {
+      "id": "math-iob-tk-final-015",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "multiplication",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kamu memiliki 4 sepeda dan 3 mobil di garasi, berapakah jumlah semua rodanya?",
+        "ttsText": "Jika kamu memiliki empat sepeda dan tiga mobil di garasi, berapakah jumlah semua rodanya?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q15.webp",
+          "alt": "Gambar 4 sepeda beroda dua dan 3 mobil beroda empat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "20",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap sepeda punya 2 roda dan setiap mobil punya 4 roda. Hitung masing-masing lalu jumlahkan!",
+      "explanation": "4 sepeda memiliki 4 × 2 = 8 roda, dan 3 mobil memiliki 3 × 4 = 12 roda. Jumlah semua rodanya adalah 8 + 12 = 20."
+    },
+    {
+      "id": "math-iob-tk-final-016",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seekor siput memanjat sebuah tangga yang memiliki 6 anak tangga. Setiap hari siput naik 3 anak tangga dan pada malam hari turun 2 anak tangga. Berapa hari yang diperlukan siput tersebut untuk mencapai puncak tangga?",
+        "ttsText": "Seekor siput memanjat sebuah tangga yang memiliki enam anak tangga. Setiap hari siput naik tiga anak tangga dan pada malam hari turun dua anak tangga. Berapa hari yang diperlukan siput tersebut untuk mencapai puncak tangga?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q16.webp",
+          "alt": "Seekor siput di bawah tangga bernomor 1 sampai 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hati-hati! Saat siput sudah sampai di anak tangga ke-6 pada siang hari, ia tidak perlu turun lagi di malam hari!",
+      "explanation": "Hari 1: naik ke 3, malam turun ke 1. Hari 2: naik ke 4, malam turun ke 2. Hari 3: naik ke 5, malam turun ke 3. Hari 4: dari 3 naik 3 langsung mencapai puncak di anak tangga ke-6! Jadi butuh 4 hari."
+    },
+    {
+      "id": "math-iob-tk-final-017",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "geometry",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kamu memiliki kue berbentuk persegi panjang. Jika kamu memotong kue tersebut dari atas ke bawah dengan 3 potongan lurus, berapakah potongan kue paling banyak yang bisa kamu dapat?",
+        "ttsText": "Kamu memiliki kue berbentuk persegi panjang. Jika kamu memotong kue tersebut dari atas ke bawah dengan tiga potongan lurus, berapakah potongan kue paling banyak yang bisa kamu dapat?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-fin-q17.webp",
+          "alt": "Kue lapis berbentuk balok persegi panjang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Agar potongan paling banyak, buatlah ketiga garis potong saling berpotongan di dalam kue (tidak sejajar dan tidak bertemu di satu titik yang sama)!",
+      "explanation": "Potongan ke-1 membagi kue menjadi 2 bagian. Potongan ke-2 memotong garis pertama sehingga menjadi 4 bagian. Potongan ke-3 memotong kedua garis sebelumnya sehingga menambah 3 bagian lagi: 4 + 3 = 7 potongan."
+    },
+    {
+      "id": "math-iob-tk-final-018",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "ordering",
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika kamu berada pada posisi/urutan ke-14 orang paling tinggi dan juga urutan ke-14 orang paling pendek di dalam satu ruangan, kemudian 3 orang pergi, berapakah jumlah orang yang masih berada di dalam ruangan?",
+        "ttsText": "Jika kamu berada pada urutan keempat belas orang paling tinggi dan juga urutan keempat belas orang paling pendek di dalam satu ruangan, kemudian tiga orang pergi, berapakah jumlah orang yang masih berada di dalam ruangan?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "25",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dulu jumlah orang mula-mula: ada 13 orang lebih tinggi darimu, kamu sendiri, dan 13 orang lebih pendek darimu!",
+      "explanation": "Jumlah orang mula-mula adalah 14 + 14 − 1 = 27 orang (karena dirimu terhitung dua kali). Setelah 3 orang pergi, tersisa 27 − 3 = 24 orang."
+    },
+    {
+      "id": "math-iob-tk-final-019",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kamu memiliki 4 kotak biru. Setiap kotak biru memiliki 2 kotak merah di dalamnya. Setiap kotak merah memiliki 3 koin emas. Berapakah jumlah koin emas yang kamu miliki semuanya?",
+        "ttsText": "Kamu memiliki empat kotak biru. Setiap kotak biru memiliki dua kotak merah di dalamnya. Setiap kotak merah memiliki tiga koin emas. Berapakah jumlah koin emas yang kamu miliki semuanya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dulu jumlah semua kotak merah (4 × 2), lalu kalikan dengan 3 koin emas di setiap kotak merah!",
+      "explanation": "Ada 4 × 2 = 8 kotak merah. Setiap kotak merah berisi 3 koin emas, sehingga total koin emas adalah 8 × 3 = 24."
+    },
+    {
+      "id": "math-iob-tk-final-020",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Final Matematika TK"
+      },
+      "topics": [
+        "multiplication",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Satu alien memiliki 3 tangan, setiap tangan memiliki 3 jari. Jika alien tersebut memakai 2 cincin di setiap jarinya, berapakah jumlah cincin yang dia miliki?",
+        "ttsText": "Satu alien memiliki tiga tangan, setiap tangan memiliki tiga jari. Jika alien tersebut memakai dua cincin di setiap jarinya, berapakah jumlah cincin yang dia miliki?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dulu jumlah semua jari alien (3 tangan × 3 jari), lalu kalikan dengan 2 cincin di setiap jari!",
+      "explanation": "Alien memiliki 3 × 3 = 9 jari. Karena setiap jari memakai 2 cincin, jumlah semua cincinnya adalah 9 × 2 = 18."
+    },
+    {
+      "id": "math-iob-2026-ch-001",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 13 − 11 + 9 − 7 + 5 − 3 + 1 =",
+        "ttsText": "Hitunglah: tiga belas dikurangi sebelas ditambah sembilan dikurangi tujuh ditambah lima dikurangi tiga ditambah satu sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kelompokkan dua angka berpasangan: (13 − 11), (9 − 7), dan (5 − 3), lalu tambahkan 1!",
+      "explanation": "(13 − 11) + (9 − 7) + (5 − 3) + 1 = 2 + 2 + 2 + 1 = 7."
+    },
+    {
+      "id": "math-iob-2026-ch-002",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 1 − 0 + 2 − 0 + 3 − 0 + 4 − 0 + 5 − 0 =",
+        "ttsText": "Hitunglah: satu dikurangi nol ditambah dua dikurangi nol ditambah tiga dikurangi nol ditambah empat dikurangi nol ditambah lima dikurangi nol sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "15",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mengurangi dengan 0 tidak mengubah nilai bilangan, jadi cukup jumlahkan 1 + 2 + 3 + 4 + 5!",
+      "explanation": "Karena dikurangi 0 tidak mengubah angka, hasilnya sama dengan 1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+      "id": "math-iob-2026-ch-003",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "algebra"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Angka berapa yang harus kamu isi di kotak biru?",
+        "ttsText": "Dua ditambah tiga ditambah empat sama dengan kotak biru dikurangi empat dikurangi tiga dikurangi dua. Angka berapa yang harus kamu isi di kotak biru?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q03.webp",
+          "alt": "Persamaan 2 + 3 + 4 = kotak biru - 4 - 3 - 2"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "27",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "0",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dulu hasil di sebelah kiri (2 + 3 + 4 = 9). Angka berapa yang jika dikurangi 9 hasilnya 9?",
+      "explanation": "Sisi kiri bernilai 2 + 3 + 4 = 9. Di sisi kanan, kotak biru dikurangi (4 + 3 + 2 = 9) harus sama dengan 9, sehingga kotak biru = 9 + 9 = 18."
+    },
+    {
+      "id": "math-iob-2026-ch-004",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kucing meloncat setiap 3 kotak. Kelinci meloncat setiap 2 kotak. Di kotak mana mereka akan bertemu jika selalu loncat bersamaan?",
+        "ttsText": "Kucing berada di kotak satu dan meloncat setiap tiga kotak. Kelinci berada di kotak empat dan meloncat setiap dua kotak. Di kotak mana mereka akan bertemu jika selalu loncat bersamaan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q04.webp",
+          "alt": "Lintasan kotak bernomor 1 sampai 11 dengan kucing di kotak 1 dan kelinci di kotak 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kotak 6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kotak 8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kotak 10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Kotak 11",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Catat posisi kucing dan kelinci pada loncatan ke-1, ke-2, dan ke-3 secara bersamaan!",
+      "explanation": "Loncatan ke-1: kucing di 4, kelinci di 6. Loncatan ke-2: kucing di 7, kelinci di 8. Loncatan ke-3: kucing di 10, kelinci di 10. Mereka bertemu di Kotak 10."
+    },
+    {
+      "id": "math-iob-2026-ch-005",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "comparison",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Andi ada 6 apel, Budi 8 apel, dan Yono 5 apel. Yono memberikan semua apelnya ke Budi. Manakah pernyataan yang benar?",
+        "ttsText": "Andi ada enam apel, Budi delapan apel, dan Yono lima apel. Yono memberikan semua apelnya ke Budi. Manakah pernyataan yang benar?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Apel Andi 7 lebih sedikit dari Yono.",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Apel Budi 7 lebih sedikit dari Andi.",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Apel Andi 7 lebih banyak dari Budi.",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Apel Budi 7 lebih banyak dari Andi.",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah apel Budi setelah menerima 5 apel dari Yono, lalu bandingkan dengan apel Andi!",
+      "explanation": "Setelah menerima 5 apel dari Yono, Budi memiliki 8 + 5 = 13 apel, sedangkan Andi memiliki 6 apel. Selisihnya 13 − 6 = 7, jadi apel Budi 7 lebih banyak dari Andi."
+    },
+    {
+      "id": "math-iob-2026-ch-006",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "patterns",
+        "shapes",
+        "colors"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bentuk apa yang cocok untuk menggantikan posisi gajah?",
+        "ttsText": "Perhatikan pola segitiga berwarna dan arahnya! Bentuk apa yang cocok untuk menggantikan posisi gajah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q06.webp",
+          "alt": "Pola segitiga: merah ke atas, kuning ke kanan, hijau ke bawah, merah ke kiri, kuning ke atas, lalu gambar gajah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-ch-q06-a.webp",
+            "alt": "Segitiga merah menghadap ke kanan"
+          }
+        },
+        {
+          "id": "B",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-ch-q06-b.webp",
+            "alt": "Segitiga hijau menghadap ke kanan"
+          }
+        },
+        {
+          "id": "C",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-ch-q06-c.webp",
+            "alt": "Segitiga hijau menghadap ke bawah"
+          }
+        },
+        {
+          "id": "D",
+          "text": "",
+          "media": {
+            "type": "image",
+            "src": "./assets/diagrams/math/iob-ch-q06-d.webp",
+            "alt": "Segitiga merah menghadap ke bawah"
+          }
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan dua pola sekaligus: warna berulang merah, kuning, hijau, dan arahnya berputar searah jarum jam (atas, kanan, bawah, kiri)!",
+      "explanation": "Pola warna berulang merah, kuning, hijau, sehingga setelah kuning adalah hijau. Pola arah berputar searah jarum jam: atas, kanan, bawah, kiri, atas, sehingga berikutnya menghadap kanan. Jadi jawabannya segitiga hijau menghadap kanan (pilihan B)."
+    },
+    {
+      "id": "math-iob-2026-ch-007",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "subtraction",
+        "addition",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pak polisi memasuki ruangan yang berisi 10 orang, 4 di antaranya wanita. Berapa banyak pria di dalam ruangan itu sekarang?",
+        "ttsText": "Pak polisi memasuki ruangan yang berisi sepuluh orang, empat di antaranya wanita. Berapa banyak pria di dalam ruangan itu sekarang?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dulu jumlah pria sebelum Pak polisi masuk (10 − 4), lalu jangan lupa tambahkan Pak polisi yang baru masuk!",
+      "explanation": "Awalnya ada 10 − 4 = 6 pria di dalam ruangan. Setelah Pak polisi (1 pria) masuk, jumlah pria di dalam ruangan menjadi 6 + 1 = 7."
+    },
+    {
+      "id": "math-iob-2026-ch-008",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sesuai pola berikut ini, apakah pasangan huruf dan angka berikutnya? A3, D6, G9, …",
+        "ttsText": "Sesuai pola berikut ini: A tiga, D enam, G sembilan, titik-titik. Apakah pasangan huruf dan angka berikutnya?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "J12",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "K13",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "H10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "I11",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hurufnya melompat 3 langkah (A ke D ke G) dan angkanya selalu bertambah 3 (3, 6, 9)!",
+      "explanation": "Huruf melompat 3 urutan abjad: A (1), D (4), G (7), berikutnya huruf ke-10 yaitu J. Angkanya bertambah 3: 3, 6, 9, berikutnya 12. Jadi pasangannya adalah J12."
+    },
+    {
+      "id": "math-iob-2026-ch-009",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pola manakah yang memiliki aturan “Maju 2 langkah, mundur 1 langkah”?",
+        "ttsText": "Pola manakah yang memiliki aturan maju dua langkah, mundur satu langkah?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 3, 4, 2, 4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1, 3, 2, 4, 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "1, 3, 2, 4, 3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "1, 3, 2, 1, 3",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Mulai dari angka 1, lalu lakukan +2, −1, +2, −1 secara bergantian!",
+      "explanation": "Mulai dari 1: maju 2 menjadi 3, mundur 1 menjadi 2, maju 2 menjadi 4, mundur 1 menjadi 3. Jadi polanya adalah 1, 3, 2, 4, 3 (pilihan C)."
+    },
+    {
+      "id": "math-iob-2026-ch-010",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "patterns",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sesuai pola ini, berapakah banyak pisang yang hilang dari kotak biru?",
+        "ttsText": "Sesuai pola gambar apel dan pisang ini, berapakah banyak pisang yang hilang dari kotak biru?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q10.webp",
+          "alt": "Pola: 1 apel 1 pisang, 1 apel 2 pisang, 1 apel 3 pisang, 1 apel 1 pisang dan kotak biru, lalu 1 apel"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setelah setiap apel, jumlah pisang bertambah 1 (1 pisang, 2 pisang, 3 pisang, lalu 4 pisang). Sudah ada 1 pisang di luar kotak biru!",
+      "explanation": "Jumlah pisang setelah setiap apel adalah 1, 2, 3, dan seharusnya 4 pisang setelah apel keempat. Karena sudah terlihat 1 pisang di depan kotak biru, maka di dalam kotak biru ada 4 − 1 = 3 pisang."
+    },
+    {
+      "id": "math-iob-2026-ch-011",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 13 balon: 3 warna merah, 4 biru, dan sisanya hijau. Berapa sisa balon hijau jika 1 balon hijau meletus?",
+        "ttsText": "Ada tiga belas balon: tiga warna merah, empat biru, dan sisanya hijau. Berapa sisa balon hijau jika satu balon hijau meletus?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari dulu jumlah balon hijau mula-mula (13 − 3 − 4), lalu kurangi 1 balon yang meletus!",
+      "explanation": "Balon hijau mula-mula ada 13 − 3 − 4 = 6 balon. Setelah 1 balon hijau meletus, sisanya adalah 6 − 1 = 5 balon hijau."
+    },
+    {
+      "id": "math-iob-2026-ch-012",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "logic"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Budi, Obi, dan Jason memiliki hewan berbeda dari 3 pilihan di bawah. Budi alergi (tidak suka) bulu dan hewan Obi menggonggong. Apa hewan Jason?",
+        "ttsText": "Budi, Obi, dan Jason memiliki hewan berbeda dari tiga pilihan: anjing, ikan, dan kucing. Budi alergi bulu dan hewan Obi menggonggong. Apa hewan Jason?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q12.webp",
+          "alt": "Gambar anjing, ikan, dan kucing"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Ikan",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Anjing",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Kucing",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Bukan semuanya",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hewan yang tidak berbulu adalah ikan, dan hewan yang menggonggong adalah anjing. Jadi hewan apa yang tersisa untuk Jason?",
+      "explanation": "Budi alergi bulu sehingga memelihara ikan. Hewan Obi menggonggong sehingga Obi memelihara anjing. Hewan yang tersisa untuk Jason adalah kucing."
+    },
+    {
+      "id": "math-iob-2026-ch-013",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ibu punya 12 kue. 3 kue diberikan ke Diana, sisanya ke Tom. Tom memberikan 4 kuenya ke Jason. Berapa sisa kue Tom?",
+        "ttsText": "Ibu punya dua belas kue. Tiga kue diberikan ke Diana, sisanya ke Tom. Tom memberikan empat kuenya ke Jason. Berapa sisa kue Tom?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q13.webp",
+          "alt": "Gambar 12 kue kering"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kurangkan 12 kue dengan 3 kue untuk Diana, lalu kurangkan lagi dengan 4 kue untuk Jason!",
+      "explanation": "Tom menerima 12 − 3 = 9 kue. Setelah memberikan 4 kue ke Jason, sisa kue Tom adalah 9 − 4 = 5."
+    },
+    {
+      "id": "math-iob-2026-ch-014",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "numbers",
+        "ordering"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Susunlah bilangan ganjil dari yang terkecil ke terbesar dari angka-angka di bawah! 4, 6, 9, 11, 14, 17, 20, 21",
+        "ttsText": "Susunlah bilangan ganjil dari yang terkecil ke terbesar dari angka-angka berikut: empat, enam, sembilan, sebelas, empat belas, tujuh belas, dua puluh, dua puluh satu!",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4, 6, 14, 20",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9, 11, 14, 21",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4, 9, 17, 21",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9, 11, 17, 21",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bilangan ganjil adalah bilangan yang satuannya 1, 3, 5, 7, atau 9!",
+      "explanation": "Dari daftar 4, 6, 9, 11, 14, 17, 20, 21, yang merupakan bilangan ganjil adalah 9, 11, 17, dan 21."
+    },
+    {
+      "id": "math-iob-2026-ch-015",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "numbers",
+        "comparison",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah selisih antara bilangan genap terbesar dan terkecil pada daftar di bawah ini? 2, 4, 9, 11, 16, 17, 20, 23",
+        "ttsText": "Berapakah selisih antara bilangan genap terbesar dan terkecil pada daftar berikut: dua, empat, sembilan, sebelas, enam belas, tujuh belas, dua puluh, dua puluh tiga?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "21",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "18",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari dulu semua bilangan genapnya (2, 4, 16, 20), lalu kurangkan yang terbesar dengan yang terkecil!",
+      "explanation": "Bilangan genap pada daftar adalah 2, 4, 16, dan 20 (23 adalah bilangan ganjil). Bilangan genap terbesar adalah 20 dan terkecil adalah 2, sehingga selisihnya 20 − 2 = 18."
+    },
+    {
+      "id": "math-iob-2026-ch-016",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Sebuah segienam dipotong jadi dua bagian yang sama. Berapa total sisi terbanyak dari kedua potongan itu?",
+        "ttsText": "Sebuah segienam dipotong jadi dua bagian yang sama. Berapa total sisi terbanyak dari kedua potongan itu?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q16.webp",
+          "alt": "Bangun segienam beraturan berwarna abu-abu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coba potong segienam tepat di tengah dua sisi yang berhadapan (bukan dari sudut ke sudut)! Setiap potongan menjadi segilima.",
+      "explanation": "Jika segienam dipotong lurus dari tengah satu sisi ke tengah sisi di seberangnya, terbentuk dua bangun segilima yang sama besar. Masing-masing memiliki 5 sisi, sehingga total sisinya 5 + 5 = 10."
+    },
+    {
+      "id": "math-iob-2026-ch-017",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa jumlah segitiga semua ukuran dari gambar di bawah?",
+        "ttsText": "Berapa jumlah segitiga semua ukuran dari gambar di bawah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q17.webp",
+          "alt": "Tiga segitiga besar yang saling bertemu di tengah sebuah persegi"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Selain 3 segitiga besar, perhatikan segitiga kecil di bagian atas dan bagian bawah di dalam persegi!",
+      "explanation": "Ada 3 segitiga besar (kiri atas, kanan atas, dan bawah) ditambah 2 segitiga kecil di dalam persegi (1 segitiga terbalik di tengah atas dan 1 segitiga tegak di tengah bawah). Totalnya 3 + 2 = 5 segitiga."
+    },
+    {
+      "id": "math-iob-2026-ch-018",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka yang hilang dari lingkaran biru?",
+        "ttsText": "Perhatikan deretan angka dua, lima, tujuh, lingkaran biru, sembilan belas. Berapakah angka yang hilang dari lingkaran biru?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q18.webp",
+          "alt": "Lima lingkaran berisi angka 2, 5, 7, lingkaran biru kosong, dan 19"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan dua angka sebelumnya untuk mendapatkan angka berikutnya: 2 + 5 = 7!",
+      "explanation": "Setiap angka adalah jumlah dua angka di depannya: 2 + 5 = 7, maka lingkaran biru = 5 + 7 = 12 (cek: 7 + 12 = 19)."
+    },
+    {
+      "id": "math-iob-2026-ch-019",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "calendar",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Ada 15 permen. Kamu makan 3 permen setiap hari, dari hari Senin. Hari apa kamu makan permen terakhir?",
+        "ttsText": "Ada lima belas permen. Kamu makan tiga permen setiap hari, mulai dari hari Senin. Hari apa kamu makan permen terakhir?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kamis",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Jumat",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Sabtu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Minggu",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung hari ke berapa permen habis: 15 permen dimakan 3 permen per hari butuh 5 hari mulai dari Senin!",
+      "explanation": "Senin (3), Selasa (6), Rabu (9), Kamis (12), Jumat (15). Jadi permen terakhir dimakan pada hari Jumat."
+    },
+    {
+      "id": "math-iob-2026-ch-020",
+      "source": {
+        "competition": "IOB",
+        "year": 2026,
+        "paper": "IOB Challenge – August 2026"
+      },
+      "topics": [
+        "observation",
+        "geometry",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Manakah gambar berikut yang paling berbeda?",
+        "ttsText": "Manakah gambar berikut yang paling berbeda?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-ch-q20.webp",
+          "alt": "Empat bangun empat petak berwarna biru muda dengan tiga titik merah: Gambar 1, Gambar 2, Gambar 3, dan Gambar 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gambar 1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gambar 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gambar 3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gambar 4",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan letak petak yang tidak memiliki titik merah pada setiap gambar!",
+      "explanation": "Pada Gambar 1, Gambar 2, dan Gambar 4, ketiga titik merah berada pada 3 petak berurutan dan petak yang kosong berada di salah satu ujung. Pada Gambar 3, petak yang kosong justru berada di bagian tengah (dan bentuknya terbalik seperti cermin), sehingga Gambar 3 paling berbeda."
+    },
+    {
+      "id": "math-iob-tk-p2-001",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "measurement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka yang tepat untuk mengisi kotak hijau?",
+        "ttsText": "Perhatikan timbangan buah berikut: jeruk dan apel beratnya delapan, lemon dan apel beratnya tujuh, jeruk dan lemon beratnya sembilan. Berapakah berat jeruk, lemon, dan apel bersama-sama untuk mengisi kotak hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q01.webp",
+          "alt": "Empat timbangan buah: jeruk+apel=8, lemon+apel=7, jeruk+lemon=9, dan jeruk+lemon+apel=tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan angka pada ketiga timbangan pertama (8 + 7 + 9), lalu bagi dua karena setiap buah muncul dua kali!",
+      "explanation": "Jika ketiga timbangan pertama dijumlahkan: 2 × (jeruk + apel + lemon) = 8 + 7 + 9 = 24. Jadi berat jeruk + lemon + apel = 24 ÷ 2 = 12."
+    },
+    {
+      "id": "math-iob-tk-p2-002",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah jumlah total jari yang berdiri (terangkat) berdasarkan perhitungan di bawah ini?",
+        "ttsText": "Berapakah jumlah total jari yang terangkat berdasarkan perhitungan gambar tangan berikut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q02.webp",
+          "alt": "Gambar tangan menunjukkan 8 jari ditambah 4 jari dikurangi 2 jari sama dengan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jari yang terangkat di setiap bagian: dua tangan pertama ada 5 + 3 jari, lalu ditambah 4 jari, lalu dikurangi 2 jari!",
+      "explanation": "Bagian pertama menunjukkan 5 + 3 = 8 jari, ditambah 4 jari menjadi 12, lalu dikurangi 2 jari menjadi 10."
+    },
+    {
+      "id": "math-iob-tk-p2-003",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "algebra",
+        "measurement"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah berat semua buah yang ada di atas timbangan?",
+        "ttsText": "Diketahui anggur sama dengan sembilan, apel sama dengan tujuh, jeruk sama dengan enam, dan pisang sama dengan dua. Berapakah berat semua buah yang ada di atas timbangan?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q03.webp",
+          "alt": "Nilai buah: anggur=9, apel=7, jeruk=6, pisang=2, dan timbangan berisi 1 jeruk, 1 apel, 1 anggur, dan 2 pisang"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "24",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "26",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "28",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "30",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan baik-baik jumlah pisang di atas timbangan: ada 2 buah pisang!",
+      "explanation": "Di atas timbangan terdapat 1 jeruk (6), 1 apel (7), 1 anggur (9), dan 2 pisang (2 + 2 = 4). Total beratnya adalah 6 + 7 + 9 + 4 = 26."
+    },
+    {
+      "id": "math-iob-tk-p2-004",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pelajari pola berikut ini, berapakah jumlah semua bintang laut dan kura-kura pada kotak nomor 4 (Kotak Hijau)?",
+        "ttsText": "Pelajari pola berikut ini! Berapakah jumlah semua bintang laut dan kura-kura pada kotak nomor empat atau kotak hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q04.webp",
+          "alt": "Kotak 1 berisi 1 bintang laut dan 2 kura-kura, Kotak 2 berisi 2 bintang laut dan 3 kura-kura, diikuti Kotak 3 dan Kotak 4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung total hewan di Kotak 1 (3) dan Kotak 2 (5). Setiap pindah kotak, jumlahnya bertambah 2!",
+      "explanation": "Kotak 1 berisi 1 + 2 = 3 hewan, Kotak 2 berisi 2 + 3 = 5 hewan, Kotak 3 berisi 3 + 4 = 7 hewan, dan Kotak 4 berisi 4 bintang laut + 5 kura-kura = 9 hewan."
+    },
+    {
+      "id": "math-iob-tk-p2-005",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah jumlah semua segitiga dan persegi panjang pada kata-kata di bawah ini?",
+        "ttsText": "Berapakah jumlah semua segitiga dan persegi panjang pada kata-kata JAKARTA CITIZEN di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q05.webp",
+          "alt": "Tulisan JAKARTA CITIZEN berwarna putih di dalam kotak ungu"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan huruf-huruf pada kata JAKARTA CITIZEN: huruf A memiliki lubang segitiga, dan huruf I berbentuk persegi panjang!",
+      "explanation": "Pada kata JAKARTA CITIZEN terdapat 3 huruf A (masing-masing membentuk 1 segitiga di bagian dalamnya) dan 2 huruf I (masing-masing berbentuk 1 persegi panjang). Totalnya 3 + 2 = 5."
+    },
+    {
+      "id": "math-iob-tk-p2-006",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "algebra",
+        "shapes",
+        "logic"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Bangun datar apakah yang paling berat pada neraca keseimbangan di bawah ini?",
+        "ttsText": "Bangun datar apakah yang paling berat pada neraca keseimbangan di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q06.webp",
+          "alt": "Neraca 1: 4 segitiga = 2 segilima + 1 segitiga; Neraca 2: 3 segitiga = 1 segienam + 1 segitiga"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Segitiga",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Segilima",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Segitujuh",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Segienam",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coret 1 segitiga dari kedua sisi pada masing-masing neraca! Bandingkan berapa segitiga yang setara dengan 1 segilima dan 1 segienam.",
+      "explanation": "Dari neraca pertama (coret 1 segitiga di kiri dan kanan): 3 segitiga = 2 segilima, jadi 1 segilima lebih ringan dari 2 segitiga. Dari neraca kedua (coret 1 segitiga): 2 segitiga = 1 segienam. Jadi yang paling berat adalah Segienam."
+    },
+    {
+      "id": "math-iob-tk-p2-007",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "logic",
+        "shapes"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan neraca keseimbangan berikut. Jika berat satu lingkaran adalah 3, berapakah berat satu persegi?",
+        "ttsText": "Perhatikan neraca keseimbangan berikut. Jika berat satu lingkaran adalah tiga, berapakah berat satu persegi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q07.webp",
+          "alt": "Neraca 1: 4 segitiga = 2 lingkaran hijau + 1 segitiga; Neraca 2: 3 segitiga = 1 persegi merah muda; lingkaran = 3"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Coret 1 segitiga di kiri dan kanan pada neraca pertama! Kamu akan melihat 3 segitiga sama berat dengan 2 lingkaran.",
+      "explanation": "Pada neraca pertama, jika 1 segitiga diambil dari kedua sisi, tersisa 3 segitiga = 2 lingkaran = 3 + 3 = 6. Pada neraca kedua, 1 persegi = 3 segitiga, sehingga berat 1 persegi adalah 6."
+    },
+    {
+      "id": "math-iob-tk-p2-008",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah total jumlah segitiga pada gambar layang-layang berikut ini?",
+        "ttsText": "Berapakah total jumlah segitiga pada gambar layang-layang berikut ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q08.webp",
+          "alt": "Layang-layang yang terbagi oleh dua garis diagonal menjadi 4 segitiga kecil"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung 4 segitiga kecil dulu, lalu hitung segitiga besar yang terbentuk dari gabungan 2 segitiga kecil (atas, bawah, kiri, kanan)!",
+      "explanation": "Ada 4 segitiga kecil, ditambah 4 segitiga gabungan dua bagian (bagian atas, bagian bawah, bagian kiri, dan bagian kanan). Totalnya 4 + 4 = 8 segitiga."
+    },
+    {
+      "id": "math-iob-tk-p2-009",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "logic",
+        "counting",
+        "comparison"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seekor kelinci bergerak dari titik A ke titik B dan mengumpulkan wortel sepanjang lintasannya. Berapakah jumlah wortel paling sedikit yang didapat oleh kelinci tersebut?",
+        "ttsText": "Seekor kelinci bergerak dari titik A ke titik B dan mengumpulkan wortel sepanjang lintasannya. Berapakah jumlah wortel paling sedikit yang didapat oleh kelinci tersebut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q09.webp",
+          "alt": "Labirin dari pintu masuk A di kanan atas menuju pintu keluar B di kiri bawah dengan wortel di sepanjang lorong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "9",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Telusuri jalur terpendek dari A ke B tanpa masuk ke jalan buntu, lalu hitung wortel yang dilewati!",
+      "explanation": "Dengan mengikuti jalur langsung dari A menuju B tanpa berbelok ke lorong buntu, kelinci melewati tepat 7 wortel."
+    },
+    {
+      "id": "math-iob-tk-p2-010",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "counting",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah hasil penjumlahan dari semua angka yang ada di dalam kotak berikut ini?",
+        "ttsText": "Berapakah hasil penjumlahan dari semua angka yang ada di dalam kotak berikut ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q10.webp",
+          "alt": "Kotak berisi 5 lingkaran hijau bertuliskan angka 1 dan 5 lingkaran merah muda bertuliskan angka 9"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "40",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "41",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "49",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "50",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pasangkan setiap angka 9 dengan satu angka 1 agar menjadi 10! Ada berapa pasang 9 dan 1?",
+      "explanation": "Di dalam kotak terdapat 5 angka 9 dan 5 angka 1. Setiap pasangan 9 + 1 = 10, sehingga 5 pasang bernilai 5 × 10 = 50."
+    },
+    {
+      "id": "math-iob-tk-p2-011",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "counting",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Perhatikan pola berikut ini. Angka berapakah yang tepat berada di lingkaran biru?",
+        "ttsText": "Perhatikan pola angka pada badan ulat: satu, dua, dua, tiga, tiga, tiga, empat, dan seterusnya. Angka berapakah yang tepat berada di lingkaran biru?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q11.webp",
+          "alt": "Ulat dengan ruas bertuliskan 1, 2, 2, 3, 3, 3, 4 diikuti 9 ruas putih dan 1 ruas biru di ujung ekor"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "16",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Angka 1 muncul 1 kali, angka 2 muncul 2 kali, angka 3 muncul 3 kali, angka 4 muncul 4 kali, angka 5 muncul 5 kali. Lanjutkan sampai lingkaran biru!",
+      "explanation": "Setelah angka 4 pertama, masih ada 3 ruas untuk angka 4 (total empat angka 4), lalu 5 ruas untuk angka 5, lalu 1 ruas putih untuk angka 6 pertama, dan lingkaran biru adalah angka 6 kedua. Jadi angkanya adalah 6."
+    },
+    {
+      "id": "math-iob-tk-p2-012",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "logic",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah kata (dalam bahasa Inggris) yang bisa dibuat atau dibentuk menggunakan huruf-huruf pada telur berwarna hijau?",
+        "ttsText": "Apakah kata dalam bahasa Inggris yang bisa dibentuk menggunakan huruf-huruf pada telur berwarna hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q12.webp",
+          "alt": "Susunan 26 telur berurutan dari A sampai Z dengan beberapa telur berwarna hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "DONE",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "GONE",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "WOUND",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "GLOW",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Lengkapi urutan abjad A sampai Z pada telur-telur tersebut untuk mengetahui huruf apa saja yang ada di telur hijau!",
+      "explanation": "Urutan abjad dari A sampai Z menempatkan telur hijau pada huruf D, G (baris 1), L, O (baris 2), serta U, W (baris 3). Dari huruf D, G, L, O, U, W, kata yang dapat dibentuk adalah GLOW."
+    },
+    {
+      "id": "math-iob-tk-p2-013",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah total jumlah lingkaran pada gambar di bawah ini?",
+        "ttsText": "Berapakah total jumlah lingkaran pada gambar di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q13.webp",
+          "alt": "Tiga lingkaran besar berwarna biru, hijau, dan biru yang masing-masing berisi angka 6, 9, dan 6"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "author-verified",
+        "trapNotes": {
+          "D": "Kunci PDF tertulis D (12), namun pada gambar hanya terlihat 3 lingkaran besar dan 3 lingkaran kecil di dalam lubang angka 6, 9, dan 6 (total 6 lingkaran)."
+        }
+      },
+      "hint": "Selain 3 lingkaran besar berwarna biru dan hijau, perhatikan juga lingkaran kecil di dalam lubang angka 6, 9, dan 6!",
+      "explanation": "Terdapat 3 lingkaran besar (biru, hijau, biru) dan 3 lingkaran kecil di dalam lubang angka 6, 9, dan 6. Jadi totalnya ada 3 + 3 = 6 lingkaran."
+    },
+    {
+      "id": "math-iob-tk-p2-014",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "calendar",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Jika hari ini (hari 1) adalah hari Selasa, hari apakah pada hari ke-10?",
+        "ttsText": "Jika hari ini atau hari kesatu adalah hari Selasa, hari apakah pada hari kesepuluh?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q14.webp",
+          "alt": "Kalender Hari 1 bertuliskan SELASA dan Hari 10 bertuliskan tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "RABU",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "KAMIS",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "JUMAT",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "SABTU",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Satu minggu ada 7 hari, jadi hari ke-8 kembali menjadi hari Selasa! Lanjutkan ke hari ke-9 dan ke-10.",
+      "explanation": "Hari 1 = Selasa, maka 7 hari kemudian yaitu Hari 8 = Selasa, Hari 9 = Rabu, dan Hari 10 = KAMIS."
+    },
+    {
+      "id": "math-iob-tk-p2-015",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah hasil dari perhitungan berikut ini?",
+        "ttsText": "Tujuh ditambah delapan dikurangi sembilan ditambah enam sama dengan berapa?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q15.webp",
+          "alt": "Operasi hitung 7 + 8 - 9 + 6 ="
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "18",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung dari kiri ke kanan: 7 + 8 = 15, lalu kurangi 9, lalu tambah 6!",
+      "explanation": "7 + 8 = 15, lalu 15 − 9 = 6, dan 6 + 6 = 12."
+    },
+    {
+      "id": "math-iob-tk-p2-016",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seekor kelinci bergerak 6 langkah ke kanan dan 3 langkah ke kiri. Kemudian ia bergerak lagi 4 langkah ke kanan dan 2 langkah ke kiri. Pada angka berapakah kelinci tersebut berhenti?",
+        "ttsText": "Seekor kelinci berada di gerbong satu, lalu bergerak enam langkah ke kanan dan tiga langkah ke kiri. Kemudian ia bergerak lagi empat langkah ke kanan dan dua langkah ke kiri. Pada angka berapakah kelinci tersebut berhenti?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q16.webp",
+          "alt": "Kereta bernomor 1 sampai 8 dengan kelinci di gerbong pertama"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "7",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kelinci mulai dari angka 1! Ke kanan berarti ditambah, ke kiri berarti dikurangi.",
+      "explanation": "Mulai dari angka 1: 1 + 6 = 7, lalu 7 − 3 = 4, lalu 4 + 4 = 8, lalu 8 − 2 = 6. Kelinci berhenti di angka 6."
+    },
+    {
+      "id": "math-iob-tk-p2-017",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kamu menggambar beberapa benda menjadi bangun datar. Pisang menjadi setengah lingkaran, donat menjadi lingkaran, cokelat batang menjadi persegi panjang, dan potongan pizza menjadi segitiga. Jika kamu menggambar 1 donat, 3 potong pizza, 2 cokelat batang, dan 4 pisang, manakah gambar bangun datar yang sesuai?",
+        "ttsText": "Pisang menjadi setengah lingkaran, donat menjadi lingkaran, cokelat batang menjadi persegi panjang, dan potongan pizza menjadi segitiga. Jika kamu menggambar satu donat, tiga potong pizza, dua cokelat batang, dan empat pisang, manakah gambar bangun datar yang sesuai?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q17.webp",
+          "alt": "Empat kotak berisi lingkaran biru, segitiga kuning, persegi panjang merah, dan setengah lingkaran hijau berlabel Gambar 4, Gambar 3, Gambar 2, dan Gambar 1"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Gambar 1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Gambar 2",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Gambar 3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Gambar 4",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari kotak yang berisi tepat 1 lingkaran, 3 segitiga, 2 persegi panjang, dan 4 setengah lingkaran! Perhatikan label di bawah setiap kotak.",
+      "explanation": "Kita membutuhkan 1 lingkaran, 3 segitiga, 2 persegi panjang, dan 4 setengah lingkaran. Kotak yang memenuhi jumlah tersebut adalah Gambar 4 (kotak paling kiri)."
+    },
+    {
+      "id": "math-iob-tk-p2-018",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah nilai dari Apel + Jeruk + Anggur pada gambar di bawah ini?",
+        "ttsText": "Diketahui apel tambah jeruk sama dengan lima, apel tambah anggur sama dengan enam, dan anggur tambah anggur tambah apel sama dengan sepuluh. Berapakah nilai dari apel tambah jeruk tambah anggur?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q18.webp",
+          "alt": "Persamaan buah: apel+jeruk=5, apel+anggur=6, anggur+anggur+apel=10, apel+jeruk+anggur=tanda tanya"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Dari baris kedua dan ketiga: karena apel + anggur = 6, maka 1 anggur tambahan membuat jumlahnya menjadi 10!",
+      "explanation": "Karena apel + anggur = 6 dan anggur + (apel + anggur) = 10, maka anggur = 10 − 6 = 4. Lalu apel = 6 − 4 = 2, dan jeruk = 5 − 2 = 3. Jadi apel + jeruk + anggur = 2 + 3 + 4 = 9."
+    },
+    {
+      "id": "math-iob-tk-p2-019",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "colors",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Di jalan antara A dan B terdapat beberapa toko yang menjual bebek dengan warna yang berbeda-beda. Jika kamu ingin membeli 4 bebek biru, 3 bebek merah, dan 2 bebek hijau, toko mana saja yang harus kamu kunjungi?",
+        "ttsText": "Di jalan antara A dan B terdapat empat toko yang menjual bebek berwarna biru, merah, dan hijau. Jika kamu ingin membeli empat bebek biru, tiga bebek merah, dan dua bebek hijau, toko mana saja yang harus kamu kunjungi?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q19.webp",
+          "alt": "Peta jalan dari A ke B melewati Toko 1, 2, 3, dan 4 beserta jumlah bebek biru, merah, dan hijau di tiap toko"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Toko 1 dan 2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Toko 2 dan 3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Toko 2 dan 4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Toko 1 dan 4",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah bebek biru, merah, dan hijau di setiap toko, lalu cari dua toko yang jumlahnya mencukupi semua pesanan!",
+      "explanation": "Toko 1 memiliki 2 biru, 2 merah, 1 hijau. Toko 4 memiliki 2 biru, 2 merah, 1 hijau. Jika mengunjungi Toko 1 dan 4, kita mendapat 4 bebek biru, 4 bebek merah (cukup untuk 3), dan 2 bebek hijau."
+    },
+    {
+      "id": "math-iob-tk-p2-020",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 2 Matematika TK"
+      },
+      "topics": [
+        "logic",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Kamu akan berjalan pulang dari sekolah menuju rumah mengikuti tanda panah. Jalanan berwarna merah tidak bisa dilalui. Berapa banyak pilihan jalan yang bisa kamu gunakan untuk sampai ke rumah?",
+        "ttsText": "Kamu akan berjalan pulang dari sekolah menuju rumah mengikuti tanda panah. Jalanan berwarna merah tidak bisa dilalui. Berapa banyak pilihan jalan yang bisa kamu gunakan untuk sampai ke rumah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p2-q20.webp",
+          "alt": "Peta jalan petak 2x2 dari Sekolah di kiri bawah ke Rumah di kanan atas dengan panah ke atas dan ke kanan serta satu ruas jalan merah tertutup"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Ikuti panah ke atas atau ke kanan dari Sekolah ke Rumah, dan hindari jalan berwarna merah di tengah kanan!",
+      "explanation": "Ada 4 rute yang bisa dilalui: (1) atas-atas-kanan-kanan, (2) atas-kanan-atas-kanan, (3) kanan-atas-atas-kanan, dan (4) kanan-kanan-atas-atas. Dua rute lain terhalang jalan merah."
+    },
+    {
+      "id": "math-iob-tk-p3-001",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka untuk mengisi kotak hijau?",
+        "ttsText": "Diketahui siput bernilai tiga, lebah bernilai empat, dan kupu-kupu bernilai lima. Berapakah hasil dari satu siput ditambah dua lebah dikurangi satu kupu-kupu untuk mengisi kotak hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q01.webp",
+          "alt": "Siput=3, lebah=4, kupu-kupu=5, dan persamaan 1 siput + 2 lebah - 1 kupu-kupu = kotak hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Perhatikan ada 2 ekor lebah di tengah! Ganti setiap gambar dengan nilainya lalu hitung.",
+      "explanation": "1 siput (3) + 2 lebah (4 + 4 = 8) − 1 kupu-kupu (5) = 3 + 8 − 5 = 6."
+    },
+    {
+      "id": "math-iob-tk-p3-002",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka untuk mengisi kotak hijau?",
+        "ttsText": "Diketahui A B C sama dengan enam, B C D sama dengan sembilan. Berapakah nilai A C E untuk mengisi kotak hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q02.webp",
+          "alt": "Persamaan huruf ABC = 6, BCD = 9, ACE = kotak hijau"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap huruf mewakili urutan angkanya di abjad: A = 1, B = 2, C = 3, D = 4, E = 5, lalu dijumlahkan!",
+      "explanation": "Dengan A = 1, B = 2, C = 3, D = 4, E = 5: A + B + C = 1 + 2 + 3 = 6 dan B + C + D = 2 + 3 + 4 = 9. Maka A + C + E = 1 + 3 + 5 = 9."
+    },
+    {
+      "id": "math-iob-tk-p3-003",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka untuk mengisi kotak merah?",
+        "ttsText": "Empat ditambah empat dikurangi enam dikurangi enam ditambah delapan ditambah delapan sama dengan berapa untuk mengisi kotak merah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q03.webp",
+          "alt": "Operasi hitung 4 + 4 - 6 - 6 + 8 + 8 = kotak merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan 4 + 4 + 8 + 8 terlebih dahulu, lalu kurangi dengan 6 + 6!",
+      "explanation": "4 + 4 = 8, lalu 8 + 8 + 8 = 24, dan dikurangi 6 + 6 = 12 menghasilkan 24 − 12 = 12."
+    },
+    {
+      "id": "math-iob-tk-p3-004",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "shapes",
+        "colors"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah jumlah persegi berwarna putih?",
+        "ttsText": "Berapakah jumlah persegi berwarna putih pada kotak petak berikut?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q04.webp",
+          "alt": "Kotak 5x5 berisi petak putih dan 8 petak hitam membentuk belah ketupat"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "25",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung persegi putih baris demi baris, atau kurangkan total 25 petak dengan 8 petak hitam!",
+      "explanation": "Dari 25 petak pada kotak 5×5, ada 8 petak berwarna hitam, sehingga jumlah persegi berwarna putih adalah 25 − 8 = 17 (4 + 3 + 3 + 3 + 4 = 17)."
+    },
+    {
+      "id": "math-iob-tk-p3-005",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "comparison",
+        "ordering",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah barang kedua dan ketiga tertinggi dari gambar di bawah ini?",
+        "ttsText": "Apakah barang kedua dan ketiga tertinggi dari gambar roket, piramida, robot, dan kincir di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q05.webp",
+          "alt": "Empat mainan berjajar: Roket, Piramida, Robot, dan Kincir"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Robot dan Piramida",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Kincir dan Robot",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Roket dan Piramida",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Roket dan Robot",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Bandingkan ujung paling atas setiap mainan! Kincir paling tinggi dan Piramida paling pendek.",
+      "explanation": "Urutan dari yang paling tinggi ke paling pendek adalah Kincir (ke-1), Roket (ke-2), Robot (ke-3), dan Piramida (ke-4). Jadi barang kedua dan ketiga tertinggi adalah Roket dan Robot."
+    },
+    {
+      "id": "math-iob-tk-p3-006",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "colors",
+        "counting",
+        "observation"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah banyak warna untuk mewarnai kubus di bawah (warna hitam tidak dihitung)?",
+        "ttsText": "Berapakah banyak warna untuk mewarnai kubus di bawah, dengan warna hitam tidak dihitung?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q06.webp",
+          "alt": "Kubus Rubik 3x3 berwarna-warni dengan garis tepi hitam"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "8",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Sebutkan satu per satu warna yang terlihat pada kotak-kotak kubus: hijau, putih, biru, oranye, merah muda, dan kuning!",
+      "explanation": "Warna yang digunakan pada kubus tersebut ada 6 macam: hijau, putih, biru, oranye, merah muda (magenta), dan kuning."
+    },
+    {
+      "id": "math-iob-tk-p3-007",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "colors",
+        "counting",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Warna apakah yang paling banyak digunakan untuk mewarnai kubus di bawah?",
+        "ttsText": "Warna apakah yang paling banyak digunakan untuk mewarnai kubus di bawah?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q07.webp",
+          "alt": "Kubus Rubik 3x3 dengan petak berwarna putih, merah, biru, kuning, hijau, dan oranye"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Merah, Biru, dan Oranye",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Putih, Merah, dan Biru",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Biru, Putih, dan Hijau",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Merah, Putih, dan Kuning",
+          "media": null
+        }
+      ],
+      "answerId": "B",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah petak untuk setiap warna di ketiga sisi kubus yang terlihat!",
+      "explanation": "Jumlah petak tiap warna pada kubus: Putih = 5, Merah = 5, Biru = 5, sedangkan Kuning = 4, Hijau = 4, dan Oranye = 4. Jadi warna yang paling banyak digunakan adalah Putih, Merah, dan Biru."
+    },
+    {
+      "id": "math-iob-tk-p3-008",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "geometry",
+        "counting"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapa banyak kubus pada gambar di bawah ini?",
+        "ttsText": "Berapa banyak kubus pada gambar di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q08.webp",
+          "alt": "Susunan kubus 3D berwarna merah, abu-abu, dan merah muda membentuk bingkai"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "13",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung berdasarkan warnanya: ada berapa kubus merah, kubus abu-abu, dan kubus merah muda?",
+      "explanation": "Terdapat 3 kubus merah di bawah, 2 kubus abu-abu di lapisan bawah kiri dan kanan, serta 7 kubus merah muda di bagian tengah dan atas. Totalnya 3 + 2 + 7 = 12 kubus."
+    },
+    {
+      "id": "math-iob-tk-p3-009",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "subtraction",
+        "addition"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah sisa lingkaran merah semuanya jika 2 lingkaran merah dikeluarkan dari masing-masing kotak?",
+        "ttsText": "Berapakah sisa lingkaran merah semuanya jika dua lingkaran merah dikeluarkan dari masing-masing kotak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q09.webp",
+          "alt": "Tiga kotak berwarna biru, oranye, dan hijau berisi lingkaran merah: 6, 5, dan 6 lingkaran merah"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "17",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "15",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "11",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kurangi 2 lingkaran merah dari setiap kotak (kotak biru, oranye, dan hijau), lalu jumlahkan sisanya!",
+      "explanation": "Kotak biru: 6 − 2 = 4. Kotak oranye: 5 − 2 = 3. Kotak hijau: 6 − 2 = 4. Sisa lingkaran merah semuanya adalah 4 + 3 + 4 = 11."
+    },
+    {
+      "id": "math-iob-tk-p3-010",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "shapes",
+        "counting",
+        "comparison"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Benda apakah pada gambar di bawah ini yang memiliki segitiga dan lingkaran paling banyak?",
+        "ttsText": "Benda apakah pada gambar di bawah ini yang memiliki segitiga paling banyak dan lingkaran paling banyak?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q10.webp",
+          "alt": "Empat gambar dari bangun datar: Rumah, Kupu-kupu, Kapal, dan Roket"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Kapal dan Kupu-kupu",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "Rumah dan Kapal",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "Roket dan Kupu-kupu",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "Roket dan Rumah",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari benda mana yang punya segitiga paling banyak, dan benda mana yang punya lingkaran paling banyak!",
+      "explanation": "Roket memiliki segitiga paling banyak (5 segitiga: 1 ujung merah, 2 sayap hijau, 2 api kuning), sedangkan Kupu-kupu memiliki lingkaran paling banyak (5 lingkaran: 1 kepala biru dan 4 bintik sayap). Jadi jawabannya Roket dan Kupu-kupu."
+    },
+    {
+      "id": "math-iob-tk-p3-011",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "counting",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah jumlah potong pizza yang harus ditambahkan agar terisi 2 kotak penuh pizza?",
+        "ttsText": "Berapakah jumlah potong pizza yang harus ditambahkan agar terisi dua kotak penuh pizza?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q11.webp",
+          "alt": "Kotak 1 berisi 6 potong pizza dari 8 potong satu loyang utuh, dan Kotak 2 masih kosong"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "2",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Satu kotak penuh berisi 8 potong pizza. Kotak 1 masih kurang berapa potong, dan Kotak 2 butuh berapa potong?",
+      "explanation": "Satu pizza utuh terdiri dari 8 potong. Kotak 1 sudah berisi 6 potong sehingga kurang 2 potong, dan Kotak 2 masih kosong sehingga butuh 8 potong. Total yang harus ditambahkan adalah 2 + 8 = 10 potong."
+    },
+    {
+      "id": "math-iob-tk-p3-012",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "multiplication",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Satu ekor ayam menghasilkan 5 telur. Berapakah sisa telur yang akan dihasilkan oleh semua ayam pada gambar di bawah ini?",
+        "ttsText": "Satu ekor ayam menghasilkan lima telur. Berapakah sisa telur yang akan dihasilkan oleh semua ayam pada gambar di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q12.webp",
+          "alt": "Gambar 3 ekor ayam dan 7 butir telur yang sudah dihasilkan"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "7",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung total telur dari 3 ekor ayam (3 × 5), lalu kurangi dengan 7 telur yang sudah ada di gambar!",
+      "explanation": "3 ekor ayam menghasilkan 3 × 5 = 15 telur. Karena sudah ada 7 telur pada gambar, sisa telur yang akan dihasilkan adalah 15 − 7 = 8."
+    },
+    {
+      "id": "math-iob-tk-p3-013",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Hitunglah: 1 + 2 + 3 + 4 + 5 − 1 − 2 − 3 − 4 =",
+        "ttsText": "Hitunglah: satu ditambah dua ditambah tiga ditambah empat ditambah lima dikurangi satu dikurangi dua dikurangi tiga dikurangi empat sama dengan berapa?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Pasangkan angka yang ditambah dan dikurangi: 1 − 1, 2 − 2, 3 − 3, dan 4 − 4 semuanya menjadi 0!",
+      "explanation": "(1 − 1) + (2 − 2) + (3 − 3) + (4 − 4) + 5 = 0 + 0 + 0 + 0 + 5 = 5."
+    },
+    {
+      "id": "math-iob-tk-p3-014",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka berikutnya dari pola berikut ini? 1, 2, 3, 5, 8, …",
+        "ttsText": "Berapakah angka berikutnya dari pola berikut ini: satu, dua, tiga, lima, delapan, titik-titik?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "11",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "13",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Jumlahkan dua angka sebelumnya: 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8!",
+      "explanation": "Setiap angka adalah hasil penjumlahan dua angka sebelumnya: 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8, sehingga angka berikutnya adalah 5 + 8 = 13."
+    },
+    {
+      "id": "math-iob-tk-p3-015",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "subtraction",
+        "logic"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah angka atau nilai dari 1 pil hijau?",
+        "ttsText": "Diketahui satu virus dikurangi tiga pil hijau sama dengan tiga belas, dan satu virus sama dengan dua puluh dua. Berapakah nilai dari satu pil hijau?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q15.webp",
+          "alt": "Persamaan: 1 virus - 3 pil hijau = 13, dengan 1 virus = 22"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "12",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Cari dulu nilai 3 pil hijau bersama-sama (22 − 13 = 9), lalu bagi rata untuk 3 pil!",
+      "explanation": "Karena 22 − 3 pil hijau = 13, maka 3 pil hijau = 22 − 13 = 9. Jadi nilai 1 pil hijau adalah 9 ÷ 3 = 3."
+    },
+    {
+      "id": "math-iob-tk-p3-016",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "algebra",
+        "addition",
+        "subtraction"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah hasil perhitungan berikut ini?",
+        "ttsText": "Diketahui apel sama dengan dua, pir sama dengan tiga, dan nanas sama dengan empat. Berapakah hasil dari empat apel ditambah dua pir dikurangi satu nanas?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q16.webp",
+          "alt": "4 apel + 2 pir - 1 nanas =, dengan apel=2, pir=3, nanas=4"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "10",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "14",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Hitung jumlah masing-masing buah: ada 4 apel, 2 pir, dan 1 nanas!",
+      "explanation": "4 apel = 4 × 2 = 8, 2 pir = 2 × 3 = 6, dan 1 nanas = 4. Jadi hasilnya adalah 8 + 6 − 4 = 10."
+    },
+    {
+      "id": "math-iob-tk-p3-017",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "logic",
+        "numbers"
+      ],
+      "difficulty": 2,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Apakah kata sandi (password) untuk kata BAG?",
+        "ttsText": "Diketahui kata I C E berkode sembilan tiga lima, dan kata A I D berkode satu sembilan empat. Apakah kata sandi untuk kata B A G?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q17.webp",
+          "alt": "Kode huruf: ICE = 935, AID = 194, BAG = ???"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "127",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "128",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "217",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "218",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Setiap huruf diganti dengan nomor urutnya di abjad: A = 1, B = 2, C = 3, D = 4, E = 5, dan seterusnya!",
+      "explanation": "Berdasarkan urutan abjad: A = 1, B = 2, C = 3, D = 4, E = 5, F = 6, G = 7, H = 8, I = 9. Jadi kata BAG memiliki sandi B(2), A(1), G(7) = 217."
+    },
+    {
+      "id": "math-iob-tk-p3-018",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "geometry",
+        "shapes",
+        "counting"
+      ],
+      "difficulty": 3,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Berapakah jumlah bentuk belah ketupat pada gambar di bawah ini?",
+        "ttsText": "Berapakah jumlah bentuk belah ketupat pada gambar di bawah ini?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q18.webp",
+          "alt": "Belah ketupat besar yang bagian atasnya terbagi menjadi 3 segitiga biru dan 1 segitiga putih, serta bagian bawahnya 1 segitiga hijau besar"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "3",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "C",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Selain 1 belah ketupat besar, perhatikan gabungan segitiga putih di tengah dengan masing-masing segitiga biru di sekitarnya!",
+      "explanation": "Ada 1 belah ketupat besar (gabungan segitiga besar atas dan segitiga hijau bawah), ditambah 3 belah ketupat kecil di bagian atas (masing-masing terbentuk dari segitiga putih tengah digabung dengan 1 segitiga biru). Totalnya 1 + 3 = 4 belah ketupat."
+    },
+    {
+      "id": "math-iob-tk-p3-019",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "patterns",
+        "addition",
+        "numbers"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Pada pola angka berikut ini, berapakah hasil penjumlahan dari angka pada kotak biru?",
+        "ttsText": "Pada pola angka dua, empat, kotak biru, delapan, kotak biru, berapakah hasil penjumlahan dari kedua angka pada kotak biru?",
+        "media": {
+          "type": "image",
+          "src": "./assets/diagrams/math/iob-p3-q19.webp",
+          "alt": "Deretan angka 2, 4, kotak biru, 8, kotak biru"
+        }
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "16",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "14",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "12",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "10",
+          "media": null
+        }
+      ],
+      "answerId": "A",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Polanya selalu bertambah 2 (bilangan genap berurutan). Cari kedua angka di kotak biru lalu jumlahkan!",
+      "explanation": "Pola bilangannya bertambah 2 setiap langkah: 2, 4, 6, 8, 10. Kedua kotak biru berisi angka 6 dan 10, sehingga jumlahnya 6 + 10 = 16."
+    },
+    {
+      "id": "math-iob-tk-p3-020",
+      "source": {
+        "competition": "IOB",
+        "paper": "IOB Preliminary 3 Matematika TK"
+      },
+      "topics": [
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulty": 1,
+      "lang": "id-ID",
+      "prompt": {
+        "text": "Seorang anak laki-laki memiliki 12 apel. Dia memakan 3 apel di pagi hari dan 4 apel di malam hari. Berapakah sisa apel yang dia miliki?",
+        "ttsText": "Seorang anak laki-laki memiliki dua belas apel. Dia memakan tiga apel di pagi hari dan empat apel di malam hari. Berapakah sisa apel yang dia miliki?",
+        "media": null
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "9",
+          "media": null
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "media": null
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "media": null
+        },
+        {
+          "id": "D",
+          "text": "5",
+          "media": null
+        }
+      ],
+      "answerId": "D",
+      "answerMeta": {
+        "verified": true,
+        "source": "pdf-key"
+      },
+      "hint": "Kurangkan 12 apel dengan 3 apel yang dimakan pagi hari, lalu kurangkan lagi dengan 4 apel di malam hari!",
+      "explanation": "Total apel yang dimakan adalah 3 + 4 = 7 apel, sehingga sisa apelnya adalah 12 − 7 = 5."
+    }
+  ]
+}

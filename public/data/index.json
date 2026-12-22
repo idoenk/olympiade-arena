@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "contentHash": "d60954524aca",
-  "totalQuestions": 2047,
-  "totalShards": 56,
+  "contentHash": "a8c63d3a635c",
+  "totalQuestions": 2147,
+  "totalShards": 57,
   "subjects": {
     "english": {
       "questionCount": 516,
@@ -26,9 +26,9 @@
       ]
     },
     "math": {
-      "questionCount": 1049,
-      "shardCount": 30,
-      "olympiadShardCount": 19,
+      "questionCount": 1149,
+      "shardCount": 31,
+      "olympiadShardCount": 20,
       "topicShardCount": 11,
       "gradeBands": [
         "tk",
@@ -39,6 +39,7 @@
         "CEO",
         "COREXIS",
         "COSMII",
+        "IOB",
         "JISMO",
         "JSO",
         "KMSI",
@@ -571,6 +572,46 @@
       "difficulties": [
         1,
         2
+      ]
+    },
+    {
+      "id": "math/tk-iob",
+      "shardId": "tk-iob",
+      "subject": "math",
+      "category": "olympiad",
+      "categoryLabel": "Olimpiade",
+      "gradeBand": "tk",
+      "level": 1,
+      "title": "TK — IOB Matematika (2026)",
+      "subtitle": "Indonesian Olympiad Battle (Rising Star, Challenge, Preliminary 2–3 & Final TK)",
+      "path": "./data/math/tk-iob.json",
+      "questionCount": 100,
+      "competitions": [
+        "IOB"
+      ],
+      "topics": [
+        "addition",
+        "algebra",
+        "calendar",
+        "colors",
+        "comparison",
+        "counting",
+        "geometry",
+        "logic",
+        "measurement",
+        "multiplication",
+        "numbers",
+        "observation",
+        "ordering",
+        "patterns",
+        "shapes",
+        "subtraction",
+        "word-problem"
+      ],
+      "difficulties": [
+        1,
+        2,
+        3
       ]
     },
     {
