@@ -217,6 +217,7 @@ export class QuizSession {
     maxHearts = 4,
     audio,
     store,
+    scratchpad = null,
     dom,
     callbacks = {}
   }) {
@@ -237,6 +238,7 @@ export class QuizSession {
     this.elapsedMs = 0;
     this.audio = audio;
     this.store = store;
+    this.scratchpad = scratchpad;
     this.dom = dom;
     this.callbacks = callbacks;
 
@@ -311,6 +313,7 @@ export class QuizSession {
     this._bindControls();
     this._ensureActionControls();
     this._hideActionControls();
+    this.scratchpad?.clearAll?.();
 
     if (!Array.isArray(this.questions) || this.questions.length === 0) {
       this.finished = true;
@@ -340,6 +343,7 @@ export class QuizSession {
     if (this._examFinishBtn) this._examFinishBtn.onclick = null;
     if (this._examNextBtn) this._examNextBtn.onclick = null;
     if (this._giveUpBtn) this._giveUpBtn.onclick = null;
+    this.scratchpad?.clearAll?.();
     this.audio?.stopSpeech();
   }
 
@@ -771,6 +775,7 @@ export class QuizSession {
     });
 
     this._syncSpeechButtons(this.audio?.getSpeechState?.());
+    this.scratchpad?.setQuestion?.(q.id || `q-${this.index}`);
     this._preloadNextMedia();
 
     if (this.autoSpeak) {
@@ -2024,6 +2029,7 @@ export class QuizSession {
     }
 
     const safeElapsedMs = Math.max(0, Math.round(this.elapsedMs));
+    const firstTryCorrectCount = this.results.filter((r) => r.masteryOk).length;
 
     const savedSession =
       this.store?.recordMission(this.shardKey, {
@@ -2040,6 +2046,14 @@ export class QuizSession {
         timeLimitMs: this.timeLimitMs
       }) || null;
 
+    const rewardSummary =
+      this.store?.awardSessionReward?.({
+        totalQuestions: this.questions.length,
+        correctCount: this.correctCount,
+        firstTryCorrectCount,
+        completed
+      }) || null;
+
     if (stars >= 2) this.audio?.playSfx("fanfare");
 
     this.callbacks.onFinish?.({
@@ -2053,8 +2067,10 @@ export class QuizSession {
       score: this.score,
       stars,
       correctCount: this.correctCount,
+      firstTryCorrectCount,
       total: this.questions.length,
-      hearts: this.hearts
+      hearts: this.hearts,
+      rewardSummary
     });
   }
 }

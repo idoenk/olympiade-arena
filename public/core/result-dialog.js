@@ -17,12 +17,22 @@ function defaultFormatSummary({ timedOut, correctCount, total, score }) {
     : `Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}!`;
 }
 
+function formatMinutesLabel(sec) {
+  const mins = Math.floor(Math.max(0, sec) / 60);
+  const rem = Math.max(0, sec) % 60;
+  if (mins > 0 && rem > 0) return `${mins} mnt ${rem} dtk`;
+  if (mins > 0) return `${mins} menit`;
+  return `${rem} detik`;
+}
+
 function buildDialogMarkup() {
   return `
     <h3 id="resTitle" tabindex="-1" autofocus></h3>
     <div class="result-stars" id="resStars" role="img" aria-label="3 dari 3 bintang">⭐⭐⭐</div>
     <p id="resSummary" class="result-summary"></p>
+    <div class="oa-res-reward" id="resRewardBox" hidden></div>
     <div class="oa-result-primary">
+      <a class="oa-btn oa-res-reward-btn" id="resRewardBtn" href="../../reward/" hidden>🏎️ Buka Ruang Hadiah</a>
       <button type="button" class="oa-btn" id="replayBtn"></button>
     </div>
     <div class="oa-result-actions">
@@ -59,7 +69,9 @@ export function mountResultDialog({
   mapLabel = "Buka Peta",
   reportLabel = "Laporan",
   homeHref = "../../",
+  rewardHref = "../../reward/",
   homeLabel = "Kembali ke Beranda",
+  store = null,
   formatSummary,
   onReplay,
   onBackToMap,
@@ -84,6 +96,8 @@ export function mountResultDialog({
   const titleEl = byId("resTitle");
   const starsEl = byId("resStars");
   const summaryEl = byId("resSummary");
+  const rewardBox = byId("resRewardBox");
+  const rewardBtn = byId("resRewardBtn");
   const replayBtn = byId("replayBtn");
   const mapBtn = byId("resMapBtn");
   const homeLink = byId("resHomeLink");
@@ -97,6 +111,9 @@ export function mountResultDialog({
   homeLink.setAttribute("href", homeHref);
   homeLink.setAttribute("aria-label", homeLabel);
   homeLink.setAttribute("title", homeLabel);
+  if (rewardBtn) {
+    rewardBtn.setAttribute("href", rewardHref);
+  }
 
   if (reportBtn) {
     const hasReportHandler = typeof onReport === "function";
@@ -132,7 +149,8 @@ export function mountResultDialog({
         score = 0,
         stars = 0,
         correctCount = 0,
-        total = 0
+        total = 0,
+        rewardSummary = null
       } = result;
       const safeStars = Math.max(0, Math.min(3, Number.parseInt(stars, 10) || 0));
 
@@ -151,6 +169,50 @@ export function mountResultDialog({
         correctCount,
         total
       });
+
+      if (rewardBox) {
+        if (rewardSummary) {
+          const lines = [`🪙 +${rewardSummary.coinsEarned} Koin (Total: ${rewardSummary.totalCoins})`];
+          if (rewardSummary.rewardEnabled) {
+            if (rewardSummary.qualified && rewardSummary.ticketEarnedSec > 0) {
+              lines.push(
+                `🎟️ +${formatMinutesLabel(rewardSummary.ticketEarnedSec)} Tiket Ruang Hadiah! (Akurasi first-try ${rewardSummary.accuracyPct}%)`
+              );
+            } else if (rewardSummary.reason === "min_questions") {
+              lines.push(
+                `🎟️ Tiket belum cair: butuh minimal ${rewardSummary.minQuestions} soal per sesi.`
+              );
+            } else if (rewardSummary.reason === "min_accuracy") {
+              lines.push(
+                `🎟️ Tiket belum cair: akurasi first-try ${rewardSummary.accuracyPct}% (butuh min. ${rewardSummary.minAccuracy}%).`
+              );
+            } else if (rewardSummary.reason === "incomplete") {
+              lines.push("🎟️ Selesaikan seluruh soal sesi untuk mencairkan Tiket Waktu.");
+            }
+          }
+          rewardBox.replaceChildren();
+          lines.forEach((line) => {
+            const p = document.createElement("p");
+            p.textContent = line;
+            rewardBox.appendChild(p);
+          });
+          rewardBox.hidden = false;
+        } else {
+          rewardBox.replaceChildren();
+          rewardBox.hidden = true;
+        }
+      }
+
+      if (rewardBtn) {
+        const status = store?.getRewardStatus?.() || null;
+        const canPlayReward = Boolean(
+          status && status.rewardEnabled && status.playableSeconds > 0
+        );
+        rewardBtn.hidden = !canPlayReward;
+        if (canPlayReward) {
+          rewardBtn.textContent = `🏎️ Ruang Hadiah (${formatMinutesLabel(status.playableSeconds)})`;
+        }
+      }
 
       if (!dialog.open) {
         dialog.showModal();
