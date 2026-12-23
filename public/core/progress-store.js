@@ -11,6 +11,23 @@ export const MAX_SESSIONS_PER_SHARD = 5;
 export const MAX_SESSIONS_PER_PLAYER = 40;
 const MAX_WRONG_INPUTS_PER_ITEM = 5;
 
+export const DEFAULT_CAR_UNLOCKS = {
+  bodies: ["racer"],
+  colors: ["#e53935", "#1e6fe8"],
+  wheels: ["standard"],
+  accessories: ["none"],
+  biomes: ["jungle"]
+};
+
+export const DEFAULT_CAR_CONFIG = {
+  body: "racer",
+  primaryColor: "#e53935",
+  accentColor: "#ffd23f",
+  wheelStyle: "standard",
+  accessory: "none",
+  biome: "jungle"
+};
+
 export const DEFAULT_QUIZ_SETTINGS = {
   gameMode: "instant",
   mute: false,
@@ -19,11 +36,49 @@ export const DEFAULT_QUIZ_SETTINGS = {
   showHint: true,
   autoSpeak: true,
   questionsPerSession: 10,
-  showStage: true,
   timerMode: "off",
   timerPerQuestionSec: 30,
-  timerSessionMin: 10
+  timerSessionMin: 10,
+  rewardEnabled: true,
+  ticketMinutesPerSession: 3,
+  dailyQuotaMinutes: 15,
+  minQuestionsForTicket: 5,
+  minAccuracyForTicket: 50,
+  parentPinHash: ""
 };
+
+export function getLocalDateKey(date = new Date()) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, "0");
+  const d = String(date.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+export async function hashParentPin(pin) {
+  const clean = String(pin ?? "").trim();
+  if (!clean) return "";
+  const salted = `oa-parent-pin-v1:${clean}`;
+  if (typeof crypto !== "undefined" && crypto.subtle && typeof TextEncoder !== "undefined") {
+    try {
+      const bytes = new TextEncoder().encode(salted);
+      const digest = await crypto.subtle.digest("SHA-256", bytes);
+      const hex = Array.from(new Uint8Array(digest))
+        .map((b) => b.toString(16).padStart(2, "0"))
+        .join("");
+      return `sha256:${hex}`;
+    } catch {
+      // Fall through to deterministic fallback hash
+    }
+  }
+  let h1 = 0x811c9dc5;
+  let h2 = 0x9e3779b9;
+  for (let i = 0; i < salted.length; i++) {
+    const ch = salted.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 0x01000193) >>> 0;
+    h2 = Math.imul(h2 ^ (ch + i), 0x85ebca6b) >>> 0;
+  }
+  return `fb:${h1.toString(16).padStart(8, "0")}${h2.toString(16).padStart(8, "0")}`;
+}
 
 function clampInt(value, min, max, fallback) {
   const num = Number.parseInt(value, 10);
@@ -172,6 +227,45 @@ function sanitizeSessions(raw) {
   return pruneSessions(cleaned);
 }
 
+function sanitizeUnlockedParts(raw) {
+  const out = {};
+  for (const [cat, defaults] of Object.entries(DEFAULT_CAR_UNLOCKS)) {
+    const list = Array.isArray(raw?.[cat])
+      ? raw[cat].filter((v) => typeof v === "string" && v.trim()).map((v) => v.trim())
+      : [];
+    out[cat] = Array.from(new Set([...defaults, ...list]));
+  }
+  return out;
+}
+
+function sanitizeCarConfig(raw, unlockedParts) {
+  const cfg = isPlainObject(raw) ? raw : {};
+  const pick = (val, allowed, fallback) =>
+    typeof val === "string" && allowed.includes(val) ? val : fallback;
+  return {
+    body: pick(cfg.body, unlockedParts.bodies, DEFAULT_CAR_CONFIG.body),
+    primaryColor: pick(cfg.primaryColor, unlockedParts.colors, DEFAULT_CAR_CONFIG.primaryColor),
+    accentColor:
+      typeof cfg.accentColor === "string" && /^#[0-9a-f]{6}$/i.test(cfg.accentColor)
+        ? cfg.accentColor
+        : DEFAULT_CAR_CONFIG.accentColor,
+    wheelStyle: pick(cfg.wheelStyle, unlockedParts.wheels, DEFAULT_CAR_CONFIG.wheelStyle),
+    accessory: pick(cfg.accessory, unlockedParts.accessories, DEFAULT_CAR_CONFIG.accessory),
+    biome: pick(cfg.biome, unlockedParts.biomes, DEFAULT_CAR_CONFIG.biome)
+  };
+}
+
+function sanitizeDailyUsage(raw) {
+  const today = getLocalDateKey();
+  if (!isPlainObject(raw) || typeof raw.date !== "string" || raw.date !== today) {
+    return { date: today, usedSeconds: 0 };
+  }
+  return {
+    date: today,
+    usedSeconds: clampInt(raw.usedSeconds, 0, 86400, 0)
+  };
+}
+
 function sanitizePlayer(raw, fallbackId) {
   const safeId = typeof raw?.id === "string" && raw.id.trim() ? raw.id.trim() : fallbackId;
   const rawName = typeof raw?.name === "string" ? raw.name.trim().slice(0, 16) : "";
@@ -180,6 +274,7 @@ function sanitizePlayer(raw, fallbackId) {
   const lastActiveAt = Number(raw?.lastActiveAt);
   const safeLastActiveAt =
     Number.isFinite(lastActiveAt) && lastActiveAt > 0 ? lastActiveAt : safeCreatedAt;
+  const unlockedParts = sanitizeUnlockedParts(raw?.unlockedParts);
   return {
     id: safeId,
     name: rawName || "Juara Cilik",
@@ -188,6 +283,11 @@ function sanitizePlayer(raw, fallbackId) {
     starsByShard: sanitizeScoreMap(raw?.starsByShard, 3),
     mastery: sanitizeMastery(raw?.mastery),
     sessions: sanitizeSessions(raw?.sessions),
+    coins: clampInt(raw?.coins, 0, 9999999, 0),
+    ticketSeconds: clampInt(raw?.ticketSeconds, 0, 86400, 0),
+    dailyUsage: sanitizeDailyUsage(raw?.dailyUsage),
+    unlockedParts,
+    carConfig: sanitizeCarConfig(raw?.carConfig, unlockedParts),
     createdAt: safeCreatedAt,
     lastActiveAt: safeLastActiveAt
   };
@@ -214,7 +314,6 @@ function sanitizeSettings(raw = {}) {
       100,
       DEFAULT_QUIZ_SETTINGS.questionsPerSession
     ),
-    showStage: raw.showStage === undefined ? DEFAULT_QUIZ_SETTINGS.showStage : Boolean(raw.showStage),
     timerMode: TIMER_MODES.includes(raw.timerMode) ? raw.timerMode : DEFAULT_QUIZ_SETTINGS.timerMode,
     timerPerQuestionSec: clampInt(
       raw.timerPerQuestionSec,
@@ -227,12 +326,41 @@ function sanitizeSettings(raw = {}) {
       1,
       120,
       DEFAULT_QUIZ_SETTINGS.timerSessionMin
-    )
+    ),
+    rewardEnabled:
+      raw.rewardEnabled === undefined ? DEFAULT_QUIZ_SETTINGS.rewardEnabled : Boolean(raw.rewardEnabled),
+    ticketMinutesPerSession: clampInt(
+      raw.ticketMinutesPerSession,
+      1,
+      30,
+      DEFAULT_QUIZ_SETTINGS.ticketMinutesPerSession
+    ),
+    dailyQuotaMinutes: clampInt(
+      raw.dailyQuotaMinutes,
+      1,
+      120,
+      DEFAULT_QUIZ_SETTINGS.dailyQuotaMinutes
+    ),
+    minQuestionsForTicket: clampInt(
+      raw.minQuestionsForTicket,
+      1,
+      50,
+      DEFAULT_QUIZ_SETTINGS.minQuestionsForTicket
+    ),
+    minAccuracyForTicket: clampInt(
+      raw.minAccuracyForTicket,
+      0,
+      100,
+      DEFAULT_QUIZ_SETTINGS.minAccuracyForTicket
+    ),
+    parentPinHash:
+      typeof raw.parentPinHash === "string" ? raw.parentPinHash.trim().slice(0, 128) : ""
   };
 }
 
 function createDefaultState() {
   const now = Date.now();
+  const unlockedParts = sanitizeUnlockedParts();
   return {
     version: 1,
     currentPlayerId: "guest-1",
@@ -246,6 +374,11 @@ function createDefaultState() {
         starsByShard: {},
         mastery: {},
         sessions: [],
+        coins: 0,
+        ticketSeconds: 0,
+        dailyUsage: sanitizeDailyUsage(),
+        unlockedParts,
+        carConfig: sanitizeCarConfig(null, unlockedParts),
         createdAt: now,
         lastActiveAt: now
       }
@@ -361,12 +494,43 @@ export class ProgressStore {
 
   resetQuizSettings() {
     this.reload();
+    const preservedPinHash = this.state.settings.parentPinHash || "";
     this.state.settings = sanitizeSettings({
       ...this.state.settings,
-      ...DEFAULT_QUIZ_SETTINGS
+      ...DEFAULT_QUIZ_SETTINGS,
+      parentPinHash: preservedPinHash
     });
     this._save();
     return this.state.settings;
+  }
+
+  hasParentPin() {
+    return Boolean(this.state.settings.parentPinHash);
+  }
+
+  async setParentPin(pin) {
+    const clean = String(pin ?? "").trim();
+    if (!/^\d{4}$/.test(clean)) return false;
+    const hash = await hashParentPin(clean);
+    this.reload();
+    this.state.settings.parentPinHash = hash;
+    this._save();
+    return true;
+  }
+
+  async verifyParentPin(pin) {
+    const stored = this.state.settings.parentPinHash;
+    if (!stored) return true;
+    const clean = String(pin ?? "").trim();
+    if (!/^\d{4}$/.test(clean)) return false;
+    const hash = await hashParentPin(clean);
+    return hash === stored;
+  }
+
+  clearParentPin() {
+    this.reload();
+    this.state.settings.parentPinHash = "";
+    this._save();
   }
 
   getPlayers() {
@@ -398,6 +562,7 @@ export class ProgressStore {
     if (!clean) return this.getCurrentPlayer();
     const now = Date.now();
     const id = `p-${now.toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
+    const unlockedParts = sanitizeUnlockedParts();
     this.state.players[id] = {
       id,
       name: clean,
@@ -406,6 +571,11 @@ export class ProgressStore {
       starsByShard: {},
       mastery: {},
       sessions: [],
+      coins: 0,
+      ticketSeconds: 0,
+      dailyUsage: sanitizeDailyUsage(),
+      unlockedParts,
+      carConfig: sanitizeCarConfig(null, unlockedParts),
       createdAt: now,
       lastActiveAt: now
     };
@@ -771,6 +941,195 @@ export class ProgressStore {
       playedShards,
       recentSessions
     };
+  }
+
+  getRewardStatus(playerOrId = this.getCurrentPlayer()) {
+    const player =
+      typeof playerOrId === "string"
+        ? this.getPlayerById(playerOrId)
+        : isPlainObject(playerOrId)
+          ? playerOrId
+          : this.getCurrentPlayer();
+    const settings = this.getSettings();
+    const dailyQuotaSeconds = settings.dailyQuotaMinutes * 60;
+    if (!player) {
+      return {
+        rewardEnabled: settings.rewardEnabled,
+        coins: 0,
+        ticketSeconds: 0,
+        dailyQuotaSeconds,
+        dailyUsedSeconds: 0,
+        dailyRemainingSeconds: dailyQuotaSeconds,
+        playableSeconds: 0,
+        unlockedParts: sanitizeUnlockedParts(),
+        carConfig: sanitizeCarConfig(null, sanitizeUnlockedParts())
+      };
+    }
+    const usage = sanitizeDailyUsage(player.dailyUsage);
+    const ticketSeconds = clampInt(player.ticketSeconds, 0, 86400, 0);
+    const dailyRemainingSeconds = Math.max(0, dailyQuotaSeconds - usage.usedSeconds);
+    const playableSeconds = settings.rewardEnabled
+      ? Math.min(ticketSeconds, dailyRemainingSeconds)
+      : 0;
+    const unlockedParts = sanitizeUnlockedParts(player.unlockedParts);
+    return {
+      rewardEnabled: settings.rewardEnabled,
+      coins: clampInt(player.coins, 0, 9999999, 0),
+      ticketSeconds,
+      dailyQuotaSeconds,
+      dailyUsedSeconds: usage.usedSeconds,
+      dailyRemainingSeconds,
+      playableSeconds,
+      unlockedParts,
+      carConfig: sanitizeCarConfig(player.carConfig, unlockedParts)
+    };
+  }
+
+  awardSessionReward({
+    totalQuestions = 0,
+    correctCount = 0,
+    firstTryCorrectCount = 0,
+    completed = false
+  } = {}) {
+    this.reload();
+    const player = this.getCurrentPlayer();
+    const settings = this.getSettings();
+    if (!player) return null;
+
+    const safeTotal = Math.max(0, Math.round(Number(totalQuestions) || 0));
+    const safeCorrect = Math.max(0, Math.min(safeTotal, Math.round(Number(correctCount) || 0)));
+    const safeFirstTry = Math.max(
+      0,
+      Math.min(safeTotal, Math.round(Number(firstTryCorrectCount) || 0))
+    );
+    const accuracyPct = safeTotal > 0 ? Math.round((safeFirstTry / safeTotal) * 100) : 0;
+    const coinsEarned = Math.max(0, safeCorrect * 10 + safeFirstTry * 5 + (completed ? 20 : 0));
+
+    player.coins = clampInt((player.coins || 0) + coinsEarned, 0, 9999999, 0);
+
+    let qualified = false;
+    let reason = "ok";
+    if (!settings.rewardEnabled) {
+      reason = "disabled";
+    } else if (!completed) {
+      reason = "incomplete";
+    } else if (safeTotal < settings.minQuestionsForTicket) {
+      reason = "min_questions";
+    } else if (accuracyPct < settings.minAccuracyForTicket) {
+      reason = "min_accuracy";
+    } else {
+      qualified = true;
+    }
+
+    const ticketEarnedSec = qualified ? settings.ticketMinutesPerSession * 60 : 0;
+    if (ticketEarnedSec > 0) {
+      player.ticketSeconds = clampInt((player.ticketSeconds || 0) + ticketEarnedSec, 0, 86400, 0);
+    }
+
+    player.lastActiveAt = Date.now();
+    this._save();
+
+    return {
+      rewardEnabled: settings.rewardEnabled,
+      coinsEarned,
+      totalCoins: player.coins,
+      ticketEarnedSec,
+      totalTicketSeconds: player.ticketSeconds,
+      accuracyPct,
+      totalQuestions: safeTotal,
+      minQuestions: settings.minQuestionsForTicket,
+      minAccuracy: settings.minAccuracyForTicket,
+      qualified,
+      reason
+    };
+  }
+
+  consumeRewardSeconds(seconds = 1, playerId = this.state.currentPlayerId) {
+    this.reload();
+    const player = this.getPlayerById(playerId) || this.getCurrentPlayer();
+    if (!player) return this.getRewardStatus(null);
+    const sec = Math.max(0, Math.round(Number(seconds) || 0));
+    player.dailyUsage = sanitizeDailyUsage(player.dailyUsage);
+    if (sec > 0) {
+      player.ticketSeconds = Math.max(0, clampInt(player.ticketSeconds, 0, 86400, 0) - sec);
+      player.dailyUsage.usedSeconds = clampInt(
+        player.dailyUsage.usedSeconds + sec,
+        0,
+        86400,
+        0
+      );
+      player.lastActiveAt = Date.now();
+      this._save();
+    }
+    return this.getRewardStatus(player);
+  }
+
+  grantBonusRewardMinutes(minutes = 5, playerId = this.state.currentPlayerId) {
+    this.reload();
+    const player = this.getPlayerById(playerId) || this.getCurrentPlayer();
+    if (!player) return this.getRewardStatus(null);
+    const bonusSec = clampInt(minutes, 1, 120, 5) * 60;
+    const settings = this.getSettings();
+    const dailyQuotaSec = settings.dailyQuotaMinutes * 60;
+    player.dailyUsage = sanitizeDailyUsage(player.dailyUsage);
+    player.ticketSeconds = clampInt((player.ticketSeconds || 0) + bonusSec, 0, 86400, 0);
+    const remainingDaily = Math.max(0, dailyQuotaSec - player.dailyUsage.usedSeconds);
+    if (remainingDaily < bonusSec) {
+      const needed = bonusSec - remainingDaily;
+      player.dailyUsage.usedSeconds = Math.max(0, player.dailyUsage.usedSeconds - needed);
+    }
+    player.lastActiveAt = Date.now();
+    this._save();
+    return this.getRewardStatus(player);
+  }
+
+  unlockCarPart(category, itemId, cost = 0, playerId = this.state.currentPlayerId) {
+    this.reload();
+    const player = this.getPlayerById(playerId) || this.getCurrentPlayer();
+    if (!player || !Object.hasOwn(DEFAULT_CAR_UNLOCKS, category) || typeof itemId !== "string") {
+      return { ok: false, reason: "invalid" };
+    }
+    player.unlockedParts = sanitizeUnlockedParts(player.unlockedParts);
+    const list = player.unlockedParts[category];
+    if (list.includes(itemId)) {
+      return { ok: true, alreadyUnlocked: true, coins: player.coins, unlockedParts: player.unlockedParts };
+    }
+    const safeCost = Math.max(0, Math.round(Number(cost) || 0));
+    if ((player.coins || 0) < safeCost) {
+      return { ok: false, reason: "insufficient_coins", coins: player.coins || 0 };
+    }
+    player.coins -= safeCost;
+    list.push(itemId);
+    player.lastActiveAt = Date.now();
+    this._save();
+    return { ok: true, alreadyUnlocked: false, coins: player.coins, unlockedParts: player.unlockedParts };
+  }
+
+  saveCarConfig(patch = {}, playerId = this.state.currentPlayerId) {
+    this.reload();
+    const player = this.getPlayerById(playerId) || this.getCurrentPlayer();
+    if (!player) return null;
+    player.unlockedParts = sanitizeUnlockedParts(player.unlockedParts);
+    player.carConfig = sanitizeCarConfig(
+      { ...(player.carConfig || {}), ...(isPlainObject(patch) ? patch : {}) },
+      player.unlockedParts
+    );
+    player.lastActiveAt = Date.now();
+    this._save();
+    return player.carConfig;
+  }
+
+  addArcadeCoins(amount = 0, playerId = this.state.currentPlayerId) {
+    this.reload();
+    const player = this.getPlayerById(playerId) || this.getCurrentPlayer();
+    if (!player) return 0;
+    const safeAdd = Math.max(0, Math.round(Number(amount) || 0));
+    if (safeAdd > 0) {
+      player.coins = clampInt((player.coins || 0) + safeAdd, 0, 9999999, 0);
+      player.lastActiveAt = Date.now();
+      this._save();
+    }
+    return player.coins || 0;
   }
 
   getLeaderboard() {

@@ -234,7 +234,7 @@
     @media (max-width: 520px) {
       .stats-strip {
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         width: 100%;
       }
 
@@ -657,6 +657,82 @@
       color: #bdb3e8;
       font-weight: 700;
     }
+
+    .reward-hub-card {
+      background: linear-gradient(135deg, rgba(255, 122, 0, 0.22), rgba(56, 242, 255, 0.16));
+      border: 2px solid rgba(255, 216, 77, 0.45);
+      border-radius: 24px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+    }
+
+    .reward-hub-card[hidden] {
+      display: none;
+    }
+
+    .reward-hub-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1 1 260px;
+    }
+
+    .reward-hub-copy h3 {
+      margin: 0;
+      font-size: clamp(18px, 3vw, 22px);
+      color: var(--oa-gold);
+    }
+
+    .reward-hub-copy p {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #e2dbff;
+    }
+
+    .reward-hub-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .reward-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(16, 10, 44, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #fff7cf;
+    }
+
+    .reward-hub-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .reward-open-btn {
+      font-size: 16px;
+      padding: 10px 22px;
+    }
+
+    .reward-open-btn.is-locked {
+      background: rgba(255, 255, 255, 0.16);
+      color: #e2dbff;
+      box-shadow: none;
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+    }
   </style>
 </head>
 <body>
@@ -702,10 +778,6 @@
       </div>
       <div class="stats-strip">
         <div class="stat-pill">
-          <strong id="statQuestions">0</strong>
-          <span>Total Soal</span>
-        </div>
-        <div class="stat-pill">
           <strong id="statStars">0 ⭐</strong>
           <span>Bintangmu</span>
         </div>
@@ -718,6 +790,22 @@
 
     <section class="cards" id="subjectCards" aria-label="Daftar Game Olimpiade">
       <p>Memuat katalog bank soal...</p>
+    </section>
+
+    <section class="reward-hub-card" id="rewardHubCard" aria-label="Ruang Hadiah Anak">
+      <div class="reward-hub-copy">
+        <h3>🏎️ Ruang Hadiah: Garasi Mobil &amp; Studio Cerita</h3>
+        <p id="rewardHubDesc">Selesaikan sesi soal untuk mencairkan Tiket Waktu bermain &amp; berkreasi.</p>
+        <div class="reward-hub-meta">
+          <span class="reward-chip" id="rewardCoinsChip">🪙 0 Koin</span>
+          <span class="reward-chip" id="rewardTicketChip">🎟️ Tiket: 0 mnt</span>
+          <span class="reward-chip" id="rewardQuotaChip">⏳ Kuota hari ini: 15 mnt</span>
+        </div>
+      </div>
+      <div class="reward-hub-actions">
+        <button type="button" class="oa-gh" id="rewardParentUnlockBtn" hidden>🔓 Izin Orang Tua</button>
+        <a class="oa-btn reward-open-btn" id="rewardOpenBtn" href="./reward/">Buka Ruang Hadiah</a>
+      </div>
     </section>
 
     <footer class="foot-note" id="footMeta">
@@ -857,6 +945,7 @@
     import { mountSettingsDialog } from "./core/settings-dialog.js";
     import { mountConfirmDialog } from "./core/confirm-dialog.js";
     import { mountPlayerReportDialog } from "./core/player-report-dialog.js";
+    import { mountParentGate } from "./core/parent-gate.js";
     import { initPwaUpdater } from "./core/pwa-updater.js";
 
     const store = new ProgressStore();
@@ -929,18 +1018,58 @@
       });
     }
 
+    function formatDurationShort(sec) {
+      const s = Math.max(0, Math.round(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      if (m > 0 && r > 0) return `${m}m ${r}d`;
+      if (m > 0) return `${m} mnt`;
+      return `${r} dtk`;
+    }
+
     function renderHeaderAndStats() {
       const player = store.getCurrentPlayer();
       const summary = store.getPlayerSummary(player);
+      const settings = store.getSettings();
+      const reward = typeof store.getRewardStatus === "function" ? store.getRewardStatus(player) : null;
       $("profileBtn").textContent = `${player.avatar} ${player.name}`;
       audioMenu.sync();
       $("heroGreeting").textContent = `Halo, ${player.name}! Siap jadi juara?`;
       $("statStars").textContent = `${summary.totalStars} ⭐`;
       $("statScore").textContent = String(summary.bestScore);
       if (catalog) {
-        $("statQuestions").textContent = String(catalog.totalQuestions);
         $("footMeta").textContent =
           `Tersedia: ${catalog.totalQuestions} soal (${catalog.totalShards} paket) · Hash ${catalog.contentHash}`;
+      }
+
+      const card = $("rewardHubCard");
+      if (card) {
+        card.hidden = !reward || !reward.rewardEnabled;
+        if (reward && reward.rewardEnabled) {
+          $("rewardCoinsChip").textContent = `🪙 ${reward.coins} Koin`;
+          $("rewardTicketChip").textContent = `🎟️ Tiket: ${formatDurationShort(reward.ticketSeconds)}`;
+          $("rewardQuotaChip").textContent = `⏳ Sisa kuota hari ini: ${formatDurationShort(reward.dailyRemainingSeconds)}`;
+          const openBtn = $("rewardOpenBtn");
+          const unlockBtn = $("rewardParentUnlockBtn");
+          const canPlay = reward.playableSeconds > 0;
+          openBtn.classList.toggle("is-locked", !canPlay);
+          if (canPlay) {
+            openBtn.textContent = `Buka Ruang Hadiah (${formatDurationShort(reward.playableSeconds)})`;
+            $("rewardHubDesc").textContent =
+              "Rakit mobil 3D, balapan Drift 360°, atau gambar buku cerita balapanmu!";
+            unlockBtn.hidden = true;
+          } else if (reward.dailyRemainingSeconds <= 0) {
+            openBtn.textContent = "Kuota Hari Ini Habis";
+            $("rewardHubDesc").textContent =
+              "Batas screen time Ruang Hadiah hari ini sudah tercapai. Lanjut besok atau minta izin orang tua.";
+            unlockBtn.hidden = false;
+          } else {
+            openBtn.textContent = "Butuh Tiket Waktu";
+            $("rewardHubDesc").textContent =
+              `Selesaikan min. ${settings.minQuestionsForTicket} soal (akurasi first-try ≥ ${settings.minAccuracyForTicket}%) untuk dapat tiket ${settings.ticketMinutesPerSession} menit.`;
+            unlockBtn.hidden = false;
+          }
+        }
       }
     }
 
@@ -1591,6 +1720,27 @@
     });
 
     const confirmModal = mountConfirmDialog({ audio });
+    const parentGate = mountParentGate({ store, audio });
+
+    $("rewardOpenBtn").addEventListener("click", (e) => {
+      const reward = store.getRewardStatus();
+      if (reward.playableSeconds <= 0) {
+        e.preventDefault();
+        audio.playSfx("no");
+        $("rewardHubDesc").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+
+    $("rewardParentUnlockBtn").addEventListener("click", async () => {
+      audio.playSfx("click");
+      const ok = await parentGate.ensureVerified({
+        reason: "Masukkan PIN Orang Tua untuk memberi bonus waktu bermain 5 menit di Ruang Hadiah."
+      });
+      if (!ok) return;
+      store.grantBonusRewardMinutes(5);
+      renderHeaderAndStats();
+      audio.playSfx("win");
+    });
 
     const playerReportModal = mountPlayerReportDialog({
       store,
@@ -1612,6 +1762,7 @@
       pwaUpdater,
       onSave: () => {
         audioMenu.sync();
+        renderHeaderAndStats();
       },
       onInstall: () => {
         $("nativeInstallWrap").style.display = deferredInstallPrompt ? "block" : "none";

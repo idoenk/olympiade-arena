@@ -11,8 +11,9 @@ import {
   syncShardUrl,
   syncCategoryHash
 } from "../../core/data-loader.js";
-import { QuizSession, TimerPool, escapeHtml, computeSessionTimeLimitMs, renderStageCrumb, renderDifficultyBadge } from "../../core/quiz-engine.js";
+import { QuizSession, escapeHtml, computeSessionTimeLimitMs, renderStageCrumb, renderDifficultyBadge } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
+import { mountScratchpad } from "../../core/scratchpad.js";
 import { mountResultDialog } from "../../core/result-dialog.js";
 import { mountConfirmDialog } from "../../core/confirm-dialog.js";
 import { mountPlayerReportDialog } from "../../core/player-report-dialog.js";
@@ -32,8 +33,11 @@ let scienceShards = [];
 let currentShardMeta = null;
 let session = null;
 let navToken = 0;
-const fxTimers = new TimerPool();
-let bubbleTimerId = null;
+const scratchpad = mountScratchpad({
+  cardEl: $("qcard"),
+  toggleBtn: $("scratchBtn"),
+  audio
+});
 
 const mapFilters = createMapFilterController({
   tabContainer: $("categoryTabs"),
@@ -57,15 +61,6 @@ function syncMapCategoryFromHash({ normalizeUrl = true } = {}) {
   }
 }
 
-function clearStageFx() {
-  fxTimers.clear();
-  bubbleTimerId = null;
-  $("foeSay")?.classList.remove("on");
-  $("heroSprite")?.classList.remove("hop");
-  $("foeSprite")?.classList.remove("hit");
-  $("orbFx")?.classList.remove("fire");
-}
-
 function showMapError(message) {
   const grid = $("shardGrid");
   if (!grid) return;
@@ -85,12 +80,6 @@ function showMapError(message) {
 function clearMapError() {
   const notice = $("shardGrid")?.parentElement?.querySelector(".oa-map-error");
   if (notice) notice.hidden = true;
-}
-
-function applyStageVisibility() {
-  const showStage = store.getSettings().showStage !== false;
-  $("stage")?.classList.toggle("stage-compact", !showStage);
-  return showStage;
 }
 
 function showScreen(id) {
@@ -183,47 +172,11 @@ function renderDots(index, total, results, examState = null) {
 
 function renderHearts(hearts, maxHearts, practiceMode) {
   const unlimited = practiceMode || maxHearts <= 0;
-  const pct = unlimited ? 100 : Math.max(0, Math.round((hearts / maxHearts) * 100));
-  const bar = $("playerHpFill");
-  if (bar) bar.style.width = `${pct}%`;
   if (unlimited) {
     $("heartsHud").textContent = "💖..♾️..💖";
     return;
   }
   $("heartsHud").textContent = "❤️".repeat(hearts) + "🖤".repeat(Math.max(0, maxHearts - hearts));
-}
-
-function sayBubble(text) {
-  if (store.getSettings().showStage === false) return;
-  const el = $("foeSay");
-  if (!el) return;
-  if (bubbleTimerId) {
-    clearTimeout(bubbleTimerId);
-    fxTimers.timeouts.delete(bubbleTimerId);
-    bubbleTimerId = null;
-  }
-  el.textContent = text;
-  el.classList.add("on");
-  bubbleTimerId = fxTimers.set(() => {
-    bubbleTimerId = null;
-    el.classList.remove("on");
-  }, 1300);
-}
-
-function triggerLabFx() {
-  if (store.getSettings().showStage !== false) {
-    const hero = $("heroSprite");
-    const foe = $("foeSprite");
-    const orb = $("orbFx");
-    hero.classList.remove("hop");
-    foe.classList.remove("hit");
-    orb.classList.remove("fire");
-    void orb.offsetWidth;
-    hero.classList.add("hop");
-    orb.classList.add("fire");
-    fxTimers.set(() => foe.classList.add("hit"), 250);
-  }
-  audio.playSfx("chirp");
 }
 
 function renderTimerHud(formatted = "", urgent = false, visible = false, paused = false) {
@@ -240,7 +193,6 @@ function renderTimerHud(formatted = "", urgent = false, visible = false, paused 
 
 function returnToMap({ historyMode = "push", category = "olympiad", hash = "" } = {}) {
   navToken += 1;
-  clearStageFx();
   resultModal.close();
   session?.destroy();
   session = null;
@@ -262,7 +214,6 @@ function returnToMap({ historyMode = "push", category = "olympiad", hash = "" } 
 
 async function startShard(shardMeta, { historyMode = "push" } = {}) {
   audio.unlock();
-  clearStageFx();
   clearMapError();
   const token = ++navToken;
   resultModal.close();
@@ -317,7 +268,6 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
   const practiceMode = maxHearts === 0;
   const showHint = settings.showHint !== false;
   const autoSpeak = settings.autoSpeak !== false;
-  applyStageVisibility();
   if ($("heartsHud")) $("heartsHud").hidden = examMode;
 
   const timeLimitMs = computeSessionTimeLimitMs(settings, queue.length);
@@ -337,9 +287,6 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
       })
   });
   renderDifficultyBadge($("diffBadge"), queue[0]?.difficulty);
-  $("playerHud").textContent = player.avatar;
-  $("heroName").textContent = `${player.avatar} ${player.name}`;
-  $("hpFill").style.width = "100%";
   showScreen("gameScreen");
   updateToolbarLabels();
 
@@ -357,6 +304,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
     maxHearts,
     audio,
     store,
+    scratchpad,
     dom: {
       qText: $("qtxt"),
       qMedia: $("qmedia"),
@@ -427,23 +375,14 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
       onTimerTick({ formatted, urgent, paused }) {
         renderTimerHud(formatted, urgent, true, paused);
       },
-      onCorrect({ index, total, score, correctCount, retried }) {
-        triggerLabFx();
-        const hpPct = Math.max(0, Math.round(((total - correctCount) / total) * 100));
-        $("hpFill").style.width = `${hpPct}%`;
+      onCorrect({ index, total, score, retried }) {
         $("scoreHud").textContent = `Skor ${score}`;
         renderDots(index, total, session.results);
-        sayBubble("Wah! Ilmu sainsmu super tepat!");
         $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true, retried });
       },
       onWrong({ index, total, hearts, retryable, outOfHearts }) {
         renderHearts(hearts, maxHearts, practiceMode);
         renderDots(index, total, session.results);
-        sayBubble(
-          retryable
-            ? "Ayo amati gambar dan petunjuknya lagi!"
-            : "Yuk baca penjelasannya biar makin paham!"
-        );
         const feedback = speech.forAnswerFeedback({ correct: false, retryable, outOfHearts });
         if (retryable) currentQuestionSpeech = feedback;
         $("explorerSpeech").textContent = feedback;
@@ -479,7 +418,6 @@ const settingsModal = mountSettingsDialog({
   lang: "id-ID",
   pwaUpdater,
   onSave: () => {
-    applyStageVisibility();
     updateToolbarLabels();
   }
 });
@@ -499,6 +437,7 @@ const resultModal = mountResultDialog({
     retry: "Ayo Eksperimen Lagi!"
   },
   mapLabel: "Pilih Lab",
+  store,
   formatSummary: ({ timedOut, correctCount, total, score }) =>
     timedOut
       ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${score}.`
@@ -528,7 +467,6 @@ $("backMapBtn").onclick = () => {
 
 window.addEventListener("pageshow", () => {
   store.reload();
-  applyStageVisibility();
   if (!currentShardMeta) {
     updateToolbarLabels();
   }
