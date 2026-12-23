@@ -259,6 +259,26 @@ def main() -> None:
             page.mouse.up()
             page.click("button:has-text('Mobilku')")
             page.click("button:has-text('Balon Kata')")
+            sticker = page.locator(".rw-sticker-item.selected")
+            sbox_before = sticker.bounding_box()
+            assert sbox_before is not None, "Selected sticker should have a bounding box"
+            sx = sbox_before["x"] + sbox_before["width"] / 2
+            sy = sbox_before["y"] + sbox_before["height"] / 2
+            page.mouse.move(sx, sy)
+            page.mouse.down()
+            page.mouse.move(sx + 90, sy - 50, steps=5)
+            page.mouse.up()
+            sbox_after = sticker.bounding_box()
+            assert sbox_after is not None, "Dragged sticker should remain visible"
+            assert sbox_after["x"] - sbox_before["x"] > 40, (
+                f"Sticker should move right on drag: before={sbox_before}, after={sbox_after}"
+            )
+            assert sbox_before["y"] - sbox_after["y"] > 20, (
+                f"Sticker should move up on drag: before={sbox_before}, after={sbox_after}"
+            )
+            assert page.locator("#rwStickerEdit").is_visible(), (
+                "Sticker edit bar should remain visible after drag"
+            )
             page.locator(".rw-starter-chip").first.click()
             page.click("#rwAddPageBtn")
             page.wait_for_timeout(200)

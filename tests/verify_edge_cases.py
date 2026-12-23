@@ -108,7 +108,7 @@ def main() -> None:
             page.fill("#pgNewPinInput", "1234")
             page.fill("#pgConfirmPinInput", "1234")
             page.click("#pgSetupForm button[type='submit']")
-            page.wait_for_selector("#parentGateDialog:not([open])", state="hidden")
+            page.wait_for_selector("#parentGateDialog", state="hidden")
 
             page.click("#manageParentPinBtn")
             page.wait_for_selector("#parentGateDialog[open]")
@@ -129,7 +129,7 @@ def main() -> None:
             page.fill("#pgNewPinInput", "5678")
             page.fill("#pgConfirmPinInput", "5678")
             page.click("#pgSetupForm button[type='submit']")
-            page.wait_for_selector("#parentGateDialog:not([open])", state="hidden")
+            page.wait_for_selector("#parentGateDialog", state="hidden")
             page.click(".settings-close-btn")
             log("1. PIN recovery OK")
 

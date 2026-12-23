@@ -280,12 +280,38 @@ export function mountStoryStudio({ container, store, storyStore, audio } = {}) {
     });
   }
 
+  function syncStickerSelection() {
+    const page = currentPage();
+    const selectedObj = page?.stickers.find((s) => s.id === selectedStickerId) || null;
+    stickerLayer.querySelectorAll(".rw-sticker-item").forEach((node) => {
+      node.classList.toggle("selected", node.dataset.sid === selectedStickerId);
+    });
+
+    if (selectedObj) {
+      stickerEditBar.hidden = false;
+      stickerSelLabel.textContent =
+        selectedObj.kind === "car"
+          ? "Mobil 3D"
+          : selectedObj.kind === "bubble"
+            ? "Balon Kata"
+            : `Stiker ${selectedObj.label}`;
+      bubbleTextInput.hidden = selectedObj.kind !== "bubble";
+      if (selectedObj.kind === "bubble") {
+        bubbleTextInput.value = selectedObj.text || "";
+      }
+    } else {
+      stickerEditBar.hidden = true;
+    }
+  }
+
   function renderStickers() {
     const page = currentPage();
     stickerLayer.replaceChildren();
-    if (!page) return;
+    if (!page) {
+      syncStickerSelection();
+      return;
+    }
 
-    let selectedObj = null;
     for (const st of page.stickers) {
       const el = document.createElement("div");
       el.className = `rw-sticker-item${st.id === selectedStickerId ? " selected" : ""}`;
@@ -308,14 +334,13 @@ export function mountStoryStudio({ container, store, storyStore, audio } = {}) {
         el.textContent = st.label || "⭐";
       }
 
-      if (st.id === selectedStickerId) selectedObj = st;
-
       let dragStart = null;
       el.addEventListener("pointerdown", (e) => {
+        if (e.button !== 0 && e.pointerType === "mouse") return;
         e.stopPropagation();
         e.preventDefault();
         selectedStickerId = st.id;
-        renderStickers();
+        syncStickerSelection();
         const rect = stickerLayer.getBoundingClientRect();
         dragStart = {
           pointerId: e.pointerId,
@@ -324,8 +349,10 @@ export function mountStoryStudio({ container, store, storyStore, audio } = {}) {
           origX: st.x,
           origY: st.y,
           w: rect.width || 1,
-          h: rect.height || 1
+          h: rect.height || 1,
+          moved: false
         };
+        el.classList.add("dragging");
         try {
           el.setPointerCapture(e.pointerId);
         } catch {
@@ -334,8 +361,11 @@ export function mountStoryStudio({ container, store, storyStore, audio } = {}) {
       });
       el.addEventListener("pointermove", (e) => {
         if (!dragStart || e.pointerId !== dragStart.pointerId) return;
-        const dxPct = ((e.clientX - dragStart.startX) / dragStart.w) * 100;
-        const dyPct = ((e.clientY - dragStart.startY) / dragStart.h) * 100;
+        const dx = e.clientX - dragStart.startX;
+        const dy = e.clientY - dragStart.startY;
+        if (dx !== 0 || dy !== 0) dragStart.moved = true;
+        const dxPct = (dx / dragStart.w) * 100;
+        const dyPct = (dy / dragStart.h) * 100;
         st.x = Math.min(94, Math.max(6, dragStart.origX + dxPct));
         st.y = Math.min(92, Math.max(8, dragStart.origY + dyPct));
         el.style.left = `${st.x}%`;
@@ -343,30 +373,26 @@ export function mountStoryStudio({ container, store, storyStore, audio } = {}) {
       });
       const endStickerDrag = (e) => {
         if (!dragStart || e.pointerId !== dragStart.pointerId) return;
+        const didMove = dragStart.moved;
         dragStart = null;
-        markDirty();
+        el.classList.remove("dragging");
+        try {
+          if (el.hasPointerCapture?.(e.pointerId)) {
+            el.releasePointerCapture(e.pointerId);
+          }
+        } catch {
+          // Ignore
+        }
+        if (didMove) markDirty();
       };
       el.addEventListener("pointerup", endStickerDrag);
       el.addEventListener("pointercancel", endStickerDrag);
+      el.addEventListener("lostpointercapture", endStickerDrag);
 
       stickerLayer.appendChild(el);
     }
 
-    if (selectedObj) {
-      stickerEditBar.hidden = false;
-      stickerSelLabel.textContent =
-        selectedObj.kind === "car"
-          ? "Mobil 3D"
-          : selectedObj.kind === "bubble"
-            ? "Balon Kata"
-            : `Stiker ${selectedObj.label}`;
-      bubbleTextInput.hidden = selectedObj.kind !== "bubble";
-      if (selectedObj.kind === "bubble") {
-        bubbleTextInput.value = selectedObj.text || "";
-      }
-    } else {
-      stickerEditBar.hidden = true;
-    }
+    syncStickerSelection();
   }
 
   function loadPageIntoEditor(idx) {
@@ -552,7 +578,7 @@ export function mountStoryStudio({ container, store, storyStore, audio } = {}) {
     if (e.button !== 0 && e.pointerType === "mouse") return;
     e.preventDefault();
     selectedStickerId = null;
-    renderStickers();
+    syncStickerSelection();
     pushUndo();
     drawing = true;
     drawPointerId = e.pointerId;
