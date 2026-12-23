@@ -15,6 +15,17 @@ python3 scripts/03_validate_bank.py --strict --check-index
 python3 scripts/stamp_sw.py --dry-run
 ```
 
+## Browser E2E & Regression Verification
+
+- **UI, quiz engine, settings, Reward Hub, or Service Worker changes (`public/index.html`, `public/core/`, `public/games/`, `public/reward/`, `public/sw.js`):** Read [`docs/e2e-verification-tests.md`](./docs/e2e-verification-tests.md) for each script's use case, CLI parameters, usage examples, and when to run them.
+- Run the Playwright suites sequentially (never concurrently, to avoid headless WebGL/CPU contention):
+
+```bash
+python3 tests/verify_e2e.py
+python3 tests/verify_edge_cases.py
+python3 tests/verify_reward_enhancements.py
+```
+
 ## Local-Only Directories
 
 `raw-pdfs/`, `bank-soal/`, `staging/`, `.venv/`, and `.agents/` are gitignored local directories—never commit them or move project files outside the repository.
