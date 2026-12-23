@@ -9,6 +9,7 @@ const SHELL_VERSION = "dev";
 const DATA_VERSION = "dev";
 const MEDIA_VERSION = "v1";
 const AUDIO_VERSION = "v1";
+const IS_DEV_SHELL = SHELL_VERSION === "dev";
 
 const SHELL_CACHE = `oa-shell-${SHELL_VERSION}`;
 const DATA_CACHE = `oa-data-${DATA_VERSION}`;
@@ -36,12 +37,21 @@ const SHELL_ASSETS = [
   "./core/data-loader.js",
   "./core/explorer-speech.js",
   "./core/map-filters.js",
+  "./core/parent-gate.js",
   "./core/player-report-dialog.js",
   "./core/progress-store.js",
   "./core/pwa-updater.js",
   "./core/quiz-engine.js",
   "./core/result-dialog.js",
+  "./core/scratchpad.js",
   "./core/settings-dialog.js",
+  "./core/story-store.js",
+  "./vendor/three.min.js",
+  "./reward/",
+  "./reward/index.html",
+  "./reward/reward.js",
+  "./reward/garage-race.js",
+  "./reward/story-studio.js",
   "./games/math-rocket/",
   "./games/math-rocket/index.html",
   "./games/math-rocket/game.js",
@@ -132,19 +142,23 @@ async function serveCachedAudio(request) {
   return fullResponse;
 }
 
-async function precacheMissing(cacheName, assets) {
+async function precacheMissing(cacheName, assets, { forceRefresh = false } = {}) {
   const cache = await caches.open(cacheName);
-  const missing = [];
-  for (const asset of assets) {
-    const existing = await cache.match(asset);
-    if (!existing) {
-      missing.push(asset);
+  const targets = [];
+  if (forceRefresh) {
+    targets.push(...assets);
+  } else {
+    for (const asset of assets) {
+      const existing = await cache.match(asset);
+      if (!existing) {
+        targets.push(asset);
+      }
     }
   }
-  if (!missing.length) return;
+  if (!targets.length) return;
 
   await Promise.all(
-    missing.map(async (asset) => {
+    targets.map(async (asset) => {
       const response = await fetch(new Request(asset, { cache: "reload" }));
       if (!response.ok) {
         throw new Error(`Precache failed for ${asset} (${response.status})`);
@@ -162,12 +176,13 @@ self.addEventListener("install", (event) => {
         key.startsWith(LEGACY_CACHE_PREFIX)
       );
       await Promise.all([
-        precacheMissing(SHELL_CACHE, SHELL_ASSETS),
+        precacheMissing(SHELL_CACHE, SHELL_ASSETS, { forceRefresh: IS_DEV_SHELL }),
         precacheMissing(DATA_CACHE, DATA_PRECACHE_ASSETS)
       ]);
       // Temporary legacy migration escape: auto-activate only when migrating
       // from pre-updater caches so modern oa-shell-* clients keep waiting toast.
-      if (hasLegacyCache) {
+      // In local dev ("dev"), activate updates immediately to avoid stale module skew.
+      if (hasLegacyCache || (IS_DEV_SHELL && self.registration.active)) {
         await self.skipWaiting();
       }
     })()
@@ -279,6 +294,30 @@ self.addEventListener("fetch", (event) => {
           event.waitUntil(cache.put(request, response.clone()));
         }
         return response;
+      })
+    );
+    return;
+  }
+
+  // In local dev ("dev"), use network-first with cache fallback so edited modules never skew.
+  if (IS_DEV_SHELL) {
+    event.respondWith(
+      caches.open(SHELL_CACHE).then(async (cache) => {
+        try {
+          const response = await fetch(request, { cache: "no-cache" });
+          if (response && response.ok && response.status === 200) {
+            event.waitUntil(cache.put(request, response.clone()));
+          }
+          return response;
+        } catch (err) {
+          const cached = await cache.match(request, { ignoreSearch: true });
+          if (cached) return cached;
+          if (request.mode === "navigate") {
+            const fallback = await cache.match("./index.html");
+            if (fallback) return fallback;
+          }
+          throw err;
+        }
       })
     );
     return;

@@ -6,6 +6,7 @@
 
 import { DEFAULT_QUIZ_SETTINGS } from "./progress-store.js";
 import { SPEED_PRESETS } from "./audio-engine.js";
+import { mountParentGate } from "./parent-gate.js";
 
 function formatDurationEstimate(questionCount, secPerQ) {
   const qCount = Number.parseInt(questionCount, 10);
@@ -254,15 +255,53 @@ function buildDialogMarkup({ includeInstall = false, includeUpdate = false } = {
         </div>
       </div>
 
-      <div class="setting-item">
-        <div class="setting-row">
-          <div class="setting-copy">
-            <label class="setting-title" for="setShowStage">🎬 Animasi Stage</label>
+      <div class="setting-item setting-item-with-group" id="rewardSettingItem">
+        <div class="setting-item-group">
+          <div class="setting-row">
+            <div class="setting-copy">
+              <label class="setting-title" for="setRewardEnabled">🏎️ Ruang Hadiah &amp; Screen Time</label>
+            </div>
+            <input id="setRewardEnabled" name="rewardEnabled" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="rewardEnabledHelp">
           </div>
-          <input id="setShowStage" name="showStage" type="checkbox" switch role="switch" class="oa-switch" aria-describedby="showStageHelp">
+          <div class="setting-help" id="rewardEnabledHelp">
+            Garasi Mobil &amp; Studio Cerita setelah selesai sesi soal (dilindungi PIN Orang Tua).
+          </div>
         </div>
-        <div class="setting-help" id="showStageHelp">
-          Khusus Matematika &amp; Sains.
+
+        <div class="timer-sub" id="rewardSettingsWrap">
+          <div class="setting-row">
+            <label class="setting-title setting-title-sub" for="setTicketMinutes">Tiket waktu per sesi</label>
+            <div class="setting-num-wrap">
+              <input id="setTicketMinutes" name="ticketMinutesPerSession" class="setting-num" type="number" min="1" max="30" step="1" inputmode="numeric" required>
+              <span class="setting-unit">menit</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <label class="setting-title setting-title-sub" for="setDailyQuotaMinutes">Kuota harian per anak</label>
+            <div class="setting-num-wrap">
+              <input id="setDailyQuotaMinutes" name="dailyQuotaMinutes" class="setting-num" type="number" min="1" max="120" step="1" inputmode="numeric" required>
+              <span class="setting-unit">menit</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <label class="setting-title setting-title-sub" for="setMinQuestionsTicket">Minimal soal untuk tiket</label>
+            <div class="setting-num-wrap">
+              <input id="setMinQuestionsTicket" name="minQuestionsForTicket" class="setting-num" type="number" min="1" max="50" step="1" inputmode="numeric" required>
+              <span class="setting-unit">soal</span>
+            </div>
+          </div>
+          <div class="setting-row">
+            <label class="setting-title setting-title-sub" for="setMinAccuracyTicket">Minimal akurasi first-try</label>
+            <div class="setting-num-wrap">
+              <input id="setMinAccuracyTicket" name="minAccuracyForTicket" class="setting-num" type="number" min="0" max="100" step="5" inputmode="numeric" required>
+              <span class="setting-unit">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="setting-row oa-pin-manage-row">
+          <span class="setting-help" id="parentPinStatus">PIN Orang Tua: Belum diatur</span>
+          <button type="button" class="oa-gh oa-pin-manage-btn" id="manageParentPinBtn">🔑 Atur PIN</button>
         </div>
       </div>
       ${installFooter}
@@ -326,7 +365,14 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const autoSpeakEl = byId("setAutoSpeak");
   const questionsEl = byId("setQuestionsPerSession");
   const questionsAllHelp = byId("questionsAllHelp");
-  const showStageEl = byId("setShowStage");
+  const rewardEnabledEl = byId("setRewardEnabled");
+  const rewardSettingsWrap = byId("rewardSettingsWrap");
+  const ticketMinutesEl = byId("setTicketMinutes");
+  const dailyQuotaEl = byId("setDailyQuotaMinutes");
+  const minQuestionsTicketEl = byId("setMinQuestionsTicket");
+  const minAccuracyTicketEl = byId("setMinAccuracyTicket");
+  const parentPinStatusEl = byId("parentPinStatus");
+  const manageParentPinBtn = byId("manageParentPinBtn");
   const timerPerQEl = byId("setTimerPerQuestionSec");
   const timerMinEl = byId("setTimerSessionMin");
   const timerUnlimited = byId("timerUnlimited");
@@ -338,6 +384,8 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
   const checkUpdateBtn = byId("checkUpdateBtn");
   const updateStatusMsg = byId("updateStatusMsg");
   const speedTestBtns = Array.from(form.querySelectorAll("[data-speed-test]"));
+  const parentGate = mountParentGate({ store, audio });
+  let initialRewardSnapshot = null;
 
   wireDialogDismiss(dialog);
 
@@ -462,6 +510,20 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     }
   };
 
+  const syncRewardUi = () => {
+    const enabled = rewardEnabledEl.checked;
+    rewardSettingsWrap.hidden = !enabled;
+    ticketMinutesEl.required = enabled;
+    dailyQuotaEl.required = enabled;
+    minQuestionsTicketEl.required = enabled;
+    minAccuracyTicketEl.required = enabled;
+    const hasPin = store.hasParentPin();
+    parentPinStatusEl.textContent = hasPin
+      ? "PIN Orang Tua: Aktif (4 digit)"
+      : "PIN Orang Tua: Belum diatur";
+    manageParentPinBtn.textContent = hasPin ? "🔑 Ubah PIN" : "🔑 Buat PIN";
+  };
+
   const populateForm = (settings) => {
     const gameMode = settings.gameMode === "exam" ? "exam" : "instant";
     const gameModeRadio = form.querySelector(`input[name="gameMode"][value="${gameMode}"]`);
@@ -491,7 +553,19 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
         ? DEFAULT_QUIZ_SETTINGS.questionsPerSession
         : Math.min(100, Math.max(1, rawQuestions))
     );
-    showStageEl.checked = Boolean(settings.showStage);
+    rewardEnabledEl.checked = settings.rewardEnabled !== false;
+    ticketMinutesEl.value = String(
+      settings.ticketMinutesPerSession ?? DEFAULT_QUIZ_SETTINGS.ticketMinutesPerSession
+    );
+    dailyQuotaEl.value = String(
+      settings.dailyQuotaMinutes ?? DEFAULT_QUIZ_SETTINGS.dailyQuotaMinutes
+    );
+    minQuestionsTicketEl.value = String(
+      settings.minQuestionsForTicket ?? DEFAULT_QUIZ_SETTINGS.minQuestionsForTicket
+    );
+    minAccuracyTicketEl.value = String(
+      settings.minAccuracyForTicket ?? DEFAULT_QUIZ_SETTINGS.minAccuracyForTicket
+    );
     timerPerQEl.value = String(settings.timerPerQuestionSec);
     timerMinEl.value = String(settings.timerSessionMin);
     const radio = form.querySelector(`input[name="timerMode"][value="${settings.timerMode}"]`);
@@ -507,6 +581,7 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     syncQuestionsUi();
     syncTimerUi();
     syncAudioUi();
+    syncRewardUi();
   };
 
   const selectLimitedHeartsMode = () => {
@@ -591,8 +666,41 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     audio?.playSfx("click");
   });
 
-  form.addEventListener("submit", (e) => {
+  rewardEnabledEl.addEventListener("change", syncRewardUi);
+  manageParentPinBtn.addEventListener("click", async () => {
+    audio?.playSfx?.("click");
+    await parentGate.openSetupOrChange({
+      reason: "Atur PIN Orang Tua (4 angka) untuk melindungi pengaturan kuota & hadiah."
+    });
+    syncRewardUi();
+  });
+
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
+    const nextReward = {
+      rewardEnabled: rewardEnabledEl.checked,
+      ticketMinutesPerSession: Number.parseInt(ticketMinutesEl.value, 10) || DEFAULT_QUIZ_SETTINGS.ticketMinutesPerSession,
+      dailyQuotaMinutes: Number.parseInt(dailyQuotaEl.value, 10) || DEFAULT_QUIZ_SETTINGS.dailyQuotaMinutes,
+      minQuestionsForTicket: Number.parseInt(minQuestionsTicketEl.value, 10) || DEFAULT_QUIZ_SETTINGS.minQuestionsForTicket,
+      minAccuracyForTicket: Number.isFinite(Number.parseInt(minAccuracyTicketEl.value, 10))
+        ? Number.parseInt(minAccuracyTicketEl.value, 10)
+        : DEFAULT_QUIZ_SETTINGS.minAccuracyForTicket
+    };
+    const rewardChanged =
+      !initialRewardSnapshot ||
+      nextReward.rewardEnabled !== initialRewardSnapshot.rewardEnabled ||
+      nextReward.ticketMinutesPerSession !== initialRewardSnapshot.ticketMinutesPerSession ||
+      nextReward.dailyQuotaMinutes !== initialRewardSnapshot.dailyQuotaMinutes ||
+      nextReward.minQuestionsForTicket !== initialRewardSnapshot.minQuestionsForTicket ||
+      nextReward.minAccuracyForTicket !== initialRewardSnapshot.minAccuracyForTicket;
+
+    if (rewardChanged) {
+      const verified = await parentGate.ensureVerified({
+        reason: "Masukkan PIN Orang Tua untuk menyimpan pengaturan Ruang Hadiah & Screen Time."
+      });
+      if (!verified) return;
+    }
+
     const nextMute = !soundEnabledEl.checked;
     const nextMaxHearts =
       getSelectedHeartsMode() === "unlimited" ? 0 : Number.parseInt(maxHeartsEl.value, 10);
@@ -606,7 +714,11 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
       showHint: showHintEl.checked,
       autoSpeak: autoSpeakEl.checked,
       questionsPerSession: nextQuestionsPerSession,
-      showStage: showStageEl.checked,
+      rewardEnabled: nextReward.rewardEnabled,
+      ticketMinutesPerSession: nextReward.ticketMinutesPerSession,
+      dailyQuotaMinutes: nextReward.dailyQuotaMinutes,
+      minQuestionsForTicket: nextReward.minQuestionsForTicket,
+      minAccuracyForTicket: nextReward.minAccuracyForTicket,
       timerMode: getSelectedTimerMode(),
       timerPerQuestionSec: timerPerQEl.value,
       timerSessionMin: timerMinEl.value
@@ -690,7 +802,15 @@ export function mountSettingsDialog({ store, audio, lang = "id-ID", onSave, onIn
     open() {
       shouldScrollToUpdateStatus = false;
       store.reload();
-      populateForm(store.getSettings());
+      const current = store.getSettings();
+      initialRewardSnapshot = {
+        rewardEnabled: current.rewardEnabled !== false,
+        ticketMinutesPerSession: current.ticketMinutesPerSession,
+        dailyQuotaMinutes: current.dailyQuotaMinutes,
+        minQuestionsForTicket: current.minQuestionsForTicket,
+        minAccuracyForTicket: current.minAccuracyForTicket
+      };
+      populateForm(current);
       if (hasUpdater) syncUpdateUi(pwaUpdater.getState());
       dialog.showModal();
       dialog.scrollTop = 0;

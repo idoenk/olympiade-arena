@@ -13,6 +13,7 @@ import {
 } from "../../core/data-loader.js";
 import { QuizSession, escapeHtml, computeSessionTimeLimitMs, renderStageCrumb, renderDifficultyBadge } from "../../core/quiz-engine.js";
 import { ExplorerSpeech } from "../../core/explorer-speech.js";
+import { mountScratchpad } from "../../core/scratchpad.js";
 import { mountResultDialog } from "../../core/result-dialog.js";
 import { mountConfirmDialog } from "../../core/confirm-dialog.js";
 import { mountPlayerReportDialog } from "../../core/player-report-dialog.js";
@@ -32,6 +33,11 @@ let englishShards = [];
 let currentShardMeta = null;
 let session = null;
 let navToken = 0;
+const scratchpad = mountScratchpad({
+  cardEl: $("qcard"),
+  toggleBtn: $("scratchBtn"),
+  audio
+});
 
 const mapFilters = createMapFilterController({
   tabContainer: $("categoryTabs"),
@@ -297,6 +303,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
     maxHearts,
     audio,
     store,
+    scratchpad,
     dom: {
       qText: $("qtxt"),
       qMedia: $("qmedia"),
@@ -429,6 +436,7 @@ const resultModal = mountResultDialog({
     retry: "Ayo Jelajah Lagi!"
   },
   mapLabel: "Pilih Pulau",
+  store,
   formatSummary: ({ timedOut, correctCount, total, score }) =>
     timedOut
       ? `Waktu habis! Benar ${correctCount} dari ${total} soal dengan skor ${score}.`

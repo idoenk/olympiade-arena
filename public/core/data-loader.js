@@ -7,7 +7,9 @@ const memoryCache = new Map();
 
 export function detectBasePath() {
   const path = window.location.pathname;
-  return path.includes("/games/") ? "../../" : "./";
+  if (path.includes("/games/")) return "../../";
+  if (path.includes("/reward/") || path.endsWith("/reward")) return "../";
+  return "./";
 }
 
 function normalizeAssetUrl(src, basePath) {

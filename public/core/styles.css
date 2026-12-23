@@ -514,6 +514,7 @@ dialog.oa-dialog.oa-dialog-shell[open],
   align-items: center;
   gap: 6px;
   flex-shrink: 0;
+  min-width: 120px;
 }
 
 .setting-num,
@@ -1027,25 +1028,6 @@ dialog.oa-dialog.oa-dialog-shell[open],
   display: none;
 }
 
-/* Compact stage mode when battle stage animations are hidden in Settings */
-#stage.stage-compact {
-  height: auto;
-  min-height: 0;
-  padding: 24px 0 8px;
-}
-
-#stage.stage-compact > :not(.stctrl) {
-  display: none !important;
-}
-
-#stage.stage-compact .stctrl {
-  position: static;
-  left: auto;
-  bottom: auto;
-  transform: none;
-  margin: 0 auto;
-}
-
 /* Shared session countdown timer & score right-aligned wrapper inside .hud */
 .hud-right {
   display: inline-flex;
@@ -1386,6 +1368,304 @@ dialog.oa-dialog.oa-dialog-shell[open],
 
 .oa-tbtn.hint.on {
   background: #1f945c;
+}
+
+.oa-tbtn.scratch {
+  background: linear-gradient(180deg, #fbbf24 0%, #d97706 100%);
+  color: var(--oa-ink);
+}
+
+.oa-tbtn.scratch.on {
+  background: #1f945c;
+  color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(31, 148, 92, 0.28);
+}
+
+/* Dual-mode Scratchpad (Overlay + Whiteboard) */
+.oa-qcard.oa-has-scratchpad {
+  position: relative;
+}
+
+.oa-scratch-overlay-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 8;
+  border-radius: inherit;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+.oa-scratch-overlay-canvas.is-passthrough {
+  pointer-events: none;
+  touch-action: auto;
+}
+
+.oa-scratch-overlay-canvas[hidden],
+.oa-scratch-board-wrap[hidden],
+.oa-scratch-bar[hidden] {
+  display: none;
+}
+
+.oa-scratch-bar {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 7px 10px;
+  border-radius: 14px;
+  background: #f3eeff;
+  border: 2px solid #c5b6f2;
+}
+
+.oa-scratch-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.oa-scratch-pill {
+  min-height: 34px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--oa-ink);
+  border: 1.5px solid #b8a6eb;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.oa-scratch-pill.active {
+  background: var(--oa-ink);
+  color: #ffffff;
+  border-color: var(--oa-ink);
+}
+
+.oa-scratch-pill.oa-scratch-pass.active {
+  background: #0284c7;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+
+.oa-scratch-swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--swatch, #1d1546);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 0 0 1.5px #9d86d6;
+}
+
+.oa-scratch-swatch.active {
+  transform: scale(1.14);
+  box-shadow: 0 0 0 3px var(--oa-gold-dark);
+}
+
+.oa-scratch-tool {
+  min-width: 34px;
+  min-height: 34px;
+  padding: 4px 8px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--oa-ink);
+  border: 1.5px solid #b8a6eb;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.oa-scratch-tool.active {
+  background: #ffe4e6;
+  border-color: #e11d48;
+}
+
+.oa-scratch-board-wrap {
+  position: relative;
+  z-index: 9;
+  width: 100%;
+  height: clamp(180px, 28vh, 260px);
+  border-radius: 16px;
+  background: #ffffff;
+  border: 2px dashed #9d86d6;
+  overflow: hidden;
+}
+
+.oa-scratch-board-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+/* Parent PIN Gate & Result Reward Summary */
+dialog.oa-dialog.oa-parent-dialog {
+  width: min(440px, calc(100vw - 24px));
+}
+
+.oa-pg-body {
+  gap: 12px;
+}
+
+.oa-pg-reason {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #e2dbff;
+  line-height: 1.45;
+}
+
+.oa-pg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.oa-pg-form[hidden] {
+  display: none;
+}
+
+.oa-pg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oa-pg-field label {
+  font-size: 14px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.oa-pg-pin-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.oa-pg-field input {
+  flex: 1;
+  min-height: 48px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: 2px solid #9d86d6;
+  background: #ffffff;
+  color: var(--oa-ink);
+  color-scheme: light;
+  font-size: max(1rem, 20px);
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-align: center;
+}
+
+.oa-pg-eye {
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  font-size: 18px;
+}
+
+.oa-pg-err {
+  margin: 0;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: rgba(244, 63, 94, 0.22);
+  border: 1px solid rgba(251, 113, 133, 0.5);
+  color: #ffe4e6;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.oa-pg-err[hidden] {
+  display: none;
+}
+
+.oa-pg-recovery-box {
+  display: flex;
+  justify-content: center;
+}
+
+.oa-pg-hold-btn {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 44px;
+  justify-content: center;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.oa-pg-hold-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0%;
+  background: rgba(255, 216, 77, 0.35);
+  pointer-events: none;
+}
+
+.oa-pg-hold-label {
+  position: relative;
+  z-index: 1;
+}
+
+.oa-pg-footer {
+  padding: 10px 0 0;
+  background: transparent;
+}
+
+.oa-pin-manage-row {
+  padding-top: 4px;
+  gap: 8px;
+}
+
+.oa-pin-manage-btn {
+  min-height: 38px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.oa-res-reward {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: rgba(255, 216, 77, 0.14);
+  border: 1.5px solid rgba(255, 216, 77, 0.42);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.oa-res-reward[hidden] {
+  display: none;
+}
+
+.oa-res-reward p {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #fff7cf;
+}
+
+.oa-result-primary {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.oa-res-reward-btn {
+  background: linear-gradient(180deg, #38f2ff 0%, #0ea4b8 100%);
+  color: var(--oa-ink);
+  box-shadow: 0 5px 0 #0b7285, 0 10px 22px rgba(56, 242, 255, 0.25);
+}
+
+.oa-res-reward-btn[hidden] {
+  display: none;
 }
 
 .oa-qmedia {
