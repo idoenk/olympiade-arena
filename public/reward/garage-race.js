@@ -2551,20 +2551,32 @@ export function mountGarageRace({
   domEl.addEventListener("pointerup", endDrag);
   domEl.addEventListener("pointercancel", endDrag);
 
-  // Prevent double-tap/double-click zoom inside the 3D stage (legacy iOS Safari safeguard)
+  // Prevent double-tap/double-click zoom anywhere inside the 3D stage
+  // (covers #rwSpinBtn even when disabled, steer buttons/zones, and canvas on iOS Safari)
   stageEl.addEventListener("dblclick", (e) => e.preventDefault());
-  let lastCanvasTapMs = 0;
-  const preventDoubleTapZoom = (e) => {
-    const now = performance.now();
-    if (now - lastCanvasTapMs < 300) {
-      e.preventDefault();
-    }
-    lastCanvasTapMs = now;
-  };
-  domEl.addEventListener("touchend", preventDoubleTapZoom, { passive: false });
-  if (steerZones) {
-    steerZones.addEventListener("touchend", preventDoubleTapZoom, { passive: false });
-  }
+  let lastTapMs = 0;
+  let lastTapTarget = null;
+  let lastTapX = -1;
+  let lastTapY = -1;
+  stageEl.addEventListener(
+    "touchend",
+    (e) => {
+      const now = performance.now();
+      const touch = e.changedTouches && e.changedTouches[0];
+      const x = touch ? touch.clientX : -1;
+      const y = touch ? touch.clientY : -1;
+      const nearSameSpot =
+        x >= 0 && lastTapX >= 0 && Math.hypot(x - lastTapX, y - lastTapY) < 48;
+      if (now - lastTapMs < 300 && (e.target === lastTapTarget || nearSameSpot)) {
+        e.preventDefault();
+      }
+      lastTapMs = now;
+      lastTapTarget = e.target;
+      lastTapX = x;
+      lastTapY = y;
+    },
+    { passive: false }
+  );
 
   // Race controls (visible arrow buttons + NFS-style split-screen touch zones behind them)
   const preventContextMenu = (e) => e.preventDefault();

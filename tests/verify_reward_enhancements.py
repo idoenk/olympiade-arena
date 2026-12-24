@@ -433,17 +433,32 @@ def main() -> None:
 
             dbl_check = tpage.evaluate("""() => {
                 const stage = document.querySelector('#rwGrStage');
-                const dbl = new MouseEvent('dblclick', { bubbles: true, cancelable: true });
-                const dblAllowed = stage.dispatchEvent(dbl);
                 const zone = document.querySelector('.rw-steer-zone[data-side="l"]');
-                const t1 = new Event('touchend', { bubbles: true, cancelable: true });
-                const t2 = new Event('touchend', { bubbles: true, cancelable: true });
-                zone.dispatchEvent(t1);
-                const t2Allowed = zone.dispatchEvent(t2);
-                return { dblPrevented: !dblAllowed, t2Prevented: !t2Allowed };
+                const spinBtn = document.querySelector('#rwSpinBtn');
+                const leftBtn = document.querySelector('#rwLeftBtn');
+                const dblStage = !stage.dispatchEvent(new MouseEvent('dblclick', { bubbles: true, cancelable: true }));
+                const dblSpin = !spinBtn.dispatchEvent(new MouseEvent('dblclick', { bubbles: true, cancelable: true }));
+
+                // Same-target double tap on steer zone must be prevented
+                zone.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
+                const zoneT2Prevented = !zone.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
+
+                // Different-target rapid tap (steer -> spin) must NOT be prevented
+                leftBtn.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
+                const spinAfterSteerPrevented = !spinBtn.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
+
+                // Same-target double tap on #rwSpinBtn must be prevented
+                const spinT2Prevented = !spinBtn.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
+
+                return { dblStage, dblSpin, zoneT2Prevented, spinAfterSteerPrevented, spinT2Prevented };
             }""")
-            assert dbl_check["dblPrevented"], f"dblclick must be prevented on #rwGrStage: {dbl_check}"
-            assert dbl_check["t2Prevented"], f"rapid double touchend must be prevented: {dbl_check}"
+            assert dbl_check["dblStage"], f"dblclick must be prevented on #rwGrStage: {dbl_check}"
+            assert dbl_check["dblSpin"], f"dblclick must be prevented on #rwSpinBtn: {dbl_check}"
+            assert dbl_check["zoneT2Prevented"], f"rapid double touchend on zone must be prevented: {dbl_check}"
+            assert not dbl_check["spinAfterSteerPrevented"], (
+                f"tap on #rwSpinBtn right after #rwLeftBtn must NOT be prevented: {dbl_check}"
+            )
+            assert dbl_check["spinT2Prevented"], f"rapid double touchend on #rwSpinBtn must be prevented: {dbl_check}"
 
             hit_check = tpage.evaluate("""() => {
                 const hit = (sel) => {
