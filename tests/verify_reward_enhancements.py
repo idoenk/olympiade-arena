@@ -426,18 +426,25 @@ def main() -> None:
             }""")
             for key, vals in steer_css.items():
                 assert vals["touchAction"] == "none", f"{key} must have touch-action: none ({vals})"
-            for key in ("left", "right", "spin", "zone"):
-                assert steer_css[key]["userSelect"] == "none", (
-                    f"{key} must have user-select: none ({steer_css[key]})"
-                )
+                assert vals["userSelect"] == "none", f"{key} must have user-select: none ({vals})"
+            assert tpage.evaluate("getComputedStyle(document.body).userSelect") == "none", (
+                "body on /reward/ must have user-select: none"
+            )
+            assert tpage.evaluate(
+                "() => { const el = document.querySelector('#rwBookTitle'); return el ? getComputedStyle(el).userSelect : 'text'; }"
+            ) == "text", "#rwBookTitle must remain selectable/editable"
 
             dbl_check = tpage.evaluate("""() => {
                 const stage = document.querySelector('#rwGrStage');
+                const maxBtn = document.querySelector('#rwStageMaxBtn');
                 const zone = document.querySelector('.rw-steer-zone[data-side="l"]');
                 const spinBtn = document.querySelector('#rwSpinBtn');
                 const leftBtn = document.querySelector('#rwLeftBtn');
                 const dblStage = !stage.dispatchEvent(new MouseEvent('dblclick', { bubbles: true, cancelable: true }));
                 const dblSpin = !spinBtn.dispatchEvent(new MouseEvent('dblclick', { bubbles: true, cancelable: true }));
+                const selMax = !maxBtn.dispatchEvent(new Event('selectstart', { bubbles: true, cancelable: true }));
+                const ctxMax = !maxBtn.dispatchEvent(new MouseEvent('contextmenu', { bubbles: true, cancelable: true }));
+                const gestStage = !stage.dispatchEvent(new Event('gesturestart', { bubbles: true, cancelable: true }));
 
                 // Same-target double tap on steer zone must be prevented
                 zone.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
@@ -450,10 +457,16 @@ def main() -> None:
                 // Same-target double tap on #rwSpinBtn must be prevented
                 const spinT2Prevented = !spinBtn.dispatchEvent(new Event('touchend', { bubbles: true, cancelable: true }));
 
-                return { dblStage, dblSpin, zoneT2Prevented, spinAfterSteerPrevented, spinT2Prevented };
+                return {
+                    dblStage, dblSpin, selMax, ctxMax, gestStage,
+                    zoneT2Prevented, spinAfterSteerPrevented, spinT2Prevented
+                };
             }""")
             assert dbl_check["dblStage"], f"dblclick must be prevented on #rwGrStage: {dbl_check}"
             assert dbl_check["dblSpin"], f"dblclick must be prevented on #rwSpinBtn: {dbl_check}"
+            assert dbl_check["selMax"], f"selectstart must be prevented on #rwStageMaxBtn: {dbl_check}"
+            assert dbl_check["ctxMax"], f"contextmenu must be prevented on #rwStageMaxBtn: {dbl_check}"
+            assert dbl_check["gestStage"], f"gesturestart must be prevented on #rwGrStage: {dbl_check}"
             assert dbl_check["zoneT2Prevented"], f"rapid double touchend on zone must be prevented: {dbl_check}"
             assert not dbl_check["spinAfterSteerPrevented"], (
                 f"tap on #rwSpinBtn right after #rwLeftBtn must NOT be prevented: {dbl_check}"

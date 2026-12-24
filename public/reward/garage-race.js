@@ -2552,8 +2552,23 @@ export function mountGarageRace({
   domEl.addEventListener("pointercancel", endDrag);
 
   // Prevent double-tap/double-click zoom anywhere inside the 3D stage
-  // (covers #rwSpinBtn even when disabled, steer buttons/zones, and canvas on iOS Safari)
+  // (covers #rwSpinBtn even when disabled, steer buttons/zones, #rwStageMaxBtn, and canvas on iOS Safari)
+  const preventContextMenu = (e) => e.preventDefault();
+  const preventSelectStart = (e) => e.preventDefault();
+  const preventRaceGesture = (e) => {
+    if (activeTab && (isStageMaximized || subMode === "race")) {
+      e.preventDefault();
+    }
+  };
   stageEl.addEventListener("dblclick", (e) => e.preventDefault());
+  stageEl.addEventListener("contextmenu", preventContextMenu);
+  stageEl.addEventListener("selectstart", preventSelectStart);
+  stageEl.addEventListener("gesturestart", preventContextMenu, { passive: false });
+  stageEl.addEventListener("gesturechange", preventContextMenu, { passive: false });
+  stageEl.addEventListener("gestureend", preventContextMenu, { passive: false });
+  document.addEventListener("gesturestart", preventRaceGesture, { passive: false });
+  document.addEventListener("gesturechange", preventRaceGesture, { passive: false });
+
   let lastTapMs = 0;
   let lastTapTarget = null;
   let lastTapX = -1;
@@ -2579,7 +2594,6 @@ export function mountGarageRace({
   );
 
   // Race controls (visible arrow buttons + NFS-style split-screen touch zones behind them)
-  const preventContextMenu = (e) => e.preventDefault();
   raceHud.addEventListener("contextmenu", preventContextMenu);
   spinBtn.addEventListener("contextmenu", preventContextMenu);
 
@@ -3161,6 +3175,8 @@ export function mountGarageRace({
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onWindowBlur);
       document.removeEventListener("visibilitychange", onVisibilityChange);
+      document.removeEventListener("gesturestart", preventRaceGesture);
+      document.removeEventListener("gesturechange", preventRaceGesture);
       resetInputs();
       setStageMaximized(false);
       if (garageBiomeTex) garageBiomeTex.dispose();
