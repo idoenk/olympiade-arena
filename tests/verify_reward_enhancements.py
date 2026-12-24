@@ -414,6 +414,10 @@ def main() -> None:
                     return { userSelect: cs.userSelect, touchAction: cs.touchAction };
                 };
                 return {
+                    stage: info('#rwGrStage'),
+                    max: info('#rwStageMaxBtn'),
+                    hud: info('#rwRaceHud'),
+                    zones: info('#rwSteerZones'),
                     left: info('#rwLeftBtn'),
                     right: info('#rwRightBtn'),
                     spin: info('#rwSpinBtn'),
@@ -421,8 +425,25 @@ def main() -> None:
                 };
             }""")
             for key, vals in steer_css.items():
-                assert vals["userSelect"] == "none", f"{key} must have user-select: none ({vals})"
                 assert vals["touchAction"] == "none", f"{key} must have touch-action: none ({vals})"
+            for key in ("left", "right", "spin", "zone"):
+                assert steer_css[key]["userSelect"] == "none", (
+                    f"{key} must have user-select: none ({steer_css[key]})"
+                )
+
+            dbl_check = tpage.evaluate("""() => {
+                const stage = document.querySelector('#rwGrStage');
+                const dbl = new MouseEvent('dblclick', { bubbles: true, cancelable: true });
+                const dblAllowed = stage.dispatchEvent(dbl);
+                const zone = document.querySelector('.rw-steer-zone[data-side="l"]');
+                const t1 = new Event('touchend', { bubbles: true, cancelable: true });
+                const t2 = new Event('touchend', { bubbles: true, cancelable: true });
+                zone.dispatchEvent(t1);
+                const t2Allowed = zone.dispatchEvent(t2);
+                return { dblPrevented: !dblAllowed, t2Prevented: !t2Allowed };
+            }""")
+            assert dbl_check["dblPrevented"], f"dblclick must be prevented on #rwGrStage: {dbl_check}"
+            assert dbl_check["t2Prevented"], f"rapid double touchend must be prevented: {dbl_check}"
 
             hit_check = tpage.evaluate("""() => {
                 const hit = (sel) => {

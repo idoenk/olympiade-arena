@@ -2551,6 +2551,21 @@ export function mountGarageRace({
   domEl.addEventListener("pointerup", endDrag);
   domEl.addEventListener("pointercancel", endDrag);
 
+  // Prevent double-tap/double-click zoom inside the 3D stage (legacy iOS Safari safeguard)
+  stageEl.addEventListener("dblclick", (e) => e.preventDefault());
+  let lastCanvasTapMs = 0;
+  const preventDoubleTapZoom = (e) => {
+    const now = performance.now();
+    if (now - lastCanvasTapMs < 300) {
+      e.preventDefault();
+    }
+    lastCanvasTapMs = now;
+  };
+  domEl.addEventListener("touchend", preventDoubleTapZoom, { passive: false });
+  if (steerZones) {
+    steerZones.addEventListener("touchend", preventDoubleTapZoom, { passive: false });
+  }
+
   // Race controls (visible arrow buttons + NFS-style split-screen touch zones behind them)
   const preventContextMenu = (e) => e.preventDefault();
   raceHud.addEventListener("contextmenu", preventContextMenu);
