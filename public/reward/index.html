@@ -293,9 +293,31 @@
       flex-direction: column;
       justify-content: flex-start;
       padding: 12px;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    .rw-steer-zones {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .rw-steer-zone {
+      pointer-events: auto;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
     }
 
     .rw-race-top {
+      position: relative;
+      z-index: 2;
       display: flex;
       justify-content: space-between;
       gap: 8px;
@@ -314,6 +336,8 @@
     }
 
     .rw-race-banner {
+      position: relative;
+      z-index: 2;
       align-self: center;
       margin-top: 6px;
       margin-bottom: auto;
@@ -336,6 +360,8 @@
     }
 
     .rw-race-controls {
+      position: relative;
+      z-index: 2;
       margin-top: auto;
       display: flex;
       align-items: center;
@@ -346,7 +372,13 @@
 
     .rw-steer-btn,
     .rw-spin-btn {
+      position: relative;
+      z-index: 3;
       pointer-events: auto;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
     }
 
     .rw-countdown-overlay {

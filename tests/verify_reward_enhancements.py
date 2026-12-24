@@ -401,8 +401,81 @@ def main() -> None:
                 "#rwSpinBtn should remain visible on touch devices"
             )
             tpage.wait_for_selector("#rwCountdownOverlay", state="hidden", timeout=8000)
+
+            # Verify anti-selection CSS, button hit-testing above steer zones, slide & blur reset
+            tpage.click("#rwStageMaxBtn")
+            tpage.wait_for_timeout(150)
+            assert not tpage.evaluate("document.documentElement.scrollWidth > window.innerWidth"), (
+                "Horizontal overflow detected on mobile maximized race"
+            )
+            steer_css = tpage.evaluate("""() => {
+                const info = (sel) => {
+                    const cs = getComputedStyle(document.querySelector(sel));
+                    return { userSelect: cs.userSelect, touchAction: cs.touchAction };
+                };
+                return {
+                    left: info('#rwLeftBtn'),
+                    right: info('#rwRightBtn'),
+                    spin: info('#rwSpinBtn'),
+                    zone: info('.rw-steer-zone'),
+                };
+            }""")
+            for key, vals in steer_css.items():
+                assert vals["userSelect"] == "none", f"{key} must have user-select: none ({vals})"
+                assert vals["touchAction"] == "none", f"{key} must have touch-action: none ({vals})"
+
+            hit_check = tpage.evaluate("""() => {
+                const hit = (sel) => {
+                    const r = document.querySelector(sel).getBoundingClientRect();
+                    const el = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+                    return el ? (el.id || el.className) : null;
+                };
+                return {
+                    max: hit('#rwStageMaxBtn'),
+                    spin: hit('#rwSpinBtn'),
+                    leftBtn: hit('#rwLeftBtn'),
+                    rightBtn: hit('#rwRightBtn'),
+                };
+            }""")
+            assert hit_check["max"] == "rwStageMaxBtn", f"#rwStageMaxBtn overlapped: {hit_check}"
+            assert hit_check["spin"] == "rwSpinBtn", f"#rwSpinBtn overlapped: {hit_check}"
+            assert hit_check["leftBtn"] == "rwLeftBtn", f"#rwLeftBtn overlapped: {hit_check}"
+            assert hit_check["rightBtn"] == "rwRightBtn", f"#rwRightBtn overlapped: {hit_check}"
+
+            zone_state = tpage.evaluate("""() => {
+                const r = document.querySelector('#rwRaceHud').getBoundingClientRect();
+                const zone = document.querySelector('.rw-steer-zone[data-side="l"]');
+                const lx = r.left + r.width * 0.25;
+                const rx = r.left + r.width * 0.75;
+                const my = r.top + r.height * 0.5;
+                const midHit = document.elementFromPoint(lx, my)?.className || '';
+                zone.dispatchEvent(new PointerEvent('pointerdown', {
+                    bubbles: true, cancelable: true, pointerId: 42, clientX: lx, clientY: my
+                }));
+                const downL = document.querySelector('#rwLeftBtn').classList.contains('down');
+                const downR = document.querySelector('#rwRightBtn').classList.contains('down');
+                zone.dispatchEvent(new PointerEvent('pointermove', {
+                    bubbles: true, cancelable: true, pointerId: 42, clientX: rx, clientY: my
+                }));
+                const slideL = document.querySelector('#rwLeftBtn').classList.contains('down');
+                const slideR = document.querySelector('#rwRightBtn').classList.contains('down');
+                window.dispatchEvent(new Event('blur'));
+                const blurL = document.querySelector('#rwLeftBtn').classList.contains('down');
+                const blurR = document.querySelector('#rwRightBtn').classList.contains('down');
+                return { midHit, downL, downR, slideL, slideR, blurL, blurR };
+            }""")
+            assert zone_state["midHit"] == "rw-steer-zone", f"Expected steer zone hit: {zone_state}"
+            assert zone_state["downL"] and not zone_state["downR"], f"Left zone failed: {zone_state}"
+            assert not zone_state["slideL"] and zone_state["slideR"], f"Slide switch failed: {zone_state}"
+            assert not zone_state["blurL"] and not zone_state["blurR"], f"Blur reset failed: {zone_state}"
+
             tpage.click("#rwSpinBtn")
-            tpage.wait_for_timeout(200)
+            tpage.wait_for_timeout(150)
+            assert tpage.locator("#rwSpinBtn").is_disabled(), (
+                "#rwSpinBtn should trigger cooldown when tapped in maximized mobile mode"
+            )
+            tpage.click("#rwStageMaxBtn")
+            tpage.wait_for_timeout(150)
             touch_ctx.close()
 
             browser.close()

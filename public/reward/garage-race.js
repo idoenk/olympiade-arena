@@ -1013,6 +1013,10 @@ export function mountGarageRace({
 
         <!-- Race Overlay HUD -->
         <div class="rw-race-hud" id="rwRaceHud" hidden>
+          <div class="rw-steer-zones" id="rwSteerZones" aria-hidden="true">
+            <div class="rw-steer-zone" data-side="l"></div>
+            <div class="rw-steer-zone" data-side="r"></div>
+          </div>
           <div class="rw-race-top">
             <span class="rw-race-pill" id="rwRaceLap">🏁 Lap 1/2</span>
             <span class="rw-race-pill" id="rwRacePos">🏆 Posisi #1/7</span>
@@ -1082,6 +1086,7 @@ export function mountGarageRace({
   const countdownOverlay = container.querySelector("#rwCountdownOverlay");
   const countdownNumEl = container.querySelector("#rwCountdownNum");
   const countdownTipEl = container.querySelector("#rwCountdownTip");
+  const steerZones = container.querySelector("#rwSteerZones");
   const leftBtn = container.querySelector("#rwLeftBtn");
   const rightBtn = container.querySelector("#rwRightBtn");
   const spinBtn = container.querySelector("#rwSpinBtn");
@@ -1102,7 +1107,11 @@ export function mountGarageRace({
   canvasHost.appendChild(renderer.domElement);
 
   const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(58, 16 / 9, 0.3, 3200);
+  const BASE_FOV = 58;
+  const BASE_ASPECT = 16 / 9;
+  const MAX_FOV = 105;
+  const BASE_TAN_HALF_HFOV = Math.tan(((BASE_FOV / 2) * Math.PI) / 180) * BASE_ASPECT;
+  const camera = new THREE.PerspectiveCamera(BASE_FOV, BASE_ASPECT, 0.3, 3200);
   const hemi = new THREE.HemisphereLight(0xffffff, 0x556633, 1.0);
   scene.add(hemi);
   const sunL = new THREE.DirectionalLight(0xffffff, 0.85);
@@ -1855,6 +1864,28 @@ export function mountGarageRace({
     car: null
   };
   const Inp = { l: false, r: false };
+  const KeyInp = { l: false, r: false };
+  const activePointers = new Map(); // pointerId -> "l" | "r"
+
+  function syncSteerState() {
+    let left = KeyInp.l;
+    let right = KeyInp.r;
+    for (const side of activePointers.values()) {
+      if (side === "l") left = true;
+      else if (side === "r") right = true;
+    }
+    Inp.l = left;
+    Inp.r = right;
+    leftBtn.classList.toggle("down", left);
+    rightBtn.classList.toggle("down", right);
+  }
+
+  function resetInputs() {
+    KeyInp.l = false;
+    KeyInp.r = false;
+    activePointers.clear();
+    syncSteerState();
+  }
   let aiCars = [];
   let pickups = [];
   let ramps = [];
@@ -2017,6 +2048,7 @@ export function mountGarageRace({
   }
 
   function startRace() {
+    resetInputs();
     clearRaceEntities();
     const status = store.getRewardStatus();
     const cfg = status.carConfig;
@@ -2248,6 +2280,7 @@ export function mountGarageRace({
   function finishRace() {
     if (racePhase === "finish") return;
     racePhase = "finish";
+    resetInputs();
     setStageMaximized(false);
     notifyTimerPause();
     raceAudio.engine(false, 0);
@@ -2431,6 +2464,7 @@ export function mountGarageRace({
   }
 
   function switchSubMode(next) {
+    resetInputs();
     subMode = next === "race" ? "race" : "garage";
     const isRace = subMode === "race";
     tabGarage.classList.toggle("active", !isRace);
@@ -2517,25 +2551,71 @@ export function mountGarageRace({
   domEl.addEventListener("pointerup", endDrag);
   domEl.addEventListener("pointercancel", endDrag);
 
-  // Race controls
-  const bindSteer = (btn, key) => {
+  // Race controls (visible arrow buttons + NFS-style split-screen touch zones behind them)
+  const preventContextMenu = (e) => e.preventDefault();
+  raceHud.addEventListener("contextmenu", preventContextMenu);
+  spinBtn.addEventListener("contextmenu", preventContextMenu);
+
+  const sideFromClientX = (clientX) => {
+    const rect = raceHud.getBoundingClientRect();
+    return clientX < rect.left + rect.width / 2 ? "l" : "r";
+  };
+
+  const releasePointer = (e) => {
+    if (activePointers.delete(e.pointerId)) {
+      syncSteerState();
+    }
+  };
+
+  const bindSteerBtn = (btn, side) => {
     const down = (e) => {
       e.preventDefault();
+      if (!activeTab || subMode !== "race" || paused) return;
       raceAudio.init();
-      Inp[key] = true;
-      btn.classList.add("down");
-    };
-    const up = () => {
-      Inp[key] = false;
-      btn.classList.remove("down");
+      activePointers.set(e.pointerId, side);
+      try {
+        btn.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore
+      }
+      syncSteerState();
     };
     btn.addEventListener("pointerdown", down);
-    btn.addEventListener("pointerup", up);
-    btn.addEventListener("pointercancel", up);
-    btn.addEventListener("pointerleave", up);
+    btn.addEventListener("pointerup", releasePointer);
+    btn.addEventListener("pointercancel", releasePointer);
+    btn.addEventListener("lostpointercapture", releasePointer);
+    btn.addEventListener("contextmenu", preventContextMenu);
   };
-  bindSteer(leftBtn, "l");
-  bindSteer(rightBtn, "r");
+  bindSteerBtn(leftBtn, "l");
+  bindSteerBtn(rightBtn, "r");
+
+  if (steerZones) {
+    steerZones.addEventListener("pointerdown", (e) => {
+      e.preventDefault();
+      if (!activeTab || subMode !== "race" || paused) return;
+      raceAudio.init();
+      activePointers.set(e.pointerId, sideFromClientX(e.clientX));
+      try {
+        steerZones.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore
+      }
+      syncSteerState();
+    });
+    steerZones.addEventListener("pointermove", (e) => {
+      if (!activePointers.has(e.pointerId)) return;
+      const nextSide = sideFromClientX(e.clientX);
+      if (activePointers.get(e.pointerId) !== nextSide) {
+        activePointers.set(e.pointerId, nextSide);
+        syncSteerState();
+      }
+    });
+    steerZones.addEventListener("pointerup", releasePointer);
+    steerZones.addEventListener("pointercancel", releasePointer);
+    steerZones.addEventListener("lostpointercapture", releasePointer);
+    steerZones.addEventListener("contextmenu", preventContextMenu);
+  }
+
   spinBtn.addEventListener("click", triggerSpinAttack);
 
   const onKeyDown = (e) => {
@@ -2548,10 +2628,12 @@ export function mountGarageRace({
     }
     if (!activeTab || subMode !== "race" || paused) return;
     if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
-      Inp.l = true;
+      KeyInp.l = true;
+      syncSteerState();
       e.preventDefault();
     } else if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
-      Inp.r = true;
+      KeyInp.r = true;
+      syncSteerState();
       e.preventDefault();
     } else if (e.key === " ") {
       triggerSpinAttack();
@@ -2559,20 +2641,40 @@ export function mountGarageRace({
     }
   };
   const onKeyUp = (e) => {
-    if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") Inp.l = false;
-    if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") Inp.r = false;
+    if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
+      KeyInp.l = false;
+      syncSteerState();
+    }
+    if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
+      KeyInp.r = false;
+      syncSteerState();
+    }
     if (e.key === " " && activeTab && subMode === "race" && !paused) {
       e.preventDefault();
     }
   };
+  const onWindowBlur = () => resetInputs();
+  const onVisibilityChange = () => {
+    if (document.hidden) resetInputs();
+  };
   window.addEventListener("keydown", onKeyDown);
   window.addEventListener("keyup", onKeyUp);
+  window.addEventListener("blur", onWindowBlur);
+  document.addEventListener("visibilitychange", onVisibilityChange);
 
   function resize() {
     const rect = canvasHost.getBoundingClientRect();
     if (rect.width <= 0 || rect.height <= 0) return;
+    const aspect = rect.width / rect.height;
     renderer.setSize(rect.width, rect.height, false);
-    camera.aspect = rect.width / rect.height;
+    camera.aspect = aspect;
+    if (aspect < BASE_ASPECT) {
+      // Dynamic horizontal FOV: widen vertical FOV on portrait viewports so side lanes stay visible
+      const vFovDeg = (2 * Math.atan(BASE_TAN_HALF_HFOV / aspect) * 180) / Math.PI;
+      camera.fov = Math.min(MAX_FOV, Math.max(BASE_FOV, vFovDeg));
+    } else {
+      camera.fov = BASE_FOV;
+    }
     camera.updateProjectionMatrix();
     for (const f of [fxAdd, fxSmoke]) {
       f.mat.uniforms.scale.value = rect.height * PR * 0.85;
@@ -2991,6 +3093,7 @@ export function mountGarageRace({
     setActive(on) {
       activeTab = Boolean(on);
       if (!activeTab) {
+        resetInputs();
         setStageMaximized(false);
         raceAudio.engine(false, 0);
       } else {
@@ -3002,6 +3105,7 @@ export function mountGarageRace({
     setPaused(p) {
       paused = Boolean(p);
       if (paused) {
+        resetInputs();
         setStageMaximized(false);
         raceAudio.engine(false, 0);
       }
@@ -3028,6 +3132,9 @@ export function mountGarageRace({
       desktopMq?.removeEventListener?.("change", onDesktopMqChange);
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("keyup", onKeyUp);
+      window.removeEventListener("blur", onWindowBlur);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      resetInputs();
       setStageMaximized(false);
       if (garageBiomeTex) garageBiomeTex.dispose();
       raceAudio.destroy();
