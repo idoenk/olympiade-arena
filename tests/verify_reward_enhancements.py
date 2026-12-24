@@ -430,6 +430,9 @@ def main() -> None:
             assert tpage.evaluate("getComputedStyle(document.body).userSelect") == "none", (
                 "body on /reward/ must have user-select: none"
             )
+            assert "maximum-scale=1" in tpage.evaluate(
+                "document.querySelector('meta[name=\"viewport\"]')?.content || ''"
+            ), "/reward/ viewport meta should include maximum-scale=1"
             assert tpage.evaluate(
                 "() => { const el = document.querySelector('#rwBookTitle'); return el ? getComputedStyle(el).userSelect : 'text'; }"
             ) == "text", "#rwBookTitle must remain selectable/editable"

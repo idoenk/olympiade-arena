@@ -2555,17 +2555,27 @@ export function mountGarageRace({
   // (covers #rwSpinBtn even when disabled, steer buttons/zones, #rwStageMaxBtn, and canvas on iOS Safari)
   const preventContextMenu = (e) => e.preventDefault();
   const preventSelectStart = (e) => e.preventDefault();
+  const isViewportZoomed = () => (window.visualViewport?.scale || 1) > 1.02;
+  const preventZoomInGesture = (e) => {
+    // Allow pinch-out if iOS Safari has already zoomed the visual viewport in
+    if (isViewportZoomed() && typeof e.scale === "number" && e.scale < 1) {
+      return;
+    }
+    e.preventDefault();
+  };
   const preventRaceGesture = (e) => {
     if (activeTab && (isStageMaximized || subMode === "race")) {
-      e.preventDefault();
+      preventZoomInGesture(e);
     }
   };
-  stageEl.addEventListener("dblclick", (e) => e.preventDefault());
+  stageEl.addEventListener("dblclick", (e) => {
+    if (!isViewportZoomed()) e.preventDefault();
+  });
   stageEl.addEventListener("contextmenu", preventContextMenu);
   stageEl.addEventListener("selectstart", preventSelectStart);
-  stageEl.addEventListener("gesturestart", preventContextMenu, { passive: false });
-  stageEl.addEventListener("gesturechange", preventContextMenu, { passive: false });
-  stageEl.addEventListener("gestureend", preventContextMenu, { passive: false });
+  stageEl.addEventListener("gesturestart", preventZoomInGesture, { passive: false });
+  stageEl.addEventListener("gesturechange", preventZoomInGesture, { passive: false });
+  stageEl.addEventListener("gestureend", preventZoomInGesture, { passive: false });
   document.addEventListener("gesturestart", preventRaceGesture, { passive: false });
   document.addEventListener("gesturechange", preventRaceGesture, { passive: false });
 
@@ -2582,7 +2592,7 @@ export function mountGarageRace({
       const y = touch ? touch.clientY : -1;
       const nearSameSpot =
         x >= 0 && lastTapX >= 0 && Math.hypot(x - lastTapX, y - lastTapY) < 48;
-      if (now - lastTapMs < 300 && (e.target === lastTapTarget || nearSameSpot)) {
+      if (!isViewportZoomed() && now - lastTapMs < 300 && (e.target === lastTapTarget || nearSameSpot)) {
         e.preventDefault();
       }
       lastTapMs = now;
