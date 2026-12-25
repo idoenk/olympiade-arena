@@ -39,11 +39,14 @@ export const GARAGE_CATALOG = {
     { id: "star-crest", label: "Bintang Juara", cost: 300 }
   ],
   biomes: [
-    { id: "jungle", label: "Lembah Rimba", cost: 0, icon: "🌴" },
-    { id: "desert", label: "Ngarai Gurun", cost: 180, icon: "🏜️" },
-    { id: "beach", label: "Pantai Cerah", cost: 220, icon: "🏖️" },
-    { id: "volcano", label: "Gunung Berapi", cost: 280, icon: "🌋" },
-    { id: "castle", label: "Kastil Malam", cost: 340, icon: "🏰" }
+    { id: "jungle", label: "Lembah Rimba", cost: 0, icon: "🌴", laps: 2, badge: "2 Lap" },
+    { id: "desert", label: "Ngarai Gurun", cost: 180, icon: "🏜️", laps: 2, badge: "2 Lap" },
+    { id: "beach", label: "Pantai Cerah", cost: 220, icon: "🏖️", laps: 2, badge: "2 Lap" },
+    { id: "volcano", label: "Gunung Berapi", cost: 280, icon: "🌋", laps: 2, badge: "2 Lap · 🚇" },
+    { id: "castle", label: "Kastil Malam", cost: 340, icon: "🏰", laps: 3, badge: "3 Lap · 🌫️" },
+    { id: "snow", label: "Puncak Salju", cost: 380, icon: "❄️", laps: 3, badge: "3 Lap · ❄️🚇" },
+    { id: "city", label: "Kota Neon", cost: 420, icon: "🌆", laps: 3, badge: "3 Lap · 🌧️🚇" },
+    { id: "crystal", label: "Gua Kristal", cost: 480, icon: "💎", laps: 3, badge: "3 Lap · 🚇✨" }
   ]
 };
 
@@ -56,9 +59,23 @@ const BIOME_CONFIGS = {
     hemi: [0xffffff, 0x4a6e2a, 1.05],
     sun: 0xfff3d6,
     sunI: 0.85,
-    track: "#ff7a00",
+    track: "#475569",
+    centerLine: "#f8fafc",
+    curb: ["#e53935", "#ffffff"],
+    wallColor: 0x334155,
     pillar: 0xd9d2c3,
-    seed: 11
+    seed: 11,
+    laps: 2,
+    maxCoins: 300,
+    aiBaseRange: [25.5, 31],
+    rivalCount: 1,
+    obstacleCount: 8,
+    movingObsRatio: 0.25,
+    dodgeSkill: 0.65,
+    shape: { k: 12, rBase: 122, rx: 1.24, rz: 1.0, h2: 0.14, h3: 0.07, h4: 0.0, yBase: 10, yAmp1: 4.5, yAmp2: 1.8 },
+    tunnels: [],
+    weather: null,
+    isNight: false
   },
   desert: {
     skyTop: 0xf27a2c,
@@ -68,9 +85,24 @@ const BIOME_CONFIGS = {
     hemi: [0xfff1dc, 0x8a5a2a, 1.05],
     sun: 0xffe2b0,
     sunI: 0.9,
-    track: "#ff7a00",
+    track: "#c97a3d",
+    centerLine: "#fef3c7",
+    curb: null,
+    border: "#8c4a1c",
+    wallColor: 0x9a5526,
     pillar: 0xc98b56,
-    seed: 23
+    seed: 23,
+    laps: 2,
+    maxCoins: 300,
+    aiBaseRange: [26.5, 32],
+    rivalCount: 1,
+    obstacleCount: 9,
+    movingObsRatio: 0.3,
+    dodgeSkill: 0.66,
+    shape: { k: 14, rBase: 126, rx: 1.32, rz: 0.94, h2: 0.19, h3: 0.09, h4: 0.03, yBase: 11, yAmp1: 6.0, yAmp2: 2.2 },
+    tunnels: [],
+    weather: { type: "dust", color: 0xfde68a, count: 90, fogNear: 200, fogFar: 1100 },
+    isNight: false
   },
   beach: {
     skyTop: 0x0ea5e9,
@@ -80,9 +112,23 @@ const BIOME_CONFIGS = {
     hemi: [0xffffff, 0x38bdf8, 1.05],
     sun: 0xfff7d6,
     sunI: 0.92,
-    track: "#ff7a00",
+    track: "#64748b",
+    centerLine: "#fef08a",
+    curb: ["#0284c7", "#ffffff"],
+    wallColor: 0x0369a1,
     pillar: 0xe2e8f0,
-    seed: 31
+    seed: 31,
+    laps: 2,
+    maxCoins: 300,
+    aiBaseRange: [27.5, 32.8],
+    rivalCount: 1,
+    obstacleCount: 9,
+    movingObsRatio: 0.35,
+    dodgeSkill: 0.67,
+    shape: { k: 14, rBase: 124, rx: 1.18, rz: 1.12, h2: 0.15, h3: 0.14, h4: 0.04, yBase: 10, yAmp1: 5.0, yAmp2: 2.8 },
+    tunnels: [],
+    weather: null,
+    isNight: false
   },
   volcano: {
     skyTop: 0x2a0707,
@@ -92,9 +138,23 @@ const BIOME_CONFIGS = {
     hemi: [0xffd0b0, 0x401010, 0.95],
     sun: 0xffa070,
     sunI: 0.8,
-    track: "#ff7a00",
+    track: "#3b2f2f",
+    centerLine: "#fb923c",
+    curb: ["#ff6d00", "#1c1917"],
+    wallColor: 0x4a251c,
     pillar: 0x5a4442,
-    seed: 37
+    seed: 37,
+    laps: 2,
+    maxCoins: 300,
+    aiBaseRange: [28, 33.4],
+    rivalCount: 2,
+    obstacleCount: 10,
+    movingObsRatio: 0.4,
+    dodgeSkill: 0.68,
+    shape: { k: 14, rBase: 126, rx: 1.26, rz: 1.04, h2: 0.21, h3: 0.11, h4: 0.05, yBase: 12, yAmp1: 6.5, yAmp2: 2.5 },
+    tunnels: [{ startFrac: 0.42, endFrac: 0.51, style: "lava" }],
+    weather: { type: "embers", color: 0xff7a1a, count: 130, fogNear: 165, fogFar: 820 },
+    isNight: false
   },
   castle: {
     skyTop: 0x0a0320,
@@ -104,9 +164,106 @@ const BIOME_CONFIGS = {
     hemi: [0xd9c8ff, 0x201030, 0.9],
     sun: 0xc9b8ff,
     sunI: 0.65,
-    track: "#ff7a00",
+    track: "#43385b",
+    centerLine: "#e9d5ff",
+    curb: null,
+    border: "#7c3aed",
+    wallColor: 0x35284d,
     pillar: 0x4b3d63,
-    seed: 51
+    seed: 51,
+    laps: 3,
+    maxCoins: 400,
+    aiBaseRange: [28.8, 34],
+    rivalCount: 2,
+    obstacleCount: 10,
+    movingObsRatio: 0.45,
+    dodgeSkill: 0.69,
+    shape: { k: 16, rBase: 118, rx: 1.22, rz: 1.08, h2: 0.22, h3: 0.13, h4: 0.06, yBase: 11, yAmp1: 5.5, yAmp2: 3.0 },
+    tunnels: [],
+    weather: { type: "fireflies", color: 0xd8b4fe, count: 105, fogNear: 125, fogFar: 640 },
+    isNight: true
+  },
+  snow: {
+    skyTop: 0x1d4ed8,
+    skyBot: 0xe0f2fe,
+    fog: 0xdbeafe,
+    ground: 0xeff6ff,
+    hemi: [0xffffff, 0x93c5fd, 1.08],
+    sun: 0xf8fafc,
+    sunI: 0.88,
+    track: "#527196",
+    centerLine: "#f8fafc",
+    curb: ["#38bdf8", "#f8fafc"],
+    wallColor: 0x7dd3fc,
+    pillar: 0x94a3b8,
+    seed: 67,
+    laps: 3,
+    maxCoins: 400,
+    aiBaseRange: [29.2, 34.5],
+    rivalCount: 2,
+    obstacleCount: 11,
+    movingObsRatio: 0.45,
+    dodgeSkill: 0.7,
+    shape: { k: 16, rBase: 120, rx: 1.3, rz: 0.98, h2: 0.24, h3: 0.12, h4: 0.06, yBase: 12, yAmp1: 7.0, yAmp2: 2.8 },
+    tunnels: [{ startFrac: 0.36, endFrac: 0.48, style: "ice" }],
+    weather: { type: "snow", color: 0xffffff, count: 175, fogNear: 135, fogFar: 680 },
+    isNight: false
+  },
+  city: {
+    skyTop: 0x090d24,
+    skyBot: 0x1e2952,
+    fog: 0x172042,
+    ground: 0x111827,
+    hemi: [0xc7d2fe, 0x1e1b4b, 0.92],
+    sun: 0x93c5fd,
+    sunI: 0.7,
+    track: "#262d3d",
+    centerLine: "#38f2ff",
+    curb: ["#00e5ff", "#ec407a"],
+    wallColor: 0x1e293b,
+    pillar: 0x334155,
+    seed: 83,
+    laps: 3,
+    maxCoins: 400,
+    aiBaseRange: [29.8, 35],
+    rivalCount: 2,
+    obstacleCount: 11,
+    movingObsRatio: 0.5,
+    dodgeSkill: 0.71,
+    shape: { k: 16, rBase: 120, rx: 1.28, rz: 1.06, h2: 0.23, h3: 0.15, h4: 0.07, yBase: 13, yAmp1: 5.5, yAmp2: 2.4 },
+    tunnels: [
+      { startFrac: 0.23, endFrac: 0.34, style: "neon" },
+      { startFrac: 0.67, endFrac: 0.79, style: "neon" }
+    ],
+    weather: { type: "rain", color: 0xbae6fd, count: 150, fogNear: 120, fogFar: 580 },
+    isNight: true
+  },
+  crystal: {
+    skyTop: 0x120626,
+    skyBot: 0x4c1d95,
+    fog: 0x2e1065,
+    ground: 0x1b1033,
+    hemi: [0xf5d0fe, 0x2e1065, 0.94],
+    sun: 0xe879f9,
+    sunI: 0.72,
+    track: "#2f224d",
+    centerLine: "#f0abfc",
+    curb: null,
+    border: "#c084fc",
+    wallColor: 0x581c87,
+    pillar: 0x4c1d95,
+    seed: 97,
+    laps: 3,
+    maxCoins: 400,
+    aiBaseRange: [30.2, 35.5],
+    rivalCount: 2,
+    obstacleCount: 12,
+    movingObsRatio: 0.55,
+    dodgeSkill: 0.72,
+    shape: { k: 16, rBase: 122, rx: 1.25, rz: 1.12, h2: 0.25, h3: 0.15, h4: 0.08, yBase: 12, yAmp1: 6.8, yAmp2: 3.2 },
+    tunnels: [{ startFrac: 0.29, endFrac: 0.51, style: "crystal" }],
+    weather: { type: "sparkles", color: 0xf0abfc, count: 135, fogNear: 115, fogFar: 560 },
+    isNight: true
   }
 };
 
@@ -628,7 +785,7 @@ export function mountGarageRace({
     }
   }
 
-  function makeCar(cfg, { flames = false, shadow = true } = {}) {
+  function makeCar(cfg, { flames = false, shadow = true, headlights = false } = {}) {
     const style = cfg.body || "racer";
     const color = new THREE.Color(cfg.primaryColor || "#e53935").getHex();
     const accent = new THREE.Color(cfg.accentColor || "#ffd23f").getHex();
@@ -750,6 +907,28 @@ export function mountGarageRace({
       mk("box", tl, body, 0.42, 0.16, 0.06, sx, yl, zb + 0.01);
     }
 
+    let headlightMat = null;
+    const headlightBeams = [];
+    if (headlights) {
+      headlightMat = new THREE.MeshBasicMaterial({
+        color: 0xfff8c4,
+        transparent: true,
+        opacity: 0,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+        side: THREE.DoubleSide
+      });
+      for (const sx of [-0.68, 0.68]) {
+        const beam = new THREE.Mesh(GEO.cone, headlightMat);
+        beam.scale.set(1.55, 10.5, 0.82);
+        beam.position.set(sx, Math.max(0.42, yl - 0.12), zf - 5.2);
+        beam.rotation.x = Math.PI / 2;
+        beam.visible = false;
+        body.add(beam);
+        headlightBeams.push(beam);
+      }
+    }
+
     if (wheelStyle === "monster") {
       wr *= 1.22;
       ww *= 1.2;
@@ -781,7 +960,7 @@ export function mountGarageRace({
       sh.position.y = 0.05;
       g.add(sh);
     }
-    g.userData = { wheels, body, wr };
+    g.userData = { wheels, body, wr, headlightMat, headlightBeams };
     return g;
   }
 
@@ -992,6 +1171,11 @@ export function mountGarageRace({
     return g;
   }
 
+  // Ensure offline CSS switch fallback is active when native <input type="checkbox" switch> is unsupported
+  if (typeof HTMLInputElement !== "undefined" && !("switch" in HTMLInputElement.prototype)) {
+    document.documentElement.classList.add("no-native-switch");
+  }
+
   // Build UI shell inside container
   container.innerHTML = `
     <div class="rw-gr-wrap">
@@ -1018,10 +1202,18 @@ export function mountGarageRace({
             <div class="rw-steer-zone" data-side="r"></div>
           </div>
           <div class="rw-race-top">
-            <span class="rw-race-pill" id="rwRaceLap">🏁 Lap 1/2</span>
-            <span class="rw-race-pill" id="rwRacePos">🏆 Posisi #1/7</span>
-            <span class="rw-race-pill" id="rwRaceTakedown">💥 Takedown: 0</span>
-            <span class="rw-race-pill" id="rwRaceCoins">🪙 +0</span>
+            <span class="rw-race-pill" id="rwRaceLap" aria-label="Lap 1 dari 2">🏁 1/2</span>
+            <span class="rw-race-pill" id="rwRacePos" aria-label="Posisi 1 dari 7">🏆 #1/7</span>
+            <span class="rw-race-pill" id="rwRaceTakedown" aria-label="Takedown 0">💥 0</span>
+            <span class="rw-race-pill" id="rwRaceCoins" aria-label="Koin balapan 0">🪙 +0</span>
+          </div>
+          <div class="rw-race-progress" id="rwRaceProgress" aria-hidden="true">
+            <div class="rw-prog-track" id="rwProgTrack"></div>
+            <span class="rw-prog-flag">🏁</span>
+          </div>
+          <div class="rw-nitro-wrap" id="rwNitroWrap" hidden>
+            <span class="rw-nitro-icon" aria-hidden="true">⚡</span>
+            <progress class="rw-nitro-progress" id="rwNitroBar" max="1" value="0" aria-label="Durasi Nitro"></progress>
           </div>
           <div class="rw-race-banner" id="rwRaceBanner"></div>
           <div class="rw-race-controls">
@@ -1048,6 +1240,12 @@ export function mountGarageRace({
           <button type="button" class="rw-cat-btn" data-cat="wheels">Roda</button>
           <button type="button" class="rw-cat-btn" data-cat="accessories">Aksesori</button>
           <button type="button" class="rw-cat-btn" data-cat="biomes">Lintasan</button>
+        </div>
+        <div class="rw-biome-tools" id="rwBiomeTools" hidden>
+          <label class="rw-weather-toggle" for="rwWeatherSwitch">
+            <span class="rw-weather-copy">🌦️ Efek Cuaca & Atmosfer <small id="rwWeatherStateText">Aktif</small></span>
+            <input type="checkbox" switch role="switch" class="oa-switch" id="rwWeatherSwitch" checked>
+          </label>
         </div>
         <div class="rw-cust-items" id="rwCustItems"></div>
       </div>
@@ -1082,6 +1280,9 @@ export function mountGarageRace({
   const racePosEl = container.querySelector("#rwRacePos");
   const raceTakedownEl = container.querySelector("#rwRaceTakedown");
   const raceCoinsEl = container.querySelector("#rwRaceCoins");
+  const progTrackEl = container.querySelector("#rwProgTrack");
+  const nitroWrapEl = container.querySelector("#rwNitroWrap");
+  const nitroBarEl = container.querySelector("#rwNitroBar");
   const raceBannerEl = container.querySelector("#rwRaceBanner");
   const countdownOverlay = container.querySelector("#rwCountdownOverlay");
   const countdownNumEl = container.querySelector("#rwCountdownNum");
@@ -1092,6 +1293,9 @@ export function mountGarageRace({
   const spinBtn = container.querySelector("#rwSpinBtn");
   const customizerEl = container.querySelector("#rwCustomizer");
   const custCatsEl = container.querySelector("#rwCustCats");
+  const biomeToolsEl = container.querySelector("#rwBiomeTools");
+  const weatherSwitchEl = container.querySelector("#rwWeatherSwitch");
+  const weatherStateTextEl = container.querySelector("#rwWeatherStateText");
   const custItemsEl = container.querySelector("#rwCustItems");
   const custStatusEl = container.querySelector("#rwCustStatus");
   const finishDialog = container.querySelector("#rwFinishDialog");
@@ -1111,6 +1315,8 @@ export function mountGarageRace({
   const BASE_ASPECT = 16 / 9;
   const MAX_FOV = 105;
   const BASE_TAN_HALF_HFOV = Math.tan(((BASE_FOV / 2) * Math.PI) / 180) * BASE_ASPECT;
+  let currentBaseFov = BASE_FOV;
+  let fovBoost = 0;
   const camera = new THREE.PerspectiveCamera(BASE_FOV, BASE_ASPECT, 0.3, 3200);
   const hemi = new THREE.HemisphereLight(0xffffff, 0x556633, 1.0);
   scene.add(hemi);
@@ -1215,30 +1421,311 @@ export function mountGarageRace({
   const fxAdd = new FX(1200, true);
   const fxSmoke = new FX(600, false);
 
+  // Lightweight GPU-friendly WeatherFX (1 draw call: LineSegments for rain, Points for snow/embers/fireflies/sparkles/dust)
+  class WeatherFX {
+    constructor() {
+      this.cfg = null;
+      this.count = 0;
+      this.boxX = 56;
+      this.boxY = 30;
+      this.boxZ = 64;
+      this.maxN = 200;
+      this.ox = new Float32Array(this.maxN);
+      this.oy = new Float32Array(this.maxN);
+      this.oz = new Float32Array(this.maxN);
+      this.phase = new Float32Array(this.maxN);
+      this.speedMul = new Float32Array(this.maxN);
+
+      // Rain line segments
+      this.rainPos = new Float32Array(this.maxN * 6);
+      this.rainGeo = new THREE.BufferGeometry();
+      this.rainGeo.setAttribute("position", new THREE.BufferAttribute(this.rainPos, 3));
+      this.rainMat = new THREE.LineBasicMaterial({
+        color: 0xbae6fd,
+        transparent: true,
+        opacity: 0.36,
+        depthWrite: false
+      });
+      this.rainMesh = new THREE.LineSegments(this.rainGeo, this.rainMat);
+      this.rainMesh.frustumCulled = false;
+      this.rainMesh.visible = false;
+      scene.add(this.rainMesh);
+
+      // Ambient particle points (snow / embers / fireflies / sparkles / dust)
+      this.ptPos = new Float32Array(this.maxN * 3);
+      this.ptGeo = new THREE.BufferGeometry();
+      this.ptGeo.setAttribute("position", new THREE.BufferAttribute(this.ptPos, 3));
+      this.ptMat = new THREE.PointsMaterial({
+        color: 0xffffff,
+        map: DOT_TEX,
+        size: 0.55,
+        transparent: true,
+        opacity: 0.65,
+        depthWrite: false,
+        blending: THREE.NormalBlending
+      });
+      this.ptMesh = new THREE.Points(this.ptGeo, this.ptMat);
+      this.ptMesh.frustumCulled = false;
+      this.ptMesh.visible = false;
+      scene.add(this.ptMesh);
+    }
+
+    configure(weatherCfg) {
+      this.cfg = weatherCfg || null;
+      this.rainMesh.visible = false;
+      this.ptMesh.visible = false;
+      if (!this.cfg) {
+        this.count = 0;
+        return;
+      }
+      this.count = Math.min(this.maxN, this.cfg.count || 120);
+      for (let i = 0; i < this.count; i++) {
+        this.ox[i] = rand(-this.boxX * 0.5, this.boxX * 0.5);
+        this.oy[i] = rand(-4, this.boxY - 4);
+        this.oz[i] = rand(-this.boxZ * 0.6, this.boxZ * 0.4);
+        this.phase[i] = rand(0, 6.283);
+        this.speedMul[i] = rand(0.75, 1.3);
+      }
+      if (this.cfg.type === "rain") {
+        this.rainMat.color.setHex(this.cfg.color || 0xbae6fd);
+        this.rainGeo.setDrawRange(0, this.count * 2);
+      } else {
+        this.ptMat.color.setHex(this.cfg.color || 0xffffff);
+        const additive =
+          this.cfg.type === "embers" ||
+          this.cfg.type === "fireflies" ||
+          this.cfg.type === "sparkles";
+        this.ptMat.blending = additive ? THREE.AdditiveBlending : THREE.NormalBlending;
+        this.ptMat.size =
+          this.cfg.type === "snow"
+            ? 0.62
+            : this.cfg.type === "dust"
+              ? 0.46
+              : this.cfg.type === "embers"
+                ? 0.52
+                : 0.58;
+        this.ptMat.needsUpdate = true;
+        this.ptGeo.setDrawRange(0, this.count);
+      }
+    }
+
+    setHidden() {
+      this.rainMesh.visible = false;
+      this.ptMesh.visible = false;
+    }
+
+    update(dt, camPos, enabled, tunnelFactor = 0, timeSec = 0) {
+      if (!this.cfg || !enabled || this.count <= 0) {
+        this.setHidden();
+        return;
+      }
+      const fade = clamp(1 - tunnelFactor * 0.94, 0, 1);
+      if (fade < 0.02) {
+        this.setHidden();
+        return;
+      }
+      const halfX = this.boxX * 0.5;
+      const minY = -4;
+      const maxY = this.boxY - 4;
+      const minZ = -this.boxZ * 0.6;
+      const maxZ = this.boxZ * 0.4;
+
+      if (this.cfg.type === "rain") {
+        this.ptMesh.visible = false;
+        this.rainMesh.visible = true;
+        this.rainMat.opacity = 0.36 * fade;
+        const pos = this.rainPos;
+        for (let i = 0; i < this.count; i++) {
+          const sp = this.speedMul[i];
+          this.oy[i] -= 36 * sp * dt;
+          this.ox[i] -= 3.2 * dt;
+          if (this.oy[i] < minY) {
+            this.oy[i] += this.boxY;
+            this.ox[i] = rand(-halfX, halfX);
+            this.oz[i] = rand(minZ, maxZ);
+          }
+          if (this.ox[i] < -halfX) this.ox[i] += this.boxX;
+          const x = camPos.x + this.ox[i];
+          const y = camPos.y + this.oy[i];
+          const z = camPos.z + this.oz[i];
+          const idx = i * 6;
+          pos[idx] = x;
+          pos[idx + 1] = y;
+          pos[idx + 2] = z;
+          pos[idx + 3] = x - 0.16;
+          pos[idx + 4] = y - 1.55;
+          pos[idx + 5] = z;
+        }
+        this.rainGeo.attributes.position.needsUpdate = true;
+      } else {
+        this.rainMesh.visible = false;
+        this.ptMesh.visible = true;
+        const baseOp =
+          this.cfg.type === "dust" ? 0.32 : this.cfg.type === "snow" ? 0.72 : 0.76;
+        this.ptMat.opacity = baseOp * fade;
+        const pos = this.ptPos;
+        const type = this.cfg.type;
+        for (let i = 0; i < this.count; i++) {
+          const sp = this.speedMul[i];
+          const ph = this.phase[i];
+          if (type === "snow") {
+            this.oy[i] -= 6.8 * sp * dt;
+            this.ox[i] += Math.sin(timeSec * 1.6 + ph) * 2.4 * dt;
+          } else if (type === "embers") {
+            this.oy[i] += 5.2 * sp * dt;
+            this.ox[i] += Math.sin(timeSec * 2.2 + ph) * 2.8 * dt;
+          } else if (type === "dust") {
+            this.ox[i] += 6.5 * sp * dt;
+            this.oy[i] += Math.sin(timeSec * 1.4 + ph) * 0.7 * dt;
+          } else {
+            // fireflies / sparkles
+            this.oy[i] += Math.sin(timeSec * 2.1 + ph) * 1.4 * dt;
+            this.ox[i] += Math.cos(timeSec * 1.5 + ph) * 1.8 * dt;
+          }
+          if (this.oy[i] < minY) this.oy[i] += this.boxY;
+          if (this.oy[i] > maxY) this.oy[i] -= this.boxY;
+          if (this.ox[i] < -halfX) this.ox[i] += this.boxX;
+          if (this.ox[i] > halfX) this.ox[i] -= this.boxX;
+          if (this.oz[i] < minZ) this.oz[i] += this.boxZ;
+          if (this.oz[i] > maxZ) this.oz[i] -= this.boxZ;
+          const idx = i * 3;
+          pos[idx] = camPos.x + this.ox[i];
+          pos[idx + 1] = camPos.y + this.oy[i];
+          pos[idx + 2] = camPos.z + this.oz[i];
+        }
+        this.ptGeo.attributes.position.needsUpdate = true;
+      }
+    }
+  }
+
+  const weatherFX = new WeatherFX();
+
+  function makeTunnelTex(style) {
+    const t = canvasTex(256, 256, (x, w, h) => {
+      if (style === "ice") {
+        x.fillStyle = "#1b365d";
+        x.fillRect(0, 0, w, h);
+        x.fillStyle = "rgba(186,230,253,0.18)";
+        for (let y = 0; y < h; y += 64) {
+          x.fillRect(0, y, w, 14);
+        }
+        x.strokeStyle = "rgba(125,211,252,0.45)";
+        x.lineWidth = 4;
+        for (let x0 = 16; x0 < w; x0 += 48) {
+          x.beginPath();
+          x.moveTo(x0, 0);
+          x.lineTo(x0 + 24, h);
+          x.stroke();
+        }
+      } else if (style === "lava") {
+        x.fillStyle = "#261816";
+        x.fillRect(0, 0, w, h);
+        x.fillStyle = "#3a2521";
+        for (let y = 0; y < h; y += 64) {
+          x.fillRect(0, y, w, 10);
+        }
+        x.fillStyle = "#ff5722";
+        x.fillRect(10, 0, 8, h);
+        x.fillRect(w - 18, 0, 8, h);
+        x.fillStyle = "rgba(255,145,0,0.55)";
+        x.fillRect(26, 28, 6, h * 0.45);
+        x.fillRect(w - 32, 96, 6, h * 0.45);
+      } else if (style === "crystal") {
+        x.fillStyle = "#1c1038";
+        x.fillRect(0, 0, w, h);
+        x.fillStyle = "rgba(217,70,239,0.22)";
+        for (let y = 0; y < h; y += 64) {
+          x.fillRect(0, y, w, 12);
+        }
+        x.fillStyle = "#e879f9";
+        x.fillRect(14, 0, 7, h);
+        x.fillRect(w - 21, 0, 7, h);
+        x.fillStyle = "#38f2ff";
+        x.fillRect(36, 0, 4, h * 0.5);
+        x.fillRect(w - 40, h * 0.5, 4, h * 0.5);
+      } else {
+        // neon city tunnel
+        x.fillStyle = "#13192c";
+        x.fillRect(0, 0, w, h);
+        x.fillStyle = "#1f2942";
+        for (let y = 0; y < h; y += 48) {
+          x.fillRect(0, y, w, 8);
+        }
+        x.fillStyle = "#00e5ff";
+        x.fillRect(14, 0, 8, h);
+        x.fillStyle = "#ec407a";
+        x.fillRect(w - 22, 0, 8, h);
+        x.fillStyle = "rgba(255,216,77,0.45)";
+        x.fillRect(34, 0, 4, h * 0.55);
+        x.fillRect(w - 38, 0, 4, h * 0.55);
+      }
+    });
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    return t;
+  }
+
+  function makeTunnelLightTex(style) {
+    const glowColor =
+      style === "ice"
+        ? "#e0f2fe"
+        : style === "lava"
+          ? "#ff9100"
+          : style === "crystal"
+            ? "#f5d0fe"
+            : "#fef08a";
+    const t = canvasTex(64, 256, (x, w, h) => {
+      x.fillStyle = "#0b0f1e";
+      x.fillRect(0, 0, w, h);
+      x.fillStyle = glowColor;
+      x.fillRect(10, 28, w - 20, 110);
+    });
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    return t;
+  }
+
   // Track & World
   const Track = {
     N: 1200,
-    W: 16,
+    W: 20.5,
     L: 1,
     P: [],
     T: [],
     S: [],
     U: [],
+    tunnelRanges: [],
     group: null,
     build(cfg, rnd) {
-      const K = 12;
+      const sh = cfg.shape || {
+        k: 12,
+        rBase: 124,
+        rx: 1.25,
+        rz: 1.0,
+        h2: 0.16,
+        h3: 0.08,
+        h4: 0,
+        yBase: 10,
+        yAmp1: 5,
+        yAmp2: 2
+      };
+      const K = sh.k || 12;
       const pts = [];
       const p1 = rnd() * 6.28;
       const p2 = rnd() * 6.28;
       const p3 = rnd() * 6.28;
+      const p4 = rnd() * 6.28;
       for (let i = 0; i < K; i++) {
         const a = (i / K) * Math.PI * 2;
-        const r = 125 * (1 + 0.16 * Math.sin(2 * a + p1) + 0.08 * Math.sin(3 * a + p2));
+        const r =
+          sh.rBase *
+          (1 +
+            sh.h2 * Math.sin(2 * a + p1) +
+            sh.h3 * Math.sin(3 * a + p2) +
+            (sh.h4 || 0) * Math.sin(4 * a + p4));
         pts.push(
           new V3(
-            Math.cos(a) * r * 1.25,
-            10 + 5 * Math.sin(2 * a + p3) + 2 * Math.sin(5 * a),
-            Math.sin(a) * r
+            Math.cos(a) * r * sh.rx,
+            sh.yBase + sh.yAmp1 * Math.sin(2 * a + p3) + sh.yAmp2 * Math.sin(5 * a),
+            Math.sin(a) * r * sh.rz
           )
         );
       }
@@ -1251,6 +1738,7 @@ export function mountGarageRace({
       this.T = [];
       this.S = [];
       this.U = [];
+      this.tunnelRanges = [];
       const Y = new V3(0, 1, 0);
       for (let i = 0; i < N; i++) {
         const t = new V3().subVectors(this.P[(i + 1) % N], this.P[(i - 1 + N) % N]).normalize();
@@ -1264,25 +1752,55 @@ export function mountGarageRace({
         scene.remove(this.group);
         this.group.traverse((o) => {
           if (o.geometry && o.userData.own) o.geometry.dispose();
+          if (o.material && o.userData.ownMat) {
+            if (o.material.map) o.material.map.dispose();
+            o.material.dispose();
+          }
         });
       }
       const grp = (this.group = new THREE.Group());
+      grp.visible = subMode === "race";
       scene.add(grp);
       const hw = this.W / 2;
       const ds = this.L / N;
-      const tex = canvasTex(128, 256, (x, w, h) => {
+      const tex = canvasTex(256, 256, (x, w, h) => {
         x.fillStyle = cfg.track;
         x.fillRect(0, 0, w, h);
-        x.fillStyle = "rgba(0,0,0,.14)";
-        x.fillRect(0, 0, 10, h);
-        x.fillRect(w - 10, 0, 10, h);
-        x.fillStyle = "rgba(255,255,255,.18)";
-        x.fillRect(14, 0, 4, h);
-        x.fillRect(w - 18, 0, 4, h);
-        x.fillStyle = "#fff";
-        x.fillRect(w / 2 - 3, 0, 6, h * 0.55);
+        // Subtle asphalt grain stripes
+        x.fillStyle = "rgba(255,255,255,0.03)";
+        x.fillRect(w * 0.25, 0, w * 0.25, h);
+        x.fillRect(w * 0.75, 0, w * 0.1, h);
+
+        if (Array.isArray(cfg.curb) && cfg.curb.length === 2) {
+          // Racing curbs (belang-belang) along both track edges
+          const segH = h / 4;
+          for (let j = 0; j < 4; j++) {
+            x.fillStyle = cfg.curb[j % 2];
+            x.fillRect(0, j * segH, 18, segH);
+            x.fillRect(w - 18, j * segH, 18, segH);
+          }
+          x.fillStyle = "rgba(255,255,255,0.5)";
+          x.fillRect(20, 0, 4, h);
+          x.fillRect(w - 24, 0, 4, h);
+        } else {
+          // Natural themed edge border
+          x.fillStyle = cfg.border || "rgba(0,0,0,0.22)";
+          x.fillRect(0, 0, 14, h);
+          x.fillRect(w - 14, 0, 14, h);
+          x.fillStyle = "rgba(255,255,255,0.2)";
+          x.fillRect(18, 0, 4, h);
+          x.fillRect(w - 22, 0, 4, h);
+        }
+
+        // 4-lane guide markings
+        x.fillStyle = cfg.centerLine || "#ffffff";
+        x.fillRect(w / 2 - 3, 0, 6, h * 0.56);
+        x.fillStyle = "rgba(255,255,255,0.28)";
+        x.fillRect(w * 0.27 - 2, h * 0.12, 4, h * 0.34);
+        x.fillRect(w * 0.73 - 2, h * 0.12, 4, h * 0.34);
       });
       tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+
       const ribbon = (offA, offB, upA, upB, vScale) => {
         const pos = [];
         const uv = [];
@@ -1308,32 +1826,125 @@ export function mountGarageRace({
         g.computeVertexNormals();
         return g;
       };
-      const road = new THREE.Mesh(
-        ribbon(-hw, hw, 0, 0, 14),
-        new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide })
-      );
+
+      const roadMat = new THREE.MeshLambertMaterial({ map: tex, side: THREE.DoubleSide });
+      const road = new THREE.Mesh(ribbon(-hw, hw, 0, 0, 14), roadMat);
       road.userData.own = true;
+      road.userData.ownMat = true;
       grp.add(road);
+
       const wallM = new THREE.MeshLambertMaterial({
-        color: new THREE.Color(cfg.track).multiplyScalar(0.82),
+        color: cfg.wallColor !== undefined ? cfg.wallColor : new THREE.Color(cfg.track).multiplyScalar(0.82),
         side: THREE.DoubleSide
       });
       for (const sgn of [-1, 1]) {
-        const w = new THREE.Mesh(ribbon(sgn * hw, sgn * hw, -0.7, 1.1, 14), wallM);
+        const w = new THREE.Mesh(ribbon(sgn * hw, sgn * hw, -0.7, 1.15, 14), wallM);
         w.userData.own = true;
+        w.userData.ownMat = sgn === 1;
         grp.add(w);
       }
+
+      // Procedural arched tunnels along configured segments
+      const buildTunnelArch = (iStart, iEnd, rx, ry, segs, vScale, startTh = 0, endTh = Math.PI) => {
+        const pos = [];
+        const uv = [];
+        const idx = [];
+        const rings = iEnd - iStart;
+        const rowLen = segs + 1;
+        for (let r = 0; r <= rings; r++) {
+          const k = (iStart + r) % N;
+          const p = this.P[k];
+          const s = this.S[k];
+          const u = this.U[k];
+          const v = (r * ds) / vScale;
+          for (let j = 0; j <= segs; j++) {
+            const frac = j / segs;
+            const th = startTh + frac * (endTh - startTh);
+            const sx = Math.cos(th) * rx;
+            const uy = -0.35 + Math.sin(th) * ry;
+            const pt = p.clone().addScaledVector(s, sx).addScaledVector(u, uy);
+            pos.push(pt.x, pt.y, pt.z);
+            uv.push(frac, v);
+          }
+          if (r < rings) {
+            const a0 = r * rowLen;
+            const b0 = (r + 1) * rowLen;
+            for (let j = 0; j < segs; j++) {
+              idx.push(a0 + j, a0 + j + 1, b0 + j, a0 + j + 1, b0 + j + 1, b0 + j);
+            }
+          }
+        }
+        const g = new THREE.BufferGeometry();
+        g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+        g.setAttribute("uv", new THREE.Float32BufferAttribute(uv, 2));
+        g.setIndex(idx);
+        g.computeVertexNormals();
+        return g;
+      };
+
+      const tunnelList = Array.isArray(cfg.tunnels) ? cfg.tunnels : [];
+      for (const tun of tunnelList) {
+        const iStart = Math.max(12, Math.floor(tun.startFrac * N));
+        const iEnd = Math.min(N - 12, Math.floor(tun.endFrac * N));
+        if (iEnd <= iStart + 8) continue;
+        this.tunnelRanges.push({
+          startS: (iStart / N) * this.L,
+          endS: (iEnd / N) * this.L,
+          style: tun.style || "neon"
+        });
+
+        const rx = hw + 0.6;
+        const ry = 12.2;
+        const tunTex = makeTunnelTex(tun.style);
+        const tunMat = new THREE.MeshLambertMaterial({ map: tunTex, side: THREE.DoubleSide });
+        const shell = new THREE.Mesh(buildTunnelArch(iStart, iEnd, rx, ry, 10, 16), tunMat);
+        shell.userData.own = true;
+        shell.userData.ownMat = true;
+        grp.add(shell);
+
+        // Glowing overhead ceiling light strip inside the tunnel
+        const lightTex = makeTunnelLightTex(tun.style);
+        const lightMat = new THREE.MeshBasicMaterial({ map: lightTex, side: THREE.DoubleSide });
+        const strip = new THREE.Mesh(
+          buildTunnelArch(iStart, iEnd, rx - 0.15, ry - 0.2, 2, 18, Math.PI * 0.43, Math.PI * 0.57),
+          lightMat
+        );
+        strip.userData.own = true;
+        strip.userData.ownMat = true;
+        grp.add(strip);
+
+        // Bold entrance & exit portal collars
+        const portalColor =
+          tun.style === "ice"
+            ? 0x7dd3fc
+            : tun.style === "lava"
+              ? 0xff5722
+              : tun.style === "crystal"
+                ? 0xd946ef
+                : 0x38f2ff;
+        const portalMat = new THREE.MeshBasicMaterial({ color: portalColor, side: THREE.DoubleSide });
+        for (const edgeIdx of [iStart, Math.max(iStart, iEnd - 2)]) {
+          const collar = new THREE.Mesh(
+            buildTunnelArch(edgeIdx, edgeIdx + 2, rx + 0.45, ry + 0.45, 10, 4),
+            portalMat
+          );
+          collar.userData.own = true;
+          collar.userData.ownMat = edgeIdx === iStart;
+          grp.add(collar);
+        }
+      }
+
       const bt = new Batch();
       for (let i = 0; i < N; i += 24) {
         const p = this.P[i];
         const h = p.y - 0.6;
-        bt.add("cylLo", cfg.pillar, "", p.x, h / 2, p.z, 0.9, h, 0.9);
+        bt.add("cylLo", cfg.pillar, "", p.x, h / 2, p.z, 1.05, h, 1.05);
       }
       const f0 = this.P[0];
       const s0 = this.S[0];
       for (const sgn of [-1, 1]) {
         const q = f0.clone().addScaledVector(s0, sgn * (hw + 0.8));
-        bt.add("cylLo", 0xffffff, "", q.x, q.y + 4.5, q.z, 0.35, 9, 0.35);
+        bt.add("cylLo", 0xffffff, "", q.x, q.y + 4.8, q.z, 0.38, 9.6, 0.38);
       }
       bt.build(grp);
       const chk = canvasTex(256, 32, (x) => {
@@ -1344,12 +1955,11 @@ export function mountGarageRace({
           }
         }
       });
-      const ban = new THREE.Mesh(
-        GEO.plane,
-        new THREE.MeshBasicMaterial({ map: chk, side: THREE.DoubleSide })
-      );
+      const banMat = new THREE.MeshBasicMaterial({ map: chk, side: THREE.DoubleSide });
+      const ban = new THREE.Mesh(GEO.plane, banMat);
       ban.scale.set(this.W + 1.6, 1.8, 1);
-      place(ban, 0, 0, 9.2);
+      ban.userData.ownMat = true;
+      place(ban, 0, 0, 9.6);
       grp.add(ban);
     },
     frame(s, out) {
@@ -1365,6 +1975,28 @@ export function mountGarageRace({
       out.side.lerpVectors(this.S[i], this.S[j], a).normalize();
       out.up.lerpVectors(this.U[i], this.U[j], a).normalize();
       return out;
+    },
+    isNearTunnel(s, margin = 24) {
+      const L = this.L;
+      const ms = ((s % L) + L) % L;
+      for (const t of this.tunnelRanges) {
+        if (ms >= t.startS - margin && ms <= t.endS + margin) return true;
+      }
+      return false;
+    },
+    tunnelFactor(s) {
+      const L = this.L;
+      const ms = ((s % L) + L) % L;
+      let best = 0;
+      const rampDist = 14;
+      for (const t of this.tunnelRanges) {
+        if (ms >= t.startS - rampDist && ms <= t.endS + rampDist) {
+          const inA = clamp((ms - (t.startS - rampDist)) / rampDist, 0, 1);
+          const inB = clamp((t.endS + rampDist - ms) / rampDist, 0, 1);
+          best = Math.max(best, Math.min(inA, inB));
+        }
+      }
+      return best;
     },
     near(x, z, d) {
       const d2 = d * d;
@@ -1403,14 +2035,25 @@ export function mountGarageRace({
   let garageBiomeTex = null;
   let garageMechanicArm = null;
 
-  function applyWorldAtmosphere(biomeId) {
+  function isWeatherEnabled() {
+    const cfg = store.getRewardStatus().carConfig;
+    return cfg?.weatherEnabled !== false;
+  }
+
+  function applyWorldAtmosphere(biomeId, tunnelDim = 0) {
     const cfg = BIOME_CONFIGS[biomeId] || BIOME_CONFIGS.jungle;
+    const dim = 1 - clamp(tunnelDim, 0, 1) * 0.42;
     hemi.color.set(cfg.hemi[0]);
     hemi.groundColor.set(cfg.hemi[1]);
-    hemi.intensity = cfg.hemi[2] * 0.75;
+    hemi.intensity = cfg.hemi[2] * 0.75 * dim;
     sunL.color.set(cfg.sun);
-    sunL.intensity = cfg.sunI * 0.8;
-    scene.fog = new THREE.Fog(cfg.fog, 220, 1400);
+    sunL.intensity = cfg.sunI * 0.8 * dim;
+    const weatherOn = isWeatherEnabled();
+    const fogNear = weatherOn && cfg.weather?.fogNear ? cfg.weather.fogNear : 220;
+    const fogFar = weatherOn && cfg.weather?.fogFar ? cfg.weather.fogFar : 1400;
+    if (!scene.fog || scene.fog.color.getHex() !== cfg.fog || scene.fog.near !== fogNear || scene.fog.far !== fogFar) {
+      scene.fog = new THREE.Fog(cfg.fog, fogNear, fogFar);
+    }
     scene.background = new THREE.Color(cfg.fog);
   }
 
@@ -1690,12 +2333,13 @@ export function mountGarageRace({
   }
 
   function buildWorld(biomeId) {
+    const cfg = BIOME_CONFIGS[biomeId] || BIOME_CONFIGS.jungle;
     if (currentBiome === biomeId && worldGroup) {
+      weatherFX.configure(cfg.weather);
       updateGarageBiomeMonitor(biomeId);
       return;
     }
     currentBiome = biomeId;
-    const cfg = BIOME_CONFIGS[biomeId] || BIOME_CONFIGS.jungle;
     const rnd = seededRng(cfg.seed);
     if (worldGroup) scene.remove(worldGroup);
     const grp = (worldGroup = new THREE.Group());
@@ -1703,6 +2347,7 @@ export function mountGarageRace({
     scene.add(grp);
     fxAdd.clear();
     fxSmoke.clear();
+    weatherFX.configure(cfg.weather);
     Track.build(cfg, rnd);
     updateGarageBiomeMonitor(biomeId);
     if (subMode === "race") {
@@ -1748,12 +2393,13 @@ export function mountGarageRace({
 
     const B = new Batch();
     const spot = (minD, rMin = 90, rMax = 750) => {
+      const padD = minD + 3;
       for (let k = 0; k < 45; k++) {
         const a = rnd() * 6.283;
         const r = rMin + rnd() * (rMax - rMin);
         const x = Math.cos(a) * r * 1.2;
         const z = Math.sin(a) * r;
-        if (!Track.near(x, z, minD)) return [x, z];
+        if (!Track.near(x, z, padD)) return [x, z];
       }
       return null;
     };
@@ -1767,13 +2413,23 @@ export function mountGarageRace({
             ? 0x24183a
             : biomeId === "beach"
               ? 0x38bdf8
-              : 0x4f7f63;
+              : biomeId === "snow"
+                ? 0x93c5fd
+                : biomeId === "city"
+                  ? 0x1e293b
+                  : biomeId === "crystal"
+                    ? 0x3b0764
+                    : 0x4f7f63;
     for (let i = 0; i < 20; i++) {
       const a = (i / 20) * 6.283 + rnd() * 0.2;
       const r = rand(1050, 1350);
       const h = rand(130, 260);
       const w = rand(140, 240);
-      B.add("coneLo", mc, "flat", Math.cos(a) * r, h / 2, Math.sin(a) * r, w, h, w, 0, rnd() * 3, 0);
+      if (biomeId === "city") {
+        B.add("box", mc, "flat", Math.cos(a) * r, h / 2, Math.sin(a) * r, w * 0.45, h, w * 0.45);
+      } else {
+        B.add("coneLo", mc, "flat", Math.cos(a) * r, h / 2, Math.sin(a) * r, w, h, w, 0, rnd() * 3, 0);
+      }
     }
 
     if (biomeId === "jungle" || biomeId === "beach") {
@@ -1827,14 +2483,71 @@ export function mountGarageRace({
         if (!p) continue;
         B.add("oct", 0xb15cff, "glow", p[0], 3, p[1], 2, 5, 2);
       }
+    } else if (biomeId === "snow") {
+      // Snow-covered pine trees & icy boulders
+      for (let i = 0; i < 85; i++) {
+        const p = spot(22);
+        if (!p) continue;
+        const [x, z] = p;
+        const h = rand(9, 16);
+        B.add("cylLo", 0x5c4033, "", x, 2.2, z, 0.75, 4.4, 0.75);
+        B.add("coneLo", 0x1e6070, "sway", x, 4.8 + h * 0.25, z, 3.8, h * 0.55, 3.8);
+        B.add("coneLo", 0xf8fafc, "sway", x, 4.8 + h * 0.56, z, 2.6, h * 0.42, 2.6);
+      }
+      for (let i = 0; i < 24; i++) {
+        const p = spot(34);
+        if (!p) continue;
+        const r = rand(6, 14);
+        B.add("dod", 0xbae6fd, "flat", p[0], r * 0.45, p[1], r, r * 0.75, r);
+      }
+    } else if (biomeId === "city") {
+      // Neon-lit skyscrapers around the elevated highway
+      const neonAccents = [0x00e5ff, 0xec407a, 0xffd23f, 0x38bdf8];
+      for (let i = 0; i < 58; i++) {
+        const p = spot(32, 95, 760);
+        if (!p) continue;
+        const [x, z] = p;
+        const bw = rand(14, 28);
+        const bd = rand(14, 28);
+        const bh = rand(38, 125);
+        const bCol = i % 2 === 0 ? 0x1e293b : 0x172038;
+        B.add("box", bCol, "flat", x, bh / 2, z, bw, bh, bd);
+        const accent = neonAccents[i % neonAccents.length];
+        B.add("box", accent, "glow", x, bh - 2.2, z, bw + 0.5, 1.4, bd + 0.5);
+        B.add("box", accent, "glow", x, bh * 0.55, z, bw + 0.35, 1.0, bd + 0.35);
+      }
+    } else if (biomeId === "crystal") {
+      // Towering glowing crystal clusters & dark cavern rock spires
+      const cryColors = [0xe879f9, 0x38f2ff, 0xa855f7, 0xf472b6];
+      for (let i = 0; i < 65; i++) {
+        const p = spot(22);
+        if (!p) continue;
+        const [x, z] = p;
+        const h = rand(10, 26);
+        const w = rand(2.2, 5.2);
+        const colHex = cryColors[i % cryColors.length];
+        B.add("oct", colHex, "glow", x, h * 0.5, z, w, h, w, rand(-0.22, 0.22), rnd() * 3, rand(-0.22, 0.22));
+      }
+      for (let i = 0; i < 24; i++) {
+        const p = spot(42);
+        if (!p) continue;
+        const h = rand(35, 85);
+        const w = rand(16, 32);
+        B.add("coneLo", 0x2b124c, "flat", p[0], h / 2, p[1], w, h, w);
+      }
     }
 
     B.build(grp);
   }
 
   // State
-  const TOTAL_LAPS = 2;
-  const MAX_RACE_COINS = 300;
+  const LANES = [-6.0, -2.0, 2.0, 6.0];
+  const PLAYER_MAX_X = 8.2;
+  const AI_MAX_X = 7.8;
+  const OBS_MOVE_MAX_X = 6.8;
+  let activeBiomeCfg = BIOME_CONFIGS.jungle;
+  let activeTotalLaps = 2;
+  let activeMaxCoins = 300;
   let subMode = "garage"; // "garage" | "race"
   let racePhase = "idle"; // "idle" | "countdown" | "racing" | "finish"
   let activeTab = true;
@@ -1859,6 +2572,7 @@ export function mountGarageRace({
     spinV: 0,
     spinAttackT: 0,
     boostT: 0,
+    boostMax: 1.6,
     spinCool: 0,
     inv: 0,
     car: null
@@ -1890,6 +2604,8 @@ export function mountGarageRace({
   let pickups = [];
   let ramps = [];
   let obstacles = [];
+  let progAiDots = [];
+  let progPlayerDot = null;
   let countdownT = 0;
   let lastCountdownStep = 0;
   let hasShownSpinTip = false;
@@ -1945,6 +2661,64 @@ export function mountGarageRace({
   const tv2 = new V3();
   let camSnap = true;
 
+  function updateHudLap(lap, total) {
+    raceLapEl.textContent = `🏁 ${lap}/${total}`;
+    raceLapEl.setAttribute("aria-label", `Lap ${lap} dari ${total}`);
+  }
+
+  function updateHudPos(rank) {
+    racePosEl.textContent = `🏆 #${rank}/7`;
+    racePosEl.setAttribute("aria-label", `Posisi ${rank} dari 7`);
+  }
+
+  function updateHudTakedown(count) {
+    raceTakedownEl.textContent = `💥 ${count}`;
+    raceTakedownEl.setAttribute("aria-label", `Takedown ${count}`);
+  }
+
+  function updateHudCoins(count) {
+    raceCoinsEl.textContent = `🪙 +${count}`;
+    raceCoinsEl.setAttribute("aria-label", `Koin balapan ${count}`);
+  }
+
+  function updateNitroBar() {
+    if (P.boostT > 0.02 && racePhase === "racing") {
+      nitroWrapEl.hidden = false;
+      const frac = clamp(P.boostT / Math.max(0.45, P.boostMax), 0, 1);
+      nitroBarEl.value = frac;
+    } else {
+      nitroWrapEl.hidden = true;
+      nitroBarEl.value = 0;
+    }
+  }
+
+  function rebuildProgressStrip() {
+    progTrackEl.replaceChildren();
+    progAiDots = aiCars.map((a) => {
+      const dot = document.createElement("span");
+      dot.className = `rw-prog-dot${a.isRival ? " rival" : ""}`;
+      dot.style.background = a.colorHex;
+      progTrackEl.appendChild(dot);
+      return dot;
+    });
+    progPlayerDot = document.createElement("span");
+    progPlayerDot.className = "rw-prog-dot player";
+    progTrackEl.appendChild(progPlayerDot);
+    updateProgressStrip();
+  }
+
+  function updateProgressStrip() {
+    const totalDist = Math.max(1, Track.L * activeTotalLaps);
+    if (progPlayerDot) {
+      progPlayerDot.style.left = `${clamp((P.s / totalDist) * 100, 0, 100).toFixed(2)}%`;
+    }
+    for (let i = 0; i < aiCars.length; i++) {
+      const dot = progAiDots[i];
+      if (!dot) continue;
+      dot.style.left = `${clamp((aiCars[i].s / totalDist) * 100, 0, 100).toFixed(2)}%`;
+    }
+  }
+
   function shouldPauseTimer() {
     return subMode === "garage" || racePhase === "countdown" || racePhase === "finish";
   }
@@ -1970,7 +2744,7 @@ export function mountGarageRace({
   }
 
   function awardRaceCoins(amount, bucket = "road") {
-    const room = Math.max(0, MAX_RACE_COINS - raceCoinsEarned);
+    const room = Math.max(0, activeMaxCoins - raceCoinsEarned);
     const add = Math.min(room, Math.max(0, Math.round(amount)));
     if (add <= 0) return 0;
     raceCoinsEarned += add;
@@ -1980,7 +2754,7 @@ export function mountGarageRace({
     else raceCoinsRoad += add;
     const nextCoins = store.addArcadeCoins(add);
     onCoinsChange?.(nextCoins);
-    raceCoinsEl.textContent = `🪙 +${raceCoinsEarned}`;
+    updateHudCoins(raceCoinsEarned);
     return add;
   }
 
@@ -1990,9 +2764,14 @@ export function mountGarageRace({
     buildGarageRoom();
     buildWorld(cfg.biome);
     if (worldGroup) worldGroup.visible = subMode === "race";
+    if (Track.group) Track.group.visible = subMode === "race";
     if (garageGroup) garageGroup.visible = subMode === "garage";
-    if (subMode === "garage") applyGarageAtmosphere();
-    else applyWorldAtmosphere(cfg.biome);
+    if (subMode === "garage") {
+      weatherFX.setHidden();
+      applyGarageAtmosphere();
+    } else {
+      applyWorldAtmosphere(cfg.biome);
+    }
 
     if (garageCar) scene.remove(garageCar);
     garageCar = makeCar(cfg, { flames: true, shadow: true });
@@ -2042,6 +2821,11 @@ export function mountGarageRace({
     ramps = [];
     for (const o of obstacles) scene.remove(o.g);
     obstacles = [];
+    progAiDots = [];
+    progPlayerDot = null;
+    progTrackEl.replaceChildren();
+    nitroWrapEl.hidden = true;
+    weatherFX.setHidden();
     countdownOverlay.hidden = true;
     countdownTipEl.hidden = true;
     if (finishDialog.open) finishDialog.close();
@@ -2052,14 +2836,18 @@ export function mountGarageRace({
     clearRaceEntities();
     const status = store.getRewardStatus();
     const cfg = status.carConfig;
+    activeBiomeCfg = BIOME_CONFIGS[cfg.biome] || BIOME_CONFIGS.jungle;
+    activeTotalLaps = activeBiomeCfg.laps || 2;
+    activeMaxCoins = activeBiomeCfg.maxCoins || 300;
     buildWorld(cfg.biome);
     if (garageGroup) garageGroup.visible = false;
     if (worldGroup) worldGroup.visible = true;
-    applyWorldAtmosphere(cfg.biome);
+    if (Track.group) Track.group.visible = true;
+    applyWorldAtmosphere(cfg.biome, 0);
     if (garageCar) garageCar.visible = false;
     if (pedestal) pedestal.visible = false;
 
-    P.car = makeCar(cfg, { flames: true, shadow: true });
+    P.car = makeCar(cfg, { flames: true, shadow: true, headlights: true });
     scene.add(P.car);
     P.s = 0;
     P.x = 0;
@@ -2074,8 +2862,10 @@ export function mountGarageRace({
     P.spinV = 0;
     P.spinAttackT = 0;
     P.boostT = 0;
+    P.boostMax = 1.6;
     P.spinCool = 0;
     P.inv = 0;
+    fovBoost = 0;
     spinBtn.disabled = false;
 
     raceTakedowns = 0;
@@ -2091,38 +2881,68 @@ export function mountGarageRace({
     lastCountdownStep = 4;
     camSnap = true;
 
+    // Pick 1-2 Rival Turbo AI indices for this race
+    const rivalCount = clamp(activeBiomeCfg.rivalCount || 1, 1, 2);
+    const rivalIndices = new Set();
+    const candidateIdx = [1, 2, 3, 4, 5];
+    while (rivalIndices.size < rivalCount && candidateIdx.length > 0) {
+      const pickAt = Math.floor(Math.random() * candidateIdx.length);
+      rivalIndices.add(candidateIdx.splice(pickAt, 1)[0]);
+    }
+    const [aiMin, aiMax] = activeBiomeCfg.aiBaseRange || [25.5, 31];
+
     for (let i = 0; i < 6; i++) {
+      const isRival = rivalIndices.has(i);
+      const colorHex = `#${new THREE.Color(AI_COLORS[i % AI_COLORS.length]).getHexString()}`;
       const g = makeCar(
         {
-          body: AI_STYLES[i % AI_STYLES.length],
-          primaryColor: `#${new THREE.Color(AI_COLORS[i % AI_COLORS.length]).getHexString()}`,
-          accentColor: "#ffffff",
-          wheelStyle: "standard",
-          accessory: "none"
+          body: isRival ? "racer" : AI_STYLES[i % AI_STYLES.length],
+          primaryColor: colorHex,
+          accentColor: isRival ? "#38f2ff" : "#ffffff",
+          wheelStyle: isRival ? "sport" : "standard",
+          accessory: isRival ? "spoiler" : "none"
         },
-        { flames: false, shadow: true }
+        { flames: isRival, shadow: true }
       );
       scene.add(g);
+      const startX = LANES[i % LANES.length];
       aiCars.push({
         g,
+        colorHex,
+        isRival,
         s: 14 + i * 18,
-        x: pick([-4.2, 0, 4.2]),
-        tx: 0,
+        x: startX,
+        tx: startX,
+        y: 0,
+        vy: 0,
+        pitch: 0,
         speed: 0,
-        base: rand(25, 31),
+        base: rand(aiMin, aiMax) + (isRival ? 0.9 : 0),
         vx: 0,
         yaw: 0,
         spinV: 0,
         cool: 0,
-        lt: rand(1, 3)
+        inv: 0,
+        boostT: 0,
+        nitroCool: 0,
+        rampCool: 0,
+        lastSeenObs: null,
+        lastSeenBoost: null,
+        lt: rand(1.2, 3.2)
       });
     }
 
-    // 4 Jump Ramps per lap + floating coin arcs above each ramp
+    // 4 Jump Ramps per lap + floating coin arcs (placed safely outside tunnels)
     const rampPositions = [];
     for (let i = 0; i < 4; i++) {
-      const rs = 130 + i * (Track.L / 4);
-      const rx = pick([-3.6, 0, 3.6]);
+      let rs = 130 + i * (Track.L / 4);
+      let tries = 0;
+      while (Track.isNearTunnel(rs, 28) && tries < 12) {
+        rs = (rs + 48) % Track.L;
+        if (rs < 70) rs += 70;
+        tries++;
+      }
+      const rx = pick(LANES);
       rampPositions.push(rs);
       const rg = makeRamp();
       scene.add(rg);
@@ -2146,7 +2966,7 @@ export function mountGarageRace({
     // 4 3D Nitro Bottles per lap
     for (let i = 0; i < 4; i++) {
       const ns = 85 + i * (Track.L / 4);
-      const nx = pick([-4, 0, 4]);
+      const nx = pick(LANES);
       const ng = makeNitroBottle();
       scene.add(ng);
       pickups.push({
@@ -2162,7 +2982,7 @@ export function mountGarageRace({
     // 5 road coin lines (3 coins each = 15 road coins)
     for (let i = 0; i < 5; i++) {
       const baseS = 55 + i * ((Track.L - 90) / 5);
-      const cx = pick([-4.2, 0, 4.2]);
+      const cx = pick(LANES);
       for (let k = 0; k < 3; k++) {
         const cg = makeCoinMesh();
         scene.add(cg);
@@ -2177,12 +2997,14 @@ export function mountGarageRace({
       }
     }
 
-    // 8 3D Obstacles per lap (Dinos, Gerobak Bakso, Cones, Barriers) + 1 infrequent roadside accident
+    // Progressive 3D Obstacles per lap (Dinos, Gerobak Bakso, Cones, Barriers) + 1 roadside accident
+    const obsCount = activeBiomeCfg.obstacleCount || 8;
+    const movingRatio = activeBiomeCfg.movingObsRatio || 0.25;
     const obsKinds = ["dino", "bakso", "cone", "barrier"];
-    for (let i = 0; i < 8; i++) {
-      let os = 70 + i * ((Track.L - 110) / 8);
+    for (let i = 0; i < obsCount; i++) {
+      let os = 72 + i * ((Track.L - 120) / obsCount);
       if (rampPositions.some((rs) => Math.abs(os - rs) < 28)) {
-        os += 32;
+        os = Math.min(Track.L - 35, os + 32);
       }
       const kind = obsKinds[i % obsKinds.length];
       let g;
@@ -2197,7 +3019,7 @@ export function mountGarageRace({
         clearY = 2.6;
         hitL = 2.7;
         hitW = 2.2;
-        move = i % 2 === 0 ? 1.6 : 0;
+        move = (i / Math.max(1, obsCount)) < movingRatio * 2 || i % 2 === 0 ? 1.8 : 0;
         severity = "heavy";
         msg = "🦖 Awas Dinosaurus!";
       } else if (kind === "bakso") {
@@ -2205,6 +3027,7 @@ export function mountGarageRace({
         clearY = 2.4;
         hitL = 2.6;
         hitW = 2.1;
+        move = movingRatio >= 0.45 && i % 3 === 1 ? 1.15 : 0;
         severity = "heavy";
         msg = "🍜 Awas Gerobak Bakso!";
       } else if (kind === "cone") {
@@ -2228,7 +3051,7 @@ export function mountGarageRace({
         severity,
         g,
         s: os,
-        x: pick([-4.2, 0, 4.2]),
+        x: pick(LANES),
         dir: pick([-1, 1]),
         move,
         clearY,
@@ -2252,7 +3075,7 @@ export function mountGarageRace({
       severity: "heavy",
       g: accG,
       s: accS,
-      x: pick([-4.8, 4.8]),
+      x: pick([-6.8, 6.8]),
       dir: 1,
       move: 0,
       clearY: 2.2,
@@ -2263,10 +3086,13 @@ export function mountGarageRace({
       ph: 0
     });
 
-    raceLapEl.textContent = `🏁 Lap 1/${TOTAL_LAPS}`;
-    racePosEl.textContent = "🏆 Posisi #7/7";
-    raceTakedownEl.textContent = "💥 Takedown: 0";
-    raceCoinsEl.textContent = "🪙 +0";
+    updateHudLap(1, activeTotalLaps);
+    updateHudPos(7);
+    updateHudTakedown(0);
+    updateHudCoins(0);
+    updateNitroBar();
+    rebuildProgressStrip();
+
     countdownOverlay.hidden = false;
     countdownNumEl.textContent = "3";
     const showTip = isDesktopInput() && !hasShownSpinTip;
@@ -2281,6 +3107,7 @@ export function mountGarageRace({
     if (racePhase === "finish") return;
     racePhase = "finish";
     resetInputs();
+    updateNitroBar();
     setStageMaximized(false);
     notifyTimerPause();
     raceAudio.engine(false, 0);
@@ -2318,21 +3145,25 @@ export function mountGarageRace({
     P.spinCool = 1.3;
     P.spinAttackT = 0.9;
     P.spinV = 18;
-    P.boostT = Math.max(P.boostT, 0.45);
+    if (P.boostT < 0.45) {
+      P.boostT = 0.45;
+      P.boostMax = 0.45;
+    }
     raceAudio.spin();
     spinBtn.disabled = true;
 
     let hitAny = false;
     for (const o of aiCars) {
       const ds = ((o.s - P.s + Track.L * 1.5) % Track.L) - Track.L * 0.5;
-      if (Math.abs(ds) < 8.5 && Math.abs(o.x - P.x) < 5.2) {
+      if (Math.abs(ds) < 8.5 && Math.abs(o.x - P.x) < 5.6 && Math.abs(o.y - P.y) < 2.4) {
         hitAny = true;
         const dir = o.x >= P.x ? 1 : -1;
         o.vx = dir * 16;
         o.spinV = dir * 15;
         o.speed = Math.max(8, o.speed * 0.35);
+        o.boostT = 0;
         o.cool = 1.2;
-        trackPoint(o.s, o.x, 1.2, tv);
+        trackPoint(o.s, o.x, 1.2 + o.y, tv);
         fxAdd.burst(tv, 36, 18, 0.8, 2.2, 0.3, [0xffd23f, 0x38f2ff, 0xff6fa8, 0xffffff], 12, 5);
       }
     }
@@ -2340,7 +3171,7 @@ export function mountGarageRace({
     if (hitAny) {
       shake = 0.85;
       raceTakedowns += 1;
-      raceTakedownEl.textContent = `💥 Takedown: ${raceTakedowns}`;
+      updateHudTakedown(raceTakedowns);
       raceAudio.takedown();
       awardRaceCoins(15, "takedown");
       showRaceBanner("💥 TAKEDOWN 360°! +15 🪙");
@@ -2404,6 +3235,12 @@ export function mountGarageRace({
       btn.classList.toggle("active", btn.dataset.cat === activeCat);
     });
 
+    const isBiomes = activeCat === "biomes";
+    biomeToolsEl.hidden = !isBiomes;
+    const weatherOn = cfg.weatherEnabled !== false;
+    weatherSwitchEl.checked = weatherOn;
+    weatherStateTextEl.textContent = weatherOn ? "Aktif" : "Mati";
+
     custItemsEl.classList.toggle("colors", activeCat === "colors");
     custItemsEl.dataset.cat = activeCat;
     custItemsEl.replaceChildren();
@@ -2426,6 +3263,8 @@ export function mountGarageRace({
       btn.className = `rw-part-btn${isEquipped ? " equipped" : ""}${!isUnlocked ? " locked" : ""}`;
       if (activeCat === "colors") {
         btn.innerHTML = `<span class="rw-color-dot" style="background:${item.id}"></span><span>${item.label}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${item.cost}`}</small>`;
+      } else if (isBiomes && item.badge) {
+        btn.innerHTML = `<span>${item.icon ? `${item.icon} ` : ""}${item.label}</span><span class="rw-part-meta">${item.badge}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${item.cost}`}</small>`;
       } else {
         btn.innerHTML = `<span>${item.icon ? `${item.icon} ` : ""}${item.label}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${item.cost}`}</small>`;
       }
@@ -2482,6 +3321,7 @@ export function mountGarageRace({
     } else {
       racePhase = "idle";
       camSnap = true;
+      fovBoost = 0;
       clearRaceEntities();
       raceAudio.engine(false, 0);
       rebuildGarageCar();
@@ -2511,6 +3351,17 @@ export function mountGarageRace({
   });
   finishDialog.addEventListener("cancel", () => {
     switchSubMode("garage");
+  });
+
+  weatherSwitchEl.addEventListener("change", () => {
+    raceAudio.init();
+    const enabled = Boolean(weatherSwitchEl.checked);
+    store.saveCarConfig({ weatherEnabled: enabled });
+    weatherStateTextEl.textContent = enabled ? "Aktif" : "Mati";
+    setCustStatus(
+      enabled ? "🌦️ Efek cuaca & atmosfer diaktifkan." : "☀️ Efek cuaca & atmosfer dimatikan.",
+      "ok"
+    );
   });
 
   custCatsEl.addEventListener("click", (e) => {
@@ -2722,13 +3573,42 @@ export function mountGarageRace({
     if (aspect < BASE_ASPECT) {
       // Dynamic horizontal FOV: widen vertical FOV on portrait viewports so side lanes stay visible
       const vFovDeg = (2 * Math.atan(BASE_TAN_HALF_HFOV / aspect) * 180) / Math.PI;
-      camera.fov = Math.min(MAX_FOV, Math.max(BASE_FOV, vFovDeg));
+      currentBaseFov = Math.min(MAX_FOV, Math.max(BASE_FOV, vFovDeg));
     } else {
-      camera.fov = BASE_FOV;
+      currentBaseFov = BASE_FOV;
     }
+    camera.fov = Math.min(MAX_FOV, currentBaseFov + fovBoost);
     camera.updateProjectionMatrix();
     for (const f of [fxAdd, fxSmoke]) {
       f.mat.uniforms.scale.value = rect.height * PR * 0.85;
+    }
+  }
+
+  function wrapDelta(a, b, L) {
+    return ((a - b + L * 1.5) % L) - L * 0.5;
+  }
+
+  function pickSafeLane(avoidX) {
+    let best = LANES[0];
+    let bestDist = -1;
+    for (const lx of LANES) {
+      const d = Math.abs(lx - avoidX) + rand(0, 1.2);
+      if (d > bestDist) {
+        bestDist = d;
+        best = lx;
+      }
+    }
+    return best;
+  }
+
+  function updatePlayerHeadlights(tunnelFac) {
+    if (!P.car?.userData?.headlightMat) return;
+    const baseNight = activeBiomeCfg?.isNight ? 0.13 : 0;
+    const op = Math.max(baseNight, tunnelFac * 0.26);
+    P.car.userData.headlightMat.opacity = op;
+    const show = op > 0.01;
+    for (const b of P.car.userData.headlightBeams || []) {
+      b.visible = show;
     }
   }
 
@@ -2754,6 +3634,12 @@ export function mountGarageRace({
     fxSmoke.update(dt);
 
     if (subMode === "garage") {
+      weatherFX.setHidden();
+      if (fovBoost > 0.01) {
+        fovBoost = 0;
+        camera.fov = currentBaseFov;
+        camera.updateProjectionMatrix();
+      }
       if (garageDragX === null) garageYaw += dt * 0.55;
       if (pedestal) {
         pedestal.position.set(0, 0, 0);
@@ -2805,6 +3691,7 @@ export function mountGarageRace({
           notifyTimerPause();
         }
         place(P.car, P.s, P.x, 0, 0);
+        updatePlayerHeadlights(Track.tunnelFactor(P.s));
         for (const o of aiCars) place(o.g, o.s, o.x, 0, 0);
         for (const pk of pickups) {
           pk.g.visible = true;
@@ -2816,10 +3703,10 @@ export function mountGarageRace({
         for (const obs of obstacles) {
           place(obs.g, obs.s, obs.x, 0, obs.kind === "dino" ? Math.PI : 0);
         }
-        Track.frame(P.s - 14, F1);
-        Track.frame(P.s + 16, F2);
-        tv.copy(F1.p).addScaledVector(F1.side, P.x * 0.55).addScaledVector(F1.up, 6.5);
-        tv2.copy(F2.p).addScaledVector(F2.side, P.x * 0.35).addScaledVector(F2.up, 2);
+        Track.frame(P.s - 15.5, F1);
+        Track.frame(P.s + 17, F2);
+        tv.copy(F1.p).addScaledVector(F1.side, P.x * 0.58).addScaledVector(F1.up, 7.0);
+        tv2.copy(F2.p).addScaledVector(F2.side, P.x * 0.36).addScaledVector(F2.up, 2.1);
         if (camSnap) {
           camPos.copy(tv);
           camLook.copy(tv2);
@@ -2830,10 +3717,18 @@ export function mountGarageRace({
         }
         camera.position.copy(camPos);
         camera.lookAt(camLook);
+        weatherFX.update(dt, camera.position, isWeatherEnabled(), Track.tunnelFactor(P.s), elapsed);
+        updateProgressStrip();
         raceAudio.engine(true, 8);
       } else if (racePhase === "finish") {
         P.speed = damp(P.speed, 0, 2.5, dt);
         P.s += P.speed * dt;
+        fovBoost = damp(fovBoost, 0, 4, dt);
+        const desiredFov = Math.min(MAX_FOV, currentBaseFov + fovBoost);
+        if (Math.abs(camera.fov - desiredFov) > 0.05) {
+          camera.fov = desiredFov;
+          camera.updateProjectionMatrix();
+        }
         place(P.car, P.s, P.x, 0, P.spin);
         spinWheels(P.car, P.speed * dt);
         for (const o of aiCars) {
@@ -2841,14 +3736,15 @@ export function mountGarageRace({
           place(o.g, o.s, o.x, 0, o.yaw);
           spinWheels(o.g, o.speed * dt);
         }
-        Track.frame(P.s - 14, F1);
-        Track.frame(P.s + 16, F2);
-        tv.copy(F1.p).addScaledVector(F1.side, P.x * 0.55).addScaledVector(F1.up, 7.5);
-        tv2.copy(F2.p).addScaledVector(F2.side, P.x * 0.35).addScaledVector(F2.up, 2);
+        Track.frame(P.s - 15.5, F1);
+        Track.frame(P.s + 17, F2);
+        tv.copy(F1.p).addScaledVector(F1.side, P.x * 0.58).addScaledVector(F1.up, 7.8);
+        tv2.copy(F2.p).addScaledVector(F2.side, P.x * 0.36).addScaledVector(F2.up, 2.1);
         camPos.lerp(tv, 1 - Math.exp(-dt * 4));
         camLook.lerp(tv2, 1 - Math.exp(-dt * 5));
         camera.position.copy(camPos);
         camera.lookAt(camLook);
+        weatherFX.update(dt, camera.position, isWeatherEnabled(), Track.tunnelFactor(P.s), elapsed);
         raceAudio.engine(false, 0);
       } else {
         // Active racing
@@ -2861,11 +3757,11 @@ export function mountGarageRace({
 
         const inp = (Inp.r ? 1 : 0) - (Inp.l ? 1 : 0);
         P.steer = damp(P.steer, inp, 10, dt);
-        P.x = clamp(P.x + P.steer * 11.5 * dt + P.vx * dt, -6.3, 6.3);
+        P.x = clamp(P.x + P.steer * 12.8 * dt + P.vx * dt, -PLAYER_MAX_X, PLAYER_MAX_X);
         P.vx = damp(P.vx, 0, 4, dt);
 
         if (P.boostT > 0) {
-          P.boostT -= dt;
+          P.boostT = Math.max(0, P.boostT - dt);
           P.target = 56;
         } else {
           P.target = 36;
@@ -2873,6 +3769,15 @@ export function mountGarageRace({
         P.speed = damp(P.speed, P.target, 2.4, dt);
         const prevS = P.s;
         P.s += P.speed * dt;
+        updateNitroBar();
+
+        // Smooth dynamic FOV kick during Nitro boost
+        fovBoost = damp(fovBoost, P.boostT > 0 ? 7.5 : 0, 5.5, dt);
+        const desiredFov = Math.min(MAX_FOV, currentBaseFov + fovBoost);
+        if (Math.abs(camera.fov - desiredFov) > 0.05) {
+          camera.fov = desiredFov;
+          camera.updateProjectionMatrix();
+        }
 
         // Vertical jump physics
         if (P.y > 0 || P.vy !== 0) {
@@ -2891,12 +3796,14 @@ export function mountGarageRace({
           P.pitch = damp(P.pitch, 0, 10, dt);
         }
 
-        const curLap = Math.min(TOTAL_LAPS, Math.floor(P.s / Track.L) + 1);
-        if (curLap > raceLap && P.s < Track.L * TOTAL_LAPS) {
+        const curLap = Math.min(activeTotalLaps, Math.floor(P.s / Track.L) + 1);
+        if (curLap > raceLap && P.s < Track.L * activeTotalLaps) {
           raceLap = curLap;
-          raceLapEl.textContent = `🏁 Lap ${raceLap}/${TOTAL_LAPS}`;
+          updateHudLap(raceLap, activeTotalLaps);
           raceAudio.horn();
-          showRaceBanner("🔥 LAP TERAKHIR!");
+          showRaceBanner(
+            raceLap === activeTotalLaps ? "🔥 LAP TERAKHIR!" : `🏁 LAP ${raceLap}/${activeTotalLaps}!`
+          );
         }
 
         P.spin += P.spinV * dt;
@@ -2912,92 +3819,31 @@ export function mountGarageRace({
 
         if (P.boostT > 0) {
           trackPoint(P.s - 2.4, P.x, 0.7 + P.y, tv);
-          fxAdd.add(tv.x, tv.y, tv.z, rand(-1, 1), rand(0, 2), rand(-1, 1), 0.35, 1.6, 0.3, pick([0xff9d00, 0xffd23f, 0x38f2ff]), 0, 2);
+          fxAdd.add(
+            tv.x,
+            tv.y,
+            tv.z,
+            rand(-1.2, 1.2),
+            rand(0, 2.2),
+            rand(-1.2, 1.2),
+            0.35,
+            1.7,
+            0.3,
+            pick([0xff9d00, 0xffd23f, 0x38f2ff]),
+            0,
+            2
+          );
         }
 
-        // AI cars & rear-end vs 360 spin collision physics
-        for (const o of aiCars) {
-          o.s += o.speed * dt;
-          o.x = clamp(o.x + o.vx * dt, -6, 6);
-          o.vx = damp(o.vx, 0, 3, dt);
-          o.lt -= dt;
-          if (o.lt < 0) {
-            o.lt = rand(2, 4);
-            o.tx = rand(-5, 5);
-          }
-          o.x = clamp(damp(o.x, o.tx, 0.8, dt), -6, 6);
-          o.speed = damp(o.speed, o.base, 0.8, dt);
-          if (o.spinV) {
-            o.yaw += o.spinV * dt;
-            o.spinV = damp(o.spinV, 0, 1.8, dt);
-            if (Math.abs(o.spinV) < 0.6) o.spinV = 0;
-          } else {
-            o.yaw = damp(o.yaw, Math.round(o.yaw / 6.283) * 6.283, 4, dt);
-          }
-          place(o.g, o.s, o.x, 0, o.yaw);
-          spinWheels(o.g, o.speed * dt);
-          o.cool = Math.max(0, o.cool - dt);
-
-          const ds = ((o.s - P.s + Track.L * 1.5) % Track.L) - Track.L * 0.5;
-          if (Math.abs(ds) < 4.2 && Math.abs(o.x - P.x) < 2.3 && P.y < 1.8 && o.cool <= 0) {
-            o.cool = 0.9;
-            const dir = o.x >= P.x ? 1 : -1;
-            if (P.spinAttackT > 0) {
-              o.vx = dir * 16;
-              o.spinV = dir * 15;
-              o.speed = Math.max(8, o.speed * 0.35);
-              shake = 0.85;
-              raceTakedowns += 1;
-              raceTakedownEl.textContent = `💥 Takedown: ${raceTakedowns}`;
-              raceAudio.takedown();
-              awardRaceCoins(15, "takedown");
-              showRaceBanner("💥 TAKEDOWN 360°! +15 🪙");
-            } else if (ds > 1.1) {
-              // Rear-ending an AI car slows the player down without triggering 360 spin
-              P.speed = Math.max(10, P.speed * 0.5);
-              P.boostT = 0;
-              P.s = Math.max(0, P.s - 0.8);
-              o.speed = Math.min(34, o.speed + 4);
-              raceAudio.bump();
-              shake = 0.35;
-              showRaceBanner("⚠️ Nabrak dari belakang! Melambat!");
-            } else {
-              // Side rub
-              P.vx = -dir * 6;
-              o.vx = dir * 6;
-              P.speed = Math.max(12, P.speed * 0.85);
-              raceAudio.bump();
-              shake = 0.3;
-            }
-            trackPoint(o.s, (o.x + P.x) / 2, 1, tv);
-            fxAdd.burst(tv, 18, 12, 0.5, 1.2, 0.2, [0xffd23f, 0xffffff], 12, 3);
-          }
-        }
-
-        // Jump Ramps
-        for (const r of ramps) {
-          if (r.cool > 0) r.cool = Math.max(0, r.cool - dt);
-          const ds = ((r.s - P.s + Track.L * 1.5) % Track.L) - Track.L * 0.5;
-          if (Math.abs(ds) < 3.2 && Math.abs(r.x - P.x) < 2.8 && P.y < 0.7 && r.cool <= 0) {
-            r.cool = 1.5;
-            P.vy = 16.5;
-            P.boostT = Math.max(P.boostT, 0.9);
-            raceJumps += 1;
-            raceAudio.jump();
-            awardRaceCoins(5, "jump");
-            showRaceBanner("🚀 LOMPATAN SUPER! +5 🪙");
-          }
-        }
-
-        // 3D Obstacles (Dinos, Gerobak Bakso, Cones, Barriers, Roadside Accident)
+        // Update 3D obstacles positions first so both AI and Player test accurate positions
         for (const obs of obstacles) {
           if (obs.move) {
             obs.x += obs.dir * obs.move * dt;
-            if (obs.x > 5.2) {
-              obs.x = 5.2;
+            if (obs.x > OBS_MOVE_MAX_X) {
+              obs.x = OBS_MOVE_MAX_X;
               obs.dir = -1;
-            } else if (obs.x < -5.2) {
-              obs.x = -5.2;
+            } else if (obs.x < -OBS_MOVE_MAX_X) {
+              obs.x = -OBS_MOVE_MAX_X;
               obs.dir = 1;
             }
           }
@@ -3028,7 +3874,7 @@ export function mountGarageRace({
             obs.g.userData.beacon.scale.setScalar(0.42 * pulse);
           }
 
-          const ds = ((obs.s - P.s + Track.L * 1.5) % Track.L) - Track.L * 0.5;
+          const ds = wrapDelta(obs.s, P.s, Track.L);
           if (obs.kind === "accident" && ds > 0 && ds < 45 && Math.random() < dt * 6) {
             trackPoint(obs.s, obs.x, 1.4, tv);
             fxSmoke.add(tv.x, tv.y, tv.z, rand(-0.6, 0.6), rand(1.5, 3), rand(-0.6, 0.6), 0.9, 1.4, 3.2, 0xcccccc, -0.5, 1, 0.5);
@@ -3041,7 +3887,6 @@ export function mountGarageRace({
           ) {
             const dir = P.x >= obs.x ? 1 : -1;
             if (obs.severity === "light") {
-              // Light obstacles (cones, barriers): mild slowdown only, no spin-out
               P.inv = 0.65;
               P.speed = Math.max(22, P.speed * 0.78);
               P.boostT = Math.min(P.boostT, 0.3);
@@ -3052,7 +3897,6 @@ export function mountGarageRace({
               trackPoint(P.s, P.x, 0.8, tv);
               fxAdd.burst(tv, 10, 8, 0.4, 1.0, 0.2, [0xff9100, 0xffffff], 10, 2);
             } else {
-              // Heavy obstacles (dino, gerobak bakso, roadside accident)
               P.inv = 1.2;
               P.speed = 8;
               P.boostT = 0;
@@ -3069,7 +3913,244 @@ export function mountGarageRace({
           }
         }
 
-        // Pickups (Nitro Bottles & Coins)
+        // AI cars: natural obstacle avoidance, obstacle hits, ramp jumps, Rival Turbo NOS & gentle catch-up
+        const dodgeSkill = activeBiomeCfg.dodgeSkill || 0.67;
+        for (const o of aiCars) {
+          o.cool = Math.max(0, o.cool - dt);
+          o.inv = Math.max(0, o.inv - dt);
+          o.boostT = Math.max(0, o.boostT - dt);
+          o.nitroCool = Math.max(0, o.nitroCool - dt);
+          o.rampCool = Math.max(0, o.rampCool - dt);
+
+          // Natural partial obstacle avoidance (~65-72% dodge)
+          for (const obs of obstacles) {
+            const dObs = wrapDelta(obs.s, o.s, Track.L);
+            if (dObs > 4 && dObs < 28 && Math.abs(obs.x - o.x) < obs.hitW + 1.2) {
+              if (o.lastSeenObs !== obs) {
+                o.lastSeenObs = obs;
+                if (Math.random() < dodgeSkill) {
+                  o.tx = pickSafeLane(obs.x);
+                  o.lt = rand(1.4, 2.6);
+                }
+              }
+              break;
+            }
+          }
+
+          // Rival Turbo AI occasionally aims for Nitro bottles
+          if (o.isRival && o.boostT <= 0 && o.nitroCool <= 0) {
+            for (const pk of pickups) {
+              if (pk.kind !== "boost") continue;
+              const dPk = wrapDelta(pk.s, o.s, Track.L);
+              if (dPk > 4 && dPk < 34) {
+                if (o.lastSeenBoost !== pk) {
+                  o.lastSeenBoost = pk;
+                  if (Math.random() < 0.58) {
+                    o.tx = pk.x;
+                    o.lt = rand(1.4, 2.2);
+                  }
+                }
+                break;
+              }
+            }
+          }
+
+          o.lt -= dt;
+          if (o.lt < 0) {
+            o.lt = rand(1.8, 3.8);
+            o.tx = rand(-6.5, 6.5);
+          }
+
+          // Gentle catch-up rubber-banding so race stays lively even after obstacle crashes
+          const gap = P.s - o.s;
+          let catchUp = 0;
+          if (gap > 28) catchUp = clamp((gap - 28) * 0.09, 0, 4.5);
+          else if (gap < -45) catchUp = clamp((gap + 45) * 0.06, -3.5, 0);
+          const aiTargetSpeed = clamp(o.base + catchUp + (o.boostT > 0 ? 14 : 0), 16, 51);
+          o.speed = damp(o.speed, aiTargetSpeed, o.boostT > 0 ? 2.6 : 1.0, dt);
+
+          o.s += o.speed * dt;
+          o.x = clamp(o.x + o.vx * dt, -AI_MAX_X, AI_MAX_X);
+          o.vx = damp(o.vx, 0, 3, dt);
+          o.x = clamp(damp(o.x, o.tx, 1.35, dt), -AI_MAX_X, AI_MAX_X);
+
+          // AI vertical jump physics
+          const distToPlayer = Math.abs(wrapDelta(o.s, P.s, Track.L));
+          if (o.y > 0 || o.vy !== 0) {
+            o.vy -= 34 * dt;
+            o.y += o.vy * dt;
+            if (o.y <= 0) {
+              o.y = 0;
+              o.vy = 0;
+              o.pitch = 0;
+              if (distToPlayer < 85) {
+                trackPoint(o.s, o.x, 0.3, tv);
+                fxSmoke.burst(tv, 7, 5, 0.45, 1.2, 2.8, [0xe2e8f0], 0, 0.8);
+              }
+            } else {
+              o.pitch = clamp(o.vy * 0.032, -0.3, 0.4);
+            }
+          } else {
+            o.pitch = damp(o.pitch, 0, 10, dt);
+          }
+
+          if (o.spinV) {
+            o.yaw += o.spinV * dt;
+            o.spinV = damp(o.spinV, 0, 1.8, dt);
+            if (Math.abs(o.spinV) < 0.6) o.spinV = 0;
+          } else {
+            o.yaw = damp(o.yaw, Math.round(o.yaw / 6.283) * 6.283, 4, dt);
+          }
+
+          place(o.g, o.s, o.x, o.y, o.yaw);
+          if (o.pitch) o.g.rotateX(o.pitch);
+          spinWheels(o.g, o.speed * dt);
+
+          // Rival / AI Nitro flame trail
+          if (o.boostT > 0 && distToPlayer < 130) {
+            trackPoint(o.s - 2.3, o.x, 0.7 + o.y, tv);
+            fxAdd.add(
+              tv.x,
+              tv.y,
+              tv.z,
+              rand(-0.9, 0.9),
+              rand(0, 1.6),
+              rand(-0.9, 0.9),
+              0.3,
+              1.4,
+              0.25,
+              pick([0x38f2ff, 0xff9100, 0xffd23f]),
+              0,
+              2
+            );
+          }
+
+          // AI vs Jump Ramps
+          if (o.y < 0.7 && o.rampCool <= 0) {
+            for (const r of ramps) {
+              const dRamp = wrapDelta(r.s, o.s, Track.L);
+              if (Math.abs(dRamp) < 3.2 && Math.abs(r.x - o.x) < 2.8) {
+                o.rampCool = 1.6;
+                o.vy = 15.5;
+                o.boostT = Math.max(o.boostT, 0.85);
+                break;
+              }
+            }
+          }
+
+          // AI vs Obstacles
+          if (o.inv <= 0) {
+            for (const obs of obstacles) {
+              const dObs = wrapDelta(obs.s, o.s, Track.L);
+              if (
+                Math.abs(dObs) < obs.hitL &&
+                Math.abs(obs.x - o.x) < obs.hitW &&
+                o.y < obs.clearY
+              ) {
+                const dir = o.x >= obs.x ? 1 : -1;
+                if (obs.severity === "light") {
+                  o.inv = 0.7;
+                  o.speed = Math.max(16, o.speed * 0.76);
+                  o.vx = dir * 3.5;
+                  obs.hitAnim = Math.max(obs.hitAnim, 0.45);
+                  if (distToPlayer < 75) {
+                    trackPoint(o.s, o.x, 0.8, tv);
+                    fxAdd.burst(tv, 8, 7, 0.35, 0.9, 0.2, [0xff9100, 0xffffff], 10, 2);
+                  }
+                } else {
+                  o.inv = 1.25;
+                  o.speed = Math.max(10, o.speed * 0.4);
+                  o.boostT = 0;
+                  o.vx = dir * 9;
+                  o.spinV = dir * 9;
+                  obs.hitAnim = Math.max(obs.hitAnim, 0.7);
+                  if (distToPlayer < 85) {
+                    trackPoint(o.s, o.x, 1.0, tv);
+                    fxSmoke.burst(tv, 12, 8, 0.75, 2.0, 4.2, [0xdddddd, 0xbbbbbb], -1, 2);
+                  }
+                }
+                break;
+              }
+            }
+          }
+
+          // Rival Turbo AI vs NOS bottles (does NOT consume or hide the bottle for the player!)
+          if (o.isRival && o.nitroCool <= 0) {
+            for (const pk of pickups) {
+              if (pk.kind !== "boost") continue;
+              const dPk = wrapDelta(pk.s, o.s, Track.L);
+              if (Math.abs(dPk) < 3.5 && Math.abs(pk.x - o.x) < 2.8 && o.y < 2.6) {
+                o.boostT = 1.65;
+                o.nitroCool = 7.0;
+                if (distToPlayer < 110) {
+                  trackPoint(o.s, o.x, 1.1, tv);
+                  fxAdd.burst(tv, 16, 11, 0.5, 1.3, 0.2, [0x38f2ff, 0xffd23f], 6, 3);
+                }
+                break;
+              }
+            }
+          }
+
+          // Player vs AI collision
+          const ds = wrapDelta(o.s, P.s, Track.L);
+          if (
+            Math.abs(ds) < 4.2 &&
+            Math.abs(o.x - P.x) < 2.3 &&
+            Math.abs(o.y - P.y) < 1.8 &&
+            o.cool <= 0
+          ) {
+            o.cool = 0.9;
+            const dir = o.x >= P.x ? 1 : -1;
+            if (P.spinAttackT > 0) {
+              o.vx = dir * 16;
+              o.spinV = dir * 15;
+              o.speed = Math.max(8, o.speed * 0.35);
+              o.boostT = 0;
+              shake = 0.85;
+              raceTakedowns += 1;
+              updateHudTakedown(raceTakedowns);
+              raceAudio.takedown();
+              awardRaceCoins(15, "takedown");
+              showRaceBanner("💥 TAKEDOWN 360°! +15 🪙");
+            } else if (ds > 1.1) {
+              P.speed = Math.max(10, P.speed * 0.5);
+              P.boostT = 0;
+              P.s = Math.max(0, P.s - 0.8);
+              o.speed = Math.min(36, o.speed + 4);
+              raceAudio.bump();
+              shake = 0.35;
+              showRaceBanner("⚠️ Nabrak dari belakang! Melambat!");
+            } else {
+              P.vx = -dir * 6;
+              o.vx = dir * 6;
+              P.speed = Math.max(12, P.speed * 0.85);
+              raceAudio.bump();
+              shake = 0.3;
+            }
+            trackPoint(o.s, (o.x + P.x) / 2, 1 + Math.max(P.y, o.y), tv);
+            fxAdd.burst(tv, 18, 12, 0.5, 1.2, 0.2, [0xffd23f, 0xffffff], 12, 3);
+          }
+        }
+
+        // Player Jump Ramps
+        for (const r of ramps) {
+          if (r.cool > 0) r.cool = Math.max(0, r.cool - dt);
+          const ds = wrapDelta(r.s, P.s, Track.L);
+          if (Math.abs(ds) < 3.2 && Math.abs(r.x - P.x) < 2.8 && P.y < 0.7 && r.cool <= 0) {
+            r.cool = 1.5;
+            P.vy = 16.5;
+            if (P.boostT < 0.9) {
+              P.boostT = 0.9;
+              P.boostMax = 0.9;
+            }
+            raceJumps += 1;
+            raceAudio.jump();
+            awardRaceCoins(5, "jump");
+            showRaceBanner("🚀 LOMPATAN SUPER! +5 🪙");
+          }
+        }
+
+        // Player Pickups (Nitro Bottles & Coins)
         for (const pk of pickups) {
           if (pk.cool > 0) {
             pk.cool -= dt;
@@ -3081,7 +4162,7 @@ export function mountGarageRace({
           if (pk.kind === "boost" && pk.g.userData.bottle) {
             pk.g.userData.bottle.position.y = 1.35 + Math.sin(elapsed * 4) * 0.22;
           }
-          const ds = ((pk.s - P.s + Track.L * 1.5) % Track.L) - Track.L * 0.5;
+          const ds = wrapDelta(pk.s, P.s, Track.L);
           if (
             Math.abs(ds) < 3.5 &&
             Math.abs(pk.x - P.x) < 2.6 &&
@@ -3090,6 +4171,7 @@ export function mountGarageRace({
             pk.cool = 6;
             if (pk.kind === "boost") {
               P.boostT = 1.6;
+              P.boostMax = 1.6;
               raceAudio.boost();
               showRaceBanner("⚡ NITRO BOOST!");
             } else {
@@ -3100,16 +4182,23 @@ export function mountGarageRace({
         }
 
         const rank = 1 + aiCars.filter((a) => a.s > P.s).length;
-        racePosEl.textContent = `🏆 Posisi #${rank}/7`;
+        updateHudPos(rank);
+        updateProgressStrip();
 
-        if (P.s >= Track.L * TOTAL_LAPS && prevS < Track.L * TOTAL_LAPS) {
+        if (P.s >= Track.L * activeTotalLaps && prevS < Track.L * activeTotalLaps) {
           finishRace();
         }
 
-        Track.frame(P.s - 14, F1);
-        Track.frame(P.s + 16, F2);
-        tv.copy(F1.p).addScaledVector(F1.side, P.x * 0.55).addScaledVector(F1.up, 6.5 + P.y * 0.45);
-        tv2.copy(F2.p).addScaledVector(F2.side, P.x * 0.35).addScaledVector(F2.up, 2 + P.y * 0.3);
+        // Tunnel atmosphere lighting & player headlights
+        const playerTunFac = Track.tunnelFactor(P.s);
+        const camTunFac = Track.tunnelFactor(P.s - 15.5);
+        applyWorldAtmosphere(currentBiome, playerTunFac);
+        updatePlayerHeadlights(playerTunFac);
+
+        Track.frame(P.s - 15.5, F1);
+        Track.frame(P.s + 17, F2);
+        tv.copy(F1.p).addScaledVector(F1.side, P.x * 0.58).addScaledVector(F1.up, 7.0 + P.y * 0.45);
+        tv2.copy(F2.p).addScaledVector(F2.side, P.x * 0.36).addScaledVector(F2.up, 2.1 + P.y * 0.3);
         if (camSnap) {
           camPos.copy(tv);
           camLook.copy(tv2);
@@ -3126,6 +4215,13 @@ export function mountGarageRace({
           camera.position.y += rand(-k, k);
         }
         camera.lookAt(camLook);
+        weatherFX.update(
+          dt,
+          camera.position,
+          isWeatherEnabled(),
+          Math.max(playerTunFac, camTunFac),
+          elapsed
+        );
         raceAudio.engine(true, P.speed);
       }
     }
@@ -3190,6 +4286,10 @@ export function mountGarageRace({
       resetInputs();
       setStageMaximized(false);
       if (garageBiomeTex) garageBiomeTex.dispose();
+      weatherFX.rainGeo.dispose();
+      weatherFX.rainMat.dispose();
+      weatherFX.ptGeo.dispose();
+      weatherFX.ptMat.dispose();
       raceAudio.destroy();
       renderer.dispose();
     }

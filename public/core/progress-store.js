@@ -25,7 +25,8 @@ export const DEFAULT_CAR_CONFIG = {
   accentColor: "#ffd23f",
   wheelStyle: "standard",
   accessory: "none",
-  biome: "jungle"
+  biome: "jungle",
+  weatherEnabled: true
 };
 
 export const DEFAULT_QUIZ_SETTINGS = {
@@ -251,7 +252,11 @@ function sanitizeCarConfig(raw, unlockedParts) {
         : DEFAULT_CAR_CONFIG.accentColor,
     wheelStyle: pick(cfg.wheelStyle, unlockedParts.wheels, DEFAULT_CAR_CONFIG.wheelStyle),
     accessory: pick(cfg.accessory, unlockedParts.accessories, DEFAULT_CAR_CONFIG.accessory),
-    biome: pick(cfg.biome, unlockedParts.biomes, DEFAULT_CAR_CONFIG.biome)
+    biome: pick(cfg.biome, unlockedParts.biomes, DEFAULT_CAR_CONFIG.biome),
+    weatherEnabled:
+      cfg.weatherEnabled === undefined
+        ? DEFAULT_CAR_CONFIG.weatherEnabled
+        : Boolean(cfg.weatherEnabled)
   };
 }
 

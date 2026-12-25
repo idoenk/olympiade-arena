@@ -353,10 +353,120 @@
       background: rgba(16, 10, 44, 0.8);
       border: 1.5px solid rgba(255, 255, 255, 0.25);
       border-radius: 999px;
-      padding: 5px 12px;
+      padding: 5px 11px;
       font-size: 13.5px;
       font-weight: 800;
       color: #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .rw-race-progress {
+      position: relative;
+      z-index: 2;
+      align-self: center;
+      width: min(100%, 420px);
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      pointer-events: none;
+      touch-action: none;
+    }
+
+    .rw-prog-track {
+      position: relative;
+      flex: 1;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(16, 10, 44, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
+    }
+
+    .rw-prog-dot {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+      border: 1px solid rgba(16, 10, 44, 0.9);
+      background: #94a3b8;
+      pointer-events: none;
+    }
+
+    .rw-prog-dot.rival {
+      width: 9px;
+      height: 9px;
+      border-color: #ffffff;
+    }
+
+    .rw-prog-dot.player {
+      z-index: 2;
+      width: 12px;
+      height: 12px;
+      background: var(--oa-gold);
+      border: 2px solid #ffffff;
+      box-shadow: 0 0 8px rgba(255, 216, 77, 0.95);
+    }
+
+    .rw-prog-flag {
+      font-size: 12px;
+      line-height: 1;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
+    }
+
+    .rw-nitro-wrap {
+      position: relative;
+      z-index: 2;
+      align-self: center;
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      width: min(72%, 220px);
+      background: rgba(10, 6, 30, 0.82);
+      border: 1px solid rgba(56, 242, 255, 0.6);
+      border-radius: 999px;
+      padding: 3px 8px;
+      pointer-events: none;
+      touch-action: none;
+    }
+
+    .rw-nitro-wrap[hidden] {
+      display: none;
+    }
+
+    .rw-nitro-icon {
+      font-size: 12px;
+      line-height: 1;
+    }
+
+    progress.rw-nitro-progress {
+      appearance: none;
+      border: 0 solid;
+      overflow: clip;
+      flex: 1;
+      height: 6px;
+      --progress-bar-radius: 999px;
+      border-radius: var(--progress-bar-radius);
+      background: rgba(255, 255, 255, 0.16);
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.35);
+    }
+
+    progress.rw-nitro-progress::-webkit-progress-bar {
+      background: transparent;
+    }
+
+    progress.rw-nitro-progress::-webkit-progress-value {
+      background: linear-gradient(90deg, #38f2ff 0%, #ffd23f 55%, #ff6d00 100%);
+      border-radius: var(--progress-bar-radius);
+    }
+
+    progress.rw-nitro-progress::-moz-progress-bar {
+      background: linear-gradient(90deg, #38f2ff 0%, #ffd23f 55%, #ff6d00 100%);
+      border-radius: var(--progress-bar-radius);
     }
 
     .rw-race-banner {
@@ -585,6 +695,46 @@
       color: var(--oa-ink);
     }
 
+    .rw-biome-tools {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 14px;
+      background: rgba(16, 10, 44, 0.56);
+      border: 1.5px solid rgba(56, 242, 255, 0.28);
+    }
+
+    .rw-biome-tools[hidden] {
+      display: none;
+    }
+
+    .rw-weather-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 800;
+    }
+
+    .rw-weather-copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .rw-weather-copy small {
+      color: var(--oa-cyan);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
     .rw-cust-items {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
@@ -609,6 +759,15 @@
       color: #ffffff;
       font-size: 13.5px;
       font-weight: 800;
+    }
+
+    .rw-part-meta {
+      font-size: 11px;
+      font-weight: 700;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      padding: 1px 8px;
     }
 
     .rw-part-btn.equipped {

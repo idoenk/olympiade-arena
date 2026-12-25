@@ -145,15 +145,47 @@ def main() -> None:
                 f"#rwGarageRaceBtn should sit to the right of #rwSnapBtn: {pos_check}"
             )
 
-            # Verify #rwCustStatus updates visibly on snap & locked item
+            # Verify #rwCustStatus updates visibly on snap & locked item + 8 biomes + weather switch
             page.click("#rwSnapBtn")
             page.wait_for_timeout(150)
             assert "Stiker mobil tersimpan" in page.locator("#rwCustStatus").inner_text()
+            assert not page.locator("#rwBiomeTools").is_visible(), (
+                "#rwBiomeTools should be hidden outside Lintasan tab"
+            )
             page.click("[data-cat='biomes']")
+            assert page.locator("#rwBiomeTools").is_visible(), (
+                "#rwBiomeTools weather toggle should be visible in Lintasan tab"
+            )
+            assert page.locator("#rwCustItems .rw-part-btn").count() == 8, (
+                "Expected 8 track biomes in Lintasan tab"
+            )
+            biomes_text = page.locator("#rwCustItems").inner_text()
+            for track_name in ("Puncak Salju", "Kota Neon", "Gua Kristal", "3 Lap"):
+                assert track_name in biomes_text, f"Missing {track_name} in Lintasan tab"
+            # Toggle weather switch off and back on, verifying localStorage persistence
+            assert page.locator("#rwWeatherSwitch").is_checked()
+            page.click("#rwWeatherSwitch")
+            page.wait_for_timeout(100)
+            weather_off = page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                return raw.players[raw.currentPlayerId].carConfig.weatherEnabled;
+            }""")
+            assert weather_off is False, "Expected weatherEnabled=false in localStorage"
+            page.click("#rwWeatherSwitch")
+            page.wait_for_timeout(100)
+            weather_on = page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                return raw.players[raw.currentPlayerId].carConfig.weatherEnabled;
+            }""")
+            assert weather_on is True, "Expected weatherEnabled=true in localStorage"
+
             page.locator(".rw-part-btn.locked").last.click()
             page.wait_for_timeout(150)
             assert "Koin belum cukup" in page.locator("#rwCustStatus").inner_text()
             page.click("[data-cat='bodies']")
+            assert not page.locator("#rwBiomeTools").is_visible(), (
+                "#rwBiomeTools should hide when leaving Lintasan tab"
+            )
 
             # Verify .rw-cust-items.colors class toggle & narrower grid column width
             assert not page.locator("#rwCustItems").evaluate(
@@ -299,8 +331,20 @@ def main() -> None:
             assert "paused" not in (page.locator("#rwTimerBadge").get_attribute("class") or ""), (
                 "Timer should run during active race"
             )
-            assert "Lap 1/2" in page.locator("#rwRaceLap").inner_text()
-            assert "Posisi #" in page.locator("#rwRacePos").inner_text()
+            lap_txt = page.locator("#rwRaceLap").inner_text().strip()
+            pos_txt = page.locator("#rwRacePos").inner_text().strip()
+            td_txt = page.locator("#rwRaceTakedown").inner_text().strip()
+            assert lap_txt == "🏁 1/2", f"Expected icon-only lap pill, got {lap_txt!r}"
+            assert pos_txt.startswith("🏆 #") and "Posisi" not in pos_txt, (
+                f"Expected icon-only position pill without 'Posisi', got {pos_txt!r}"
+            )
+            assert td_txt.startswith("💥 ") and "Takedown" not in td_txt, (
+                f"Expected icon-only takedown pill without 'Takedown', got {td_txt!r}"
+            )
+            assert page.locator("#rwProgTrack .rw-prog-dot").count() == 7, (
+                "Expected 7 dots (6 AI + 1 player) on track progress strip"
+            )
+            assert page.locator("#rwProgTrack .rw-prog-dot.player").count() == 1
 
             # Maximize during race, verify HUD doesn't overlap max button, press Space while max button focused
             page.click("#rwStageMaxBtn")
@@ -315,7 +359,10 @@ def main() -> None:
             page.wait_for_timeout(300)
             page.keyboard.up("ArrowRight")
             page.keyboard.press(" ")
-            page.wait_for_timeout(200)
+            page.wait_for_timeout(120)
+            assert page.locator("#rwNitroWrap").is_visible(), (
+                "#rwNitroWrap should appear during boost triggered by Space spin"
+            )
             assert page.locator("#rwGrStage").evaluate(
                 "el => el.classList.contains('is-maximized')"
             ), "Space during race should not un-maximize focused button"
@@ -349,6 +396,25 @@ def main() -> None:
             page.click("#rwTabGarage")
             page.wait_for_selector("#rwCustomizer:not([hidden])")
             assert "paused" in (page.locator("#rwTimerBadge").get_attribute("class") or "")
+
+            # Unlock & launch 3-lap Kota Neon (rain + 2 tunnels) to verify 3-lap HUD & zero errors
+            page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                raw.players[raw.currentPlayerId].coins = 1000;
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            page.click("[data-cat='biomes']")
+            page.locator("#rwCustItems .rw-part-btn", has_text="Kota Neon").click()
+            page.wait_for_timeout(200)
+            page.click("#rwGarageRaceBtn")
+            page.wait_for_selector("#rwCountdownOverlay:not([hidden])")
+            assert page.locator("#rwRaceLap").inner_text().strip() == "🏁 1/3", (
+                f"Expected 3-lap HUD on Kota Neon, got {page.locator('#rwRaceLap').inner_text()!r}"
+            )
+            page.wait_for_selector("#rwCountdownOverlay", state="hidden", timeout=8000)
+            page.wait_for_timeout(800)
+            page.click("#rwTabGarage")
+            page.wait_for_selector("#rwCustomizer:not([hidden])")
 
             # 7. Exit link stops audio cleanly and navigates back to Hub
             page.click("a[href='../']")
