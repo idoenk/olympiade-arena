@@ -3154,7 +3154,7 @@ export function mountGarageRace({
 
     let hitAny = false;
     for (const o of aiCars) {
-      const ds = ((o.s - P.s + Track.L * 1.5) % Track.L) - Track.L * 0.5;
+      const ds = wrapDelta(o.s, P.s, Track.L);
       if (Math.abs(ds) < 8.5 && Math.abs(o.x - P.x) < 5.6 && Math.abs(o.y - P.y) < 2.4) {
         hitAny = true;
         const dir = o.x >= P.x ? 1 : -1;
@@ -3585,7 +3585,7 @@ export function mountGarageRace({
   }
 
   function wrapDelta(a, b, L) {
-    return ((a - b + L * 1.5) % L) - L * 0.5;
+    return ((((a - b) % L) + L * 1.5) % L) - L * 0.5;
   }
 
   function pickSafeLane(avoidX) {
