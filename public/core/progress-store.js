@@ -271,6 +271,20 @@ function sanitizeDailyUsage(raw) {
   };
 }
 
+function sanitizeRescueStats(raw) {
+  const src = isPlainObject(raw) ? raw : {};
+  const firefighter = clampInt(src.firefighter, 0, 999999, 0);
+  const ambulance = clampInt(src.ambulance, 0, 999999, 0);
+  const patwal = clampInt(src.patwal, 0, 999999, 0);
+  const minTotal = firefighter + ambulance + patwal;
+  return {
+    firefighter,
+    ambulance,
+    patwal,
+    total: Math.max(minTotal, clampInt(src.total, 0, 999999, minTotal))
+  };
+}
+
 function sanitizePlayer(raw, fallbackId) {
   const safeId = typeof raw?.id === "string" && raw.id.trim() ? raw.id.trim() : fallbackId;
   const rawName = typeof raw?.name === "string" ? raw.name.trim().slice(0, 16) : "";
@@ -293,6 +307,7 @@ function sanitizePlayer(raw, fallbackId) {
     dailyUsage: sanitizeDailyUsage(raw?.dailyUsage),
     unlockedParts,
     carConfig: sanitizeCarConfig(raw?.carConfig, unlockedParts),
+    rescueStats: sanitizeRescueStats(raw?.rescueStats),
     createdAt: safeCreatedAt,
     lastActiveAt: safeLastActiveAt
   };
@@ -384,6 +399,7 @@ function createDefaultState() {
         dailyUsage: sanitizeDailyUsage(),
         unlockedParts,
         carConfig: sanitizeCarConfig(null, unlockedParts),
+        rescueStats: sanitizeRescueStats(),
         createdAt: now,
         lastActiveAt: now
       }
@@ -967,7 +983,8 @@ export class ProgressStore {
         dailyRemainingSeconds: dailyQuotaSeconds,
         playableSeconds: 0,
         unlockedParts: sanitizeUnlockedParts(),
-        carConfig: sanitizeCarConfig(null, sanitizeUnlockedParts())
+        carConfig: sanitizeCarConfig(null, sanitizeUnlockedParts()),
+        rescueStats: sanitizeRescueStats()
       };
     }
     const usage = sanitizeDailyUsage(player.dailyUsage);
@@ -986,7 +1003,8 @@ export class ProgressStore {
       dailyRemainingSeconds,
       playableSeconds,
       unlockedParts,
-      carConfig: sanitizeCarConfig(player.carConfig, unlockedParts)
+      carConfig: sanitizeCarConfig(player.carConfig, unlockedParts),
+      rescueStats: sanitizeRescueStats(player.rescueStats)
     };
   }
 
@@ -1135,6 +1153,23 @@ export class ProgressStore {
       this._save();
     }
     return player.coins || 0;
+  }
+
+  recordRescueMission(modeId = "firefighter", playerId = this.state.currentPlayerId) {
+    this.reload();
+    const player = this.getPlayerById(playerId) || this.getCurrentPlayer();
+    if (!player) return sanitizeRescueStats();
+    const stats = sanitizeRescueStats(player.rescueStats);
+    const key = modeId === "ambulance" || modeId === "patwal" ? modeId : "firefighter";
+    stats[key] = clampInt(stats[key] + 1, 0, 999999, 1);
+    stats.total = Math.max(
+      stats.firefighter + stats.ambulance + stats.patwal,
+      clampInt(stats.total + 1, 0, 999999, 1)
+    );
+    player.rescueStats = stats;
+    player.lastActiveAt = Date.now();
+    this._save();
+    return stats;
   }
 
   getLeaderboard() {

@@ -622,6 +622,88 @@ def main() -> None:
             tpage.wait_for_timeout(150)
             touch_ctx.close()
 
+            # 8. Verify Misi Penyelamat (Firefighter Rescue) tab: unlock gate, direct unlock, 3D mission run, controls, cam & maximize
+            rpage = browser.new_page(viewport={"width": 1280, "height": 800})
+            rpage.set_default_timeout(args.timeout_ms)
+            rpage.on(
+                "console",
+                lambda m: errors.append(f"rescue console.error: {m.text}") if m.type == "error" else None,
+            )
+            rpage.on("pageerror", lambda e: errors.append(f"rescue pageerror: {e}"))
+            rpage.goto(f"{base}/", wait_until="networkidle")
+            rpage.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1') || 'null') || {
+                    version: 1,
+                    currentPlayerId: 'guest-1',
+                    settings: { rewardEnabled: true, mute: true },
+                    players: { 'guest-1': { id: 'guest-1', name: 'Juara Cilik', avatar: '🌟' } }
+                };
+                raw.settings.mute = true;
+                const pl = raw.players[raw.currentPlayerId];
+                pl.coins = 200;
+                pl.ticketSeconds = 180;
+                pl.unlockedParts = { bodies: ['racer'], colors: ['#e53935'], wheels: ['standard'], accessories: ['none'], biomes: ['jungle'] };
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            rpage.goto(f"{base}/reward/", wait_until="networkidle")
+            rpage.wait_for_selector("#rwMainTabRescue")
+            assert rpage.locator("#rwMainTabRescue").inner_text().strip() == "🚨 Misi Penyelamat"
+            rpage.click("#rwMainTabRescue")
+            rpage.wait_for_selector("#rwRescueGrid .rw-rescue-card")
+            assert rpage.locator("#rwRescueGrid .rw-rescue-card").count() == 3, (
+                "Expected 3 rescue mission cards (Firefighter, Ambulance, Patwal)"
+            )
+            assert rpage.locator("#rwRescueGrid [data-action='unlock']").count() == 0, (
+                "Unlock button should be hidden when coins < 260"
+            )
+            assert rpage.locator("#rwRescueGrid [data-action='garage']").is_visible()
+            assert "paused" in (rpage.locator("#rwTimerBadge").get_attribute("class") or ""), (
+                "Timer should stay paused on Rescue Mission menu"
+            )
+            # Shortcut back to Garage
+            rpage.click("#rwRescueGrid [data-action='garage']")
+            rpage.wait_for_timeout(100)
+            assert rpage.locator("#rwMainTabGarage").get_attribute("aria-selected") == "true"
+
+            # Give 300 coins, return to Rescue tab, unlock Firetruck directly, and launch mission
+            rpage.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                raw.players[raw.currentPlayerId].coins = 300;
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            rpage.goto(f"{base}/reward/", wait_until="networkidle")
+            rpage.click("#rwMainTabRescue")
+            rpage.wait_for_selector("#rwRescueGrid [data-action='unlock']")
+            rpage.click("#rwRescueGrid [data-action='unlock']")
+            rpage.wait_for_selector("#rwRescueGrid [data-action='start']")
+            assert rpage.locator("#rwCoinsBadge").inner_text().strip() == "🪙 40"
+
+            # Start Firefighter Rescue mission & verify lazy WebGL canvas + TRAFFIC_RUN controls + CAM toggle + Maximize
+            rpage.click("#rwRescueGrid [data-action='start']")
+            rpage.wait_for_selector("#rwRescueCanvasHost canvas")
+            rpage.wait_for_selector("#rwRescueControls:not([hidden])", timeout=5000)
+            assert rpage.locator("#rwRescueLeftBtn").is_visible()
+            assert rpage.locator("#rwRescueRightBtn").is_visible()
+            assert rpage.locator("#rwRescueHonkBtn").is_visible()
+            assert rpage.locator("#rwRescueBrakeBtn").is_visible()
+            assert "paused" not in (rpage.locator("#rwTimerBadge").get_attribute("class") or ""), (
+                "Timer should run actively during Firefighter Rescue mission"
+            )
+            assert rpage.locator("#rwRescueCamBtn").inner_text().strip() == "📐 Iso"
+            rpage.click("#rwRescueCamBtn")
+            assert rpage.locator("#rwRescueCamBtn").inner_text().strip() == "🎥 Kejar"
+            rpage.click("#rwRescueHonkBtn")
+            rpage.click("#rwRescueMaxBtn")
+            assert rpage.locator("#rwRescueStage").evaluate("el => el.classList.contains('is-maximized')")
+            rpage.keyboard.press("Escape")
+            assert not rpage.locator("#rwRescueStage").evaluate("el => el.classList.contains('is-maximized')")
+            rpage.click("#rwRescueBackBtn")
+            rpage.wait_for_selector("#rwRescueMenu:not([hidden])")
+            assert "paused" in (rpage.locator("#rwTimerBadge").get_attribute("class") or ""), (
+                "Timer should pause again after returning to Rescue menu"
+            )
+            rpage.close()
+
             browser.close()
     finally:
         httpd.shutdown()

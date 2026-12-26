@@ -9,6 +9,7 @@ import { mountParentGate } from "../core/parent-gate.js";
 import { StoryStore } from "../core/story-store.js";
 import { initPwaUpdater } from "../core/pwa-updater.js";
 import { mountGarageRace } from "./garage-race.js";
+import { mountRescueMission } from "./rescue-hub.js";
 import { mountStoryStudio } from "./story-studio.js";
 
 const store = new ProgressStore();
@@ -22,8 +23,10 @@ const playerBadge = $("rwPlayerBadge");
 const coinsBadge = $("rwCoinsBadge");
 const timerBadge = $("rwTimerBadge");
 const tabGarageBtn = $("rwMainTabGarage");
+const tabRescueBtn = $("rwMainTabRescue");
 const tabStoryBtn = $("rwMainTabStory");
 const garagePanel = $("rwGaragePanel");
+const rescuePanel = $("rwRescuePanel");
 const storyPanel = $("rwStoryPanel");
 const lockDialog = $("rwLockDialog");
 const lockTitle = $("rwLockTitle");
@@ -100,11 +103,13 @@ function initRewardHub() {
   }
 
   let garageRace = null;
+  let rescueMission = null;
   let storyStudio = null;
 
   function isTimerPaused() {
     if (isLocked || pinModalOpen || document.hidden) return true;
     if (activeMainTab === "garage" && (!garageRace || garageRace.shouldPauseTimer?.())) return true;
+    if (activeMainTab === "rescue" && (!rescueMission || rescueMission.shouldPauseTimer?.())) return true;
     return false;
   }
 
@@ -117,7 +122,7 @@ function initRewardHub() {
       !pausedNow && status.playableSeconds > 0 && status.playableSeconds <= 30
     );
     timerBadge.title = pausedNow
-      ? "Timer dijeda saat di Garasi / Finis"
+      ? "Timer dijeda saat di Garasi / Menu / Finis"
       : "Sisa waktu bermain aktif";
   }
 
@@ -127,9 +132,28 @@ function initRewardHub() {
     storyStore,
     onCoinsChange(coins) {
       coinsBadge.textContent = `🪙 ${coins}`;
+      rescueMission?.refresh();
     },
     onSnapshotSaved(dataUrl) {
       storyStudio?.setCarSnapshot(dataUrl);
+    },
+    onTimerPauseChange() {
+      updateTimerBadge();
+    }
+  });
+
+  rescueMission = mountRescueMission({
+    container: rescuePanel,
+    store,
+    onCoinsChange(coins) {
+      coinsBadge.textContent = `🪙 ${coins}`;
+    },
+    onOpenGarage() {
+      audio.playSfx("click");
+      switchMainTab("garage");
+    },
+    onUnlockPart() {
+      garageRace.refresh();
     },
     onTimerPauseChange() {
       updateTimerBadge();
@@ -151,6 +175,7 @@ function initRewardHub() {
     store.updateSettings({ mute: nextMute });
     syncAudioBtn();
     garageRace.syncMute();
+    rescueMission.syncMute();
     if (nextMute) {
       audio.stopSpeech();
     } else {
@@ -184,6 +209,7 @@ function initRewardHub() {
     if (!isLocked) {
       isLocked = true;
       garageRace.setPaused(true);
+      rescueMission.setPaused(true);
       await storyStudio.flushSave();
     }
     updateTimerBadge(status);
@@ -211,19 +237,26 @@ function initRewardHub() {
       lockDialog.close();
     }
     garageRace.setPaused(false);
+    rescueMission.setPaused(false);
     updateTimerBadge();
   }
 
   function switchMainTab(tab) {
-    activeMainTab = tab === "story" ? "story" : "garage";
+    activeMainTab = tab === "story" ? "story" : tab === "rescue" ? "rescue" : "garage";
+    const isGarage = activeMainTab === "garage";
+    const isRescue = activeMainTab === "rescue";
     const isStory = activeMainTab === "story";
-    tabGarageBtn.classList.toggle("active", !isStory);
-    tabGarageBtn.setAttribute("aria-selected", String(!isStory));
+    tabGarageBtn.classList.toggle("active", isGarage);
+    tabGarageBtn.setAttribute("aria-selected", String(isGarage));
+    tabRescueBtn?.classList.toggle("active", isRescue);
+    tabRescueBtn?.setAttribute("aria-selected", String(isRescue));
     tabStoryBtn.classList.toggle("active", isStory);
     tabStoryBtn.setAttribute("aria-selected", String(isStory));
-    garagePanel.hidden = isStory;
+    garagePanel.hidden = !isGarage;
+    if (rescuePanel) rescuePanel.hidden = !isRescue;
     storyPanel.hidden = !isStory;
-    garageRace.setActive(!isStory);
+    garageRace.setActive(isGarage);
+    rescueMission.setActive(isRescue);
     if (!isStory) {
       storyStudio.flushSave();
     }
@@ -233,6 +266,11 @@ function initRewardHub() {
   tabGarageBtn.addEventListener("click", () => {
     audio.playSfx("click");
     switchMainTab("garage");
+  });
+
+  tabRescueBtn?.addEventListener("click", () => {
+    audio.playSfx("click");
+    switchMainTab("rescue");
   });
 
   tabStoryBtn.addEventListener("click", () => {
@@ -258,7 +296,7 @@ function initRewardHub() {
     syncHeaderAndLock();
   });
 
-  // Active playtime countdown (1s tick; paused in Garage, Countdown, and Finish Summary)
+  // Active playtime countdown (1s tick; paused in Garage, Menu, Countdown, and Finish Summary)
   setInterval(() => {
     if (isTimerPaused()) {
       updateTimerBadge();
@@ -274,6 +312,8 @@ function initRewardHub() {
   const stopAllAudioOnExit = () => {
     garageRace.setPaused(true);
     garageRace.stopAudio?.();
+    rescueMission.setPaused(true);
+    rescueMission.stopAudio?.();
     audio.stopSpeech();
     storyStudio.flushSave();
   };
@@ -290,8 +330,12 @@ function initRewardHub() {
       store.reload();
       audioMenu.sync();
       garageRace.syncMute();
+      rescueMission.syncMute();
       syncHeaderAndLock();
-      if (!isLocked) garageRace.setPaused(false);
+      if (!isLocked) {
+        garageRace.setPaused(false);
+        rescueMission.setPaused(false);
+      }
     }
   });
 
@@ -299,14 +343,20 @@ function initRewardHub() {
     store.reload();
     audioMenu.sync();
     garageRace.syncMute();
+    rescueMission.syncMute();
     syncHeaderAndLock();
-    if (!isLocked && !document.hidden) garageRace.setPaused(false);
+    if (!isLocked && !document.hidden) {
+      garageRace.setPaused(false);
+      rescueMission.setPaused(false);
+    }
   });
 
   window.addEventListener("storage", () => {
     store.reload();
     audioMenu.sync();
     garageRace.syncMute();
+    rescueMission.syncMute();
+    rescueMission.refresh();
     syncHeaderAndLock();
   });
 

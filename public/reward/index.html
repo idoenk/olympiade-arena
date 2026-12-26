@@ -97,8 +97,8 @@
 
     .rw-main-tabs {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
       background: rgba(255, 255, 255, 0.08);
       border: 1.5px solid rgba(255, 255, 255, 0.18);
       border-radius: 18px;
@@ -110,9 +110,10 @@
       border-radius: 14px;
       background: transparent;
       color: #e2dbff;
-      font-size: clamp(14px, 2.5vw, 17px);
+      font-size: clamp(12px, 2.2vw, 16px);
       font-weight: 800;
-      padding: 8px 12px;
+      padding: 8px 8px;
+      line-height: 1.2;
     }
 
     .rw-main-tab.active {
@@ -156,7 +157,8 @@
       border-color: transparent;
     }
 
-    .rw-gr-stage {
+    .rw-gr-stage,
+    .rw-rescue-stage {
       container: rw-stage / inline-size;
       position: relative;
       width: 100%;
@@ -172,7 +174,8 @@
       -webkit-touch-callout: none;
     }
 
-    .rw-gr-stage.is-maximized {
+    .rw-gr-stage.is-maximized,
+    .rw-rescue-stage.is-maximized {
       position: fixed;
       inset: 0;
       inline-size: 100%;
@@ -226,7 +229,8 @@
       display: block;
     }
 
-    .rw-gr-stage.is-maximized .rw-stage-max-btn {
+    .rw-gr-stage.is-maximized .rw-stage-max-btn,
+    .rw-rescue-stage.is-maximized .rw-stage-max-btn {
       top: calc(env(safe-area-inset-top, 0px) + 18px);
       right: calc(env(safe-area-inset-right, 0px) + 12px);
     }
@@ -235,16 +239,19 @@
       inset: auto calc(env(safe-area-inset-right, 0px) + 12px) calc(env(safe-area-inset-bottom, 0px) + 16px) calc(env(safe-area-inset-left, 0px) + 12px);
     }
 
-    .rw-gr-stage.is-maximized .rw-race-hud {
+    .rw-gr-stage.is-maximized .rw-race-hud,
+    .rw-rescue-stage.is-maximized .rw-rescue-hud {
       padding: calc(env(safe-area-inset-top, 0px) + 18px) calc(env(safe-area-inset-right, 0px) + 12px) calc(env(safe-area-inset-bottom, 0px) + 16px) calc(env(safe-area-inset-left, 0px) + 12px);
     }
 
     @media (display-mode: standalone) {
-      .rw-gr-stage.is-maximized .rw-stage-max-btn {
+      .rw-gr-stage.is-maximized .rw-stage-max-btn,
+      .rw-rescue-stage.is-maximized .rw-stage-max-btn {
         top: calc(env(safe-area-inset-top, 0px) + 28px);
       }
 
-      .rw-gr-stage.is-maximized .rw-race-hud {
+      .rw-gr-stage.is-maximized .rw-race-hud,
+      .rw-rescue-stage.is-maximized .rw-rescue-hud {
         padding-top: calc(env(safe-area-inset-top, 0px) + 28px);
       }
     }
@@ -1218,6 +1225,358 @@
       color: var(--oa-ink);
       font-weight: 800;
     }
+    /* Rescue Mission Hub & 3D Firefighter Stage */
+    .rw-rescue-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rw-rescue-menu[hidden],
+    .rw-rescue-stage-wrap[hidden],
+    .rw-rescue-controls[hidden],
+    .rw-rescue-progress[hidden],
+    .rw-rescue-spray-tip[hidden],
+    .rw-rescue-thanks-btn[hidden],
+    .rw-rescue-chip-btn[hidden] {
+      display: none;
+    }
+
+    .rw-rescue-menu {
+      background: rgba(16, 10, 44, 0.72);
+      border: 2px solid rgba(255, 216, 77, 0.28);
+      border-radius: 22px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .rw-rescue-menu-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .rw-rescue-title {
+      margin: 0;
+      font-size: clamp(18px, 3vw, 22px);
+      font-weight: 900;
+      color: var(--oa-gold);
+    }
+
+    .rw-rescue-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      font-weight: 700;
+      color: #d8cffc;
+    }
+
+    .rw-rescue-stat-pill {
+      background: rgba(74, 222, 128, 0.18);
+      border-color: rgba(74, 222, 128, 0.5);
+      color: #86efac;
+    }
+
+    .rw-rescue-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+
+    .rw-rescue-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .rw-rescue-card.ready {
+      border-color: rgba(255, 111, 60, 0.65);
+      background: linear-gradient(160deg, rgba(239, 68, 68, 0.18), rgba(16, 10, 44, 0.75));
+    }
+
+    .rw-rescue-card.locked {
+      border-color: rgba(255, 216, 77, 0.48);
+    }
+
+    .rw-rescue-card.soon {
+      opacity: 0.78;
+    }
+
+    .rw-rescue-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .rw-rescue-icon {
+      font-size: 32px;
+      line-height: 1;
+    }
+
+    .rw-rescue-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 242, 255, 0.18);
+      border: 1px solid rgba(56, 242, 255, 0.45);
+      color: var(--oa-cyan);
+    }
+
+    .rw-rescue-card.soon .rw-rescue-badge {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.25);
+      color: #cbd5e1;
+    }
+
+    .rw-rescue-card h3 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 900;
+      color: #ffffff;
+    }
+
+    .rw-rescue-card p {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: #ddd6fe;
+      line-height: 1.4;
+      flex: 1;
+    }
+
+    .rw-rescue-card-foot {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .rw-rescue-meta {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--oa-gold);
+    }
+
+    .rw-rescue-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .rw-rescue-card-btn {
+      flex: 1;
+      min-height: 40px;
+      font-size: 13px;
+      padding: 8px 12px;
+    }
+
+    .rw-rescue-hud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: 12px;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    .rw-rescue-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      padding-right: 48px;
+      z-index: 3;
+    }
+
+    .rw-rescue-chip-btn {
+      pointer-events: auto;
+      min-height: 36px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(16, 10, 44, 0.84);
+      border: 1.5px solid rgba(56, 242, 255, 0.55);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 800;
+      touch-action: none;
+    }
+
+    .rw-rescue-chip-btn:active {
+      transform: scale(0.95);
+    }
+
+    .rw-rescue-progress {
+      position: relative;
+      width: min(320px, 76%);
+      height: 12px;
+      margin: 8px auto 0;
+      border-radius: 999px;
+      background: rgba(16, 10, 44, 0.72);
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      overflow: visible;
+      z-index: 3;
+    }
+
+    .rw-rescue-prog-bar {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ef4444, #f59e0b, #fde047);
+      transition: width 0.1s linear;
+    }
+
+    .rw-rescue-prog-truck {
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      transform: translate(-50%, -50%) scaleX(-1);
+      font-size: 16px;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .rw-rescue-prog-tkp {
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    .rw-rescue-spray-tip {
+      margin: auto auto 12px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(16, 10, 44, 0.84);
+      border: 2px solid rgba(56, 242, 255, 0.65);
+      color: #e0f2fe;
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* 2-Thumb Arcade Controls: Left Steer Pad + Right Honk/Brake + Contextual Thanks */
+    .rw-rescue-controls {
+      margin-top: auto;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 4px 2px;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .rw-rescue-steer-pad {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      pointer-events: none;
+    }
+
+    .rw-rescue-steer-btn {
+      pointer-events: auto;
+      width: 58px;
+      height: 58px;
+      font-size: 24px;
+    }
+
+    .rw-rescue-action-pad {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .rw-rescue-action-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      pointer-events: none;
+    }
+
+    .rw-rescue-honk-btn {
+      pointer-events: auto;
+      min-width: 96px;
+      height: 60px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #ff5252, #d32f2f);
+      border: 3px solid #fef08a;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 900;
+      box-shadow: 0 5px 0 #8e0000, 0 8px 18px rgba(0, 0, 0, 0.35);
+      touch-action: none;
+    }
+
+    .rw-rescue-honk-btn:active,
+    .rw-rescue-honk-btn.down {
+      transform: translateY(3px) scale(0.96);
+      box-shadow: 0 2px 0 #8e0000;
+    }
+
+    .rw-rescue-brake-btn {
+      pointer-events: auto;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(16, 10, 44, 0.85);
+      border: 2.5px solid #f59e0b;
+      color: #ffffff;
+      font-size: 22px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      touch-action: none;
+    }
+
+    .rw-rescue-brake-btn.down {
+      background: #f59e0b;
+      transform: scale(0.93);
+    }
+
+    .rw-rescue-thanks-btn {
+      pointer-events: auto;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #22c55e, #15803d);
+      border: 2.5px solid #fef08a;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 900;
+      box-shadow: 0 4px 14px rgba(34, 197, 94, 0.55);
+      animation: rwThanksPulse 0.7s ease-in-out infinite alternate;
+      touch-action: none;
+    }
+
+    @keyframes rwThanksPulse {
+      from {
+        box-shadow: 0 4px 12px rgba(34, 197, 94, 0.5), 0 0 0 0 rgba(254, 240, 138, 0.75);
+      }
+      to {
+        box-shadow: 0 4px 20px rgba(34, 197, 94, 0.85), 0 0 0 8px rgba(254, 240, 138, 0);
+      }
+    }
   </style>
 </head>
 <body>
@@ -1236,10 +1595,12 @@
 
     <div class="rw-main-tabs" role="tablist" aria-label="Pilih Ruang Hadiah">
       <button type="button" class="rw-main-tab active" id="rwMainTabGarage" role="tab" aria-selected="true">🏎️ Balap Mobil</button>
+      <button type="button" class="rw-main-tab" id="rwMainTabRescue" role="tab" aria-selected="false">🚨 Misi Penyelamat</button>
       <button type="button" class="rw-main-tab" id="rwMainTabStory" role="tab" aria-selected="false">🎨 Studio Cerita</button>
     </div>
 
     <section id="rwGaragePanel" class="rw-panel" aria-label="Balap Mobil"></section>
+    <section id="rwRescuePanel" class="rw-panel" aria-label="Misi Penyelamat" hidden></section>
     <section id="rwStoryPanel" class="rw-panel" aria-label="Studio Cerita dan Menggambar" hidden></section>
   </main>
 
