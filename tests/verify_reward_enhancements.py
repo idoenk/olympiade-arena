@@ -231,26 +231,35 @@ def main() -> None:
                 f"Timer should count down in Story Studio, got {sec_after_story}"
             )
 
-            # 4. Switch back to Garage & test Audio Mute sync
+            # 4. Switch back to Garage & test Mobil tab + direct Audio Mute toggle (no dropdown popover)
             page.click("#rwMainTabGarage")
             page.wait_for_timeout(200)
+            assert page.locator("#rwCustCats [data-cat='bodies']").inner_text().strip() == "Mobil"
+            assert page.locator("#rwCustItems .rw-part-btn").count() == 7, (
+                "Expected 7 vehicle models in Mobil tab"
+            )
+            cars_text = page.locator("#rwCustItems").inner_text()
+            for car_name in ("Truk Pemadam", "Mobil Polisi", "Ambulans", "Mobil Formula"):
+                assert car_name in cars_text, f"Missing {car_name} in Mobil tab"
             assert "paused" in (page.locator("#rwTimerBadge").get_attribute("class") or "")
+            assert page.locator("#rwAudioBtn").inner_text().strip() == "🔊"
             page.click("#rwAudioBtn")
-            page.wait_for_selector("#oaPopoverSoundSwitch")
-            page.click("#oaPopoverSoundSwitch")
             page.wait_for_timeout(150)
+            assert page.locator("#oaPopoverSoundSwitch").count() == 0, (
+                "Reward page #rwAudioBtn should toggle mute directly without opening speed popover"
+            )
             muted = page.evaluate(
                 "() => JSON.parse(localStorage.getItem('olympiadArenaV1')).settings.mute"
             )
             assert muted is True, "Mute setting should be true"
-            assert "🔇" in page.locator("#rwAudioBtn").inner_text()
-            page.click("#oaPopoverSoundSwitch")
+            assert page.locator("#rwAudioBtn").inner_text().strip() == "🔇"
+            page.click("#rwAudioBtn")
             page.wait_for_timeout(150)
             muted2 = page.evaluate(
                 "() => JSON.parse(localStorage.getItem('olympiadArenaV1')).settings.mute"
             )
             assert muted2 is False, "Mute setting should be false after unmute"
-            page.keyboard.press("Escape")
+            assert page.locator("#rwAudioBtn").inner_text().strip() == "🔊"
 
             # 5. Test In-Tab Canvas Maximize in Garage (without F11 fullscreen)
             assert not page.locator("#rwSpinBtn").is_visible(), (
@@ -548,17 +557,31 @@ def main() -> None:
                     const el = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
                     return el ? (el.id || el.className) : null;
                 };
+                const spinBox = document.querySelector('#rwSpinBtn').getBoundingClientRect();
+                const hudPadTop = parseFloat(getComputedStyle(document.querySelector('#rwRaceHud')).paddingTop);
                 return {
                     max: hit('#rwStageMaxBtn'),
                     spin: hit('#rwSpinBtn'),
+                    horn: hit('#rwHornBtn'),
                     leftBtn: hit('#rwLeftBtn'),
                     rightBtn: hit('#rwRightBtn'),
+                    spinW: Math.round(spinBox.width),
+                    spinH: Math.round(spinBox.height),
+                    spinText: document.querySelector('#rwSpinBtn').textContent.trim(),
+                    hudPadTop,
                 };
             }""")
             assert hit_check["max"] == "rwStageMaxBtn", f"#rwStageMaxBtn overlapped: {hit_check}"
             assert hit_check["spin"] == "rwSpinBtn", f"#rwSpinBtn overlapped: {hit_check}"
+            assert hit_check["horn"] == "rwHornBtn", f"#rwHornBtn overlapped: {hit_check}"
             assert hit_check["leftBtn"] == "rwLeftBtn", f"#rwLeftBtn overlapped: {hit_check}"
             assert hit_check["rightBtn"] == "rwRightBtn", f"#rwRightBtn overlapped: {hit_check}"
+            assert hit_check["spinText"] == "360" and hit_check["spinW"] <= 66 and hit_check["spinH"] <= 66, (
+                f"Expected compact circular 360 icon button: {hit_check}"
+            )
+            assert hit_check["hudPadTop"] >= 18, (
+                f"Expected maximized HUD pushed down >= 18px: {hit_check}"
+            )
 
             zone_state = tpage.evaluate("""() => {
                 const r = document.querySelector('#rwRaceHud').getBoundingClientRect();
@@ -587,6 +610,9 @@ def main() -> None:
             assert not zone_state["slideL"] and zone_state["slideR"], f"Slide switch failed: {zone_state}"
             assert not zone_state["blurL"] and not zone_state["blurR"], f"Blur reset failed: {zone_state}"
 
+            tpage.click("#rwHornBtn")
+            tpage.wait_for_timeout(50)
+            assert tpage.locator("#rwHornBtn").is_visible()
             tpage.click("#rwSpinBtn")
             tpage.wait_for_timeout(150)
             assert tpage.locator("#rwSpinBtn").is_disabled(), (

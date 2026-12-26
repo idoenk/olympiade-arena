@@ -10,7 +10,11 @@ export const GARAGE_CATALOG = {
   bodies: [
     { id: "racer", label: "Mobil Balap", cost: 0, icon: "🏎️" },
     { id: "buggy", label: "Buggy Gurun", cost: 200, icon: "🚙" },
-    { id: "truck", label: "Truk Monster", cost: 320, icon: "🛻" }
+    { id: "police", label: "Mobil Polisi", cost: 240, icon: "🚓" },
+    { id: "firetruck", label: "Truk Pemadam", cost: 260, icon: "🚒" },
+    { id: "ambulance", label: "Ambulans", cost: 280, icon: "🚑" },
+    { id: "truck", label: "Truk Monster", cost: 320, icon: "🛻" },
+    { id: "formula", label: "Mobil Formula", cost: 360, icon: "🏁" }
   ],
   colors: [
     { id: "#e53935", label: "Merah", cost: 0 },
@@ -67,9 +71,10 @@ const BIOME_CONFIGS = {
     seed: 11,
     laps: 2,
     maxCoins: 300,
-    aiBaseRange: [25.5, 31],
+    aiBaseRange: [28.0, 33.2],
     rivalCount: 1,
     obstacleCount: 8,
+    containerCount: [1, 1],
     movingObsRatio: 0.25,
     dodgeSkill: 0.65,
     shape: { k: 12, rBase: 122, rx: 1.24, rz: 1.0, h2: 0.14, h3: 0.07, h4: 0.0, yBase: 10, yAmp1: 4.5, yAmp2: 1.8 },
@@ -94,9 +99,10 @@ const BIOME_CONFIGS = {
     seed: 23,
     laps: 2,
     maxCoins: 300,
-    aiBaseRange: [26.5, 32],
+    aiBaseRange: [28.8, 34.0],
     rivalCount: 1,
     obstacleCount: 9,
+    containerCount: [1, 2],
     movingObsRatio: 0.3,
     dodgeSkill: 0.66,
     shape: { k: 14, rBase: 126, rx: 1.32, rz: 0.94, h2: 0.19, h3: 0.09, h4: 0.03, yBase: 11, yAmp1: 6.0, yAmp2: 2.2 },
@@ -120,9 +126,10 @@ const BIOME_CONFIGS = {
     seed: 31,
     laps: 2,
     maxCoins: 300,
-    aiBaseRange: [27.5, 32.8],
+    aiBaseRange: [29.5, 34.6],
     rivalCount: 1,
     obstacleCount: 9,
+    containerCount: [1, 2],
     movingObsRatio: 0.35,
     dodgeSkill: 0.67,
     shape: { k: 14, rBase: 124, rx: 1.18, rz: 1.12, h2: 0.15, h3: 0.14, h4: 0.04, yBase: 10, yAmp1: 5.0, yAmp2: 2.8 },
@@ -146,9 +153,10 @@ const BIOME_CONFIGS = {
     seed: 37,
     laps: 2,
     maxCoins: 300,
-    aiBaseRange: [28, 33.4],
+    aiBaseRange: [30.2, 35.2],
     rivalCount: 2,
     obstacleCount: 10,
+    containerCount: [1, 2],
     movingObsRatio: 0.4,
     dodgeSkill: 0.68,
     shape: { k: 14, rBase: 126, rx: 1.26, rz: 1.04, h2: 0.21, h3: 0.11, h4: 0.05, yBase: 12, yAmp1: 6.5, yAmp2: 2.5 },
@@ -173,9 +181,10 @@ const BIOME_CONFIGS = {
     seed: 51,
     laps: 3,
     maxCoins: 400,
-    aiBaseRange: [28.8, 34],
+    aiBaseRange: [30.8, 35.8],
     rivalCount: 2,
     obstacleCount: 10,
+    containerCount: [2, 2],
     movingObsRatio: 0.45,
     dodgeSkill: 0.69,
     shape: { k: 16, rBase: 118, rx: 1.22, rz: 1.08, h2: 0.22, h3: 0.13, h4: 0.06, yBase: 11, yAmp1: 5.5, yAmp2: 3.0 },
@@ -199,9 +208,10 @@ const BIOME_CONFIGS = {
     seed: 67,
     laps: 3,
     maxCoins: 400,
-    aiBaseRange: [29.2, 34.5],
+    aiBaseRange: [31.2, 36.2],
     rivalCount: 2,
     obstacleCount: 11,
+    containerCount: [2, 2],
     movingObsRatio: 0.45,
     dodgeSkill: 0.7,
     shape: { k: 16, rBase: 120, rx: 1.3, rz: 0.98, h2: 0.24, h3: 0.12, h4: 0.06, yBase: 12, yAmp1: 7.0, yAmp2: 2.8 },
@@ -225,9 +235,10 @@ const BIOME_CONFIGS = {
     seed: 83,
     laps: 3,
     maxCoins: 400,
-    aiBaseRange: [29.8, 35],
+    aiBaseRange: [31.8, 36.6],
     rivalCount: 2,
     obstacleCount: 11,
+    containerCount: [2, 3],
     movingObsRatio: 0.5,
     dodgeSkill: 0.71,
     shape: { k: 16, rBase: 120, rx: 1.28, rz: 1.06, h2: 0.23, h3: 0.15, h4: 0.07, yBase: 13, yAmp1: 5.5, yAmp2: 2.4 },
@@ -255,9 +266,10 @@ const BIOME_CONFIGS = {
     seed: 97,
     laps: 3,
     maxCoins: 400,
-    aiBaseRange: [30.2, 35.5],
+    aiBaseRange: [32.2, 37.0],
     rivalCount: 2,
     obstacleCount: 12,
+    containerCount: [2, 3],
     movingObsRatio: 0.55,
     dodgeSkill: 0.72,
     shape: { k: 16, rBase: 122, rx: 1.25, rz: 1.12, h2: 0.25, h3: 0.15, h4: 0.08, yBase: 12, yAmp1: 6.8, yAmp2: 3.2 },
@@ -268,7 +280,7 @@ const BIOME_CONFIGS = {
 };
 
 const AI_COLORS = [0xe53935, 0x1e6fe8, 0xffc107, 0x43a047, 0x9c27b0, 0xff6d00, 0x00bcd4, 0xf06292];
-const AI_STYLES = ["racer", "racer", "truck", "buggy"];
+const AI_STYLES = ["racer", "police", "truck", "buggy", "formula", "racer"];
 
 const rand = (a, b) => a + Math.random() * (b - a);
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
@@ -563,6 +575,14 @@ function createRaceAudio(store) {
       tone(392, 0.14, "square", 0.07, 0, 0);
       tone(494, 0.14, "square", 0.07, 0, 0.18);
     },
+    carHorn() {
+      init();
+      // Fun dual-tone "TIN-TIN!" car horn
+      tone(440, 0.14, "sawtooth", 0.12, 435, 0);
+      tone(554.37, 0.14, "triangle", 0.14, 548, 0);
+      tone(440, 0.2, "sawtooth", 0.12, 434, 0.16);
+      tone(554.37, 0.2, "triangle", 0.14, 548, 0.16);
+    },
     boost() {
       init();
       noise(0.55, 500, 0.28, 3200);
@@ -845,6 +865,126 @@ export function mountGarageRace({
       }
       const top = mk("cyl", cage, body, 0.08, 1.6, 0.08, 0, 2.35, 0.55);
       top.rotation.z = Math.PI / 2;
+    } else if (style === "firetruck") {
+      wr = 0.62;
+      ww = 0.52;
+      wx = 1.18;
+      wz = 1.62;
+      zf = -2.38;
+      zb = 2.48;
+      yl = 0.96;
+      roofY = 2.38;
+      const chrome = mat(0xe2e8f0, "shiny");
+      const white = mat(0xf8fafc, "shiny");
+      // Chassis & chrome front bumper
+      mk("box", dark, body, 1.95, 0.34, 4.7, 0, 0.62, 0.05);
+      mk("box", chrome, body, 2.32, 0.32, 0.28, 0, 0.72, -2.32);
+      // Cab & windshield
+      mk("box", cm, body, 2.18, 1.48, 1.55, 0, 1.48, -1.55);
+      mk("box", glass, body, 1.92, 0.62, 0.12, 0, 1.72, -2.31);
+      mk("box", chrome, body, 1.45, 0.42, 0.08, 0, 1.08, -2.34);
+      // Long fire engine rear body + side compartments & stripe
+      mk("box", cm, body, 2.24, 1.38, 3.15, 0, 1.44, 0.85);
+      mk("box", white, body, 2.28, 0.2, 4.72, 0, 1.16, 0.06);
+      for (const sx of [-1.14, 1.14]) {
+        mk("box", chrome, body, 0.06, 0.68, 0.95, sx, 1.36, 0.15);
+        mk("box", chrome, body, 0.06, 0.68, 0.95, sx, 1.36, 1.45);
+      }
+      // Roof ladder rack (rails + rungs)
+      const ladder = new THREE.Group();
+      ladder.position.set(0, 2.36, 0.65);
+      ladder.rotation.x = 0.05;
+      body.add(ladder);
+      for (const sx of [-0.46, 0.46]) {
+        mk("box", chrome, ladder, 0.12, 0.12, 3.3, sx, 0, 0);
+      }
+      for (let r = -1.35; r <= 1.35; r += 0.54) {
+        mk("box", chrome, ladder, 0.92, 0.08, 0.08, 0, 0, r);
+      }
+      // Emergency roof beacons on cab
+      mk("box", mat(0xff1744, "glow"), body, 0.46, 0.24, 0.34, -0.52, 2.34, -1.62);
+      mk("box", mat(0x2979ff, "glow"), body, 0.46, 0.24, 0.34, 0.52, 2.34, -1.62);
+    } else if (style === "police") {
+      wr = 0.54;
+      ww = 0.46;
+      wx = 1.14;
+      wz = 1.42;
+      zf = -2.18;
+      zb = 2.18;
+      yl = 0.72;
+      roofY = 1.62;
+      const white = mat(0xf8fafc, "shiny");
+      // Sleek cruiser body with white side doors & roof
+      mk("box", cm, body, 2.12, 0.56, 4.28, 0, 0.68, 0);
+      mk("box", white, body, 2.16, 0.46, 1.68, 0, 0.72, 0.15);
+      const hood = mk("box", cm, body, 1.92, 0.26, 1.55, 0, 0.98, -1.2);
+      hood.rotation.x = 0.08;
+      mk("box", glass, body, 1.68, 0.54, 1.72, 0, 1.24, 0.28);
+      mk("box", white, body, 1.58, 0.14, 1.38, 0, 1.54, 0.3);
+      // Front push bullbar
+      mk("box", dark, body, 1.25, 0.42, 0.22, 0, 0.74, -2.22);
+      mk("box", dark, body, 0.14, 0.56, 0.26, -0.55, 0.78, -2.22);
+      mk("box", dark, body, 0.14, 0.56, 0.26, 0.55, 0.78, -2.22);
+      // Police red-white-blue roof lightbar
+      mk("box", dark, body, 1.18, 0.08, 0.34, 0, 1.64, 0.24);
+      mk("box", mat(0xff1744, "glow"), body, 0.42, 0.2, 0.28, -0.34, 1.76, 0.24);
+      mk("box", mat(0xffffff, "glow"), body, 0.26, 0.2, 0.28, 0, 1.76, 0.24);
+      mk("box", mat(0x2979ff, "glow"), body, 0.42, 0.2, 0.28, 0.34, 1.76, 0.24);
+    } else if (style === "ambulance") {
+      wr = 0.58;
+      ww = 0.48;
+      wx = 1.16;
+      wz = 1.48;
+      zf = -2.22;
+      zb = 2.24;
+      yl = 0.85;
+      roofY = 2.28;
+      const white = mat(0xf8fafc, "shiny");
+      const crossRed = mat(0xe53935, "glow");
+      // Van chassis, cab & high patient box
+      mk("box", white, body, 2.16, 1.05, 1.6, 0, 1.12, -1.35);
+      mk("box", glass, body, 1.9, 0.58, 0.14, 0, 1.56, -2.08);
+      mk("box", white, body, 2.24, 1.62, 2.85, 0, 1.44, 0.76);
+      // Custom color accent stripe around ambulance
+      mk("box", cm, body, 2.28, 0.28, 4.38, 0, 0.96, 0.02);
+      // Red cross emblem on both sides and roof
+      for (const sx of [-1.14, 1.14]) {
+        mk("box", crossRed, body, 0.06, 0.72, 0.24, sx, 1.65, 0.75);
+        mk("box", crossRed, body, 0.06, 0.24, 0.72, sx, 1.65, 0.75);
+      }
+      mk("box", crossRed, body, 0.78, 0.06, 0.26, 0, 2.27, 0.75);
+      mk("box", crossRed, body, 0.26, 0.06, 0.78, 0, 2.27, 0.75);
+      // Front roof emergency lightbar
+      mk("box", mat(0xff1744, "glow"), body, 0.52, 0.2, 0.3, -0.42, 2.34, -0.62);
+      mk("box", mat(0x2979ff, "glow"), body, 0.52, 0.2, 0.3, 0.42, 2.34, -0.62);
+    } else if (style === "formula") {
+      wr = 0.56;
+      ww = 0.58;
+      wx = 1.32;
+      wz = 1.56;
+      zf = -2.45;
+      zb = 2.15;
+      yl = 0.52;
+      roofY = 1.28;
+      // Wide low F1 front wing
+      mk("box", am, body, 2.55, 0.1, 0.62, 0, 0.36, -2.28);
+      for (const sx of [-1.25, 1.25]) {
+        mk("box", cm, body, 0.1, 0.32, 0.68, sx, 0.46, -2.28);
+      }
+      // Tapered nose & central monocoque + sidepods
+      mk("box", cm, body, 0.72, 0.38, 2.3, 0, 0.56, -1.15);
+      mk("box", cm, body, 1.65, 0.44, 2.15, 0, 0.58, 0.35);
+      mk("box", am, body, 1.7, 0.1, 1.9, 0, 0.82, 0.35);
+      // Open cockpit, driver helmet & safety halo
+      mk("box", dark, body, 0.74, 0.3, 1.0, 0, 0.84, 0.15);
+      mk("sph", mat(0xffd23f, "shiny"), body, 0.28, 0.28, 0.32, 0, 1.05, 0.2);
+      mk("box", cm, body, 0.56, 0.46, 0.9, 0, 1.06, 0.85);
+      // Tall F1 rear wing
+      for (const sx of [-0.95, 0.95]) {
+        mk("box", dark, body, 0.1, 0.75, 0.55, sx, 1.02, 1.95);
+      }
+      mk("box", am, body, 2.15, 0.12, 0.52, 0, 1.38, 1.98);
+      mk("box", cm, body, 2.15, 0.1, 0.34, 0, 1.18, 2.02);
     } else {
       mk("box", cm, body, 2.1, 0.55, 4.2, 0, 0.68, 0);
       const hood = mk("box", cm, body, 1.9, 0.3, 1.7, 0, 0.98, -1.1);
@@ -861,8 +1001,24 @@ export function mountGarageRace({
     if (flames) {
       const fm = mat(0xffd23f, "shiny");
       const fo = mat(0xff4d00, "shiny");
-      const fy = style === "truck" ? 1.75 : style === "buggy" ? 0.92 : 0.68;
-      const fx = style === "truck" ? 1.14 : style === "buggy" ? 0.99 : 1.06;
+      const fy =
+        style === "truck"
+          ? 1.75
+          : style === "firetruck" || style === "ambulance"
+            ? 1.12
+            : style === "buggy"
+              ? 0.92
+              : style === "formula"
+                ? 0.58
+                : 0.68;
+      const fx =
+        style === "truck" || style === "firetruck" || style === "ambulance"
+          ? 1.15
+          : style === "formula"
+            ? 0.88
+            : style === "buggy"
+              ? 0.99
+              : 1.06;
       for (const sx of [-1, 1]) {
         for (let i = 0; i < 3; i++) {
           const f = mk("coneLo", i % 2 ? fo : fm, body, 0.04, 1.3 - i * 0.2, 0.24, sx * fx, fy, -1.1 + i * 0.5);
@@ -1171,6 +1327,56 @@ export function mountGarageRace({
     return g;
   }
 
+  function makeContainerTruck(variant = 0) {
+    const g = new THREE.Group();
+    const containerPalette = [0xd32f2f, 0x1565c0, 0x2e7d32, 0xef6c00];
+    const cabPalette = [0xf8fafc, 0xffc107, 0x37474f, 0x1e88e5];
+    const boxCol = mat(containerPalette[variant % containerPalette.length], "shiny");
+    const ribCol = mat(new THREE.Color(containerPalette[variant % containerPalette.length]).multiplyScalar(0.75).getHex());
+    const cabCol = mat(cabPalette[variant % cabPalette.length], "shiny");
+    const dark = mat(0x1f242c);
+    const chrome = mat(0xdce3ea, "shiny");
+    const glass = mat(0x1b2a4a, "shiny");
+
+    // Flatbed trailer chassis
+    mk("box", dark, g, 2.32, 0.32, 8.6, 0, 0.72, 0.3);
+    // Long corrugated shipping container box
+    mk("box", boxCol, g, 2.42, 2.36, 6.2, 0, 2.06, 1.35);
+    for (let z = -1.45; z <= 4.15; z += 0.7) {
+      mk("box", ribCol, g, 2.48, 2.15, 0.14, 0, 2.06, z);
+    }
+    // Rear container doors & tail lights
+    mk("box", dark, g, 0.08, 2.24, 0.08, 0, 2.06, 4.46);
+    for (const sx of [-0.9, 0.9]) {
+      mk("box", mat(0xff2a2a, "glow"), g, 0.36, 0.18, 0.08, sx, 0.76, 4.62);
+    }
+    // Front tractor cab
+    mk("box", cabCol, g, 2.28, 2.05, 2.1, 0, 1.78, -3.15);
+    mk("box", glass, g, 1.98, 0.76, 0.12, 0, 2.18, -4.19);
+    mk("box", chrome, g, 1.5, 0.56, 0.1, 0, 1.24, -4.22);
+    mk("box", chrome, g, 2.36, 0.32, 0.24, 0, 0.72, -4.24);
+    for (const sx of [-0.82, 0.82]) {
+      mk("box", mat(0xfff6a0, "glow"), g, 0.36, 0.2, 0.08, sx, 1.18, -4.22);
+      mk("cyl", chrome, g, 0.08, 1.65, 0.08, sx * 1.32, 2.25, -2.02);
+    }
+    // 6 heavy truck wheels
+    for (const wz of [-3.3, 1.8, 3.25]) {
+      for (const sx of [-1.22, 1.22]) {
+        mk("cyl", dark, g, 0.58, 0.44, 0.58, sx, 0.58, wz).rotation.z = Math.PI / 2;
+        mk("cyl", chrome, g, 0.28, 0.46, 0.28, sx, 0.58, wz).rotation.z = Math.PI / 2;
+      }
+    }
+    // Amber hazard beacon on cab roof
+    const beacon = mk("oct", mat(0xffab00, "glow"), g, 0.38, 0.38, 0.38, 0, 3.08, -3.1);
+    g.userData = { beacon };
+    return g;
+  }
+
+  const MAX_ICON_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4v4M16 3h4v4M8 21H4v-4M16 21h4v-4"/></svg>`;
+  const MIN_ICON_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg>`;
+  const SPIN_360_SVG = `<svg width="46" height="46" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M39.5 24A15.5 15.5 0 1 1 35 13" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><path d="M35.5 6.8L37.8 14.8L29.6 14.2" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><text x="24" y="28.5" text-anchor="middle" fill="currentColor" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="900" letter-spacing="-0.4">360</text></svg>`;
+  const HORN_ICON_SVG = `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5v3a1.5 1.5 0 0 0 1.5 1.5H7l6.5 3.6a.9.9 0 0 0 1.35-.78V6.18a.9.9 0 0 0-1.35-.78L7 9H4.5A1.5 1.5 0 0 0 3 10.5z" fill="currentColor"/><path d="M18 9.2a4.2 4.2 0 0 1 0 5.6"/><path d="M20.4 6.8a7.4 7.4 0 0 1 0 10.4"/></svg>`;
+
   // Ensure offline CSS switch fallback is active when native <input type="checkbox" switch> is unsupported
   if (typeof HTMLInputElement !== "undefined" && !("switch" in HTMLInputElement.prototype)) {
     document.documentElement.classList.add("no-native-switch");
@@ -1186,7 +1392,7 @@ export function mountGarageRace({
 
       <div class="rw-gr-stage" id="rwGrStage">
         <div class="rw-canvas-host" id="rwCanvasHost"></div>
-        <button type="button" class="rw-stage-max-btn" id="rwStageMaxBtn" aria-pressed="false" aria-label="Perbesar layar kanvas" title="Perbesar kanvas">⛶</button>
+        <button type="button" class="rw-stage-max-btn" id="rwStageMaxBtn" aria-pressed="false" aria-label="Perbesar layar kanvas" title="Perbesar kanvas">${MAX_ICON_SVG}</button>
 
         <!-- Garage Overlay Controls -->
         <div class="rw-garage-hud" id="rwGarageHud">
@@ -1218,7 +1424,10 @@ export function mountGarageRace({
           <div class="rw-race-banner" id="rwRaceBanner"></div>
           <div class="rw-race-controls">
             <button type="button" class="rw-steer-btn" id="rwLeftBtn" aria-label="Belok kiri">◀</button>
-            <button type="button" class="rw-spin-btn" id="rwSpinBtn">⚡ Putar 360°!</button>
+            <div class="rw-race-actions">
+              <button type="button" class="rw-spin-btn" id="rwSpinBtn" aria-label="Putar 360 derajat" title="Putar 360° (Spasi)">${SPIN_360_SVG}</button>
+              <button type="button" class="rw-horn-btn" id="rwHornBtn" aria-label="Klakson mobil" title="Klakson (H)">${HORN_ICON_SVG}</button>
+            </div>
             <button type="button" class="rw-steer-btn" id="rwRightBtn" aria-label="Belok kanan">▶</button>
           </div>
         </div>
@@ -1235,7 +1444,7 @@ export function mountGarageRace({
       <!-- Garage Customizer Panel -->
       <div class="rw-customizer" id="rwCustomizer">
         <div class="rw-cust-cats" id="rwCustCats" role="tablist" aria-label="Kategori Kustomisasi">
-          <button type="button" class="rw-cat-btn active" data-cat="bodies">Bodi</button>
+          <button type="button" class="rw-cat-btn active" data-cat="bodies">Mobil</button>
           <button type="button" class="rw-cat-btn" data-cat="colors">Warna</button>
           <button type="button" class="rw-cat-btn" data-cat="wheels">Roda</button>
           <button type="button" class="rw-cat-btn" data-cat="accessories">Aksesori</button>
@@ -1291,6 +1500,7 @@ export function mountGarageRace({
   const leftBtn = container.querySelector("#rwLeftBtn");
   const rightBtn = container.querySelector("#rwRightBtn");
   const spinBtn = container.querySelector("#rwSpinBtn");
+  const hornBtn = container.querySelector("#rwHornBtn");
   const customizerEl = container.querySelector("#rwCustomizer");
   const custCatsEl = container.querySelector("#rwCustCats");
   const biomeToolsEl = container.querySelector("#rwBiomeTools");
@@ -2630,7 +2840,7 @@ export function mountGarageRace({
     isStageMaximized = want;
     stageEl.classList.toggle("is-maximized", isStageMaximized);
     stageMaxBtn.setAttribute("aria-pressed", String(isStageMaximized));
-    stageMaxBtn.textContent = isStageMaximized ? "🗗" : "⛶";
+    stageMaxBtn.innerHTML = isStageMaximized ? MIN_ICON_SVG : MAX_ICON_SVG;
     stageMaxBtn.setAttribute(
       "aria-label",
       isStageMaximized ? "Perkecil layar kanvas" : "Perbesar layar kanvas"
@@ -2881,7 +3091,7 @@ export function mountGarageRace({
     lastCountdownStep = 4;
     camSnap = true;
 
-    // Pick 1-2 Rival Turbo AI indices for this race
+    // Pick 1-2 Rival Turbo AI indices for this race, with 1 randomly chosen extra-fast Ace opponent
     const rivalCount = clamp(activeBiomeCfg.rivalCount || 1, 1, 2);
     const rivalIndices = new Set();
     const candidateIdx = [1, 2, 3, 4, 5];
@@ -2889,14 +3099,17 @@ export function mountGarageRace({
       const pickAt = Math.floor(Math.random() * candidateIdx.length);
       rivalIndices.add(candidateIdx.splice(pickAt, 1)[0]);
     }
-    const [aiMin, aiMax] = activeBiomeCfg.aiBaseRange || [25.5, 31];
+    const rivalList = Array.from(rivalIndices);
+    const aceIdx = rivalList[Math.floor(Math.random() * rivalList.length)];
+    const [aiMin, aiMax] = activeBiomeCfg.aiBaseRange || [28.0, 33.2];
 
     for (let i = 0; i < 6; i++) {
       const isRival = rivalIndices.has(i);
+      const isAce = i === aceIdx;
       const colorHex = `#${new THREE.Color(AI_COLORS[i % AI_COLORS.length]).getHexString()}`;
       const g = makeCar(
         {
-          body: isRival ? "racer" : AI_STYLES[i % AI_STYLES.length],
+          body: isAce ? "formula" : isRival ? "racer" : AI_STYLES[i % AI_STYLES.length],
           primaryColor: colorHex,
           accentColor: isRival ? "#38f2ff" : "#ffffff",
           wheelStyle: isRival ? "sport" : "standard",
@@ -2906,10 +3119,16 @@ export function mountGarageRace({
       );
       scene.add(g);
       const startX = LANES[i % LANES.length];
+      const baseSpeed = isAce
+        ? aiMax + rand(2.0, 2.7)
+        : isRival
+          ? rand(aiMin + 1.2, aiMax + 1.2)
+          : rand(aiMin, aiMax);
       aiCars.push({
         g,
         colorHex,
         isRival,
+        isAce,
         s: 14 + i * 18,
         x: startX,
         tx: startX,
@@ -2917,7 +3136,7 @@ export function mountGarageRace({
         vy: 0,
         pitch: 0,
         speed: 0,
-        base: rand(aiMin, aiMax) + (isRival ? 0.9 : 0),
+        base: baseSpeed,
         vx: 0,
         yaw: 0,
         spinV: 0,
@@ -3085,6 +3304,39 @@ export function mountGarageRace({
       hitAnim: 0,
       ph: 0
     });
+
+    // Infrequent Container Trucks (1-3 per lap, spaced cleanly from ramps and other obstacles)
+    const [minTrucks, maxTrucks] = activeBiomeCfg.containerCount || [1, 2];
+    const truckCount = minTrucks + Math.floor(Math.random() * (maxTrucks - minTrucks + 1));
+    for (let t = 0; t < truckCount; t++) {
+      let ts = 115 + t * ((Track.L - 180) / Math.max(1, truckCount)) + rand(12, 38);
+      let tries = 0;
+      while (
+        tries < 14 &&
+        (rampPositions.some((rs) => Math.abs(ts - rs) < 34) ||
+          obstacles.some((ob) => Math.abs(ts - ob.s) < 24))
+      ) {
+        ts = ((ts + 34) % (Track.L - 110)) + 75;
+        tries++;
+      }
+      const tg = makeContainerTruck(t);
+      scene.add(tg);
+      obstacles.push({
+        kind: "container",
+        severity: "heavy",
+        g: tg,
+        s: ts,
+        x: pick(LANES),
+        dir: 1,
+        move: 0,
+        clearY: 3.1,
+        hitL: 4.6,
+        hitW: 2.25,
+        msg: "🚛 Awas Truk Kontainer!",
+        hitAnim: 0,
+        ph: rand(0, 6)
+      });
+    }
 
     updateHudLap(1, activeTotalLaps);
     updateHudPos(7);
@@ -3518,7 +3770,30 @@ export function mountGarageRace({
     steerZones.addEventListener("contextmenu", preventContextMenu);
   }
 
+  let lastHornAt = 0;
+  let hornAnimTimer = null;
+  function triggerCarHorn() {
+    if (!activeTab || subMode !== "race" || paused) return;
+    const now = performance.now();
+    if (now - lastHornAt < 180) return;
+    lastHornAt = now;
+    raceAudio.carHorn();
+    hornBtn.classList.add("honking");
+    if (hornAnimTimer) clearTimeout(hornAnimTimer);
+    hornAnimTimer = setTimeout(() => hornBtn.classList.remove("honking"), 180);
+    if (P.car) {
+      trackPoint(P.s, P.x, 2.2 + P.y, tv);
+      fxAdd.burst(tv, 8, 5, 0.4, 1.1, 0.25, [0xffd23f, 0x38f2ff, 0xffffff], -2, 3);
+    }
+  }
+
   spinBtn.addEventListener("click", triggerSpinAttack);
+  hornBtn.addEventListener("pointerdown", (e) => {
+    e.preventDefault();
+    triggerCarHorn();
+  });
+  hornBtn.addEventListener("click", triggerCarHorn);
+  hornBtn.addEventListener("contextmenu", preventContextMenu);
 
   const onKeyDown = (e) => {
     if (e.key === "Escape" && isStageMaximized) {
@@ -3539,6 +3814,9 @@ export function mountGarageRace({
       e.preventDefault();
     } else if (e.key === " ") {
       triggerSpinAttack();
+      e.preventDefault();
+    } else if (e.key === "h" || e.key === "H") {
+      triggerCarHorn();
       e.preventDefault();
     }
   };
@@ -3849,7 +4127,7 @@ export function mountGarageRace({
           }
           obs.hitAnim = Math.max(0, obs.hitAnim - dt);
           const hopY =
-            obs.hitAnim > 0 && obs.severity === "heavy"
+            obs.hitAnim > 0 && obs.severity === "heavy" && obs.kind !== "container"
               ? Math.sin((obs.hitAnim / 0.7) * Math.PI) * 1.8
               : 0;
           const yaw =
@@ -3859,7 +4137,7 @@ export function mountGarageRace({
                   ? -Math.PI / 2
                   : Math.PI / 2
                 : Math.PI
-              : obs.kind === "accident"
+              : obs.kind === "accident" || obs.kind === "container"
                 ? 0
                 : obs.hitAnim * 4;
           place(obs.g, obs.s, obs.x, hopY, yaw);
@@ -3869,9 +4147,9 @@ export function mountGarageRace({
               l.rotation.x = Math.sin(ph + idx * Math.PI) * (obs.move ? 0.45 : 0.12);
             });
           }
-          if (obs.kind === "accident" && obs.g.userData.beacon) {
-            const pulse = 0.85 + Math.sin(elapsed * 10) * 0.35;
-            obs.g.userData.beacon.scale.setScalar(0.42 * pulse);
+          if ((obs.kind === "accident" || obs.kind === "container") && obs.g.userData.beacon) {
+            const pulse = 0.85 + Math.sin(elapsed * 10 + obs.ph) * 0.35;
+            obs.g.userData.beacon.scale.setScalar(0.4 * pulse);
           }
 
           const ds = wrapDelta(obs.s, P.s, Track.L);
@@ -3966,7 +4244,7 @@ export function mountGarageRace({
           let catchUp = 0;
           if (gap > 28) catchUp = clamp((gap - 28) * 0.09, 0, 4.5);
           else if (gap < -45) catchUp = clamp((gap + 45) * 0.06, -3.5, 0);
-          const aiTargetSpeed = clamp(o.base + catchUp + (o.boostT > 0 ? 14 : 0), 16, 51);
+          const aiTargetSpeed = clamp(o.base + catchUp + (o.boostT > 0 ? 14 : 0), 16, 54);
           o.speed = damp(o.speed, aiTargetSpeed, o.boostT > 0 ? 2.6 : 1.0, dt);
 
           o.s += o.speed * dt;
@@ -4275,6 +4553,7 @@ export function mountGarageRace({
     },
     destroy() {
       if (rafId !== null) cancelAnimationFrame(rafId);
+      if (hornAnimTimer) clearTimeout(hornAnimTimer);
       ro?.disconnect();
       desktopMq?.removeEventListener?.("change", onDesktopMqChange);
       window.removeEventListener("keydown", onKeyDown);

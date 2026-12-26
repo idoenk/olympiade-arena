@@ -5,7 +5,6 @@
 
 import { ProgressStore } from "../core/progress-store.js";
 import { AudioEngine } from "../core/audio-engine.js";
-import { mountAudioMenu } from "../core/audio-menu.js";
 import { mountParentGate } from "../core/parent-gate.js";
 import { StoryStore } from "../core/story-store.js";
 import { initPwaUpdater } from "../core/pwa-updater.js";
@@ -137,15 +136,28 @@ function initRewardHub() {
     }
   });
 
-  const audioMenu = mountAudioMenu({
-    store,
-    audio,
-    triggers: [$("rwAudioBtn")],
-    lang: "id-ID",
-    onChange() {
-      garageRace.syncMute();
+  const audioBtn = $("rwAudioBtn");
+  function syncAudioBtn() {
+    if (!audioBtn) return;
+    const muted = Boolean(store.getSettings().mute);
+    audioBtn.textContent = muted ? "🔇" : "🔊";
+    audioBtn.setAttribute("aria-pressed", String(!muted));
+    audioBtn.setAttribute("aria-label", muted ? "Aktifkan suara" : "Matikan suara");
+    audioBtn.title = muted ? "Suara mati (ketuk untuk aktifkan)" : "Suara aktif (ketuk untuk matikan)";
+  }
+  const audioMenu = { sync: syncAudioBtn };
+  audioBtn?.addEventListener("click", () => {
+    const nextMute = !Boolean(store.getSettings().mute);
+    store.updateSettings({ mute: nextMute });
+    syncAudioBtn();
+    garageRace.syncMute();
+    if (nextMute) {
+      audio.stopSpeech();
+    } else {
+      audio.playSfx("click");
     }
   });
+  syncAudioBtn();
 
   storyStudio = mountStoryStudio({
     container: storyPanel,

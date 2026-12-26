@@ -219,17 +219,34 @@
       }
     }
 
+    .rw-stage-max-btn svg,
+    .rw-spin-btn svg,
+    .rw-horn-btn svg {
+      pointer-events: none;
+      display: block;
+    }
+
     .rw-gr-stage.is-maximized .rw-stage-max-btn {
-      top: max(10px, env(safe-area-inset-top, 0px));
-      right: max(10px, env(safe-area-inset-right, 0px));
+      top: calc(env(safe-area-inset-top, 0px) + 18px);
+      right: calc(env(safe-area-inset-right, 0px) + 12px);
     }
 
     .rw-gr-stage.is-maximized .rw-garage-hud {
-      inset: auto max(12px, env(safe-area-inset-right, 0px)) max(12px, env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+      inset: auto calc(env(safe-area-inset-right, 0px) + 12px) calc(env(safe-area-inset-bottom, 0px) + 16px) calc(env(safe-area-inset-left, 0px) + 12px);
     }
 
     .rw-gr-stage.is-maximized .rw-race-hud {
-      padding: max(12px, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) max(12px, env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+      padding: calc(env(safe-area-inset-top, 0px) + 18px) calc(env(safe-area-inset-right, 0px) + 12px) calc(env(safe-area-inset-bottom, 0px) + 16px) calc(env(safe-area-inset-left, 0px) + 12px);
+    }
+
+    @media (display-mode: standalone) {
+      .rw-gr-stage.is-maximized .rw-stage-max-btn {
+        top: calc(env(safe-area-inset-top, 0px) + 28px);
+      }
+
+      .rw-gr-stage.is-maximized .rw-race-hud {
+        padding-top: calc(env(safe-area-inset-top, 0px) + 28px);
+      }
     }
 
     .rw-canvas-host,
@@ -506,8 +523,18 @@
       touch-action: none;
     }
 
+    .rw-race-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      pointer-events: none;
+      touch-action: none;
+    }
+
     .rw-steer-btn,
-    .rw-spin-btn {
+    .rw-spin-btn,
+    .rw-horn-btn {
       position: relative;
       z-index: 3;
       pointer-events: auto;
@@ -648,20 +675,45 @@
     }
 
     .rw-spin-btn {
-      min-height: 56px;
-      padding: 10px 22px;
-      border-radius: 999px;
+      width: 62px;
+      height: 62px;
+      padding: 0;
+      border-radius: 50%;
       background: linear-gradient(180deg, #ff6fa8 0%, #e11d48 100%);
       color: #ffffff;
       border: 3px solid #ffffff;
-      font-size: clamp(15px, 2.8vw, 18px);
-      font-weight: 900;
-      box-shadow: 0 5px 0 #881337;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 5px 0 #881337, 0 8px 18px rgba(225, 29, 72, 0.35);
+    }
+
+    .rw-spin-btn:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #881337;
     }
 
     .rw-spin-btn:disabled {
       opacity: 0.5;
       cursor: not-allowed;
+    }
+
+    .rw-horn-btn {
+      width: 54px;
+      height: 54px;
+      padding: 0;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #ffe066 0%, #f59e0b 100%);
+      color: var(--oa-ink);
+      border: 3px solid #ffffff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 5px 0 #92400e, 0 8px 16px rgba(245, 158, 11, 0.3);
+    }
+
+    .rw-horn-btn.honking,
+    .rw-horn-btn:active {
+      transform: translateY(3px) scale(0.96);
+      box-shadow: 0 2px 0 #92400e;
     }
 
     .rw-customizer {
@@ -1178,7 +1230,7 @@
       <div class="rw-badges">
         <span class="rw-pill coins" id="rwCoinsBadge">🪙 0</span>
         <span class="rw-pill timer" id="rwTimerBadge">⏱️ 00:00</span>
-        <button type="button" class="oa-gh oa-audio-trigger" id="rwAudioBtn" aria-label="Pengaturan suara">🔊 1.0x</button>
+        <button type="button" class="oa-gh oa-audio-trigger" id="rwAudioBtn" aria-pressed="true" aria-label="Matikan suara" title="Suara aktif (ketuk untuk matikan)">🔊</button>
       </div>
     </header>
 
