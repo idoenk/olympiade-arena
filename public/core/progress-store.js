@@ -597,6 +597,7 @@ export class ProgressStore {
       dailyUsage: sanitizeDailyUsage(),
       unlockedParts,
       carConfig: sanitizeCarConfig(null, unlockedParts),
+      rescueStats: sanitizeRescueStats(),
       createdAt: now,
       lastActiveAt: now
     };
@@ -1049,6 +1050,13 @@ export class ProgressStore {
       player.ticketSeconds = clampInt((player.ticketSeconds || 0) + ticketEarnedSec, 0, 86400, 0);
     }
 
+    const usage = sanitizeDailyUsage(player.dailyUsage);
+    const dailyQuotaSeconds = settings.dailyQuotaMinutes * 60;
+    const dailyRemainingSeconds = Math.max(0, dailyQuotaSeconds - usage.usedSeconds);
+    const playableSeconds = settings.rewardEnabled
+      ? Math.min(player.ticketSeconds, dailyRemainingSeconds)
+      : 0;
+
     player.lastActiveAt = Date.now();
     this._save();
 
@@ -1058,6 +1066,9 @@ export class ProgressStore {
       totalCoins: player.coins,
       ticketEarnedSec,
       totalTicketSeconds: player.ticketSeconds,
+      dailyQuotaSeconds,
+      dailyRemainingSeconds,
+      playableSeconds,
       accuracyPct,
       totalQuestions: safeTotal,
       minQuestions: settings.minQuestionsForTicket,

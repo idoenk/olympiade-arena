@@ -1723,6 +1723,8 @@
     const parentGate = mountParentGate({ store, audio });
 
     $("rewardOpenBtn").addEventListener("click", (e) => {
+      store.reload();
+      renderHeaderAndStats();
       const reward = store.getRewardStatus();
       if (reward.playableSeconds <= 0) {
         e.preventDefault();
@@ -1772,9 +1774,14 @@
 
     $("settingsBtn").onclick = () => settingsModal.open();
 
-    window.addEventListener("pageshow", () => {
+    const syncHubStore = () => {
       store.reload();
       renderHeaderAndStats();
+    };
+    window.addEventListener("pageshow", syncHubStore);
+    window.addEventListener("storage", syncHubStore);
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden) syncHubStore();
     });
 
     $("profileBtn").onclick = () => {
@@ -1893,7 +1900,7 @@
                 ? "Belum tepat, yuk coba lagi!"
                 : "Yuk baca pembahasannya di bawah!";
             },
-            onComplete: () => {
+            onFinish: () => {
               $("qtStatus").textContent = "Selesai! Coba soal acak lain atau pilih game.";
             }
           }

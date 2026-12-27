@@ -227,6 +227,134 @@ def main() -> None:
             )
             log("3. Qualifying OK")
 
+            # Helper for normalized prompt lookup (handles plain text and rich HTML equations)
+            def norm_prompt(txt):
+                return re.sub(r"\s+", " ", (txt or "").strip())
+
+            q_map_norm = {}
+            for q in shard_data["questions"]:
+                q_map_norm[norm_prompt(q["prompt"].get("text"))] = q
+                if q["prompt"].get("html"):
+                    q_map_norm[norm_prompt(re.sub(r"<[^>]+>", " ", q["prompt"]["html"]))] = q
+
+            def click_answer(q_obj, wrong=False):
+                if q_obj.get("type") == "sequence":
+                    tokens = q_obj.get("sequence", {}).get("tokens", [])
+                    pick_tokens = list(reversed(tokens)) if wrong else tokens
+                    for tok in pick_tokens:
+                        if page.locator("#optsBox .oa-seq-slot.empty").count() == 0:
+                            break
+                        tile = page.locator("#optsBox .oa-seq-tile:not(:disabled)", has_text=tok).first
+                        if tile.count() > 0:
+                            tile.click()
+                    if page.locator("#optsBox .oa-seq-check").is_visible():
+                        page.click("#optsBox .oa-seq-check")
+                elif q_obj.get("type") == "multi-select":
+                    answer_ids = set(q_obj.get("answerIds", []))
+                    if wrong:
+                        wrong_opt = next((o["id"] for o in q_obj.get("options", []) if o["id"] not in answer_ids), None)
+                        if wrong_opt:
+                            page.locator(f"#optsBox .oa-opt[data-opt-id='{wrong_opt}']").click()
+                        else:
+                            page.locator("#optsBox .oa-opt").first.click()
+                    else:
+                        for aid in q_obj.get("answerIds", []):
+                            page.locator(f"#optsBox .oa-opt[data-opt-id='{aid}']").click()
+                    if page.locator("#optsBox .oa-multi-check").is_visible():
+                        page.click("#optsBox .oa-multi-check")
+                else:
+                    correct_id = q_obj.get("answerId")
+                    if wrong:
+                        wrong_opt = next((o["id"] for o in q_obj.get("options", []) if o["id"] != correct_id), None)
+                        if wrong_opt:
+                            page.locator(f"#optsBox .oa-opt[data-opt-id='{wrong_opt}']").click()
+                        else:
+                            page.locator("#optsBox .oa-opt").first.click()
+                    elif correct_id:
+                        page.locator(f"#optsBox .oa-opt[data-opt-id='{correct_id}']").click()
+                    else:
+                        page.locator("#optsBox .oa-opt").first.click()
+
+            # 3b. Instant Mode: losing the last heart on the final question still awards ticket
+            log("3b. Testing Instant Mode last-question heart depletion...")
+            page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                raw.settings.gameMode = 'instant';
+                raw.settings.maxHearts = 1;
+                raw.settings.questionsPerSession = 5;
+                raw.settings.ticketMinutesPerSession = 3;
+                raw.players[raw.currentPlayerId].ticketSeconds = 0;
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            page.goto(f"{base}/games/math-rocket/?shard={args.shard}", wait_until="networkidle")
+            for i in range(5):
+                page.wait_for_selector("#optsBox button:not(:disabled)")
+                q_obj = q_map_norm.get(norm_prompt(page.locator("#qtxt").inner_text()), {})
+                click_answer(q_obj, wrong=(i == 4))
+                if i < 4:
+                    page.wait_for_timeout(1600)
+            page.wait_for_selector(".oa-next-btn:visible")
+            assert "Lihat Hasil" in page.locator(".oa-next-btn").inner_text()
+            page.click(".oa-next-btn")
+            page.wait_for_selector("#resultDialog[open]")
+            reward_txt3 = page.locator("#resRewardBox").inner_text()
+            assert "+3 menit Tiket Ruang Hadiah" in reward_txt3, (
+                f"Expected ticket even after losing last heart on final question, got: {reward_txt3}"
+            )
+            assert page.locator("#resRewardBtn").is_visible(), (
+                "Reward button should be visible after completing final question"
+            )
+            log("3b. Instant Mode last-question heart depletion OK")
+
+            # 3c. Daily quota exhausted shows clear saved-for-tomorrow notice
+            log("3c. Testing daily quota exhausted feedback...")
+            page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                const p = raw.players[raw.currentPlayerId];
+                const d = new Date();
+                const today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+                raw.settings.gameMode = 'exam';
+                raw.settings.questionsPerSession = 5;
+                raw.settings.dailyQuotaMinutes = 15;
+                raw.settings.ticketMinutesPerSession = 3;
+                p.dailyUsage = { date: today, usedSeconds: 15 * 60 };
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            page.goto(f"{base}/games/math-rocket/?shard={args.shard}", wait_until="networkidle")
+            for i in range(5):
+                page.wait_for_selector("#optsBox button")
+                page.wait_for_timeout(100)
+                q_obj = q_map_norm.get(norm_prompt(page.locator("#qtxt").inner_text()), {})
+                click_answer(q_obj, wrong=False)
+                if i < 4:
+                    page.click(".oa-exam-next-btn")
+            page.click(".oa-exam-finish-btn")
+            page.wait_for_selector("#confirmDialog[open]")
+            page.click("#confirmOkBtn")
+            page.wait_for_selector("#resultDialog[open]")
+            reward_txt4 = page.locator("#resRewardBox").inner_text()
+            assert "Tiket disimpan untuk besok" in reward_txt4, (
+                f"Expected daily quota exhausted ticket notice, got: {reward_txt4}"
+            )
+            assert page.locator("#resRewardBtn").is_hidden(), (
+                "Reward button should stay hidden when daily quota is exhausted"
+            )
+            # Reset daily usage & verify Hub reloads fresh ticket on click
+            page.goto(f"{base}/", wait_until="networkidle")
+            page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
+                const p = raw.players[raw.currentPlayerId];
+                p.dailyUsage.usedSeconds = 0;
+                p.ticketSeconds = 180;
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            page.click("#rewardOpenBtn")
+            page.wait_for_selector("#rwMainTabStory")
+            assert not page.locator("#rwLockDialog").evaluate("el => el.open"), (
+                "Hub #rewardOpenBtn should reload fresh ticket state and open Reward Hub unlocked"
+            )
+            log("3c. Daily quota feedback & Hub reload sync OK")
+
             # 4. Test Story Studio IndexedDB persistence across reload
             log("4. Testing Story Studio IndexedDB persistence...")
             page.goto(f"{base}/reward/", wait_until="networkidle")

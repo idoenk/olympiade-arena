@@ -175,9 +175,18 @@ export function mountResultDialog({
           const lines = [`🪙 +${rewardSummary.coinsEarned} Koin (Total: ${rewardSummary.totalCoins})`];
           if (rewardSummary.rewardEnabled) {
             if (rewardSummary.qualified && rewardSummary.ticketEarnedSec > 0) {
-              lines.push(
-                `🎟️ +${formatMinutesLabel(rewardSummary.ticketEarnedSec)} Tiket Ruang Hadiah! (Akurasi first-try ${rewardSummary.accuracyPct}%)`
-              );
+              if (
+                typeof rewardSummary.dailyRemainingSeconds === "number" &&
+                rewardSummary.dailyRemainingSeconds <= 0
+              ) {
+                lines.push(
+                  `🎟️ +${formatMinutesLabel(rewardSummary.ticketEarnedSec)} Tiket disimpan untuk besok (kuota harian hari ini sudah habis · akurasi first-try ${rewardSummary.accuracyPct}%).`
+                );
+              } else {
+                lines.push(
+                  `🎟️ +${formatMinutesLabel(rewardSummary.ticketEarnedSec)} Tiket Ruang Hadiah! (Akurasi first-try ${rewardSummary.accuracyPct}%)`
+                );
+              }
             } else if (rewardSummary.reason === "min_questions") {
               lines.push(
                 `🎟️ Tiket belum cair: butuh minimal ${rewardSummary.minQuestions} soal per sesi.`
@@ -204,6 +213,7 @@ export function mountResultDialog({
       }
 
       if (rewardBtn) {
+        store?.reload?.();
         const status = store?.getRewardStatus?.() || null;
         const canPlayReward = Boolean(
           status && status.rewardEnabled && status.playableSeconds > 0

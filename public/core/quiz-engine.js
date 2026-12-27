@@ -1751,8 +1751,9 @@ export class QuizSession {
       wrongAttempts: this.wrongAttempts
     });
 
+    const isLastQuestion = this.index >= this.questions.length - 1;
     this._showExplanation(q, { isCorrect: false });
-    this._enterManualAdvance(q, { pendingFinish: finalOutOfHearts });
+    this._enterManualAdvance(q, { pendingFinish: finalOutOfHearts && !isLastQuestion });
   }
 
   _handleGiveUp() {
@@ -1801,7 +1802,8 @@ export class QuizSession {
     if (!this._explainActionsRow || !this._nextBtn) return;
 
     const isEnglish = q?.lang === "en-US";
-    if (this._pendingFinish) {
+    const isEnding = this._pendingFinish || this.index >= this.questions.length - 1;
+    if (isEnding) {
       this._nextBtn.textContent = (isEnglish ? "See Results" : "Lihat Hasil") + " ➡";
     } else {
       this._nextBtn.textContent = (isEnglish ? "Next" : "Selanjutnya") + " ➡";
@@ -2000,7 +2002,7 @@ export class QuizSession {
       });
     }
 
-    const completed = this._isExamAllAnswered() && !timedOut;
+    const completed = this._isExamAllAnswered();
     this._finish(completed, { timedOut });
   }
 
