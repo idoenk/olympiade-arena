@@ -265,8 +265,13 @@ export function mountGarageRace({
   let activeTab = true;
   let paused = false;
   let activeCat = "bodies";
+  let activeCarBody = "racer";
   let garageYaw = 0.6;
   let garageDragX = null;
+  let garageDownX = 0;
+  let garageDownY = 0;
+  let garageMoved = false;
+  let lastGarageRevAt = 0;
 
   const P = {
     s: 0,
@@ -518,6 +523,7 @@ export function mountGarageRace({
     clearRaceEntities();
     const status = store.getRewardStatus();
     const cfg = status.carConfig;
+    activeCarBody = cfg.body || "racer";
     activeBiomeCfg = BIOME_CONFIGS[cfg.biome] || BIOME_CONFIGS.jungle;
     activeTotalLaps = activeBiomeCfg.laps || 2;
     activeMaxCoins = activeBiomeCfg.maxCoins || 300;
@@ -1077,11 +1083,14 @@ export function mountGarageRace({
   };
   container.addEventListener("pointerdown", unlockAudioOnGesture, { passive: true });
 
-  // Garage drag rotation
+  // Garage drag rotation + tap-to-rev
   const domEl = renderer.domElement;
   domEl.addEventListener("pointerdown", (e) => {
     if (subMode !== "garage") return;
     garageDragX = e.clientX;
+    garageDownX = e.clientX;
+    garageDownY = e.clientY;
+    garageMoved = false;
     try {
       domEl.setPointerCapture(e.pointerId);
     } catch {
@@ -1090,15 +1099,28 @@ export function mountGarageRace({
   });
   domEl.addEventListener("pointermove", (e) => {
     if (subMode !== "garage" || garageDragX === null) return;
+    if (!garageMoved && Math.hypot(e.clientX - garageDownX, e.clientY - garageDownY) > 8) {
+      garageMoved = true;
+    }
     const dx = e.clientX - garageDragX;
     garageDragX = e.clientX;
     garageYaw += dx * 0.012;
   });
-  const endDrag = () => {
+  const endDrag = (allowRev = false) => {
+    const wasDragging = garageDragX !== null;
+    const wasTap = wasDragging && !garageMoved;
     garageDragX = null;
+    garageMoved = false;
+    if (allowRev && wasTap && subMode === "garage" && activeTab && !paused) {
+      const now = performance.now();
+      if (now - lastGarageRevAt >= 650) {
+        lastGarageRevAt = now;
+        raceAudio.rev();
+      }
+    }
   };
-  domEl.addEventListener("pointerup", endDrag);
-  domEl.addEventListener("pointercancel", endDrag);
+  domEl.addEventListener("pointerup", () => endDrag(true));
+  domEl.addEventListener("pointercancel", () => endDrag(false));
 
   // Prevent double-tap/double-click zoom anywhere inside the 3D stage
   // (covers #rwSpinBtn even when disabled, steer buttons/zones, #rwStageMaxBtn, and canvas on iOS Safari)
@@ -1223,7 +1245,7 @@ export function mountGarageRace({
     const now = performance.now();
     if (now - lastHornAt < 180) return;
     lastHornAt = now;
-    raceAudio.carHorn();
+    raceAudio.carHorn(activeCarBody);
     hornBtn.classList.add("honking");
     if (hornAnimTimer) clearTimeout(hornAnimTimer);
     hornAnimTimer = setTimeout(() => hornBtn.classList.remove("honking"), 180);
@@ -1429,7 +1451,7 @@ export function mountGarageRace({
         camera.lookAt(camLook);
         weatherFX.update(dt, camera.position, isWeatherEnabled(), Track.tunnelFactor(P.s), elapsed);
         updateProgressStrip();
-        raceAudio.engine(true, 8);
+        raceAudio.engine(true, step === 0 ? 14 : 2);
       } else if (racePhase === "finish") {
         P.speed = damp(P.speed, 0, 2.5, dt);
         P.s += P.speed * dt;

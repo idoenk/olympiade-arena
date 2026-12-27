@@ -78,7 +78,14 @@ const SHELL_ASSETS = [
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
   "./assets/icons/icon-maskable-512.png",
-  "./assets/icons/apple-touch-icon-180.png"
+  "./assets/icons/apple-touch-icon-180.png",
+  "./assets/audio/car/engine-loop.mp3",
+  "./assets/audio/car/boost-roar.mp3",
+  "./assets/audio/car/garage-rev.mp3",
+  "./assets/audio/car/horn-car.mp3",
+  "./assets/audio/car/horn-truck.mp3",
+  "./assets/audio/car/horn-service.mp3",
+  "./assets/audio/car/crash.mp3"
 ];
 
 const DATA_PRECACHE_ASSETS = [

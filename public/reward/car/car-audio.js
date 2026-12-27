@@ -1,10 +1,45 @@
 /**
- * Offline WebAudio synthesizer for 3D Car Garage, Circuit Race, and future 3D car modes.
- * Provides chiptune BGM loops, continuous engine hum, horn, boost, jump, crash, and reward SFX.
+ * Offline WebAudio engine + sampled SFX synthesizer for 3D Car Garage and Circuit Race.
+ * Uses lightweight local MP3 loops/clips under public/assets/audio/car/ when decoded,
+ * falling back seamlessly to 100% WebAudio synthesis while decoding or if unavailable.
  */
 
 function midiToHz(n) {
   return 440 * Math.pow(2, (n - 69) / 12);
+}
+
+const CAR_AUDIO_FILES = {
+  engine: "../../assets/audio/car/engine-loop.mp3",
+  boost: "../../assets/audio/car/boost-roar.mp3",
+  rev: "../../assets/audio/car/garage-rev.mp3",
+  hornCar: "../../assets/audio/car/horn-car.mp3",
+  hornTruck: "../../assets/audio/car/horn-truck.mp3",
+  hornService: "../../assets/audio/car/horn-service.mp3",
+  crash: "../../assets/audio/car/crash.mp3"
+};
+
+// Interior loop slice of engine-loop.mp3 (periodic every 1.60s, immune to MP3 encoder padding)
+const ENGINE_LOOP_START = 0.25;
+const ENGINE_LOOP_DURATION = 1.6;
+
+// Cache raw fetched ArrayBuffers across AudioContext lifecycles
+const rawAudioCache = new Map();
+
+function fetchAudioBytes(key) {
+  const relPath = CAR_AUDIO_FILES[key];
+  if (!relPath) return Promise.resolve(null);
+  if (rawAudioCache.has(key)) return rawAudioCache.get(key);
+  let url;
+  try {
+    url = new URL(relPath, import.meta.url).href;
+  } catch {
+    return Promise.resolve(null);
+  }
+  const p = fetch(url)
+    .then((res) => (res.ok ? res.arrayBuffer() : null))
+    .catch(() => null);
+  rawAudioCache.set(key, p);
+  return p;
 }
 
 export const BGM_TRACKS = {
@@ -42,7 +77,11 @@ export function createRaceAudio(store) {
   let sfxGain = null;
   let musGain = null;
   let eng = null;
+  let engSample = null;
   let noiseBuf = null;
+  let buffers = Object.create(null);
+  let lastEngineOn = false;
+  let lastEngineSpeed = 0;
   let bgmMode = "off"; // "off" | "garage" | "race" | custom key in BGM_TRACKS
   let bgmPaused = false;
   let bgmStep = 0;
@@ -50,7 +89,87 @@ export function createRaceAudio(store) {
   let bgmTimer = null;
 
   const isMuted = () => Boolean(store?.getSettings?.().mute);
-  const targetMusGain = () => (bgmMode === "garage" ? 0.34 : 0.22);
+  // Keep race BGM balanced slightly lower so sampled engine & vehicle SFX remain crisp
+  const targetMusGain = () => (bgmMode === "garage" ? 0.32 : 0.13);
+
+  function applyEngineState(on, speed) {
+    if (!ctx) return;
+    const active = Boolean(on) && !isMuted() && !bgmPaused;
+    const t = ctx.currentTime;
+    const s = Math.max(0, Math.min(62, Number(speed) || 0));
+    const u = Math.min(1, s / 56);
+
+    if (engSample) {
+      const rate = 0.78 + u * 0.74;
+      const cutoff = 750 + u * 3400;
+      const gain = active ? 0.11 + u * 0.14 : 0;
+      engSample.src.playbackRate.setTargetAtTime(rate, t, 0.08);
+      engSample.lp.frequency.setTargetAtTime(cutoff, t, 0.1);
+      engSample.g.gain.setTargetAtTime(gain, t, active ? 0.1 : 0.07);
+      if (eng) {
+        eng.g.gain.setTargetAtTime(0, t, 0.05);
+      }
+      return;
+    }
+
+    if (eng) {
+      const f = 42 + s * 2.8;
+      eng.o1.frequency.setTargetAtTime(f, t, 0.1);
+      eng.o2.frequency.setTargetAtTime(f * 0.5 + 2, t, 0.1);
+      eng.lp.frequency.setTargetAtTime(360 + s * 12, t, 0.15);
+      eng.g.gain.setTargetAtTime(active ? 0.04 : 0, t, 0.12);
+    }
+  }
+
+  function startSampledEngine(activeCtx, buf) {
+    if (!activeCtx || ctx !== activeCtx || !sfxGain || !buf || engSample) return;
+    try {
+      const src = activeCtx.createBufferSource();
+      const lp = activeCtx.createBiquadFilter();
+      const g = activeCtx.createGain();
+      const loopStart = Math.min(ENGINE_LOOP_START, Math.max(0, buf.duration - 0.5));
+      const loopEnd = Math.min(buf.duration - 0.05, loopStart + ENGINE_LOOP_DURATION);
+      src.buffer = buf;
+      src.loop = true;
+      src.loopStart = loopStart;
+      src.loopEnd = loopEnd > loopStart + 0.2 ? loopEnd : buf.duration;
+      lp.type = "lowpass";
+      lp.frequency.value = 900;
+      g.gain.value = 0;
+      src.connect(lp);
+      lp.connect(g);
+      g.connect(sfxGain);
+      src.start(activeCtx.currentTime, loopStart);
+      engSample = { src, lp, g };
+      applyEngineState(lastEngineOn, lastEngineSpeed);
+    } catch {
+      engSample = null;
+    }
+  }
+
+  function preloadSamples(activeCtx) {
+    for (const key of Object.keys(CAR_AUDIO_FILES)) {
+      if (buffers[key]) continue;
+      fetchAudioBytes(key).then((bytes) => {
+        if (!bytes || ctx !== activeCtx) return;
+        let decodePromise;
+        try {
+          decodePromise = activeCtx.decodeAudioData(bytes.slice(0));
+        } catch {
+          return;
+        }
+        Promise.resolve(decodePromise)
+          .then((decoded) => {
+            if (!decoded || ctx !== activeCtx) return;
+            buffers[key] = decoded;
+            if (key === "engine") {
+              startSampledEngine(activeCtx, decoded);
+            }
+          })
+          .catch(() => {});
+      });
+    }
+  }
 
   function applyMuteState() {
     if (!ctx || !out) return;
@@ -60,8 +179,11 @@ export function createRaceAudio(store) {
     if (musGain) {
       musGain.gain.setTargetAtTime(!muted && bgmMode !== "off" ? targetMusGain() : 0, t, 0.06);
     }
-    if (eng && (isMuted() || bgmPaused)) {
-      eng.g.gain.setTargetAtTime(0, t, 0.03);
+    if (muted) {
+      if (eng) eng.g.gain.setTargetAtTime(0, t, 0.03);
+      if (engSample) engSample.g.gain.setTargetAtTime(0, t, 0.03);
+    } else if (lastEngineOn) {
+      applyEngineState(true, lastEngineSpeed);
     }
   }
 
@@ -115,6 +237,8 @@ export function createRaceAudio(store) {
     if (!AC) return;
     try {
       ctx = new AC();
+      buffers = Object.create(null);
+      engSample = null;
       out = ctx.createGain();
       out.gain.value = isMuted() ? 0 : 0.85;
       out.connect(ctx.destination);
@@ -152,12 +276,52 @@ export function createRaceAudio(store) {
       o2.start();
       eng = { o1, o2, lp, g };
 
+      preloadSamples(ctx);
+
       bgmNext = ctx.currentTime + 0.08;
       if (!bgmTimer) {
         bgmTimer = setInterval(tickBgm, 60);
       }
     } catch {
       ctx = null;
+    }
+  }
+
+  function playSample(key, { gain = 0.42, rate = 1, offset = 0, duration = null, fadeOut = 0, lowpass = 0 } = {}) {
+    if (!ctx || isMuted() || bgmPaused) return false;
+    const buf = buffers[key];
+    if (!buf) return false;
+    try {
+      const t = ctx.currentTime;
+      const src = ctx.createBufferSource();
+      src.buffer = buf;
+      src.playbackRate.setValueAtTime(rate, t);
+
+      const g = ctx.createGain();
+      const peakGain = Math.max(0.0001, gain);
+      g.gain.setValueAtTime(peakGain, t);
+
+      let node = src;
+      if (lowpass > 0) {
+        const lp = ctx.createBiquadFilter();
+        lp.type = "lowpass";
+        lp.frequency.setValueAtTime(lowpass, t);
+        node.connect(lp);
+        node = lp;
+      }
+      node.connect(g);
+      g.connect(sfxGain || out);
+
+      const maxDur = Math.max(0.04, buf.duration - offset);
+      const playDur = duration != null ? Math.min(duration, maxDur) : maxDur;
+      if (fadeOut > 0 && playDur > fadeOut) {
+        g.gain.setValueAtTime(peakGain, t + playDur - fadeOut);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + playDur);
+      }
+      src.start(t, offset, playDur);
+      return true;
+    } catch {
+      return false;
     }
   }
 
@@ -236,25 +400,32 @@ export function createRaceAudio(store) {
     stopAll() {
       bgmMode = "off";
       bgmPaused = true;
+      lastEngineOn = false;
+      lastEngineSpeed = 0;
       if (ctx && out) {
         out.gain.setValueAtTime(0, ctx.currentTime);
       }
       if (ctx && eng) {
         eng.g.gain.setValueAtTime(0, ctx.currentTime);
       }
+      if (ctx && engSample) {
+        engSample.g.gain.setValueAtTime(0, ctx.currentTime);
+      }
       if (ctx && ctx.state === "running") {
         ctx.suspend().catch(() => {});
       }
     },
     engine(on, speed) {
-      if (!ctx || !eng) return;
-      const active = on && !isMuted() && !bgmPaused;
-      const t = ctx.currentTime;
-      const f = 42 + speed * 2.8;
-      eng.o1.frequency.setTargetAtTime(f, t, 0.1);
-      eng.o2.frequency.setTargetAtTime(f * 0.5 + 2, t, 0.1);
-      eng.lp.frequency.setTargetAtTime(360 + speed * 12, t, 0.15);
-      eng.g.gain.setTargetAtTime(active ? 0.04 : 0, t, 0.12);
+      lastEngineOn = Boolean(on);
+      lastEngineSpeed = Number(speed) || 0;
+      applyEngineState(lastEngineOn, lastEngineSpeed);
+    },
+    rev() {
+      init();
+      if (!playSample("rev", { gain: 0.42, rate: 1.0 })) {
+        noise(0.32, 420, 0.16, 1300);
+        tone(85, 0.34, "sawtooth", 0.11, 210);
+      }
     },
     countdownBeep(isGo = false) {
       init();
@@ -270,18 +441,29 @@ export function createRaceAudio(store) {
       tone(392, 0.14, "square", 0.07, 0, 0);
       tone(494, 0.14, "square", 0.07, 0, 0.18);
     },
-    carHorn() {
+    carHorn(bodyId = "racer") {
       init();
-      // Fun dual-tone "TIN-TIN!" car horn
-      tone(440, 0.14, "sawtooth", 0.12, 435, 0);
-      tone(554.37, 0.14, "triangle", 0.14, 548, 0);
-      tone(440, 0.2, "sawtooth", 0.12, 434, 0.16);
-      tone(554.37, 0.2, "triangle", 0.14, 548, 0.16);
+      const hornKey =
+        bodyId === "truck" || bodyId === "firetruck"
+          ? "hornTruck"
+          : bodyId === "police" || bodyId === "ambulance"
+            ? "hornService"
+            : "hornCar";
+      const hornGain = hornKey === "hornTruck" ? 0.38 : 0.36;
+      if (!playSample(hornKey, { gain: hornGain })) {
+        // Fun dual-tone "TIN-TIN!" car horn fallback
+        tone(440, 0.14, "sawtooth", 0.12, 435, 0);
+        tone(554.37, 0.14, "triangle", 0.14, 548, 0);
+        tone(440, 0.2, "sawtooth", 0.12, 434, 0.16);
+        tone(554.37, 0.2, "triangle", 0.14, 548, 0.16);
+      }
     },
     boost() {
       init();
-      noise(0.55, 500, 0.28, 3200);
-      tone(200, 0.45, "sawtooth", 0.08, 880);
+      if (!playSample("boost", { gain: 0.44, rate: 1.02 })) {
+        noise(0.55, 500, 0.28, 3200);
+        tone(200, 0.45, "sawtooth", 0.08, 880);
+      }
     },
     jump() {
       init();
@@ -301,13 +483,17 @@ export function createRaceAudio(store) {
     },
     bump() {
       init();
-      noise(0.22, 1200, 0.3, 300);
-      tone(140, 0.16, "square", 0.1, 65);
+      if (!playSample("crash", { gain: 0.22, rate: 1.28, offset: 0, duration: 0.28, fadeOut: 0.14, lowpass: 1800 })) {
+        noise(0.22, 1200, 0.3, 300);
+        tone(140, 0.16, "square", 0.1, 65);
+      }
     },
     crash() {
       init();
-      noise(0.32, 1600, 0.42, 240);
-      tone(140, 0.22, "square", 0.14, 55);
+      if (!playSample("crash", { gain: 0.46 })) {
+        noise(0.32, 1600, 0.42, 240);
+        tone(140, 0.22, "square", 0.14, 55);
+      }
     },
     roar() {
       init();
@@ -328,6 +514,8 @@ export function createRaceAudio(store) {
     destroy() {
       bgmMode = "off";
       bgmPaused = true;
+      lastEngineOn = false;
+      lastEngineSpeed = 0;
       if (bgmTimer) {
         clearInterval(bgmTimer);
         bgmTimer = null;
@@ -335,11 +523,21 @@ export function createRaceAudio(store) {
       if (eng && ctx) {
         eng.g.gain.setTargetAtTime(0, ctx.currentTime, 0.02);
       }
+      if (engSample && ctx) {
+        engSample.g.gain.setTargetAtTime(0, ctx.currentTime, 0.02);
+        try {
+          engSample.src.stop();
+        } catch {
+          // Ignore already stopped source
+        }
+      }
       if (ctx && typeof ctx.close === "function") {
         ctx.close().catch(() => {});
       }
       ctx = null;
       eng = null;
+      engSample = null;
+      buffers = Object.create(null);
     }
   };
 }
