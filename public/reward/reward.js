@@ -3,7 +3,7 @@
  * daily quota enforcement, auto-save on lock, and Parent PIN bonus unlock.
  */
 
-import { ProgressStore } from "../core/progress-store.js";
+import { ProgressStore, formatNumber } from "../core/progress-store.js";
 import { AudioEngine } from "../core/audio-engine.js";
 import { mountParentGate } from "../core/parent-gate.js";
 import { StoryStore } from "../core/story-store.js";
@@ -131,7 +131,7 @@ function initRewardHub() {
     store,
     storyStore,
     onCoinsChange(coins) {
-      coinsBadge.textContent = `🪙 ${coins}`;
+      coinsBadge.textContent = `🪙 ${formatNumber(coins)}`;
       rescueMission?.refresh();
     },
     onSnapshotSaved(dataUrl) {
@@ -146,7 +146,7 @@ function initRewardHub() {
     container: rescuePanel,
     store,
     onCoinsChange(coins) {
-      coinsBadge.textContent = `🪙 ${coins}`;
+      coinsBadge.textContent = `🪙 ${formatNumber(coins)}`;
     },
     onOpenGarage() {
       audio.playSfx("click");
@@ -195,7 +195,7 @@ function initRewardHub() {
     const player = store.getCurrentPlayer();
     const status = store.getRewardStatus(player);
     playerBadge.textContent = `${player.avatar} ${player.name}`;
-    coinsBadge.textContent = `🪙 ${status.coins}`;
+    coinsBadge.textContent = `🪙 ${formatNumber(status.coins)}`;
     updateTimerBadge(status);
 
     if (!status.rewardEnabled || status.playableSeconds <= 0) {

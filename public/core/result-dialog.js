@@ -4,6 +4,8 @@
  * titles, summaries, and map navigation labels.
  */
 
+import { formatNumber } from "./progress-store.js";
+
 const DEFAULT_TITLES = {
   default: "Misi Selesai!",
   completed: "Hore! Misi Selesai!",
@@ -12,9 +14,10 @@ const DEFAULT_TITLES = {
 };
 
 function defaultFormatSummary({ timedOut, correctCount, total, score }) {
+  const scoreText = formatNumber(score);
   return timedOut
-    ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}.`
-    : `Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${score}!`;
+    ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${scoreText}.`
+    : `Kamu menjawab benar ${correctCount} dari ${total} soal dengan skor ${scoreText}!`;
 }
 
 function formatMinutesLabel(sec) {
@@ -172,7 +175,9 @@ export function mountResultDialog({
 
       if (rewardBox) {
         if (rewardSummary) {
-          const lines = [`🪙 +${rewardSummary.coinsEarned} Koin (Total: ${rewardSummary.totalCoins})`];
+          const lines = [
+            `🪙 +${formatNumber(rewardSummary.coinsEarned)} Koin (Total: ${formatNumber(rewardSummary.totalCoins)})`
+          ];
           if (rewardSummary.rewardEnabled) {
             if (rewardSummary.qualified && rewardSummary.ticketEarnedSec > 0) {
               if (

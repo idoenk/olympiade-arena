@@ -937,7 +937,7 @@
   </dialog>
 
   <script type="module">
-    import { ProgressStore, AVATARS } from "./core/progress-store.js";
+    import { ProgressStore, AVATARS, formatNumber } from "./core/progress-store.js";
     import { AudioEngine } from "./core/audio-engine.js";
     import { mountAudioMenu } from "./core/audio-menu.js";
     import { loadCatalog, loadShard } from "./core/data-loader.js";
@@ -1035,18 +1035,18 @@
       $("profileBtn").textContent = `${player.avatar} ${player.name}`;
       audioMenu.sync();
       $("heroGreeting").textContent = `Halo, ${player.name}! Siap jadi juara?`;
-      $("statStars").textContent = `${summary.totalStars} ⭐`;
-      $("statScore").textContent = String(summary.bestScore);
+      $("statStars").textContent = `${formatNumber(summary.totalStars)} ⭐`;
+      $("statScore").textContent = formatNumber(summary.bestScore);
       if (catalog) {
         $("footMeta").textContent =
-          `Tersedia: ${catalog.totalQuestions} soal (${catalog.totalShards} paket) · Hash ${catalog.contentHash}`;
+          `Tersedia: ${formatNumber(catalog.totalQuestions)} soal (${formatNumber(catalog.totalShards)} paket) · Hash ${catalog.contentHash}`;
       }
 
       const card = $("rewardHubCard");
       if (card) {
         card.hidden = !reward || !reward.rewardEnabled;
         if (reward && reward.rewardEnabled) {
-          $("rewardCoinsChip").textContent = `🪙 ${reward.coins} Koin`;
+          $("rewardCoinsChip").textContent = `🪙 ${formatNumber(reward.coins)} Koin`;
           $("rewardTicketChip").textContent = `🎟️ Tiket: ${formatDurationShort(reward.ticketSeconds)}`;
           $("rewardQuotaChip").textContent = `⏳ Sisa kuota hari ini: ${formatDurationShort(reward.dailyRemainingSeconds)}`;
           const openBtn = $("rewardOpenBtn");
@@ -1107,7 +1107,7 @@
             <p class="subj-olympiads"><strong>Olimpiade:</strong> ${escapeHtml(subjectComps.join(", "))}</p>
           </div>
           <div class="subj-foot">
-            <span class="subj-count">${totalQ} soal</span>
+            <span class="subj-count">${formatNumber(totalQ)} soal</span>
             <span class="subj-count">${packLabel}</span>
           </div>
         `;
@@ -1609,7 +1609,7 @@
             <span class="profile-name">${escapeHtml(p.name)}</span>
             ${isCurrent ? '<span class="profile-badge">Aktif</span>' : ""}
           </span>
-          <span class="profile-stars">${sum.totalStars} ⭐</span>
+          <span class="profile-stars">${formatNumber(sum.totalStars)} ⭐</span>
         `;
         btn.onclick = () => {
           profileActionMenu.close();
@@ -1669,7 +1669,7 @@
           (r, i) => `
           <div class="lb-row${r.player.id === curId ? " active" : ""}">
             <span>#${i + 1} ${r.player.avatar} ${escapeHtml(r.player.name)}</span>
-            <span>${r.totalStars} ⭐ · ${r.bestScore} pts</span>
+            <span>${formatNumber(r.totalStars)} ⭐ · ${formatNumber(r.bestScore)} pts</span>
           </div>`
         )
         .join("");

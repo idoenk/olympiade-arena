@@ -1,4 +1,4 @@
-import { ProgressStore } from "../../core/progress-store.js";
+import { ProgressStore, formatNumber } from "../../core/progress-store.js";
 import { AudioEngine } from "../../core/audio-engine.js";
 import { mountAudioMenu } from "../../core/audio-menu.js";
 import {
@@ -336,7 +336,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         );
         if (!examMode) {
           renderHearts(hearts, maxHearts, practiceMode);
-          $("scoreHud").textContent = `Skor ${score}`;
+          $("scoreHud").textContent = `Skor ${formatNumber(score)}`;
         } else {
           $("scoreHud").textContent = `Terjawab ${answeredCount}/${total}`;
         }
@@ -376,7 +376,7 @@ async function startShard(shardMeta, { historyMode = "push" } = {}) {
         renderTimerHud(formatted, urgent, true, paused);
       },
       onCorrect({ index, total, score, retried }) {
-        $("scoreHud").textContent = `Skor ${score}`;
+        $("scoreHud").textContent = `Skor ${formatNumber(score)}`;
         renderDots(index, total, session.results);
         $("explorerSpeech").textContent = speech.forAnswerFeedback({ correct: true, retried });
       },
@@ -440,8 +440,8 @@ const resultModal = mountResultDialog({
   store,
   formatSummary: ({ timedOut, correctCount, total, score }) =>
     timedOut
-      ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${score}.`
-      : `Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${score}!`,
+      ? `Waktu habis! Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${formatNumber(score)}.`
+      : `Kamu menjawab benar ${correctCount} dari ${total} soal sains dengan skor ${formatNumber(score)}!`,
   onReplay: () => {
     if (currentShardMeta) startShard(currentShardMeta, { historyMode: "none" });
   },

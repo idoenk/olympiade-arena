@@ -13,6 +13,7 @@ import { createRescueCamera } from "./rescue/rescue-camera.js";
 import { createRescueWorld } from "./rescue/rescue-world.js";
 import { createTrafficSystem } from "./rescue/rescue-traffic.js";
 import { createExtinguishSystem } from "./rescue/rescue-extinguish.js";
+import { formatNumber } from "../core/progress-store.js";
 
 const MAX_ICON_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H4v4M16 3h4v4M8 21H4v-4M16 21h4v-4"/></svg>`;
 const MIN_ICON_SVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5"/></svg>`;
@@ -406,7 +407,7 @@ export function mountRescueMission({
     const status = store.getRewardStatus();
     const unlockedBodies = status.unlockedParts?.bodies || [];
     const stats = status.rescueStats || { firefighter: 0, ambulance: 0, patwal: 0, total: 0 };
-    statPillEl.textContent = `🏅 ${stats.total} Misi Selesai`;
+    statPillEl.textContent = `🏅 ${formatNumber(stats.total)} Misi Selesai`;
 
     const hasFiretruck = unlockedBodies.includes("firetruck");
     if (hasFiretruck) {
@@ -415,7 +416,7 @@ export function mountRescueMission({
       setStatus("🪙 Koinmu sudah cukup untuk membuka Truk Pemadam (🪙 260)!", "ok");
     } else {
       setStatus(
-        `🔒 Butuh Truk Pemadam (🪙 260) untuk memulai. Koinmu saat ini 🪙 ${status.coins}.`,
+        `🔒 Butuh Truk Pemadam (🪙 260) untuk memulai. Koinmu saat ini 🪙 ${formatNumber(status.coins)}.`,
         "info"
       );
     }
@@ -428,25 +429,26 @@ export function mountRescueMission({
       card.dataset.mission = m.id;
 
       const countForMode = stats[m.id] || 0;
+      const costText = formatNumber(m.requiredCost);
       let actionHtml = "";
       if (!m.available) {
         actionHtml = `
-          <span class="rw-rescue-meta">Butuh ${m.requiredLabel} (🪙 ${m.requiredCost})</span>
+          <span class="rw-rescue-meta">Butuh ${m.requiredLabel} (🪙 ${costText})</span>
           <button type="button" class="oa-gh rw-rescue-card-btn" disabled>⏳ Segera Hadir</button>
         `;
       } else if (owned) {
         actionHtml = `
-          <span class="rw-rescue-meta">✅ ${m.requiredLabel} Siap · ${countForMode}× Selesai</span>
+          <span class="rw-rescue-meta">✅ ${m.requiredLabel} Siap · ${formatNumber(countForMode)}× Selesai</span>
           <button type="button" class="oa-btn rw-rescue-card-btn" data-action="start" data-mission="${m.id}">🚒 Mulai Misi</button>
         `;
       } else {
         const canBuy = status.coins >= m.requiredCost;
         actionHtml = `
-          <span class="rw-rescue-meta">🔒 Butuh ${m.requiredLabel} (🪙 ${m.requiredCost})</span>
+          <span class="rw-rescue-meta">🔒 Butuh ${m.requiredLabel} (🪙 ${costText})</span>
           <div class="rw-rescue-card-actions">
             ${
               canBuy
-                ? `<button type="button" class="oa-btn rw-rescue-card-btn" data-action="unlock" data-body="${m.requiredBody}" data-cost="${m.requiredCost}">🔓 Buka Sekarang (🪙 ${m.requiredCost})</button>`
+                ? `<button type="button" class="oa-btn rw-rescue-card-btn" data-action="unlock" data-body="${m.requiredBody}" data-cost="${m.requiredCost}">🔓 Buka Sekarang (🪙 ${costText})</button>`
                 : ""
             }
             <button type="button" class="oa-gh rw-rescue-card-btn" data-action="garage">🔧 Ke Garasi</button>
@@ -588,7 +590,6 @@ export function mountRescueMission({
     if (phase === "VICTORY") return;
     phase = "VICTORY";
     resetInputs();
-    setStageMaximized(false);
     rescueAudio.setSiren(false);
     rescueAudio.setSpray(false);
     rescueAudio.playVictory();
@@ -612,11 +613,11 @@ export function mountRescueMission({
 
     victorySubEl.textContent = `${variant.icon} ${variant.label} Selamat!`;
     victoryStatsEl.innerHTML = `
-      <div class="rw-finish-row"><span>🚒 Hadiah Padamkan Api</span><strong>+${missionCoinsComplete}</strong></div>
-      <div class="rw-finish-row"><span>👍 Bonus Terima Kasih (${missionThanksCount}×)</span><strong>+${missionCoinsThanks}</strong></div>
-      <div class="rw-finish-row total"><span>Total Koin Misi Ini</span><strong>+${totalMissionCoins} 🪙</strong></div>
-      <div class="rw-finish-row"><span>🏅 Total Misi Selesai</span><strong>${stats.total} Misi</strong></div>
-      <div class="rw-finish-row"><span>Total Koin Kamu Sekarang</span><strong>${statusNow.coins} 🪙</strong></div>
+      <div class="rw-finish-row"><span>🚒 Hadiah Padamkan Api</span><strong>+${formatNumber(missionCoinsComplete)}</strong></div>
+      <div class="rw-finish-row"><span>👍 Bonus Terima Kasih (${missionThanksCount}×)</span><strong>+${formatNumber(missionCoinsThanks)}</strong></div>
+      <div class="rw-finish-row total"><span>Total Koin Misi Ini</span><strong>+${formatNumber(totalMissionCoins)} 🪙</strong></div>
+      <div class="rw-finish-row"><span>🏅 Total Misi Selesai</span><strong>${formatNumber(stats.total)} Misi</strong></div>
+      <div class="rw-finish-row"><span>Total Koin Kamu Sekarang</span><strong>${formatNumber(statusNow.coins)} 🪙</strong></div>
       <div class="rw-finish-row"><span>⏱️ Sisa Waktu Bermain</span><strong>${remClock}</strong></div>
     `;
     if (!victoryDialog.open) {
@@ -802,7 +803,7 @@ export function mountRescueMission({
       const res = store.unlockCarPart("bodies", bodyId, cost);
       if (!res.ok) {
         rescueAudio.playBump();
-        setStatus(`⚠️ Koin belum cukup (butuh 🪙 ${cost}).`, "warn");
+        setStatus(`⚠️ Koin belum cukup (butuh 🪙 ${formatNumber(cost)}).`, "warn");
         return;
       }
       onCoinsChange?.(res.coins);

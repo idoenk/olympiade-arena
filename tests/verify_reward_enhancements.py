@@ -379,8 +379,21 @@ def main() -> None:
             page.wait_for_timeout(150)
 
             if not args.skip_finish:
-                # Wait for 2-lap race to finish (~45-55s) and verify Finish Summary dialog + timer pause
+                # Wait until final lap before maximizing so headless SwiftShader stays fast
+                page.wait_for_function(
+                    "() => (document.getElementById('rwRaceLap')?.textContent || '').includes('2/2')",
+                    timeout=60000,
+                )
+                page.click("#rwStageMaxBtn")
+                page.wait_for_timeout(120)
+                assert page.locator("#rwGrStage").evaluate(
+                    "el => el.classList.contains('is-maximized')"
+                )
+                # Wait for 2-lap race to finish and verify Finish Summary dialog + fullscreen persistence
                 page.wait_for_selector("#rwFinishDialog[open]", timeout=75000)
+                assert page.locator("#rwGrStage").evaluate(
+                    "el => el.classList.contains('is-maximized')"
+                ), "Fullscreen should remain active when Finish Summary opens"
                 finish_stats = page.locator("#rwFinishStats").inner_text()
                 assert "Total Koin Balapan Ini" in finish_stats, (
                     f"Unexpected finish stats: {finish_stats}"
@@ -395,23 +408,33 @@ def main() -> None:
                     "Timer should pause on Finish Summary"
                 )
 
-                # Click Balap Lagi -> verify spin tip does NOT show a second time
+                # Click Balap Lagi -> verify fullscreen stays active and spin tip does NOT show a second time
                 page.click("#rwFinishAgainBtn")
                 page.wait_for_selector("#rwCountdownOverlay:not([hidden])")
+                assert page.locator("#rwGrStage").evaluate(
+                    "el => el.classList.contains('is-maximized')"
+                ), "Fullscreen should remain active after clicking Balap Lagi"
                 assert not page.locator("#rwCountdownTip").is_visible(), (
                     "Desktop spin tip should only appear once before first race"
                 )
+                page.keyboard.press("Escape")
+                page.wait_for_timeout(120)
 
             page.click("#rwTabGarage")
             page.wait_for_selector("#rwCustomizer:not([hidden])")
             assert "paused" in (page.locator("#rwTimerBadge").get_attribute("class") or "")
 
-            # Unlock & launch 3-lap Kota Neon (rain + 2 tunnels) to verify 3-lap HUD & zero errors
+            # Unlock & launch 3-lap Kota Neon (rain + 2 tunnels) to verify 3-lap HUD, thousands formatting & zero errors
             page.evaluate("""() => {
                 const raw = JSON.parse(localStorage.getItem('olympiadArenaV1'));
-                raw.players[raw.currentPlayerId].coins = 1000;
+                raw.players[raw.currentPlayerId].coins = 1250;
                 localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
             }""")
+            page.reload(wait_until="networkidle")
+            page.wait_for_selector("#rwCoinsBadge")
+            assert page.locator("#rwCoinsBadge").inner_text().strip() == "🪙 1.250", (
+                f"Expected formatted coins badge '🪙 1.250', got {page.locator('#rwCoinsBadge').inner_text()!r}"
+            )
             page.click("[data-cat='biomes']")
             page.locator("#rwCustItems .rw-part-btn", has_text="Kota Neon").click()
             page.wait_for_timeout(200)

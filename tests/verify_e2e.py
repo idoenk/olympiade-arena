@@ -132,10 +132,29 @@ def main() -> None:
             assert page.locator("#statStars").is_visible(), "#statStars should remain visible"
             assert page.locator("#statScore").is_visible(), "#statScore should remain visible"
             foot_text = page.locator("#footMeta").inner_text()
-            assert f"{expected_total_questions} soal" in foot_text, (
-                f"Expected {expected_total_questions} soal in footer, got: {foot_text}"
+            expected_q_formatted = f"{expected_total_questions:,}".replace(",", ".")
+            assert f"{expected_q_formatted} soal" in foot_text, (
+                f"Expected {expected_q_formatted} soal in footer, got: {foot_text}"
             )
             assert page.locator("#rewardHubCard").is_visible(), "Reward Hub card should be visible"
+
+            # Verify thousands formatting on Hub stats & coins
+            page.evaluate("""() => {
+                const raw = JSON.parse(localStorage.getItem('olympiadArenaV1') || '{"version":1,"currentPlayerId":"guest-1","settings":{},"players":{"guest-1":{"id":"guest-1","name":"Juara Cilik","avatar":"🌟"}}}');
+                const p = raw.players[raw.currentPlayerId];
+                p.bestByShard = { 'math/tk': 1250 };
+                p.coins = 2450;
+                localStorage.setItem('olympiadArenaV1', JSON.stringify(raw));
+            }""")
+            page.reload(wait_until="networkidle")
+            assert page.locator("#statScore").inner_text().strip() == "1.250", (
+                f"Expected formatted #statScore '1.250', got {page.locator('#statScore').inner_text()!r}"
+            )
+            assert "2.450 Koin" in page.locator("#rewardCoinsChip").inner_text(), (
+                f"Expected formatted coins '2.450 Koin', got {page.locator('#rewardCoinsChip').inner_text()!r}"
+            )
+            page.evaluate("localStorage.clear()")
+            page.reload(wait_until="networkidle")
 
             # 2. Settings & Parent PIN setup + verification
             page.click("#settingsBtn")

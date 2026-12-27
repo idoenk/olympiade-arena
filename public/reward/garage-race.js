@@ -21,6 +21,7 @@ import { createCarFactory } from "./car/car-models.js";
 import { createGarageRoom } from "./car/garage-room.js";
 import { createRaceProps } from "./race/race-props.js";
 import { createRaceWorld } from "./race/race-world.js";
+import { formatNumber } from "../core/progress-store.js";
 
 export { GARAGE_CATALOG };
 
@@ -388,7 +389,7 @@ export function mountGarageRace({
   }
 
   function updateHudCoins(count) {
-    raceCoinsEl.textContent = `🪙 +${count}`;
+    raceCoinsEl.textContent = `🪙 +${formatNumber(count)}`;
     raceCoinsEl.setAttribute("aria-label", `Koin balapan ${count}`);
   }
 
@@ -829,7 +830,6 @@ export function mountGarageRace({
     racePhase = "finish";
     resetInputs();
     updateNitroBar();
-    setStageMaximized(false);
     notifyTimerPause();
     raceAudio.engine(false, 0);
     raceAudio.finishFanfare();
@@ -848,12 +848,12 @@ export function mountGarageRace({
     finishRankEl.textContent =
       rank === 1 ? "🏆 Juara #1!" : rank <= 3 ? `🥈 Posisi #${rank}!` : `🏁 Finis Posisi #${rank}`;
     finishStatsEl.innerHTML = `
-      <div class="rw-finish-row"><span>🪙 Koin Jalanan</span><strong>+${raceCoinsRoad}</strong></div>
-      <div class="rw-finish-row"><span>💥 Takedown 360° (${raceTakedowns}×)</span><strong>+${raceCoinsTakedown}</strong></div>
-      <div class="rw-finish-row"><span>🚀 Lompatan Ramp (${raceJumps}×)</span><strong>+${raceCoinsJump}</strong></div>
-      <div class="rw-finish-row"><span>🏆 Bonus Finis (#${rank})</span><strong>+${raceCoinsFinish}</strong></div>
-      <div class="rw-finish-row total"><span>Total Koin Balapan Ini</span><strong>+${raceCoinsEarned} 🪙</strong></div>
-      <div class="rw-finish-row"><span>Total Koin Kamu Sekarang</span><strong>${totalCoinsNow} 🪙</strong></div>
+      <div class="rw-finish-row"><span>🪙 Koin Jalanan</span><strong>+${formatNumber(raceCoinsRoad)}</strong></div>
+      <div class="rw-finish-row"><span>💥 Takedown 360° (${raceTakedowns}×)</span><strong>+${formatNumber(raceCoinsTakedown)}</strong></div>
+      <div class="rw-finish-row"><span>🚀 Lompatan Ramp (${raceJumps}×)</span><strong>+${formatNumber(raceCoinsJump)}</strong></div>
+      <div class="rw-finish-row"><span>🏆 Bonus Finis (#${rank})</span><strong>+${formatNumber(raceCoinsFinish)}</strong></div>
+      <div class="rw-finish-row total"><span>Total Koin Balapan Ini</span><strong>+${formatNumber(raceCoinsEarned)} 🪙</strong></div>
+      <div class="rw-finish-row"><span>Total Koin Kamu Sekarang</span><strong>${formatNumber(totalCoinsNow)} 🪙</strong></div>
       <div class="rw-finish-row"><span>⏱️ Sisa Waktu Bermain</span><strong>${remClock}</strong></div>
     `;
     if (!finishDialog.open) {
@@ -952,16 +952,17 @@ export function mountGarageRace({
                 ? "accessory"
                 : "biome";
       const isEquipped = cfg[equippedKey] === item.id;
+      const costText = formatNumber(item.cost);
 
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = `rw-part-btn${isEquipped ? " equipped" : ""}${!isUnlocked ? " locked" : ""}`;
       if (activeCat === "colors") {
-        btn.innerHTML = `<span class="rw-color-dot" style="background:${item.id}"></span><span>${item.label}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${item.cost}`}</small>`;
+        btn.innerHTML = `<span class="rw-color-dot" style="background:${item.id}"></span><span>${item.label}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${costText}`}</small>`;
       } else if (isBiomes && item.badge) {
-        btn.innerHTML = `<span>${item.icon ? `${item.icon} ` : ""}${item.label}</span><span class="rw-part-meta">${item.badge}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${item.cost}`}</small>`;
+        btn.innerHTML = `<span>${item.icon ? `${item.icon} ` : ""}${item.label}</span><span class="rw-part-meta">${item.badge}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${costText}`}</small>`;
       } else {
-        btn.innerHTML = `<span>${item.icon ? `${item.icon} ` : ""}${item.label}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${item.cost}`}</small>`;
+        btn.innerHTML = `<span>${item.icon ? `${item.icon} ` : ""}${item.label}</span><small>${isEquipped ? "Dipakai" : isUnlocked ? "Pakai" : `🪙 ${costText}`}</small>`;
       }
 
       btn.addEventListener("click", async () => {
@@ -971,7 +972,7 @@ export function mountGarageRace({
           if (!res.ok) {
             raceAudio.bump();
             setCustStatus(
-              `⚠️ Koin belum cukup (butuh 🪙 ${item.cost}). Kerjakan soal atau balapan untuk dapat koin!`,
+              `⚠️ Koin belum cukup (butuh 🪙 ${costText}). Kerjakan soal atau balapan untuk dapat koin!`,
               "warn"
             );
             return;
@@ -1042,9 +1043,11 @@ export function mountGarageRace({
   });
   finishGarageBtn.addEventListener("click", () => {
     if (finishDialog.open) finishDialog.close();
+    setStageMaximized(false);
     switchSubMode("garage");
   });
   finishDialog.addEventListener("cancel", () => {
+    setStageMaximized(false);
     switchSubMode("garage");
   });
 

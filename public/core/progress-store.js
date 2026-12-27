@@ -48,6 +48,23 @@ export const DEFAULT_QUIZ_SETTINGS = {
   parentPinHash: ""
 };
 
+const ID_NUMBER_FORMATTER =
+  typeof Intl !== "undefined" && typeof Intl.NumberFormat === "function"
+    ? new Intl.NumberFormat("id-ID")
+    : null;
+
+export function formatNumber(value) {
+  const num = Number(value) || 0;
+  if (ID_NUMBER_FORMATTER) {
+    try {
+      return ID_NUMBER_FORMATTER.format(num);
+    } catch {
+      return String(num);
+    }
+  }
+  return String(num);
+}
+
 export function getLocalDateKey(date = new Date()) {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, "0");

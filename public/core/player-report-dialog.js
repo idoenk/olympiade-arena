@@ -9,6 +9,7 @@
 import { detectBasePath, loadShard } from "./data-loader.js";
 import { sanitizeRichHtmlToFragment } from "./quiz-engine.js";
 import { mountConfirmDialog } from "./confirm-dialog.js";
+import { formatNumber } from "./progress-store.js";
 
 const SUBJECT_META = {
   math: { label: "Matematika", icon: "🚀" },
@@ -77,15 +78,6 @@ function formatShortDate(timestamp) {
     }).format(new Date(num));
   } catch {
     return new Date(num).toLocaleDateString("id-ID");
-  }
-}
-
-function formatNumber(value) {
-  const num = Number(value) || 0;
-  try {
-    return new Intl.NumberFormat("id-ID").format(num);
-  } catch {
-    return String(num);
   }
 }
 
@@ -1275,14 +1267,14 @@ export function mountPlayerReportDialog({
 
     const masterySub =
       summary.accuracyPct !== null
-        ? `${summary.accuracyPct}% akurasi · ${summary.needsPracticeCount} perlu latihan`
+        ? `${summary.accuracyPct}% akurasi · ${formatNumber(summary.needsPracticeCount)} perlu latihan`
         : "Belum ada soal dijawab";
 
     kpisEl.innerHTML = `
       <div class="oa-report-kpi">
         <span class="oa-report-kpi-label">Total Bintang</span>
         <strong class="oa-report-kpi-value">${formatNumber(summary.totalStars)} / ${formatNumber(summary.maxStars)} ⭐</strong>
-        <span class="oa-report-kpi-sub">${summary.threeStarCount} paket bintang 3</span>
+        <span class="oa-report-kpi-sub">${formatNumber(summary.threeStarCount)} paket bintang 3</span>
       </div>
       <div class="oa-report-kpi">
         <span class="oa-report-kpi-label">Skor Terbaik</span>
@@ -1291,7 +1283,7 @@ export function mountPlayerReportDialog({
       </div>
       <div class="oa-report-kpi">
         <span class="oa-report-kpi-label">Paket Dimainkan</span>
-        <strong class="oa-report-kpi-value">${summary.playedShardsCount} / ${summary.totalShardsCount}</strong>
+        <strong class="oa-report-kpi-value">${formatNumber(summary.playedShardsCount)} / ${formatNumber(summary.totalShardsCount)}</strong>
         <span class="oa-report-kpi-sub">paket tersedia</span>
       </div>
       <div class="oa-report-kpi">
@@ -1312,7 +1304,7 @@ export function mountPlayerReportDialog({
                 ${escapeHtml(meta.label)}
               </span>
               <span class="oa-report-subj-meta">
-                ${item.playedShards}/${item.totalShards} paket · ${item.stars}/${item.maxStars} ⭐ · ${formatNumber(item.bestScore)} pts
+                ${formatNumber(item.playedShards)}/${formatNumber(item.totalShards)} paket · ${formatNumber(item.stars)}/${formatNumber(item.maxStars)} ⭐ · ${formatNumber(item.bestScore)} pts
               </span>
             </div>
             <progress
