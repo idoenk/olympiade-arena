@@ -251,12 +251,32 @@ export function mountRescueMission({
 
   let savedScrollY = 0;
 
-  function resetMaximizedViewport() {
-    if (!isMaximized) return;
+  function shouldLockPageScroll() {
+    if (!activeTab) return false;
+    if (isMaximized) return true;
+    if (phase !== "MENU") {
+      const shell = document.querySelector(".rw-shell");
+      if (!shell) return true;
+      return shell.scrollHeight <= window.innerHeight + 24;
+    }
+    return false;
+  }
+
+  function resetLockedViewport() {
+    if (!shouldLockPageScroll()) return;
     if (window.scrollY !== 0 || window.scrollX !== 0) {
       window.scrollTo(0, 0);
     }
-    resize();
+    if (isMaximized) resize();
+  }
+
+  function syncViewportLock() {
+    const locked = shouldLockPageScroll();
+    document.documentElement.classList.toggle("rw-stage-locked", locked);
+    document.body.classList.toggle("rw-stage-locked", locked);
+    if (locked) {
+      window.scrollTo(0, 0);
+    }
   }
 
   function setStageMaximized(next) {
@@ -264,12 +284,11 @@ export function mountRescueMission({
     if (isMaximized === want) return;
     isMaximized = want;
     stageEl.classList.toggle("is-maximized", isMaximized);
-    document.documentElement.classList.toggle("rw-stage-locked", isMaximized);
-    document.body.classList.toggle("rw-stage-locked", isMaximized);
     if (isMaximized) {
       savedScrollY = window.scrollY || 0;
-      window.scrollTo(0, 0);
-    } else if (savedScrollY > 0) {
+    }
+    syncViewportLock();
+    if (!isMaximized && !shouldLockPageScroll() && savedScrollY > 0) {
       window.scrollTo(0, savedScrollY);
       savedScrollY = 0;
     }
@@ -281,18 +300,25 @@ export function mountRescueMission({
     );
     maxBtn.title = isMaximized ? "Perkecil kanvas (Esc)" : "Perbesar kanvas";
     resize();
-    requestAnimationFrame(resetMaximizedViewport);
+    requestAnimationFrame(resetLockedViewport);
   }
 
   const onStageTouchMove = (e) => {
-    if (isMaximized) e.preventDefault();
+    if (isMaximized || phase !== "MENU") e.preventDefault();
   };
   stageEl.addEventListener("touchmove", onStageTouchMove, { passive: false });
-  const onVisualViewportChange = () => {
-    if (isMaximized) resetMaximizedViewport();
+  const onDocTouchMove = (e) => {
+    if (!shouldLockPageScroll()) return;
+    if (e.target && e.target.closest && e.target.closest("dialog[open]")) return;
+    e.preventDefault();
   };
-  window.visualViewport?.addEventListener?.("resize", onVisualViewportChange);
-  window.visualViewport?.addEventListener?.("scroll", onVisualViewportChange);
+  document.addEventListener("touchmove", onDocTouchMove, { passive: false });
+  const onViewportDrift = () => {
+    if (shouldLockPageScroll()) resetLockedViewport();
+  };
+  window.addEventListener("scroll", onViewportDrift, { passive: true });
+  window.visualViewport?.addEventListener?.("resize", onViewportDrift);
+  window.visualViewport?.addEventListener?.("scroll", onViewportDrift);
 
   function applyQualityTier(choice) {
     if (!engine) return;
@@ -476,6 +502,7 @@ export function mountRescueMission({
       thanksTimer = 0;
     }
     updateCamBtnLabel();
+    syncViewportLock();
   }
 
   function renderMissionMenu() {
@@ -698,7 +725,7 @@ export function mountRescueMission({
     if (!victoryDialog.open) {
       victoryDialog.showModal();
       againBtn.focus({ preventScroll: true });
-      if (isMaximized) requestAnimationFrame(resetMaximizedViewport);
+      requestAnimationFrame(resetLockedViewport);
     }
   }
 
@@ -1081,6 +1108,7 @@ export function mountRescueMission({
           requestAnimationFrame(resize);
         }
       }
+      syncViewportLock();
       notifyTimerPause();
     },
     setPaused(p) {
@@ -1108,10 +1136,14 @@ export function mountRescueMission({
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onBlur);
       window.removeEventListener("oa:quality-change", onQualityChange);
-      window.visualViewport?.removeEventListener?.("resize", onVisualViewportChange);
-      window.visualViewport?.removeEventListener?.("scroll", onVisualViewportChange);
+      window.removeEventListener("scroll", onViewportDrift);
+      window.visualViewport?.removeEventListener?.("resize", onViewportDrift);
+      window.visualViewport?.removeEventListener?.("scroll", onViewportDrift);
       stageEl.removeEventListener("touchmove", onStageTouchMove);
+      document.removeEventListener("touchmove", onDocTouchMove);
       document.removeEventListener("visibilitychange", onVisibilityChange);
+      document.documentElement.classList.remove("rw-stage-locked");
+      document.body.classList.remove("rw-stage-locked");
       resetInputs();
       setStageMaximized(false);
       rescueAudio.destroy();

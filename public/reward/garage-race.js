@@ -360,12 +360,32 @@ export function mountGarageRace({
     }
   }
 
-  function resetMaximizedViewport() {
-    if (!isStageMaximized) return;
+  function shouldLockPageScroll() {
+    if (!activeTab) return false;
+    if (isStageMaximized) return true;
+    if (subMode === "race") {
+      const shell = document.querySelector(".rw-shell");
+      if (!shell) return true;
+      return shell.scrollHeight <= window.innerHeight + 24;
+    }
+    return false;
+  }
+
+  function resetLockedViewport() {
+    if (!shouldLockPageScroll()) return;
     if (window.scrollY !== 0 || window.scrollX !== 0) {
       window.scrollTo(0, 0);
     }
-    resize();
+    if (isStageMaximized) resize();
+  }
+
+  function syncViewportLock() {
+    const locked = shouldLockPageScroll();
+    document.documentElement.classList.toggle("rw-stage-locked", locked);
+    document.body.classList.toggle("rw-stage-locked", locked);
+    if (locked) {
+      window.scrollTo(0, 0);
+    }
   }
 
   function setStageMaximized(next) {
@@ -373,12 +393,11 @@ export function mountGarageRace({
     if (isStageMaximized === want) return;
     isStageMaximized = want;
     stageEl.classList.toggle("is-maximized", isStageMaximized);
-    document.documentElement.classList.toggle("rw-stage-locked", isStageMaximized);
-    document.body.classList.toggle("rw-stage-locked", isStageMaximized);
     if (isStageMaximized) {
       savedScrollY = window.scrollY || 0;
-      window.scrollTo(0, 0);
-    } else if (savedScrollY > 0) {
+    }
+    syncViewportLock();
+    if (!isStageMaximized && !shouldLockPageScroll() && savedScrollY > 0) {
       window.scrollTo(0, savedScrollY);
       savedScrollY = 0;
     }
@@ -390,18 +409,25 @@ export function mountGarageRace({
     );
     stageMaxBtn.title = isStageMaximized ? "Perkecil kanvas (Esc)" : "Perbesar kanvas";
     resize();
-    requestAnimationFrame(resetMaximizedViewport);
+    requestAnimationFrame(resetLockedViewport);
   }
 
   const onStageTouchMove = (e) => {
-    if (isStageMaximized) e.preventDefault();
+    if (isStageMaximized || subMode === "race") e.preventDefault();
   };
   stageEl.addEventListener("touchmove", onStageTouchMove, { passive: false });
-  const onVisualViewportChange = () => {
-    if (isStageMaximized) resetMaximizedViewport();
+  const onDocTouchMove = (e) => {
+    if (!shouldLockPageScroll()) return;
+    if (e.target && e.target.closest && e.target.closest("dialog[open]")) return;
+    e.preventDefault();
   };
-  window.visualViewport?.addEventListener?.("resize", onVisualViewportChange);
-  window.visualViewport?.addEventListener?.("scroll", onVisualViewportChange);
+  document.addEventListener("touchmove", onDocTouchMove, { passive: false });
+  const onViewportDrift = () => {
+    if (shouldLockPageScroll()) resetLockedViewport();
+  };
+  window.addEventListener("scroll", onViewportDrift, { passive: true });
+  window.visualViewport?.addEventListener?.("resize", onViewportDrift);
+  window.visualViewport?.addEventListener?.("scroll", onViewportDrift);
 
   syncSpinControlMode();
   const onDesktopMqChange = () => syncSpinControlMode();
@@ -915,7 +941,7 @@ export function mountGarageRace({
     if (!finishDialog.open) {
       finishDialog.showModal();
       finishAgainBtn.focus({ preventScroll: true });
-      if (isStageMaximized) requestAnimationFrame(resetMaximizedViewport);
+      requestAnimationFrame(resetLockedViewport);
     }
   }
 
@@ -1070,8 +1096,11 @@ export function mountGarageRace({
     raceHud.hidden = !isRace;
 
     if (isRace) {
+      window.scrollTo(0, 0);
+      syncViewportLock();
       raceAudio.init();
       startRace();
+      requestAnimationFrame(resetLockedViewport);
     } else {
       racePhase = "idle";
       camSnap = true;
@@ -1080,6 +1109,7 @@ export function mountGarageRace({
       raceAudio.engine(false, 0);
       rebuildGarageCar();
       renderCustomizer();
+      syncViewportLock();
       notifyTimerPause();
       syncBgm();
     }
@@ -2182,6 +2212,7 @@ export function mountGarageRace({
       } else {
         resize();
       }
+      syncViewportLock();
       syncBgm();
       notifyTimerPause();
     },
@@ -2218,12 +2249,16 @@ export function mountGarageRace({
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onWindowBlur);
       window.removeEventListener("oa:quality-change", onQualityChange);
-      window.visualViewport?.removeEventListener?.("resize", onVisualViewportChange);
-      window.visualViewport?.removeEventListener?.("scroll", onVisualViewportChange);
+      window.removeEventListener("scroll", onViewportDrift);
+      window.visualViewport?.removeEventListener?.("resize", onViewportDrift);
+      window.visualViewport?.removeEventListener?.("scroll", onViewportDrift);
       stageEl.removeEventListener("touchmove", onStageTouchMove);
+      document.removeEventListener("touchmove", onDocTouchMove);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       document.removeEventListener("gesturestart", preventRaceGesture);
       document.removeEventListener("gesturechange", preventRaceGesture);
+      document.documentElement.classList.remove("rw-stage-locked");
+      document.body.classList.remove("rw-stage-locked");
       resetInputs();
       setStageMaximized(false);
       clearRaceEntities();
