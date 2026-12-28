@@ -95,6 +95,30 @@
       color: #78350f;
     }
 
+    .rw-quality-select {
+      appearance: auto;
+      min-height: 36px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1.5px solid rgba(255, 216, 77, 0.42);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .rw-quality-select option {
+      background: #1b1446;
+      color: #ffffff;
+    }
+
+    .rw-quality-select:focus-visible {
+      outline: 2px solid var(--oa-gold);
+      outline-offset: 2px;
+    }
+
     .rw-main-tabs {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1589,6 +1613,13 @@
       <div class="rw-badges">
         <span class="rw-pill coins" id="rwCoinsBadge">🪙 0</span>
         <span class="rw-pill timer" id="rwTimerBadge">⏱️ 00:00</span>
+        <label for="rwQualitySelect" class="visually-hidden">Kualitas grafis 3D</label>
+        <select id="rwQualitySelect" class="rw-quality-select" aria-label="Kualitas grafis 3D" title="Kualitas grafis 3D">
+          <option value="auto">✨ Auto</option>
+          <option value="low">✨ Rendah</option>
+          <option value="medium">✨ Sedang</option>
+          <option value="high">✨ Tinggi</option>
+        </select>
         <button type="button" class="oa-gh oa-audio-trigger" id="rwAudioBtn" aria-pressed="true" aria-label="Matikan suara" title="Suara aktif (ketuk untuk matikan)">🔊</button>
       </div>
     </header>
@@ -1625,7 +1656,14 @@
     </div>
   </dialog>
 
-  <script src="../vendor/three.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../vendor/three/three.module.min.js",
+        "three/addons/": "../vendor/three/addons/"
+      }
+    }
+  </script>
   <script type="module" src="./reward.js"></script>
 </body>
 </html>

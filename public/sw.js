@@ -9,12 +9,14 @@ const SHELL_VERSION = "dev";
 const DATA_VERSION = "dev";
 const MEDIA_VERSION = "v1";
 const AUDIO_VERSION = "v1";
+const REWARD_3D_VERSION = "v1";
 const IS_DEV_SHELL = SHELL_VERSION === "dev";
 
 const SHELL_CACHE = `oa-shell-${SHELL_VERSION}`;
 const DATA_CACHE = `oa-data-${DATA_VERSION}`;
 const MEDIA_CACHE = `oa-diagrams-${MEDIA_VERSION}`;
 const AUDIO_CACHE = `oa-audio-${AUDIO_VERSION}`;
+const REWARD_3D_CACHE = `oa-3d-assets-${REWARD_3D_VERSION}`;
 
 /**
  * TEMPORARY LEGACY MIGRATION ESCAPE (@deprecated - safe to remove in future):
@@ -46,13 +48,29 @@ const SHELL_ASSETS = [
   "./core/scratchpad.js",
   "./core/settings-dialog.js",
   "./core/story-store.js",
-  "./vendor/three.min.js",
+  "./vendor/three/three.core.min.js",
+  "./vendor/three/three.module.min.js",
+  "./vendor/three/addons/loaders/RGBELoader.js",
+  "./vendor/three/addons/objects/Reflector.js",
+  "./vendor/three/addons/postprocessing/EffectComposer.js",
+  "./vendor/three/addons/postprocessing/MaskPass.js",
+  "./vendor/three/addons/postprocessing/OutputPass.js",
+  "./vendor/three/addons/postprocessing/Pass.js",
+  "./vendor/three/addons/postprocessing/RenderPass.js",
+  "./vendor/three/addons/postprocessing/ShaderPass.js",
+  "./vendor/three/addons/postprocessing/UnrealBloomPass.js",
+  "./vendor/three/addons/shaders/CopyShader.js",
+  "./vendor/three/addons/shaders/LuminosityHighPassShader.js",
+  "./vendor/three/addons/shaders/OutputShader.js",
   "./reward/",
   "./reward/index.html",
   "./reward/reward.js",
   "./reward/garage-race.js",
   "./reward/car/catalog.js",
   "./reward/car/car-audio.js",
+  "./reward/car/graphics-quality.js",
+  "./reward/car/pbr-assets.js",
+  "./reward/car/post-pipeline.js",
   "./reward/car/scene-kit.js",
   "./reward/car/car-models.js",
   "./reward/car/garage-room.js",
@@ -211,7 +229,7 @@ self.addEventListener("install", (event) => {
 });
 
 self.addEventListener("activate", (event) => {
-  const activeCaches = new Set([SHELL_CACHE, DATA_CACHE, MEDIA_CACHE, AUDIO_CACHE]);
+  const activeCaches = new Set([SHELL_CACHE, DATA_CACHE, MEDIA_CACHE, AUDIO_CACHE, REWARD_3D_CACHE]);
   event.waitUntil(
     caches
       .keys()
@@ -237,7 +255,8 @@ self.addEventListener("message", (event) => {
       shell: SHELL_VERSION,
       data: DATA_VERSION,
       media: MEDIA_VERSION,
-      audio: AUDIO_VERSION
+      audio: AUDIO_VERSION,
+      reward3d: REWARD_3D_VERSION
     });
   }
 });
@@ -278,6 +297,29 @@ self.addEventListener("fetch", (event) => {
   // Immutable Range-safe cache-first tier for pre-generated MP3 speech clips
   if (url.pathname.includes("/assets/audio/clips/")) {
     event.respondWith(serveCachedAudio(request));
+    return;
+  }
+
+  // Lazy on-demand cache-first tier for 3D Reward Hub PBR photo textures & HDRI environments
+  if (
+    url.pathname.includes("/assets/textures/") ||
+    url.pathname.includes("/assets/hdri/")
+  ) {
+    event.respondWith(
+      caches.open(REWARD_3D_CACHE).then(async (cache) => {
+        const cached = await cache.match(request, { ignoreSearch: true });
+        if (cached) return cached;
+        try {
+          const response = await fetch(request, { credentials: "same-origin" });
+          if (response && response.ok && response.status === 200) {
+            event.waitUntil(cache.put(request, response.clone()));
+          }
+          return response;
+        } catch {
+          return new Response("", { status: 503, statusText: "Offline" });
+        }
+      })
+    );
     return;
   }
 

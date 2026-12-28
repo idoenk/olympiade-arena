@@ -1,12 +1,16 @@
 /**
- * 3D Workshop Garage room environment, turntable pedestal, biome preview monitor,
- * and animated repair bay diorama.
- * Reusable across Circuit Race and future Three.js car game modes.
+ * 3D Workshop Garage Showroom Environment:
+ * - CC0 Photographic Concrete/Epoxy PBR floor + Planar Reflector mirror on High tier
+ * - CC0 Studio HDRI (garage.hdr) for realistic clearcoat paint & chrome reflections
+ * - CC0 Brick & Concrete PBR workshop walls, HDR LED overhead softboxes, soft shadows,
+ *   turntable pedestal, biome preview monitor, and animated repair bay diorama.
  */
 
+import { Reflector } from "three/addons/objects/Reflector.js";
 import { GARAGE_CATALOG, BIOME_CONFIGS, canvasTex } from "./catalog.js";
+import { configureSunShadow } from "./scene-kit.js";
 
-export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
+export function createGarageRoom(THREE, kit, { scene, hemi, sunL, pbr = null, getPreset = null }) {
   const { GEO, mat, mk } = kit;
 
   let garageGroup = null;
@@ -15,6 +19,10 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
   let garageBiomeScreen = null;
   let garageBiomeTex = null;
   let garageMechanicArm = null;
+  let floorMirror = null;
+  let floorOverlay = null;
+  let hdriTokenId = 0;
+
   const ownedTextures = [];
   const ownedGeos = [];
   const ownedMats = [];
@@ -34,14 +42,59 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
     return m;
   }
 
+  function syncPlanarReflection() {
+    const preset = getPreset?.();
+    const enableMirror = Boolean(preset?.planarReflection);
+    if (enableMirror && !floorMirror && garageGroup) {
+      const mirrorGeo = trackGeo(new THREE.PlaneGeometry(32, 26));
+      floorMirror = new Reflector(mirrorGeo, {
+        clipBias: 0.004,
+        textureWidth: 512,
+        textureHeight: 512,
+        color: 0x7a8098
+      });
+      floorMirror.rotation.x = -Math.PI / 2;
+      floorMirror.position.y = -0.015;
+      garageGroup.add(floorMirror);
+    }
+    if (floorMirror) floorMirror.visible = enableMirror;
+    if (floorOverlay) {
+      floorOverlay.material.opacity = enableMirror ? 0.68 : 1.0;
+      floorOverlay.material.transparent = enableMirror;
+      floorOverlay.material.needsUpdate = true;
+    }
+  }
+
   function applyAtmosphere() {
-    hemi.color.setHex(0xfff8e7);
-    hemi.groundColor.setHex(0x2a2250);
-    hemi.intensity = 1.08;
-    sunL.color.setHex(0xfff3d6);
-    sunL.intensity = 0.92;
-    scene.fog = new THREE.Fog(0x161230, 20, 60);
-    scene.background = new THREE.Color(0x161230);
+    const preset = getPreset?.();
+    hemi.color.setHex(0xfff4e0);
+    hemi.groundColor.setHex(0x23203d);
+    hemi.intensity = preset?.useEnvMap === false ? 1.15 : 0.78;
+    sunL.color.setHex(0xfff5e4);
+    sunL.intensity = preset?.useEnvMap === false ? 1.9 : 1.65;
+    sunL.position.set(10, 16, 12);
+    sunL.target.position.set(0, 1.0, 0);
+    sunL.target.updateMatrixWorld();
+    configureSunShadow(sunL, preset, { halfExtent: 16, near: 2, far: 48 });
+
+    scene.fog = new THREE.Fog(0x141326, 22, 62);
+    scene.background = new THREE.Color(0x141326);
+
+    if (pbr) {
+      const myToken = ++hdriTokenId;
+      pbr.applyHDRI(scene, "garage", {
+        useEnvMap: preset?.useEnvMap !== false,
+        useHDRI: Boolean(preset?.useHDRI),
+        asBackground: false,
+        envIntensity: 1.35,
+        fallbackTop: 0x3b3564,
+        fallbackBot: 0x16132b,
+        fallbackSun: 0xfff5e0,
+        isIndoor: true,
+        requestToken: { isCurrent: () => myToken === hdriTokenId }
+      });
+    }
+    syncPlanarReflection();
   }
 
   function updateBiomeMonitor(biomeId) {
@@ -81,6 +134,7 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       },
       THREE
     );
+    garageBiomeTex.colorSpace = THREE.SRGBColorSpace;
     garageBiomeScreen.material.map = garageBiomeTex;
     garageBiomeScreen.material.needsUpdate = true;
   }
@@ -90,49 +144,86 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       const grp = (garageGroup = new THREE.Group());
       scene.add(grp);
 
-      // Epoxy workshop floor
-      const floorTex = trackTex(
-        canvasTex(
-          256,
-          256,
-          (x, w, h) => {
-            x.fillStyle = "#231f42";
-            x.fillRect(0, 0, w, h);
-            x.fillStyle = "#2b2650";
-            x.fillRect(0, 0, w / 2, h / 2);
-            x.fillRect(w / 2, h / 2, w / 2, h / 2);
-            x.strokeStyle = "rgba(255,255,255,0.06)";
-            x.lineWidth = 2;
-            x.strokeRect(0, 0, w, h);
-          },
-          THREE
-        )
-      );
-      floorTex.wrapS = floorTex.wrapT = THREE.RepeatWrapping;
-      floorTex.repeat.set(8, 7);
-      const floor = new THREE.Mesh(
-        trackGeo(new THREE.PlaneGeometry(32, 26)),
-        trackMat(new THREE.MeshLambertMaterial({ map: floorTex }))
-      );
-      floor.rotation.x = -Math.PI / 2;
-      grp.add(floor);
+      // Photographic Concrete + Waxed Epoxy PBR Floor (glossy wet/wax roughness variation!)
+      const floorGeo = trackGeo(new THREE.PlaneGeometry(32, 26));
+      const useFullPBR = getPreset?.()?.useNormalRoughMaps !== false;
+      let floorMat;
+      if (pbr) {
+        const floorDiff = trackTex(
+          pbr.createCompositeRoadDiffuse({
+            baseName: "concrete",
+            tintColor: "#23253b",
+            tintAlpha: 0.66,
+            wetness: 0.35,
+            repeatX: 6,
+            repeatY: 5,
+            drawMarkings(x, w, h) {
+              x.strokeStyle = "rgba(255,255,255,0.08)";
+              x.lineWidth = 4;
+              x.strokeRect(2, 2, w - 4, h - 4);
+              x.strokeRect(2, h / 2, w - 4, 2);
+              x.strokeRect(w / 2, 2, 2, h - 4);
+            }
+          })
+        );
+        if (useFullPBR) {
+          const wetConcrete = pbr.createWetSurfaceMaps({
+            baseName: "concrete",
+            wetness: 0.58,
+            repeatX: 6,
+            repeatY: 5,
+            seed: 77
+          });
+          floorMat = trackMat(
+            new THREE.MeshStandardMaterial({
+              map: floorDiff,
+              normalMap: wetConcrete.normalMap,
+              normalScale: new THREE.Vector2(0.55, 0.55),
+              roughnessMap: wetConcrete.roughnessMap,
+              aoMap: wetConcrete.aoMap,
+              aoMapIntensity: 0.65,
+              roughness: 0.42,
+              metalness: 0.14,
+              envMapIntensity: 1.35
+            })
+          );
+        } else {
+          floorMat = trackMat(new THREE.MeshLambertMaterial({ map: floorDiff }));
+        }
+      } else {
+        floorMat = trackMat(
+          new THREE.MeshStandardMaterial({ color: 0x262442, roughness: 0.3, metalness: 0.12 })
+        );
+      }
+      floorOverlay = new THREE.Mesh(floorGeo, floorMat);
+      floorOverlay.rotation.x = -Math.PI / 2;
+      floorOverlay.receiveShadow = true;
+      grp.add(floorOverlay);
+      syncPlanarReflection();
 
-      // Yellow safety ring around turntable
+      // Glowing yellow safety ring around turntable
       const safetyRing = new THREE.Mesh(
         trackGeo(new THREE.RingGeometry(4.85, 5.15, 48)),
         mat(0xffd23f, "glow")
       );
       safetyRing.rotation.x = -Math.PI / 2;
-      safetyRing.position.y = 0.02;
+      safetyRing.position.y = 0.025;
       grp.add(safetyRing);
 
-      // Back & side walls + hazard skirting
-      const wallMat = mat(0x26204d);
-      const backWall = mk("box", wallMat, grp, 32, 11, 0.5, 0, 5.5, -9.6);
-      backWall.receiveShadow = false;
-      mk("box", mat(0x1f1a40), grp, 0.5, 11, 26, -14.5, 5.5, 0);
-      mk("box", mat(0x1f1a40), grp, 0.5, 11, 26, 14.5, 5.5, 0);
+      // Photographic Brick back wall & Concrete side walls (with real normal + AO crevices)
+      const backWallMat = pbr ? mat(0x5b4c5e, "brick") : mat(0x26204d);
+      const sideWallMat = pbr ? mat(0x3a3b52, "concrete") : mat(0x1f1a40);
+      const backWall = mk("box", backWallMat, grp, 32, 11, 0.5, 0, 5.5, -9.6);
+      backWall.castShadow = false;
+      backWall.receiveShadow = true;
+      const leftWall = mk("box", sideWallMat, grp, 0.5, 11, 26, -14.5, 5.5, 0);
+      leftWall.castShadow = false;
+      leftWall.receiveShadow = true;
+      const rightWall = mk("box", sideWallMat, grp, 0.5, 11, 26, 14.5, 5.5, 0);
+      rightWall.castShadow = false;
+      rightWall.receiveShadow = true;
 
+      // Hazard skirting strip along back wall
       const hazardTex = trackTex(
         canvasTex(
           256,
@@ -154,20 +245,22 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
           THREE
         )
       );
+      hazardTex.colorSpace = THREE.SRGBColorSpace;
       hazardTex.wrapS = THREE.RepeatWrapping;
       hazardTex.repeat.set(8, 1);
       const skirt = new THREE.Mesh(
         GEO.plane,
-        trackMat(new THREE.MeshBasicMaterial({ map: hazardTex }))
+        trackMat(new THREE.MeshStandardMaterial({ map: hazardTex, roughness: 0.65, metalness: 0.05 }))
       );
       skirt.scale.set(31, 0.55, 1);
       skirt.position.set(0, 0.28, -9.32);
+      skirt.receiveShadow = true;
       grp.add(skirt);
 
-      // Ceiling beams & glowing LED light strips
+      // Industrial ceiling beams & HDR emissive studio LED softbox bars
       for (const bz of [-6.5, -1.5, 3.5]) {
-        mk("box", mat(0x171333), grp, 30, 0.45, 0.55, 0, 9.8, bz);
-        mk("box", mat(0xfff8e1, "glow"), grp, 12, 0.14, 0.32, 0, 9.52, bz);
+        mk("box", mat(0x1a1c2b, "chrome"), grp, 30, 0.45, 0.55, 0, 9.8, bz);
+        mk("box", mat(0xfff8e6, "glow"), grp, 12, 0.14, 0.34, 0, 9.52, bz);
       }
 
       // Neon Box Sign "GARAGE" on back wall
@@ -193,17 +286,26 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
           THREE
         )
       );
-      mk("box", mat(0x120e29, "shiny"), grp, 8.4, 2.5, 0.35, 0, 5.6, -9.25);
+      neonTex.colorSpace = THREE.SRGBColorSpace;
+      mk("box", mat(0x141628, "chrome"), grp, 8.4, 2.5, 0.35, 0, 5.6, -9.25);
       const neonFace = new THREE.Mesh(
         GEO.plane,
-        trackMat(new THREE.MeshBasicMaterial({ map: neonTex }))
+        trackMat(
+          new THREE.MeshStandardMaterial({
+            map: neonTex,
+            emissive: 0xffffff,
+            emissiveMap: neonTex,
+            emissiveIntensity: 1.35,
+            roughness: 0.2
+          })
+        )
       );
       neonFace.scale.set(8.0, 2.2, 1);
       neonFace.position.set(0, 5.6, -9.05);
       grp.add(neonFace);
 
       // Biome Preview Monitor on right back wall
-      mk("box", mat(0x120e29, "shiny"), grp, 4.8, 2.8, 0.3, 7.4, 4.8, -9.25);
+      mk("box", mat(0x141628, "chrome"), grp, 4.8, 2.8, 0.3, 7.4, 4.8, -9.25);
       garageBiomeScreen = new THREE.Mesh(
         GEO.plane,
         trackMat(new THREE.MeshBasicMaterial({ color: 0xffffff }))
@@ -219,8 +321,8 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       grp.add(toolBay);
 
       const redChest = mat(0xd32f2f, "shiny");
-      const silver = mat(0xcfd8dc, "shiny");
-      const dark = mat(0x222428);
+      const silver = mat(0xdce3ec, "chrome");
+      const dark = mat(0x1b1e24, "rubber");
       mk("box", redChest, toolBay, 2.8, 2.1, 1.2, 0, 1.2, 0);
       mk("box", dark, toolBay, 2.9, 0.12, 1.28, 0, 2.28, 0);
       for (let d = 0; d < 4; d++) {
@@ -234,7 +336,6 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       ]) {
         mk("cyl", dark, toolBay, 0.14, 0.16, 0.14, cx, 0.08, cz);
       }
-      // Wall pegboard with tool silhouettes behind chest
       const pegTex = trackTex(
         canvasTex(
           256,
@@ -256,15 +357,15 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
           THREE
         )
       );
+      pegTex.colorSpace = THREE.SRGBColorSpace;
       const peg = new THREE.Mesh(
         GEO.plane,
-        trackMat(new THREE.MeshBasicMaterial({ map: pegTex }))
+        trackMat(new THREE.MeshStandardMaterial({ map: pegTex, roughness: 0.6, metalness: 0.35 }))
       );
       peg.scale.set(3.4, 2.1, 1);
       peg.position.set(0, 3.6, -0.55);
       toolBay.add(peg);
 
-      // Stacked spare tires & oil drums
       for (let t = 0; t < 3; t++) {
         mk("cyl", dark, grp, 0.72, 0.38, 0.72, 10.4, 0.2 + t * 0.39, -4.2);
         mk("cyl", silver, grp, 0.36, 0.4, 0.36, 10.4, 0.2 + t * 0.39, -4.2);
@@ -272,7 +373,7 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       mk("cyl", mat(0x1e88e5, "shiny"), grp, 0.62, 1.65, 0.62, 10.6, 0.82, -6.8);
       mk("cyl", mat(0xff9100, "shiny"), grp, 0.62, 1.65, 0.62, 9.2, 0.82, -7.4);
 
-      // Second Car Under Repair (Left Bay: open hood, missing wheel, jack stands, mechanic under chassis)
+      // Second Car Under Repair (Left Bay)
       const repairBay = new THREE.Group();
       repairBay.position.set(-6.8, 0, -3.8);
       repairBay.rotation.y = 0.48;
@@ -292,22 +393,18 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       repairCar.position.y = 0.38;
       repairBay.add(repairCar);
       const rBlue = mat(0x1e6fe8, "shiny");
-      const rGlass = mat(0x1b2a4a, "shiny");
-      // Main chassis & cabin (hood omitted so open hood hinges up cleanly)
+      const rGlass = mat(0x132238, "glass");
       mk("box", rBlue, repairCar, 2.05, 0.52, 2.6, 0, 0.68, 0.75);
       mk("box", rGlass, repairCar, 1.6, 0.5, 1.45, 0, 1.18, 0.65);
       mk("box", rBlue, repairCar, 1.48, 0.12, 1.2, 0, 1.48, 0.7);
-      // Engine bay & metallic engine block
       mk("box", dark, repairCar, 1.85, 0.36, 1.55, 0, 0.58, -1.25);
       mk("box", silver, repairCar, 0.85, 0.48, 0.95, 0, 0.92, -1.25);
       mk("box", redChest, repairCar, 0.62, 0.16, 0.75, 0, 1.2, -1.25);
-      // Open hood hinged upward
       const hoodPivot = new THREE.Group();
       hoodPivot.position.set(0, 0.96, -0.52);
       hoodPivot.rotation.x = 0.78;
       repairCar.add(hoodPivot);
       mk("box", rBlue, hoodPivot, 1.88, 0.1, 1.55, 0, 0, -0.78);
-      // 3 mounted wheels + 1 missing front-right wheel (showing brake disc)
       for (const [wx, wz, mounted] of [
         [-1.1, -1.35, true],
         [1.1, -1.35, false],
@@ -321,33 +418,32 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
           mk("cyl", silver, repairCar, 0.32, 0.14, 0.32, wx - 0.08, 0.5, wz).rotation.z = Math.PI / 2;
         }
       }
-      // Detached wheel leaning beside the car
       const looseTire = mk("cyl", dark, repairBay, 0.5, 0.42, 0.5, 2.15, 0.5, -1.1);
       looseTire.rotation.z = Math.PI / 2 - 0.28;
       looseTire.rotation.y = 0.35;
 
-      // Mechanic on red creeper checking under the engine/chassis
+      // Mechanic on red creeper
       const mechUnder = new THREE.Group();
       mechUnder.position.set(0.15, 0.12, -2.15);
       repairBay.add(mechUnder);
       const overall = mat(0x1565c0);
       const skin = mat(0xffcc99);
       const cap = mat(0xffd23f, "shiny");
-      mk("box", redChest, mechUnder, 0.75, 0.1, 1.55, 0, 0.06, 0); // creeper board
-      mk("box", overall, mechUnder, 0.58, 0.28, 0.85, 0, 0.24, 0.15); // torso
-      mk("sph", skin, mechUnder, 0.22, 0.22, 0.22, 0, 0.28, -0.42); // head under bumper
-      mk("box", cap, mechUnder, 0.36, 0.14, 0.36, 0, 0.36, -0.42); // cap
+      mk("box", redChest, mechUnder, 0.75, 0.1, 1.55, 0, 0.06, 0);
+      mk("box", overall, mechUnder, 0.58, 0.28, 0.85, 0, 0.24, 0.15);
+      mk("sph", skin, mechUnder, 0.22, 0.22, 0.22, 0, 0.28, -0.42);
+      mk("box", cap, mechUnder, 0.36, 0.14, 0.36, 0, 0.36, -0.42);
       for (const lx of [-0.16, 0.16]) {
-        mk("box", overall, mechUnder, 0.2, 0.22, 0.75, lx, 0.22, 0.92); // legs sticking out
-        mk("box", dark, mechUnder, 0.22, 0.26, 0.22, lx, 0.24, 1.32); // boots
+        mk("box", overall, mechUnder, 0.2, 0.22, 0.75, lx, 0.22, 0.92);
+        mk("box", dark, mechUnder, 0.22, 0.26, 0.22, lx, 0.24, 1.32);
       }
       garageMechanicArm = new THREE.Group();
       garageMechanicArm.position.set(0.32, 0.32, -0.15);
       mechUnder.add(garageMechanicArm);
       mk("box", overall, garageMechanicArm, 0.16, 0.55, 0.16, 0, 0.25, 0);
-      mk("box", silver, garageMechanicArm, 0.08, 0.38, 0.12, 0, 0.55, -0.05); // wrench
+      mk("box", silver, garageMechanicArm, 0.08, 0.38, 0.12, 0, 0.55, -0.05);
 
-      // Second mechanic standing beside the open hood
+      // Second mechanic standing beside open hood
       const mechStand = new THREE.Group();
       mechStand.position.set(1.65, 0, -2.1);
       mechStand.rotation.y = -0.8;
@@ -363,20 +459,22 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
     if (!pedestal) {
       pedestal = new THREE.Group();
       const base = new THREE.Mesh(
-        trackGeo(new THREE.CylinderGeometry(4.3, 4.7, 0.55, 36)),
-        mat(0x1f1754, "shiny")
+        trackGeo(new THREE.CylinderGeometry(4.3, 4.7, 0.55, 42)),
+        mat(0x1f2238, "chrome")
       );
       base.position.y = 0.275;
+      base.castShadow = true;
+      base.receiveShadow = true;
       pedestal.add(base);
       const rim = new THREE.Mesh(
-        trackGeo(new THREE.TorusGeometry(4.35, 0.08, 8, 48)),
+        trackGeo(new THREE.TorusGeometry(4.35, 0.08, 10, 48)),
         mat(0x38f2ff, "glow")
       );
       rim.rotation.x = Math.PI / 2;
       rim.position.y = 0.54;
       pedestal.add(rim);
       const innerRim = new THREE.Mesh(
-        trackGeo(new THREE.TorusGeometry(3.55, 0.05, 8, 48)),
+        trackGeo(new THREE.TorusGeometry(3.55, 0.05, 10, 48)),
         mat(0xffd23f, "glow")
       );
       innerRim.rotation.x = Math.PI / 2;
@@ -408,6 +506,7 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
     if (garageGroup) garageGroup.visible = on;
     if (pedestal) pedestal.visible = on;
     if (garageCar) garageCar.visible = on;
+    if (on) syncPlanarReflection();
   }
 
   function update(elapsed, yaw) {
@@ -437,6 +536,9 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
       scene.remove(garageGroup);
       garageGroup = null;
     }
+    floorMirror?.dispose?.();
+    floorMirror = null;
+    floorOverlay = null;
     if (garageBiomeTex) {
       garageBiomeTex.dispose();
       garageBiomeTex = null;
@@ -453,6 +555,7 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL }) {
     ensureBuilt,
     setVisible,
     applyAtmosphere,
+    syncPlanarReflection,
     updateBiomeMonitor,
     setCar,
     update,

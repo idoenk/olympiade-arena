@@ -1,68 +1,327 @@
 /**
- * Shared Three.js r128 rendering primitives: cached materials, base geometries,
- * static mesh batching, additive/smoke particle FX, and GPU-friendly WeatherFX.
- * Reusable across Garage, Circuit Race, and future Three.js car game modes.
+ * Shared Three.js r174 PBR rendering primitives:
+ * - Physical/Standard automotive & street materials (clearcoat paint, chrome, glass, rubber, HDR emissive glow)
+ * - Wind-swaying backlit translucent foliage shader (#7 Translucency)
+ * - UV-preserving static mesh batching with custom PBR material support & shadows
+ * - Enhanced undercarriage contact AO decal (#4)
+ * - Upgraded GPU-friendly FX particles (sparks, exhaust smoke, water spray mist, steam) (#9)
+ * - Dynamic sun shadow frustum follower (#6 Soft Shadow)
  */
 
 import { rand, pick, clamp, lerp, canvasTex } from "./catalog.js";
 
-export function createSceneKit(THREE, { scene } = {}) {
+export function configureRendererPBR(THREE, renderer, preset) {
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.06;
+  renderer.shadowMap.enabled = Boolean(preset?.shadows);
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const pr = Math.min(window.devicePixelRatio || 1, preset?.pixelRatioCap || 1.5);
+  renderer.setPixelRatio(pr);
+}
+
+export function configureSunShadow(sunL, preset, { halfExtent = 34, near = 10, far = 260 } = {}) {
+  if (!sunL) return;
+  const enabled = Boolean(preset?.shadows && preset?.shadowSize > 0);
+  sunL.castShadow = enabled;
+  if (!enabled) return;
+  const size = preset.shadowSize || 1024;
+  if (sunL.shadow.mapSize.width !== size || sunL.shadow.mapSize.height !== size) {
+    sunL.shadow.mapSize.set(size, size);
+    if (sunL.shadow.map) {
+      sunL.shadow.map.dispose();
+      sunL.shadow.map = null;
+    }
+  }
+  const cam = sunL.shadow.camera;
+  cam.left = -halfExtent;
+  cam.right = halfExtent;
+  cam.top = halfExtent;
+  cam.bottom = -halfExtent;
+  cam.near = near;
+  cam.far = far;
+  cam.updateProjectionMatrix();
+  sunL.shadow.bias = -0.0006;
+  sunL.shadow.normalBias = 0.045;
+  sunL.shadow.radius = 2.6;
+}
+
+export function createSceneKit(THREE, { scene, pbr = null, preset = null } = {}) {
   const V3 = THREE.Vector3;
   const _mats = {};
   const SWAY = { value: 0 };
+  const SUN_DIR = { value: new THREE.Vector3(0.45, 0.82, 0.35).normalize() };
+  const TRANS_STRENGTH = { value: preset?.translucency === false ? 0.0 : 1.0 };
+  const TRANS_COLOR = { value: new THREE.Color(0xc5f068) };
 
-  function mat(c, opt) {
-    const k = `${c}|${opt || ""}`;
-    if (_mats[k]) return _mats[k];
-    let m;
-    if (opt === "shiny") {
-      m = new THREE.MeshPhongMaterial({ color: c, shininess: 90, specular: 0x777777 });
-    } else if (opt === "glow") {
-      m = new THREE.MeshBasicMaterial({ color: c });
-    } else if (opt === "flat") {
-      m = new THREE.MeshPhongMaterial({ color: c, flatShading: true, shininess: 12, specular: 0x222222 });
-    } else if (opt === "sway") {
-      m = new THREE.MeshLambertMaterial({ color: c });
-      m.onBeforeCompile = (sh) => {
-        sh.uniforms.uTime = SWAY;
+  function injectSwayAndTranslucency(m, { sway = true, translucent = true } = {}) {
+    m.onBeforeCompile = (sh) => {
+      sh.uniforms.uTime = SWAY;
+      sh.uniforms.uSunDir = SUN_DIR;
+      sh.uniforms.uTransStrength = TRANS_STRENGTH;
+      sh.uniforms.uTransColor = TRANS_COLOR;
+      if (sway) {
         sh.vertexShader =
           "uniform float uTime;\n" +
           sh.vertexShader.replace(
             "#include <begin_vertex>",
-            "#include <begin_vertex>\nfloat sw=sin(uTime*1.7+position.x*0.06+position.z*0.045);float hh=max(0.0,position.y-1.5);transformed.x+=sw*hh*0.04;transformed.z+=cos(uTime*1.3+position.x*0.05)*hh*0.025;"
+            "#include <begin_vertex>\nfloat sw=sin(uTime*1.85+position.x*0.06+position.z*0.045);float hh=max(0.0,position.y-1.2);transformed.x+=sw*hh*0.042;transformed.z+=cos(uTime*1.35+position.x*0.05)*hh*0.026;"
           );
-      };
+      }
+      if (translucent) {
+        sh.fragmentShader =
+          "uniform vec3 uSunDir;\nuniform float uTransStrength;\nuniform vec3 uTransColor;\n" +
+          sh.fragmentShader.replace(
+            "#include <lights_fragment_end>",
+            `#include <lights_fragment_end>
+            if (uTransStrength > 0.01) {
+              vec3 _tvd = normalize(vViewPosition);
+              vec3 _tld = normalize((viewMatrix * vec4(uSunDir, 0.0)).xyz);
+              float _backLit = pow(clamp(dot(_tvd, -_tld), 0.0, 1.0), 2.4);
+              float _rimLit = pow(1.0 - abs(dot(geometryNormal, _tvd)), 2.2) * 0.42;
+              reflectedLight.directDiffuse += diffuseColor.rgb * uTransColor * (_backLit * 1.15 + _rimLit) * uTransStrength;
+            }`
+          );
+      }
+    };
+    return m;
+  }
+
+  let activeUseClearcoat = preset?.useClearcoat !== false;
+  let activeUseFullPBR = preset?.useNormalRoughMaps !== false;
+
+  function mat(c, opt) {
+    const k = `${c}|${opt || ""}|${activeUseFullPBR ? 1 : 0}`;
+    if (_mats[k]) return _mats[k];
+    let m;
+    if (!activeUseFullPBR) {
+      // Fast photo-textured path for Low tier / software WebGL (5x faster fragment shading)
+      if (opt === "shiny" || opt === "chrome" || opt === "glass") {
+        m = new THREE.MeshPhongMaterial({
+          color: c,
+          shininess: opt === "glass" ? 130 : opt === "chrome" ? 110 : 85,
+          specular: opt === "chrome" ? 0xcbd5e1 : 0x777777
+        });
+      } else if (opt === "glow") {
+        m = new THREE.MeshBasicMaterial({ color: c, toneMapped: false });
+      } else if (opt === "flat") {
+        m = new THREE.MeshPhongMaterial({ color: c, flatShading: true, shininess: 14, specular: 0x222222 });
+      } else if (opt === "foliage") {
+        const fTex = pbr?.getFoliageTextures?.();
+        m = new THREE.MeshLambertMaterial({
+          color: c,
+          map: fTex?.map || null,
+          alphaTest: fTex?.map ? 0.36 : 0.0,
+          side: THREE.DoubleSide
+        });
+      } else if (opt === "sway" || opt === "dbl") {
+        m = new THREE.MeshLambertMaterial({ color: c, side: THREE.DoubleSide });
+      } else if ((opt === "bark" || opt === "rock" || opt === "concrete" || opt === "brick") && pbr) {
+        const s = pbr.getPBRSet(opt, { repeatX: 2, repeatY: 2 });
+        m = new THREE.MeshLambertMaterial({ color: c, map: s.map });
+      } else {
+        m = new THREE.MeshLambertMaterial({ color: c });
+      }
+      _mats[k] = m;
+      return m;
+    }
+
+    if (opt === "shiny") {
+      // Automotive clearcoat metallic PBR paint
+      m = new THREE.MeshPhysicalMaterial({
+        color: c,
+        roughness: 0.24,
+        metalness: 0.36,
+        clearcoat: activeUseClearcoat ? 0.92 : 0.0,
+        clearcoatRoughness: 0.08,
+        envMapIntensity: 1.35
+      });
+      m.userData._clearcoatTarget = 0.92;
+    } else if (opt === "chrome") {
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        roughness: 0.14,
+        metalness: 0.92,
+        envMapIntensity: 1.65
+      });
+    } else if (opt === "glass") {
+      m = new THREE.MeshPhysicalMaterial({
+        color: c,
+        roughness: 0.06,
+        metalness: 0.18,
+        clearcoat: activeUseClearcoat ? 1.0 : 0.0,
+        clearcoatRoughness: 0.04,
+        envMapIntensity: 1.85
+      });
+      m.userData._clearcoatTarget = 1.0;
+    } else if (opt === "rubber") {
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        roughness: 0.92,
+        metalness: 0.03,
+        envMapIntensity: 0.55
+      });
+    } else if (opt === "glow") {
+      // HDR emissive luminance (>1.0) drives UnrealBloomPass selectively
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        emissive: c,
+        emissiveIntensity: 2.3,
+        roughness: 0.22,
+        metalness: 0.0,
+        toneMapped: false
+      });
+    } else if (opt === "flat") {
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        flatShading: true,
+        roughness: 0.84,
+        metalness: 0.05,
+        envMapIntensity: 0.75
+      });
+    } else if (opt === "sway") {
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        roughness: 0.68,
+        metalness: 0.0,
+        side: THREE.DoubleSide,
+        envMapIntensity: 0.8
+      });
+      injectSwayAndTranslucency(m, { sway: true, translucent: true });
+    } else if (opt === "foliage") {
+      const fTex = pbr?.getFoliageTextures?.();
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        map: fTex?.map || null,
+        alphaTest: fTex?.map ? 0.36 : 0.0,
+        roughness: 0.62,
+        metalness: 0.0,
+        side: THREE.DoubleSide,
+        envMapIntensity: 0.85
+      });
+      injectSwayAndTranslucency(m, { sway: true, translucent: true });
     } else if (opt === "dbl") {
-      m = new THREE.MeshLambertMaterial({ color: c, side: THREE.DoubleSide });
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        roughness: 0.84,
+        metalness: 0.04,
+        side: THREE.DoubleSide,
+        envMapIntensity: 0.8
+      });
+    } else if (opt === "bark" && pbr) {
+      const s = pbr.getPBRSet("bark", { repeatX: 1, repeatY: 2 });
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        map: s.map,
+        normalMap: s.normalMap,
+        normalScale: new THREE.Vector2(0.85, 0.85),
+        roughnessMap: s.roughnessMap,
+        aoMap: s.aoMap,
+        aoMapIntensity: 0.75,
+        roughness: 0.94,
+        metalness: 0.0,
+        envMapIntensity: 0.6
+      });
+      injectSwayAndTranslucency(m, { sway: true, translucent: false });
+    } else if (opt === "rock" && pbr) {
+      const s = pbr.getPBRSet("rock", { repeatX: 2, repeatY: 2 });
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        map: s.map,
+        normalMap: s.normalMap,
+        normalScale: new THREE.Vector2(1.0, 1.0),
+        roughnessMap: s.roughnessMap,
+        aoMap: s.aoMap,
+        aoMapIntensity: 0.8,
+        roughness: 0.92,
+        metalness: 0.04,
+        envMapIntensity: 0.7
+      });
+    } else if (opt === "concrete" && pbr) {
+      const s = pbr.getPBRSet("concrete", { repeatX: 2, repeatY: 2 });
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        map: s.map,
+        normalMap: s.normalMap,
+        normalScale: new THREE.Vector2(0.65, 0.65),
+        roughnessMap: s.roughnessMap,
+        aoMap: s.aoMap,
+        aoMapIntensity: 0.7,
+        roughness: 0.88,
+        metalness: 0.04,
+        envMapIntensity: 0.75
+      });
+    } else if (opt === "brick" && pbr) {
+      const s = pbr.getPBRSet("brick", { repeatX: 2, repeatY: 2 });
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        map: s.map,
+        normalMap: s.normalMap,
+        normalScale: new THREE.Vector2(0.9, 0.9),
+        roughnessMap: s.roughnessMap,
+        aoMap: s.aoMap,
+        aoMapIntensity: 0.8,
+        roughness: 0.88,
+        metalness: 0.02,
+        envMapIntensity: 0.7
+      });
     } else {
-      m = new THREE.MeshLambertMaterial({ color: c });
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        roughness: 0.84,
+        metalness: 0.04,
+        envMapIntensity: 0.8
+      });
     }
     _mats[k] = m;
     return m;
+  }
+
+  function setQualityPreset(nextPreset) {
+    TRANS_STRENGTH.value = nextPreset?.translucency === false ? 0.0 : 1.0;
+    const prevFullPBR = activeUseFullPBR;
+    activeUseFullPBR = nextPreset?.useNormalRoughMaps !== false;
+    activeUseClearcoat = nextPreset?.useClearcoat !== false;
+    for (const m of Object.values(_mats)) {
+      if (m && m.userData && m.userData._clearcoatTarget !== undefined) {
+        const nextCc = activeUseClearcoat ? m.userData._clearcoatTarget : 0.0;
+        if (m.clearcoat !== nextCc) {
+          m.clearcoat = nextCc;
+          m.needsUpdate = true;
+        }
+      }
+    }
+    return prevFullPBR !== activeUseFullPBR;
+  }
+
+  function setSunDirection(vec3, transHex = 0xc5f068) {
+    if (vec3) SUN_DIR.value.copy(vec3).normalize();
+    if (transHex !== undefined) TRANS_COLOR.value.setHex(transHex);
   }
 
   const GEO = {
     box: new THREE.BoxGeometry(1, 1, 1),
     sph: new THREE.SphereGeometry(1, 16, 12),
     sphLo: new THREE.SphereGeometry(1, 8, 6),
-    cyl: new THREE.CylinderGeometry(1, 1, 1, 16),
-    cylLo: new THREE.CylinderGeometry(1, 1, 1, 7),
-    cylT: new THREE.CylinderGeometry(0.6, 1, 1, 7),
-    cone: new THREE.ConeGeometry(1, 1, 12),
-    coneLo: new THREE.ConeGeometry(1, 1, 6),
+    cyl: new THREE.CylinderGeometry(1, 1, 1, 18),
+    cylLo: new THREE.CylinderGeometry(1, 1, 1, 8),
+    cylT: new THREE.CylinderGeometry(0.58, 1, 1, 8),
+    cone: new THREE.ConeGeometry(1, 1, 14),
+    coneLo: new THREE.ConeGeometry(1, 1, 7),
     dod: new THREE.DodecahedronGeometry(1, 0),
     oct: new THREE.OctahedronGeometry(1, 0),
     plane: new THREE.PlaneGeometry(1, 1),
-    vol: new THREE.CylinderGeometry(0.2, 1, 1, 9)
+    vol: new THREE.CylinderGeometry(0.2, 1, 1, 10)
   };
 
   function mk(g, c, parent, sx, sy, sz, x, y, z, opt) {
-    const m = new THREE.Mesh(
-      typeof g === "string" ? GEO[g] : g,
-      c && c.isMaterial ? c : mat(c, opt)
-    );
+    const material = c && c.isMaterial ? c : mat(c, opt);
+    const m = new THREE.Mesh(typeof g === "string" ? GEO[g] : g, material);
     m.scale.set(sx, sy === undefined ? sx : sy, sz === undefined ? sx : sz);
     m.position.set(x || 0, y || 0, z || 0);
+    const isGlowOrShadow = opt === "glow" || material === SHADOW_MAT || material.emissiveIntensity > 1.2;
+    m.castShadow = !isGlowOrShadow;
+    m.receiveShadow = !isGlowOrShadow;
     if (parent) parent.add(m);
     return m;
   }
@@ -73,7 +332,7 @@ export function createSceneKit(THREE, { scene } = {}) {
     (x) => {
       const g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
       g.addColorStop(0, "rgba(255,255,255,1)");
-      g.addColorStop(0.45, "rgba(255,255,255,.75)");
+      g.addColorStop(0.42, "rgba(255,255,255,.78)");
       g.addColorStop(1, "rgba(255,255,255,0)");
       x.fillStyle = g;
       x.fillRect(0, 0, 64, 64);
@@ -81,16 +340,50 @@ export function createSceneKit(THREE, { scene } = {}) {
     THREE
   );
 
-  const SHADOW_MAT = new THREE.MeshBasicMaterial({
-    map: canvasTex(
-      64,
-      64,
-      (x) => {
-        const g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
-        g.addColorStop(0, "rgba(0,0,0,.55)");
-        g.addColorStop(1, "rgba(0,0,0,0)");
+  // Organic soft smoke / mist / water-spray puff texture (#9 Particles)
+  const SMOKE_TEX = canvasTex(
+    64,
+    64,
+    (x) => {
+      const puffs = [
+        [32, 32, 24, 0.55],
+        [24, 28, 16, 0.42],
+        [40, 30, 15, 0.4],
+        [30, 39, 17, 0.36],
+        [37, 23, 14, 0.32]
+      ];
+      for (const [cx, cy, r, a] of puffs) {
+        const g = x.createRadialGradient(cx, cy, 0, cx, cy, r);
+        g.addColorStop(0, `rgba(255,255,255,${a})`);
+        g.addColorStop(0.55, `rgba(255,255,255,${(a * 0.45).toFixed(2)})`);
+        g.addColorStop(1, "rgba(255,255,255,0)");
         x.fillStyle = g;
         x.fillRect(0, 0, 64, 64);
+      }
+    },
+    THREE
+  );
+
+  // Deep multi-layered undercarriage contact Ambient Occlusion (#4)
+  const SHADOW_MAT = new THREE.MeshBasicMaterial({
+    map: canvasTex(
+      128,
+      128,
+      (x) => {
+        // Soft wide outer penumbra
+        const g1 = x.createRadialGradient(64, 64, 8, 64, 64, 62);
+        g1.addColorStop(0, "rgba(0,0,0,0.72)");
+        g1.addColorStop(0.55, "rgba(0,0,0,0.44)");
+        g1.addColorStop(0.85, "rgba(0,0,0,0.12)");
+        g1.addColorStop(1, "rgba(0,0,0,0)");
+        x.fillStyle = g1;
+        x.fillRect(0, 0, 128, 128);
+        // Deep inner core under chassis & wheel wells
+        const g2 = x.createRadialGradient(64, 64, 2, 64, 64, 38);
+        g2.addColorStop(0, "rgba(0,0,0,0.45)");
+        g2.addColorStop(1, "rgba(0,0,0,0)");
+        x.fillStyle = g2;
+        x.fillRect(0, 0, 128, 128);
       },
       THREE
     ),
@@ -102,22 +395,29 @@ export function createSceneKit(THREE, { scene } = {}) {
   class Batch {
     constructor() {
       this.parts = new Map();
+      this.customMats = new Map();
       this.m = new THREE.Matrix4();
       this.q = new THREE.Quaternion();
       this.e = new THREE.Euler();
     }
-    add(g, color, opt, x, y, z, sx, sy, sz, rx = 0, ry = 0, rz = 0) {
-      const key = `${color}|${opt || ""}`;
+    add(g, colorOrMat, opt, x, y, z, sx, sy, sz, rx = 0, ry = 0, rz = 0) {
+      let key;
+      if (colorOrMat && colorOrMat.isMaterial) {
+        key = `mat|${colorOrMat.uuid}`;
+        this.customMats.set(key, colorOrMat);
+      } else {
+        key = `${colorOrMat}|${opt || ""}`;
+      }
       if (!this.parts.has(key)) this.parts.set(key, []);
       this.q.setFromEuler(this.e.set(rx, ry, rz));
       this.m.compose(new V3(x, y, z), this.q, new V3(sx, sy, sz));
       this.parts.get(key).push([g, this.m.clone()]);
     }
-    build(parent) {
+    build(parent, { castShadow = true, receiveShadow = true } = {}) {
       for (const [key, list] of this.parts) {
         let count = 0;
         const gs = list.map(([g, m]) => {
-          let base = GEO[g];
+          let base = typeof g === "string" ? GEO[g] : g;
           if (base.index) {
             if (!_ni.has(base)) _ni.set(base, base.toNonIndexed());
             base = _ni.get(base);
@@ -129,19 +429,39 @@ export function createSceneKit(THREE, { scene } = {}) {
         });
         const pos = new Float32Array(count * 3);
         const nor = new Float32Array(count * 3);
+        const uvs = new Float32Array(count * 2);
         let o = 0;
         for (const g of gs) {
+          const cnt = g.attributes.position.count;
           pos.set(g.attributes.position.array, o * 3);
           nor.set(g.attributes.normal.array, o * 3);
-          o += g.attributes.position.count;
+          if (g.attributes.uv) {
+            uvs.set(g.attributes.uv.array, o * 2);
+          }
+          o += cnt;
           g.dispose();
         }
         const bg = new THREE.BufferGeometry();
         bg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
         bg.setAttribute("normal", new THREE.BufferAttribute(nor, 3));
+        bg.setAttribute("uv", new THREE.BufferAttribute(uvs, 2));
         bg.computeBoundingSphere();
-        const [c, opt] = key.split("|");
-        parent.add(new THREE.Mesh(bg, mat(+c, opt || undefined)));
+
+        let material;
+        let opt = "";
+        if (this.customMats.has(key)) {
+          material = this.customMats.get(key);
+        } else {
+          const split = key.split("|");
+          opt = split[1] || "";
+          material = mat(+split[0], opt || undefined);
+        }
+        const mesh = new THREE.Mesh(bg, material);
+        const isGlow = opt === "glow" || material.emissiveIntensity > 1.2;
+        mesh.castShadow = castShadow && !isGlow;
+        mesh.receiveShadow = receiveShadow && !isGlow;
+        mesh.userData.own = true;
+        parent.add(mesh);
       }
     }
   }
@@ -160,7 +480,7 @@ export function createSceneKit(THREE, { scene } = {}) {
       g.setAttribute("psize", new THREE.BufferAttribute(this.siz, 1));
       g.setAttribute("palpha", new THREE.BufferAttribute(this.alp, 1));
       this.mat = new THREE.ShaderMaterial({
-        uniforms: { map: { value: DOT_TEX }, scale: { value: 400 } },
+        uniforms: { map: { value: additive ? DOT_TEX : SMOKE_TEX }, scale: { value: 400 } },
         vertexShader:
           "attribute vec3 pcolor;attribute float psize;attribute float palpha;uniform float scale;varying vec3 vC;varying float vA;void main(){vC=pcolor;vA=palpha;vec4 mv=modelViewMatrix*vec4(position,1.0);gl_PointSize=psize*scale/max(0.5,-mv.z);gl_Position=projectionMatrix*mv;}",
         fragmentShader:
@@ -251,7 +571,7 @@ export function createSceneKit(THREE, { scene } = {}) {
       this.boxX = 56;
       this.boxY = 30;
       this.boxZ = 64;
-      this.maxN = 200;
+      this.maxN = 240;
       this.ox = new Float32Array(this.maxN);
       this.oy = new Float32Array(this.maxN);
       this.oz = new Float32Array(this.maxN);
@@ -262,9 +582,9 @@ export function createSceneKit(THREE, { scene } = {}) {
       this.rainGeo = new THREE.BufferGeometry();
       this.rainGeo.setAttribute("position", new THREE.BufferAttribute(this.rainPos, 3));
       this.rainMat = new THREE.LineBasicMaterial({
-        color: 0xbae6fd,
+        color: 0xcbeeff,
         transparent: true,
-        opacity: 0.36,
+        opacity: 0.44,
         depthWrite: false
       });
       this.rainMesh = new THREE.LineSegments(this.rainGeo, this.rainMat);
@@ -298,7 +618,7 @@ export function createSceneKit(THREE, { scene } = {}) {
         this.count = 0;
         return;
       }
-      this.count = Math.min(this.maxN, this.cfg.count || 120);
+      this.count = Math.min(this.maxN, this.cfg.count || 140);
       for (let i = 0; i < this.count; i++) {
         this.ox[i] = rand(-this.boxX * 0.5, this.boxX * 0.5);
         this.oy[i] = rand(-4, this.boxY - 4);
@@ -307,7 +627,7 @@ export function createSceneKit(THREE, { scene } = {}) {
         this.speedMul[i] = rand(0.75, 1.3);
       }
       if (this.cfg.type === "rain") {
-        this.rainMat.color.setHex(this.cfg.color || 0xbae6fd);
+        this.rainMat.color.setHex(this.cfg.color || 0xcbeeff);
         this.rainGeo.setDrawRange(0, this.count * 2);
       } else {
         this.ptMat.color.setHex(this.cfg.color || 0xffffff);
@@ -320,10 +640,10 @@ export function createSceneKit(THREE, { scene } = {}) {
           this.cfg.type === "snow"
             ? 0.62
             : this.cfg.type === "dust"
-              ? 0.46
+              ? 0.48
               : this.cfg.type === "embers"
-                ? 0.52
-                : 0.58;
+                ? 0.58
+                : 0.6;
         this.ptMat.needsUpdate = true;
         this.ptGeo.setDrawRange(0, this.count);
       }
@@ -353,12 +673,12 @@ export function createSceneKit(THREE, { scene } = {}) {
       if (this.cfg.type === "rain") {
         this.ptMesh.visible = false;
         this.rainMesh.visible = true;
-        this.rainMat.opacity = 0.36 * fade;
+        this.rainMat.opacity = 0.44 * fade;
         const pos = this.rainPos;
         for (let i = 0; i < this.count; i++) {
           const sp = this.speedMul[i];
-          this.oy[i] -= 36 * sp * dt;
-          this.ox[i] -= 3.2 * dt;
+          this.oy[i] -= 42 * sp * dt;
+          this.ox[i] -= 3.8 * dt;
           if (this.oy[i] < minY) {
             this.oy[i] += this.boxY;
             this.ox[i] = rand(-halfX, halfX);
@@ -372,8 +692,8 @@ export function createSceneKit(THREE, { scene } = {}) {
           pos[idx] = x;
           pos[idx + 1] = y;
           pos[idx + 2] = z;
-          pos[idx + 3] = x - 0.16;
-          pos[idx + 4] = y - 1.55;
+          pos[idx + 3] = x - 0.18;
+          pos[idx + 4] = y - 1.85;
           pos[idx + 5] = z;
         }
         this.rainGeo.attributes.position.needsUpdate = true;
@@ -381,7 +701,7 @@ export function createSceneKit(THREE, { scene } = {}) {
         this.rainMesh.visible = false;
         this.ptMesh.visible = true;
         const baseOp =
-          this.cfg.type === "dust" ? 0.32 : this.cfg.type === "snow" ? 0.72 : 0.76;
+          this.cfg.type === "dust" ? 0.34 : this.cfg.type === "snow" ? 0.74 : 0.82;
         this.ptMat.opacity = baseOp * fade;
         const pos = this.ptPos;
         const type = this.cfg.type;
@@ -392,7 +712,7 @@ export function createSceneKit(THREE, { scene } = {}) {
             this.oy[i] -= 6.8 * sp * dt;
             this.ox[i] += Math.sin(timeSec * 1.6 + ph) * 2.4 * dt;
           } else if (type === "embers") {
-            this.oy[i] += 5.2 * sp * dt;
+            this.oy[i] += 5.4 * sp * dt;
             this.ox[i] += Math.sin(timeSec * 2.2 + ph) * 2.8 * dt;
           } else if (type === "dust") {
             this.ox[i] += 6.5 * sp * dt;
@@ -429,11 +749,14 @@ export function createSceneKit(THREE, { scene } = {}) {
     SWAY,
     GEO,
     DOT_TEX,
+    SMOKE_TEX,
     SHADOW_MAT,
     mat,
     mk,
     Batch,
     FX,
-    WeatherFX
+    WeatherFX,
+    setQualityPreset,
+    setSunDirection
   };
 }

@@ -1,9 +1,10 @@
 /**
- * 3D Garage Customizer & Circuit Race orchestrator (offline Three.js r128).
+ * 3D Garage Customizer & Circuit Race orchestrator (offline Three.js r174 PBR).
  * Composes shared 3D car modules (./car/*) and circuit race modules (./race/*)
  * while preserving the public exports GARAGE_CATALOG and mountGarageRace.
  */
 
+import * as THREE from "three";
 import {
   GARAGE_CATALOG,
   BIOME_CONFIGS,
@@ -16,7 +17,10 @@ import {
   wrapDelta
 } from "./car/catalog.js";
 import { createRaceAudio } from "./car/car-audio.js";
-import { createSceneKit } from "./car/scene-kit.js";
+import { createSceneKit, configureRendererPBR } from "./car/scene-kit.js";
+import { createPBRAssetManager } from "./car/pbr-assets.js";
+import { resolveQualityPreset } from "./car/graphics-quality.js";
+import { createPostPipeline } from "./car/post-pipeline.js";
 import { createCarFactory } from "./car/car-models.js";
 import { createGarageRoom } from "./car/garage-room.js";
 import { createRaceProps } from "./race/race-props.js";
@@ -33,7 +37,6 @@ export function mountGarageRace({
   onSnapshotSaved,
   onTimerPauseChange
 } = {}) {
-  const THREE = window.THREE;
   if (!THREE || !container) {
     if (container) {
       container.innerHTML =
@@ -193,10 +196,11 @@ export function mountGarageRace({
   const finishAgainBtn = container.querySelector("#rwFinishAgainBtn");
   const finishGarageBtn = container.querySelector("#rwFinishGarageBtn");
 
-  // Three.js Renderer & Scene
+  // Three.js Renderer, Quality Tier, PBR Assets & Scene
   const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
-  const PR = Math.min(window.devicePixelRatio || 1, 1.5);
-  renderer.setPixelRatio(PR);
+  let qualityPreset = resolveQualityPreset(renderer);
+  let PR = Math.min(window.devicePixelRatio || 1, qualityPreset.pixelRatioCap || 1.5);
+  configureRendererPBR(THREE, renderer, qualityPreset);
   canvasHost.appendChild(renderer.domElement);
 
   const scene = new THREE.Scene();
@@ -207,11 +211,16 @@ export function mountGarageRace({
   let currentBaseFov = BASE_FOV;
   let fovBoost = 0;
   const camera = new THREE.PerspectiveCamera(BASE_FOV, BASE_ASPECT, 0.3, 3200);
-  const hemi = new THREE.HemisphereLight(0xffffff, 0x556633, 1.0);
+  const hemi = new THREE.HemisphereLight(0xffffff, 0x556633, 0.85);
   scene.add(hemi);
-  const sunL = new THREE.DirectionalLight(0xffffff, 0.85);
-  sunL.position.set(260, 460, 180);
+  const sunL = new THREE.DirectionalLight(0xffffff, 1.8);
+  sunL.position.set(120, 220, 90);
   scene.add(sunL);
+  scene.add(sunL.target);
+
+  const pbrAssets = createPBRAssetManager(renderer, { anisotropy: qualityPreset.anisotropy });
+  const postPipeline = createPostPipeline(renderer, scene, camera, qualityPreset);
+  const getPreset = () => qualityPreset;
 
   function isWeatherEnabled() {
     const cfg = store.getRewardStatus().carConfig;
@@ -220,15 +229,15 @@ export function mountGarageRace({
 
   // Shared 3D car infrastructure & Circuit Race builders
   const raceAudio = createRaceAudio(store);
-  const kit = createSceneKit(THREE, { scene });
+  const kit = createSceneKit(THREE, { scene, pbr: pbrAssets, preset: qualityPreset });
   const { V3, SWAY, FX, WeatherFX } = kit;
   const fxAdd = new FX(2000, true);
-  const fxSmoke = new FX(1400, false);
+  const fxSmoke = new FX(1800, false);
   const weatherFX = new WeatherFX();
 
   const carFactory = createCarFactory(THREE, kit);
   const { makeCar, spinWheels } = carFactory;
-  const garageRoom = createGarageRoom(THREE, kit, { scene, hemi, sunL });
+  const garageRoom = createGarageRoom(THREE, kit, { scene, hemi, sunL, pbr: pbrAssets, getPreset });
   const raceProps = createRaceProps(THREE, kit, carFactory);
   const raceWorld = createRaceWorld(THREE, kit, {
     scene,
@@ -237,9 +246,19 @@ export function mountGarageRace({
     fxAdd,
     fxSmoke,
     weatherFX,
-    isWeatherEnabled
+    isWeatherEnabled,
+    pbr: pbrAssets,
+    getPreset
   });
-  const { Track, makeFrame, place, trackPoint, buildWorld, applyWorldAtmosphere } = raceWorld;
+  const {
+    Track,
+    makeFrame,
+    place,
+    trackPoint,
+    buildWorld,
+    applyWorldAtmosphere,
+    updateShadowTarget
+  } = raceWorld;
   const {
     makeNitroBottle,
     makeCoinMesh,
@@ -490,8 +509,10 @@ export function mountGarageRace({
     if (isGarage) {
       weatherFX.setHidden();
       garageRoom.applyAtmosphere();
+      postPipeline.setBiomeGrade("garage");
     } else {
-      applyWorldAtmosphere(cfg.biome);
+      applyWorldAtmosphere(cfg.biome, 0, { forceHdri: true });
+      postPipeline.setBiomeGrade(cfg.biome);
     }
   }
 
@@ -531,7 +552,8 @@ export function mountGarageRace({
     garageRoom.updateBiomeMonitor(cfg.biome);
     garageRoom.setVisible(false);
     raceWorld.setVisible(true);
-    applyWorldAtmosphere(cfg.biome, 0);
+    applyWorldAtmosphere(cfg.biome, 0, { forceHdri: true });
+    postPipeline.setBiomeGrade(cfg.biome);
 
     P.car = makeCar(cfg, { flames: true, shadow: true, headlights: true });
     scene.add(P.car);
@@ -1310,11 +1332,54 @@ export function mountGarageRace({
   window.addEventListener("blur", onWindowBlur);
   document.addEventListener("visibilitychange", onVisibilityChange);
 
+  function applyQualityTier(choice) {
+    qualityPreset = resolveQualityPreset(renderer, choice);
+    PR = Math.min(window.devicePixelRatio || 1, qualityPreset.pixelRatioCap || 1.5);
+    configureRendererPBR(THREE, renderer, qualityPreset);
+    pbrAssets.setAnisotropy(qualityPreset.anisotropy);
+    const shaderModeChanged = Boolean(kit.setQualityPreset?.(qualityPreset));
+    postPipeline.setPreset(qualityPreset);
+    const cfg = store.getRewardStatus().carConfig;
+    const b = raceWorld.getCurrentBiome() || cfg.biome;
+    if (shaderModeChanged) {
+      garageRoom.dispose();
+      buildWorld(b, { visible: subMode !== "garage", forceRebuild: true });
+      if (subMode === "garage") {
+        rebuildGarageCar();
+      } else {
+        garageRoom.ensureBuilt();
+        garageRoom.updateBiomeMonitor(b);
+        garageRoom.setVisible(false);
+        if (P.car) {
+          const prevPos = P.car.position.clone();
+          const prevQuat = P.car.quaternion.clone();
+          scene.remove(P.car);
+          P.car = makeCar(cfg, { flames: true, shadow: true, headlights: true });
+          P.car.position.copy(prevPos);
+          P.car.quaternion.copy(prevQuat);
+          scene.add(P.car);
+        }
+      }
+    }
+    if (subMode === "garage") {
+      garageRoom.applyAtmosphere();
+      postPipeline.setBiomeGrade("garage");
+    } else {
+      applyWorldAtmosphere(b, 0, { forceHdri: true });
+      postPipeline.setBiomeGrade(b);
+    }
+    resize();
+  }
+
+  const onQualityChange = (e) => applyQualityTier(e?.detail?.choice);
+  window.addEventListener("oa:quality-change", onQualityChange);
+
   function resize() {
     const rect = canvasHost.getBoundingClientRect();
     if (rect.width <= 0 || rect.height <= 0) return;
     const aspect = rect.width / rect.height;
     renderer.setSize(rect.width, rect.height, false);
+    postPipeline.setSize(rect.width, rect.height);
     camera.aspect = aspect;
     if (aspect < BASE_ASPECT) {
       // Dynamic horizontal FOV: widen vertical FOV on portrait viewports so side lanes stay visible
@@ -1565,6 +1630,89 @@ export function mountGarageRace({
             0,
             2
           );
+        }
+
+        // Pointer #9 Particles: Wet road tire water spray, exhaust smoke/steam, desert dust & sharp drift sparks
+        if (P.y <= 0.12 && P.speed > 12) {
+          const wetness = activeBiomeCfg.wetness || 0;
+          const extraFx = qualityPreset.extraParticles;
+          if (wetness >= 0.3 && Math.random() < dt * (extraFx ? 36 : 16) * wetness) {
+            for (const wx of [-1.05, 1.05]) {
+              trackPoint(P.s - 1.9, P.x + wx, 0.25, tv);
+              fxSmoke.add(
+                tv.x,
+                tv.y,
+                tv.z,
+                rand(-1.6, 1.6) + wx * 1.4,
+                rand(1.4, 3.6),
+                rand(-1.6, 1.6),
+                0.46,
+                0.95,
+                2.55,
+                activeBiomeCfg.isNight ? 0x93c5fd : 0xe0f2fe,
+                6.5,
+                1.4,
+                0.42 * wetness
+              );
+            }
+          } else if (activeBiomeCfg.groundTex === "sand" && Math.random() < dt * (extraFx ? 22 : 10)) {
+            trackPoint(P.s - 2.1, P.x + rand(-1.0, 1.0), 0.28, tv);
+            fxSmoke.add(
+              tv.x,
+              tv.y,
+              tv.z,
+              rand(-1.4, 1.4),
+              rand(0.9, 2.2),
+              rand(-1.4, 1.4),
+              0.55,
+              1.1,
+              3.1,
+              0xe8c38d,
+              1.2,
+              1.5,
+              0.36
+            );
+          }
+
+          // Subtle exhaust smoke / steam puff
+          if (extraFx && Math.random() < dt * 14) {
+            trackPoint(P.s - 2.35, P.x + rand(-0.45, 0.45), 0.5, tv);
+            fxSmoke.add(
+              tv.x,
+              tv.y,
+              tv.z,
+              rand(-0.5, 0.5),
+              rand(0.7, 1.6),
+              rand(-0.5, 0.5),
+              0.52,
+              0.65,
+              1.85,
+              activeBiomeCfg.hdri === "volcano" ? 0xffb38a : 0xcbd5e1,
+              -0.8,
+              1.8,
+              0.28
+            );
+          }
+
+          // High-speed steering drift sparks
+          if (extraFx && Math.abs(P.steer) > 0.72 && P.speed > 26 && Math.random() < dt * 24) {
+            trackPoint(P.s - 1.6, P.x + (P.steer > 0 ? -1.1 : 1.1), 0.2, tv);
+            fxAdd.add(
+              tv.x,
+              tv.y,
+              tv.z,
+              rand(-3.2, 3.2),
+              rand(1.2, 3.4),
+              rand(-3.2, 3.2),
+              0.24,
+              0.85,
+              0.15,
+              pick([0xffd23f, 0xff9100, 0xffffff]),
+              9,
+              1.2,
+              0.9
+            );
+          }
         }
 
         // Update 3D obstacles positions first so both AI and Player test accurate positions
@@ -1940,6 +2088,7 @@ export function mountGarageRace({
         const camTunFac = Track.tunnelFactor(P.s - 15.5);
         applyWorldAtmosphere(raceWorld.getCurrentBiome(), playerTunFac);
         updatePlayerHeadlights(playerTunFac);
+        if (P.car) updateShadowTarget(P.car.position);
 
         Track.frame(P.s - 15.5, F1);
         Track.frame(P.s + 17, F2);
@@ -1973,7 +2122,18 @@ export function mountGarageRace({
     }
 
     raceWorld.syncSky(camera.position);
-    renderer.render(scene, camera);
+    const inActiveRace = subMode === "race" && racePhase === "racing";
+    const speedNorm = inActiveRace ? clamp(P.speed / 44, 0, 1.25) : 0;
+    const nitroFactor = inActiveRace && P.boostT > 0 ? clamp(P.boostT / Math.max(0.1, P.boostMax), 0, 1) : 0;
+    const wetStrength = subMode === "race" ? activeBiomeCfg.ssrWet || 0 : 0;
+    postPipeline.render({
+      speedNorm,
+      nitroFactor,
+      wetStrength,
+      horizonY: 0.49,
+      time: elapsed,
+      inRace: inActiveRace
+    });
   }
 
   rebuildGarageCar();
@@ -2027,6 +2187,7 @@ export function mountGarageRace({
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onWindowBlur);
+      window.removeEventListener("oa:quality-change", onQualityChange);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       document.removeEventListener("gesturestart", preventRaceGesture);
       document.removeEventListener("gesturechange", preventRaceGesture);
@@ -2039,6 +2200,8 @@ export function mountGarageRace({
       raceProps.dispose();
       garageRoom.dispose();
       raceWorld.dispose();
+      postPipeline.dispose();
+      pbrAssets.dispose();
       raceAudio.destroy();
       renderer.dispose();
     }

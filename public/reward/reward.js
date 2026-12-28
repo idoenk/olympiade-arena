@@ -11,6 +11,7 @@ import { initPwaUpdater } from "../core/pwa-updater.js";
 import { mountGarageRace } from "./garage-race.js";
 import { mountRescueMission } from "./rescue-hub.js";
 import { mountStoryStudio } from "./story-studio.js";
+import { getSavedQualityChoice, setSavedQualityChoice } from "./car/graphics-quality.js";
 
 const store = new ProgressStore();
 const audio = new AudioEngine(store, { basePath: "../" });
@@ -22,6 +23,13 @@ const $ = (id) => document.getElementById(id);
 const playerBadge = $("rwPlayerBadge");
 const coinsBadge = $("rwCoinsBadge");
 const timerBadge = $("rwTimerBadge");
+const qualitySelect = $("rwQualitySelect");
+if (qualitySelect) {
+  qualitySelect.value = getSavedQualityChoice();
+  qualitySelect.addEventListener("change", () => {
+    setSavedQualityChoice(qualitySelect.value);
+  });
+}
 const tabGarageBtn = $("rwMainTabGarage");
 const tabRescueBtn = $("rwMainTabRescue");
 const tabStoryBtn = $("rwMainTabStory");

@@ -1,13 +1,21 @@
 /**
- * Procedural 3D city avenue, Fire Station with animated roll-up door,
- * batched roadside scenery, and 3 burning TKP building variants (House, Shop, Tower)
- * with animated 3D fire hotspots.
+ * Procedural Semi-Realistic 3D City Avenue for Rescue Mission:
+ * - CC0 Asphalt PBR with wet puddle roughness/normal maps + Planar Reflector mirror (High tier)
+ * - CC0 Sunny Daylight HDRI Sky + PMREM IBL + dynamic soft-shadow tracking
+ * - CC0 Concrete sidewalks, Grass park ground, Red Brick Fire Station, textured city facades
+ * - Bark trunks + backlit translucent tree canopies (#7) and HDR emissive burning TKP hotspots.
  */
 
+import { Reflector } from "three/addons/objects/Reflector.js";
 import { rand, clamp, seededRng, canvasTex } from "../car/catalog.js";
+import { configureSunShadow } from "../car/scene-kit.js";
 import { FIREFIGHTER_CFG, TKP_VARIANTS } from "./rescue-config.js";
 
-export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
+export function createRescueWorld(
+  THREE,
+  kit,
+  { scene, hemi, sunL, fxSmoke, pbr = null, getPreset = null }
+) {
   const { GEO, mat, mk, Batch } = kit;
 
   let worldGroup = null;
@@ -16,9 +24,15 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
   let stationDoorBaseY = 2.6;
   let stationBeacons = [];
   let skyMesh = null;
+  let roadMirror = null;
+  let roadOverlay = null;
   let activeVariant = TKP_VARIANTS[0];
   let hotspots = [];
   let tkpHitPlane = null;
+  let hdriTokenId = 0;
+  const sunDirVec = new THREE.Vector3(0.45, 0.82, 0.36).normalize();
+  const sunOffset = sunDirVec.clone().multiplyScalar(105);
+
   const ownedGeos = [];
   const ownedMats = [];
   const ownedTex = [];
@@ -32,14 +46,74 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
     if (tex) (isTkp ? tkpOwnedTex : ownedTex).push(tex);
   }
 
+  function syncPlanarReflection() {
+    const preset = getPreset?.();
+    const enableMirror = Boolean(preset?.planarReflection);
+    if (enableMirror && !roadMirror && worldGroup) {
+      const roadLen = 420;
+      const roadWidth = FIREFIGHTER_CFG.roadHalfWidth * 2;
+      const mirrorGeo = new THREE.PlaneGeometry(roadWidth, roadLen);
+      track(mirrorGeo, null);
+      roadMirror = new Reflector(mirrorGeo, {
+        clipBias: 0.005,
+        textureWidth: 512,
+        textureHeight: 512,
+        color: 0x6b778c
+      });
+      roadMirror.rotation.x = -Math.PI / 2;
+      roadMirror.position.set(0, -0.004, -180);
+      worldGroup.add(roadMirror);
+    }
+    if (roadMirror) roadMirror.visible = enableMirror;
+    if (roadOverlay) {
+      roadOverlay.material.opacity = enableMirror ? 0.82 : 1.0;
+      roadOverlay.material.transparent = enableMirror;
+      roadOverlay.material.needsUpdate = true;
+    }
+  }
+
+  function updateShadowTarget(anchorPos) {
+    if (!anchorPos || !sunL) return;
+    sunL.target.position.copy(anchorPos);
+    sunL.position.copy(anchorPos).add(sunOffset);
+    sunL.target.updateMatrixWorld();
+  }
+
   function applyAtmosphere() {
-    hemi.color.setHex(0xe0f4ff);
-    hemi.groundColor.setHex(0x4b7740);
-    hemi.intensity = 1.02;
-    sunL.color.setHex(0xfff5d8);
-    sunL.intensity = 0.92;
-    scene.fog = new THREE.Fog(0xbfe6ff, 95, 290);
-    scene.background = new THREE.Color(0xbfe6ff);
+    const preset = getPreset?.();
+    const useEnvMap = preset?.useEnvMap !== false;
+    hemi.color.setHex(0xe8f5ff);
+    hemi.groundColor.setHex(0x3f6137);
+    hemi.intensity = useEnvMap ? 0.72 : 1.1;
+    sunL.color.setHex(0xfff2d6);
+    sunL.intensity = useEnvMap ? 2.15 : 2.3;
+    kit.setSunDirection?.(sunDirVec, 0xc2f564);
+    configureSunShadow(sunL, preset, { halfExtent: 40, near: 18, far: 250 });
+
+    scene.fog = new THREE.Fog(0xbad8eb, 110, 320);
+
+    const useHDRI = Boolean(useEnvMap && preset?.useHDRI && pbr);
+    if (skyMesh) skyMesh.visible = !useHDRI;
+    if (!useHDRI) {
+      scene.background = new THREE.Color(0xbad8eb);
+    }
+
+    if (pbr) {
+      const myToken = ++hdriTokenId;
+      pbr.applyHDRI(scene, "sunny", {
+        useEnvMap,
+        useHDRI,
+        asBackground: useHDRI,
+        envIntensity: 1.08,
+        bgIntensity: 0.96,
+        bgBlurriness: 0.02,
+        fallbackTop: 0x2563eb,
+        fallbackBot: 0xc8ecff,
+        fallbackSun: 0xfff5d8,
+        requestToken: { isCurrent: () => myToken === hdriTokenId }
+      });
+    }
+    syncPlanarReflection();
   }
 
   function ensureBuilt() {
@@ -47,7 +121,7 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
     const grp = (worldGroup = new THREE.Group());
     scene.add(grp);
 
-    // Sunny gradient sky dome
+    // Fallback sunny gradient sky dome (shown on Low tier when HDRI sky background is off)
     const sg = new THREE.SphereGeometry(480, 22, 12);
     const cols = [];
     const top = new THREE.Color(0x2563eb);
@@ -68,74 +142,127 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
     });
     track(sg, skyMat);
     skyMesh = new THREE.Mesh(sg, skyMat);
+    skyMesh.visible = !getPreset?.()?.useHDRI;
     grp.add(skyMesh);
 
-    // Grassy city ground
+    // Photographic Grass PBR park ground
+    const useFullPBR = getPreset?.()?.useNormalRoughMaps !== false;
+    const gSet = pbr ? pbr.getPBRSet("grass", { repeatX: 60, repeatY: 70 }) : null;
     const groundGeo = new THREE.PlaneGeometry(520, 620);
-    const groundMat = new THREE.MeshLambertMaterial({ color: 0x62b453 });
+    const groundMat = useFullPBR
+      ? new THREE.MeshStandardMaterial({
+          color: gSet ? 0xb4d69c : 0x5aa64c,
+          map: gSet?.map || null,
+          normalMap: gSet?.normalMap || null,
+          normalScale: new THREE.Vector2(0.85, 0.85),
+          roughnessMap: gSet?.roughnessMap || null,
+          aoMap: gSet?.aoMap || null,
+          aoMapIntensity: 0.7,
+          roughness: 0.92,
+          metalness: 0.02
+        })
+      : new THREE.MeshLambertMaterial({ color: gSet ? 0xb4d69c : 0x5aa64c, map: gSet?.map || null });
     track(groundGeo, groundMat);
     const ground = new THREE.Mesh(groundGeo, groundMat);
     ground.rotation.x = -Math.PI / 2;
     ground.position.set(0, -0.04, -170);
+    ground.receiveShadow = true;
     grp.add(ground);
 
-    // Straight 3-lane city asphalt road running from +30 to -390 along -Z
+    // Straight 3-lane city asphalt road with damp puddles + Planar Reflector mirror (lazy on High tier)
     const roadLen = 420;
     const roadWidth = FIREFIGHTER_CFG.roadHalfWidth * 2;
-    const roadTex = canvasTex(
-      256,
-      256,
-      (ctx, w, h) => {
-        ctx.fillStyle = "#3b4252";
-        ctx.fillRect(0, 0, w, h);
-        // Subtle asphalt shade strips
-        ctx.fillStyle = "rgba(255,255,255,0.03)";
-        ctx.fillRect(w * 0.25, 0, w * 0.25, h);
-        // Solid outer shoulder lines
-        ctx.fillStyle = "#e2e8f0";
-        ctx.fillRect(10, 0, 6, h);
-        ctx.fillRect(w - 16, 0, 6, h);
-        // Dashed dividers for 3 lanes
-        ctx.fillStyle = "#ffd23f";
-        ctx.fillRect(w * 0.35 - 3, 18, 6, h * 0.48);
-        ctx.fillRect(w * 0.65 - 3, 18, 6, h * 0.48);
-      },
-      THREE
-    );
-    roadTex.wrapS = roadTex.wrapT = THREE.RepeatWrapping;
-    roadTex.repeat.set(1, 34);
-    const roadGeo = new THREE.PlaneGeometry(roadWidth, roadLen);
-    const roadMat = new THREE.MeshLambertMaterial({ map: roadTex });
-    track(roadGeo, roadMat, roadTex);
-    const road = new THREE.Mesh(roadGeo, roadMat);
-    road.rotation.x = -Math.PI / 2;
-    road.position.set(0, 0.01, -180);
-    grp.add(road);
 
-    // Left & right raised sidewalks + curb stripes
-    const sidewalkMat = mat(0xdbe3ec);
-    const curbMat = mat(0x94a3b8);
+    const drawRoadMarkings = (ctx, w, h) => {
+      // Solid outer shoulder lines
+      ctx.fillStyle = "rgba(241, 245, 249, 0.85)";
+      ctx.fillRect(18, 0, 12, h);
+      ctx.fillRect(w - 30, 0, 12, h);
+      // Dashed yellow dividers for 3 lanes
+      ctx.fillStyle = "#ffd23f";
+      ctx.fillRect(w * 0.35 - 5, 28, 10, h * 0.48);
+      ctx.fillRect(w * 0.65 - 5, 28, 10, h * 0.48);
+    };
+
+    const roadDiff = pbr
+      ? pbr.createCompositeRoadDiffuse({
+          baseName: "asphalt",
+          tintColor: "#2e3645",
+          tintAlpha: 0.22,
+          wetness: 0.48,
+          repeatX: 1,
+          repeatY: 34,
+          drawMarkings: drawRoadMarkings
+        })
+      : canvasTex(
+          512,
+          512,
+          (ctx, w, h) => {
+            ctx.fillStyle = "#3b4252";
+            ctx.fillRect(0, 0, w, h);
+            drawRoadMarkings(ctx, w, h);
+          },
+          THREE
+        );
+    roadDiff.wrapS = roadDiff.wrapT = THREE.RepeatWrapping;
+    roadDiff.repeat.set(1, 34);
+
+    const wetMaps =
+      pbr && useFullPBR
+        ? pbr.createWetSurfaceMaps({
+            baseName: "asphalt",
+            wetness: 0.52,
+            repeatX: 1,
+            repeatY: 34,
+            seed: 109
+          })
+        : null;
+
+    const roadGeo = new THREE.PlaneGeometry(roadWidth, roadLen);
+    const roadMat = useFullPBR
+      ? new THREE.MeshStandardMaterial({
+          map: roadDiff,
+          normalMap: wetMaps?.normalMap || null,
+          normalScale: new THREE.Vector2(1.1, 1.1),
+          roughnessMap: wetMaps?.roughnessMap || null,
+          aoMap: wetMaps?.aoMap || null,
+          aoMapIntensity: 0.72,
+          roughness: 1.0,
+          metalness: 0.12,
+          envMapIntensity: 1.45
+        })
+      : new THREE.MeshLambertMaterial({ map: roadDiff });
+    track(roadGeo, roadMat, roadDiff);
+    roadOverlay = new THREE.Mesh(roadGeo, roadMat);
+    roadOverlay.rotation.x = -Math.PI / 2;
+    roadOverlay.position.set(0, 0.012, -180);
+    roadOverlay.receiveShadow = true;
+    grp.add(roadOverlay);
+    syncPlanarReflection();
+
+    // Photographic Concrete raised sidewalks & curbs
+    const sidewalkMat = pbr ? mat(0xcad2dc, "concrete") : mat(0xdbe3ec);
+    const curbMat = pbr ? mat(0x94a3b8, "concrete") : mat(0x94a3b8);
     for (const side of [-1, 1]) {
       const sx = side * (FIREFIGHTER_CFG.roadHalfWidth + 1.85);
       mk("box", sidewalkMat, grp, 3.7, 0.22, roadLen, sx, 0.09, -180);
       mk("box", curbMat, grp, 0.28, 0.26, roadLen, side * (FIREFIGHTER_CFG.roadHalfWidth + 0.14), 0.11, -180);
     }
 
-    // Fire Station (Markas Pemadam) behind start at z = stationZ + 4
+    // Fire Station (Markas Pemadam) with photographic Red Brick PBR
     const station = new THREE.Group();
     station.position.set(0, 0, FIREFIGHTER_CFG.stationZ + 4.5);
     grp.add(station);
-    const brickRed = mat(0xc62828, "shiny");
+    const brickRed = pbr ? mat(0xd9534f, "brick") : mat(0xc62828, "shiny");
     const cream = mat(0xf8fafc, "shiny");
-    const darkRoof = mat(0x334155);
-    // Side walls, back wall, upper fascia & roof leaving wide garage bay opening in front (-Z)
+    const darkRoof = pbr ? mat(0x334155, "concrete") : mat(0x334155);
     mk("box", brickRed, station, 1.4, 7.6, 13.5, -5.8, 3.8, 0);
     mk("box", brickRed, station, 1.4, 7.6, 13.5, 5.8, 3.8, 0);
     mk("box", brickRed, station, 13.0, 7.6, 1.4, 0, 3.8, 6.2);
     mk("box", brickRed, station, 13.0, 2.5, 1.4, 0, 6.35, -6.1);
     mk("box", cream, station, 13.4, 0.45, 14.0, 0, 7.7, 0);
     mk("box", darkRoof, station, 12.8, 0.5, 13.2, 0, 8.15, 0);
-    // "PEMADAM" banner facing -Z (visible as truck pulls out)
+
     const signTex = canvasTex(
       384,
       80,
@@ -153,7 +280,12 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       },
       THREE
     );
-    const signMat = new THREE.MeshBasicMaterial({ map: signTex, side: THREE.DoubleSide });
+    const signMat = new THREE.MeshStandardMaterial({
+      map: signTex,
+      roughness: 0.4,
+      metalness: 0.08,
+      side: THREE.DoubleSide
+    });
     track(null, signMat, signTex);
     const signMesh = new THREE.Mesh(GEO.plane, signMat);
     signMesh.scale.set(9.4, 1.85, 1);
@@ -161,7 +293,6 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
     signMesh.rotation.y = Math.PI;
     station.add(signMesh);
 
-    // Animated roll-up garage door
     const doorTex = canvasTex(
       128,
       128,
@@ -175,7 +306,12 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       },
       THREE
     );
-    const doorMat = new THREE.MeshLambertMaterial({ map: doorTex, side: THREE.DoubleSide });
+    const doorMat = new THREE.MeshStandardMaterial({
+      map: doorTex,
+      roughness: 0.45,
+      metalness: 0.45,
+      side: THREE.DoubleSide
+    });
     track(null, doorMat, doorTex);
     stationDoor = new THREE.Mesh(GEO.plane, doorMat);
     stationDoor.scale.set(10.2, 5.1, 1);
@@ -188,51 +324,59 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       mk("sphLo", mat(0x2979ff, "glow"), station, 0.35, 0.35, 0.35, 4.6, 5.8, -6.9)
     ];
 
-    // Batched colorful city buildings, trees & streetlights flanking the avenue
+    // Batched textured daytime city buildings, bark+translucent trees & metallic streetlights
     const B = new Batch();
     const rnd = seededRng(202612);
-    const houseColors = [0xfef3c7, 0xdbeafe, 0xfce7f3, 0xdcfce7, 0xffedd5, 0xe0e7ff];
-    const roofColors = [0xc2410c, 0x0284c7, 0x7c3aed, 0x0f766e, 0xb91c1c, 0x475569];
+    const houseColors = [0xf5e8cc, 0xd4e2f0, 0xf2d9dc, 0xd8ebd8, 0xf2dfd0, 0xdbe0f0];
+    const roofColors = [0xa8431b, 0x256385, 0x5c3d7a, 0x1e6058, 0x992626, 0x475569];
+    const dayFacadeMat = pbr
+      ? new THREE.MeshStandardMaterial({
+          map: pbr.getBuildingFacadeTex({ isNight: false, seed: 19 }),
+          roughness: 0.42,
+          metalness: 0.25
+        })
+      : null;
+    if (dayFacadeMat) track(null, dayFacadeMat);
 
     for (let z = -12; z >= -368; z -= 18) {
       for (const side of [-1, 1]) {
-        // Keep the TKP plaza clear on the right (+1) around tkpZ!
         if (side === 1 && Math.abs(z - FIREFIGHTER_CFG.tkpZ) < 26) continue;
-        // Streetlights every 36 units
         if (Math.abs(z) % 36 === 12) {
           const lx = side * (FIREFIGHTER_CFG.roadHalfWidth + 1.1);
-          B.add("cylLo", 0x475569, "", lx, 3.2, z, 0.14, 6.4, 0.14);
-          B.add("box", 0x475569, "", lx - side * 0.7, 6.3, z, 1.5, 0.16, 0.16);
+          B.add("cylLo", 0x475569, "chrome", lx, 3.2, z, 0.14, 6.4, 0.14);
+          B.add("box", 0x475569, "chrome", lx - side * 0.7, 6.3, z, 1.5, 0.16, 0.16);
           B.add("box", 0xfff8c4, "glow", lx - side * 1.25, 6.15, z, 0.55, 0.14, 0.35);
         }
 
         const bx = side * (FIREFIGHTER_CFG.roadHalfWidth + 9.2 + rnd() * 5.0);
         if (rnd() < 0.32) {
-          // Park tree cluster
-          const th = 4.2 + rnd() * 2.5;
-          B.add("cylLo", 0x78350f, "", bx, 1.4, z, 0.42, 2.8, 0.42);
-          B.add("sphLo", 0x22c55e, "sway", bx, 2.8 + th * 0.35, z, 2.2, th * 0.5, 2.2);
+          // Street park tree with realistic Bark PBR + backlit translucent canopy (#7)
+          const th = 4.5 + rnd() * 2.5;
+          B.add("cylT", 0x8f6b47, pbr ? "bark" : "", bx, 1.6, z, 0.44, 3.2, 0.44);
+          B.add("sphLo", 0x2d8f3b, "sway", bx, 2.9 + th * 0.34, z, 2.35, th * 0.48, 2.35);
+          B.add("sphLo", 0x3ea847, "sway", bx + 0.85, 2.7 + th * 0.44, z - 0.55, 1.6, th * 0.36, 1.6);
         } else {
-          // City building
           const bw = 7.5 + rnd() * 4.5;
           const bd = 8.0 + rnd() * 4.0;
           const bh = 5.5 + rnd() * 11.5;
           const cIdx = Math.floor(rnd() * houseColors.length);
-          B.add("box", houseColors[cIdx], "flat", bx, bh / 2, z, bw, bh, bd);
-          B.add("box", roofColors[cIdx], "flat", bx, bh + 0.55, z, bw + 0.5, 1.1, bd + 0.5);
-          // Accent window stripe facing the avenue
-          const wx = bx - side * (bw / 2 + 0.06);
-          for (let wy = 2.2; wy < bh - 1.2; wy += 2.6) {
-            B.add("box", 0x38bdf8, "", wx, wy, z - bd * 0.22, 0.1, 1.2, 1.4);
-            B.add("box", 0x38bdf8, "", wx, wy, z + bd * 0.22, 0.1, 1.2, 1.4);
+          if (dayFacadeMat && bh > 10.5) {
+            B.add("box", dayFacadeMat, "", bx, bh / 2, z, bw, bh, bd);
+          } else {
+            B.add("box", houseColors[cIdx], pbr ? "concrete" : "flat", bx, bh / 2, z, bw, bh, bd);
+            const wx = bx - side * (bw / 2 + 0.06);
+            for (let wy = 2.2; wy < bh - 1.2; wy += 2.6) {
+              B.add("box", 0x1d3b5c, "glass", wx, wy, z - bd * 0.22, 0.1, 1.2, 1.4);
+              B.add("box", 0x1d3b5c, "glass", wx, wy, z + bd * 0.22, 0.1, 1.2, 1.4);
+            }
           }
+          B.add("box", roofColors[cIdx], "flat", bx, bh + 0.55, z, bw + 0.5, 1.1, bd + 0.5);
         }
       }
     }
 
-    // Roadblock cones beyond TKP so city looks neatly closed off
     for (let cx = -5.4; cx <= 5.4; cx += 2.7) {
-      B.add("coneLo", 0xff6d00, "", cx, 0.6, FIREFIGHTER_CFG.tkpZ - 22, 0.45, 1.2, 0.45);
+      B.add("coneLo", 0xff6d00, "shiny", cx, 0.6, FIREFIGHTER_CFG.tkpZ - 22, 0.45, 1.2, 0.45);
     }
     B.build(grp);
   }
@@ -264,28 +408,24 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
     grp.position.set(centerX, 0, centerZ);
     scene.add(grp);
 
-    // Concrete emergency plaza pad under building
-    mk("box", mat(0xcbd5e1), grp, variant.width + 4.2, 0.24, variant.depth + 6.5, -1.2, 0.1, 0);
+    // Wet emergency concrete plaza pad under burning building
+    mk("box", pbr ? mat(0xb8c3d0, "concrete") : mat(0xcbd5e1), grp, variant.width + 4.2, 0.24, variant.depth + 6.5, -1.2, 0.1, 0);
 
-    // Main building body
-    const wallM = mat(variant.wallColor, "flat");
+    const wallM = pbr ? mat(variant.wallColor, variant.id === "house" ? "brick" : "concrete") : mat(variant.wallColor, "flat");
     const roofM = mat(variant.roofColor, "flat");
     const trimM = mat(variant.trimColor, "shiny");
-    const winM = mat(0x1e293b, "shiny");
+    const winM = mat(0x162840, "glass");
     const faceX = -variant.width / 2 - 0.08;
 
     mk("box", wallM, grp, variant.width, variant.height, variant.depth, 0, variant.height / 2, 0);
     if (variant.id === "house") {
-      // Pitched house roof
       const roof = mk("coneLo", roofM, grp, variant.width * 0.78, 3.2, variant.depth * 0.78, 0, variant.height + 1.6, 0);
       roof.rotation.y = Math.PI / 4;
-      // Front door & windows facing road (-X)
       mk("box", trimM, grp, 0.2, 2.4, 1.6, faceX, 1.2, 0);
       for (const wz of [-2.5, 2.5]) {
         mk("box", winM, grp, 0.2, 1.5, 1.6, faceX, 2.7, wz);
       }
     } else if (variant.id === "shop") {
-      // Flat roof + colorful striped shop awning + wide windows
       mk("box", roofM, grp, variant.width + 0.6, 0.9, variant.depth + 0.6, 0, variant.height + 0.45, 0);
       const awning = mk("box", trimM, grp, 1.8, 0.32, variant.depth - 0.8, faceX - 0.8, 3.55, 0);
       awning.rotation.z = 0.25;
@@ -306,7 +446,7 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
         },
         THREE
       );
-      const shopMat = new THREE.MeshBasicMaterial({ map: shopTex, side: THREE.DoubleSide });
+      const shopMat = new THREE.MeshStandardMaterial({ map: shopTex, roughness: 0.4, side: THREE.DoubleSide });
       track(null, shopMat, shopTex, true);
       const sign = new THREE.Mesh(GEO.plane, shopMat);
       sign.scale.set(5.6, 1.35, 1);
@@ -314,7 +454,6 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       sign.rotation.y = -Math.PI / 2;
       grp.add(sign);
     } else {
-      // Multi-story tower with rows of windows + rooftop parapet
       mk("box", roofM, grp, variant.width + 0.5, 0.8, variant.depth + 0.5, 0, variant.height + 0.4, 0);
       mk("box", trimM, grp, 3.6, 1.8, 3.6, 0.8, variant.height + 1.5, 0);
       for (const wy of [2.5, 5.8, 8.9]) {
@@ -324,20 +463,14 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       }
     }
 
-    // Invisible raycast plane right along the road-facing facade so hold & drag works anywhere on the building
     const planeGeo = new THREE.PlaneGeometry(variant.depth + 8, variant.height + 7);
     const planeMat = new THREE.MeshBasicMaterial({ visible: false, side: THREE.DoubleSide });
     track(planeGeo, planeMat, null, true);
     tkpHitPlane = new THREE.Mesh(planeGeo, planeMat);
     tkpHitPlane.rotation.y = -Math.PI / 2;
-    tkpHitPlane.position.set(centerX + faceX - 0.4, variant.height * 0.5 + 0.6, centerZ);
-    scene.add(tkpHitPlane);
-    // Track it inside tkpGroup cleanly via a world-space helper
-    scene.remove(tkpHitPlane);
     tkpHitPlane.position.set(faceX - 0.4, variant.height * 0.5 + 0.6, 0);
     grp.add(tkpHitPlane);
 
-    // Spawn 3-5 Fire Hotspots on facade/roof
     const hitSphereGeo = new THREE.SphereGeometry(2.8, 10, 8);
     const hitSphereMat = new THREE.MeshBasicMaterial({ visible: false });
     track(hitSphereGeo, hitSphereMat, null, true);
@@ -352,7 +485,6 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       const midFlame = mk("cone", mat(0xff9800, "glow"), hsGroup, 0.78, 1.85, 0.78, -0.2, 0.65, 0.25);
       const coreFlame = mk("cone", mat(0xfff176, "glow"), hsGroup, 0.48, 1.25, 0.48, 0.15, 0.5, -0.2);
       const emberBase = mk("sphLo", mat(0xff3d00, "glow"), hsGroup, 0.85, 0.55, 0.85, 0, 0.1, 0);
-      // Keep hitSphere on parent tkpGroup so shrinking flame visuals never shrink the touch target!
       const hitSphere = new THREE.Mesh(hitSphereGeo, hitSphereMat);
       hitSphere.position.set(localX, pt.y + 0.7, pt.z);
       grp.add(hitSphere);
@@ -382,14 +514,12 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
   }
 
   function update(dt, elapsed) {
-    // Pulse Fire Station entrance beacons
     const blink = Math.floor(elapsed * 5) % 2 === 0;
     if (stationBeacons.length === 2) {
       stationBeacons[0].scale.setScalar(blink ? 0.44 : 0.24);
       stationBeacons[1].scale.setScalar(blink ? 0.24 : 0.44);
     }
 
-    // Animate burning hotspots + rising smoke
     for (const hs of hotspots) {
       if (hs.extinguished) {
         hs.group.visible = false;
@@ -431,6 +561,9 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
       scene.remove(worldGroup);
       worldGroup = null;
     }
+    roadMirror?.dispose?.();
+    roadMirror = null;
+    roadOverlay = null;
     for (const g of ownedGeos) g.dispose();
     for (const m of ownedMats) m.dispose();
     for (const t of ownedTex) t.dispose();
@@ -445,6 +578,8 @@ export function createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke }) {
   return {
     ensureBuilt,
     applyAtmosphere,
+    syncPlanarReflection,
+    updateShadowTarget,
     buildTkpScene,
     setStationDoor,
     update,

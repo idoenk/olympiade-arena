@@ -1,11 +1,15 @@
 /**
- * Rescue Mission Hub & Firefighter Rescue 3D orchestrator (offline Three.js r128).
+ * Rescue Mission Hub & Firefighter Rescue 3D orchestrator (offline Three.js r174 PBR).
  * Composes shared ./car/* modules with ./rescue/* modules.
  * Lazy-initializes WebGL on first mission start to conserve mobile/iOS GPU memory.
  */
 
-import { clamp, damp, lerp } from "./car/catalog.js";
-import { createSceneKit } from "./car/scene-kit.js";
+import * as THREE from "three";
+import { clamp, damp, lerp, rand } from "./car/catalog.js";
+import { createSceneKit, configureRendererPBR } from "./car/scene-kit.js";
+import { createPBRAssetManager } from "./car/pbr-assets.js";
+import { resolveQualityPreset } from "./car/graphics-quality.js";
+import { createPostPipeline } from "./car/post-pipeline.js";
 import { createCarFactory } from "./car/car-models.js";
 import { RESCUE_MISSIONS, FIREFIGHTER_CFG, TKP_VARIANTS } from "./rescue/rescue-config.js";
 import { createRescueAudio } from "./rescue/rescue-audio.js";
@@ -26,7 +30,6 @@ export function mountRescueMission({
   onUnlockPart,
   onTimerPauseChange
 } = {}) {
-  const THREE = window.THREE;
   if (!THREE || !container) {
     if (container) {
       container.innerHTML =
@@ -262,11 +265,37 @@ export function mountRescueMission({
     requestAnimationFrame(resize);
   }
 
+  function applyQualityTier(choice) {
+    if (!engine) return;
+    engine.qualityPreset = resolveQualityPreset(engine.renderer, choice);
+    engine.PR = Math.min(window.devicePixelRatio || 1, engine.qualityPreset.pixelRatioCap || 1.5);
+    configureRendererPBR(THREE, engine.renderer, engine.qualityPreset);
+    engine.pbrAssets.setAnisotropy(engine.qualityPreset.anisotropy);
+    const shaderModeChanged = Boolean(engine.kit.setQualityPreset?.(engine.qualityPreset));
+    engine.postPipeline.setPreset(engine.qualityPreset);
+    engine.postPipeline.setBiomeGrade("rescue");
+    if (shaderModeChanged) {
+      const prevVarIdx = Math.max(
+        0,
+        TKP_VARIANTS.findIndex((v) => v.id === engine.world.getActiveVariant()?.id)
+      );
+      engine.world.dispose();
+      engine.world.ensureBuilt();
+      if (phase !== "MENU") {
+        engine.world.buildTkpScene(prevVarIdx);
+        buildPlayerFiretruck();
+      }
+    }
+    engine.world.applyAtmosphere();
+    resize();
+  }
+
   function resize() {
     if (!engine) return;
     const rect = canvasHost.getBoundingClientRect();
     if (rect.width <= 0 || rect.height <= 0) return;
     engine.renderer.setSize(rect.width, rect.height, false);
+    engine.postPipeline.setSize(rect.width, rect.height);
     engine.cameraRig.handleResize(rect.width, rect.height);
     const scale = rect.height * engine.PR * 0.85;
     engine.fxAdd.mat.uniforms.scale.value = scale;
@@ -276,24 +305,38 @@ export function mountRescueMission({
   function ensureEngine() {
     if (engine) return engine;
     const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
-    const PR = Math.min(window.devicePixelRatio || 1, 1.5);
-    renderer.setPixelRatio(PR);
+    let qualityPreset = resolveQualityPreset(renderer);
+    const PR = Math.min(window.devicePixelRatio || 1, qualityPreset.pixelRatioCap || 1.5);
+    configureRendererPBR(THREE, renderer, qualityPreset);
     canvasHost.appendChild(renderer.domElement);
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(54, 16 / 9, 0.3, 900);
-    const hemi = new THREE.HemisphereLight(0xe0f4ff, 0x4b7740, 1.0);
+    const hemi = new THREE.HemisphereLight(0xe8f5ff, 0x3f6137, 0.72);
     scene.add(hemi);
-    const sunL = new THREE.DirectionalLight(0xfff5d8, 0.92);
-    sunL.position.set(120, 220, 140);
+    const sunL = new THREE.DirectionalLight(0xfff2d6, 2.15);
+    sunL.position.set(80, 140, 70);
     scene.add(sunL);
+    scene.add(sunL.target);
 
-    const kit = createSceneKit(THREE, { scene });
+    const pbrAssets = createPBRAssetManager(renderer, { anisotropy: qualityPreset.anisotropy });
+    const postPipeline = createPostPipeline(renderer, scene, camera, qualityPreset);
+    postPipeline.setBiomeGrade("rescue");
+
+    const getPreset = () => (engine ? engine.qualityPreset : qualityPreset);
+    const kit = createSceneKit(THREE, { scene, pbr: pbrAssets, preset: qualityPreset });
     const fxAdd = new kit.FX(1800, true);
-    const fxSmoke = new kit.FX(1100, false);
+    const fxSmoke = new kit.FX(1400, false);
     const carFactory = createCarFactory(THREE, kit);
     const cameraRig = createRescueCamera(THREE, camera);
-    const world = createRescueWorld(THREE, kit, { scene, hemi, sunL, fxSmoke });
+    const world = createRescueWorld(THREE, kit, {
+      scene,
+      hemi,
+      sunL,
+      fxSmoke,
+      pbr: pbrAssets,
+      getPreset
+    });
     const traffic = createTrafficSystem(THREE, kit, carFactory, { scene });
     const extinguish = createExtinguishSystem(THREE, kit, { scene, fxAdd, fxSmoke });
 
@@ -337,6 +380,9 @@ export function mountRescueMission({
     engine = {
       renderer,
       PR,
+      qualityPreset,
+      pbrAssets,
+      postPipeline,
       scene,
       camera,
       hemi,
@@ -776,6 +822,48 @@ export function mountRescueMission({
     }
 
     if (shake > 0) shake = Math.max(0, shake - dt * 1.8);
+    if (truck.mesh) {
+      engine.world.updateShadowTarget(truck.mesh.position);
+      // Damp street tire spray & exhaust puffs during emergency run (#9 Particles)
+      if (phase === "TRAFFIC_RUN" && truck.speed > 10 && engine.qualityPreset.extraParticles) {
+        if (Math.random() < dt * 18) {
+          for (const wx of [-1.05, 1.05]) {
+            engine.fxSmoke.add(
+              truck.x + wx,
+              0.25,
+              truck.z + 2.1,
+              rand(-1.1, 1.1) + wx * 0.9,
+              rand(1.0, 2.5),
+              rand(1.2, 3.0),
+              0.42,
+              0.85,
+              2.2,
+              0xdbeafe,
+              5.5,
+              1.4,
+              0.28
+            );
+          }
+        }
+        if (Math.random() < dt * 10) {
+          engine.fxSmoke.add(
+            truck.x - 0.65,
+            0.55,
+            truck.z + 2.5,
+            rand(-0.4, 0.4),
+            rand(0.8, 1.7),
+            rand(0.8, 2.2),
+            0.55,
+            0.7,
+            2.0,
+            0xcbd5e1,
+            -0.6,
+            1.6,
+            0.25
+          );
+        }
+      }
+    }
     engine.cameraRig.update(dt, {
       phase,
       truckX: truck.x,
@@ -784,7 +872,16 @@ export function mountRescueMission({
       shake
     });
     engine.world.syncSky(engine.camera.position);
-    engine.renderer.render(engine.scene, engine.camera);
+    const inRun = phase === "TRAFFIC_RUN";
+    const speedNorm = inRun ? clamp(truck.speed / 28, 0, 1.1) : 0;
+    engine.postPipeline.render({
+      speedNorm,
+      nitroFactor: 0,
+      wetStrength: 0, // Planar Reflector already mirrors the flat city avenue crisply!
+      horizonY: 0.49,
+      time: elapsed,
+      inRace: inRun
+    });
   }
 
   // Menu interactions
@@ -928,9 +1025,11 @@ export function mountRescueMission({
   const onVisibilityChange = () => {
     if (document.hidden) resetInputs();
   };
+  const onQualityChange = (e) => applyQualityTier(e?.detail?.choice);
   window.addEventListener("keydown", onKeyDown);
   window.addEventListener("keyup", onKeyUp);
   window.addEventListener("blur", onBlur);
+  window.addEventListener("oa:quality-change", onQualityChange);
   document.addEventListener("visibilitychange", onVisibilityChange);
 
   renderMissionMenu();
@@ -977,6 +1076,7 @@ export function mountRescueMission({
       window.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onBlur);
+      window.removeEventListener("oa:quality-change", onQualityChange);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       resetInputs();
       setStageMaximized(false);
@@ -988,6 +1088,8 @@ export function mountRescueMission({
         engine.world.dispose();
         engine.traffic.dispose();
         engine.extinguish.dispose();
+        engine.postPipeline.dispose();
+        engine.pbrAssets.dispose();
         engine.renderer.dispose();
         engine = null;
       }
