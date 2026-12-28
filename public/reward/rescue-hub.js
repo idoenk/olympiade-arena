@@ -114,7 +114,7 @@ export function mountRescueMission({
           <div class="rw-finish-rank" id="rwRescueVictorySubtitle">🚒 Pahlawan Pemadam Hebat!</div>
           <div class="rw-finish-stats" id="rwRescueVictoryStats"></div>
           <div class="rw-finish-actions">
-            <button type="button" class="oa-btn" id="rwRescueAgainBtn" autofocus>🚒 Misi Lagi</button>
+            <button type="button" class="oa-btn" id="rwRescueAgainBtn">🚒 Misi Lagi</button>
             <button type="button" class="oa-gh" id="rwRescueMenuBtn">📋 Menu Misi</button>
           </div>
         </div>
@@ -249,11 +249,30 @@ export function mountRescueMission({
     coinsPillEl.setAttribute("aria-label", `Koin misi ${total}`);
   }
 
+  let savedScrollY = 0;
+
+  function resetMaximizedViewport() {
+    if (!isMaximized) return;
+    if (window.scrollY !== 0 || window.scrollX !== 0) {
+      window.scrollTo(0, 0);
+    }
+    resize();
+  }
+
   function setStageMaximized(next) {
     const want = Boolean(next);
     if (isMaximized === want) return;
     isMaximized = want;
     stageEl.classList.toggle("is-maximized", isMaximized);
+    document.documentElement.classList.toggle("rw-stage-locked", isMaximized);
+    document.body.classList.toggle("rw-stage-locked", isMaximized);
+    if (isMaximized) {
+      savedScrollY = window.scrollY || 0;
+      window.scrollTo(0, 0);
+    } else if (savedScrollY > 0) {
+      window.scrollTo(0, savedScrollY);
+      savedScrollY = 0;
+    }
     maxBtn.setAttribute("aria-pressed", String(isMaximized));
     maxBtn.innerHTML = isMaximized ? MIN_ICON_SVG : MAX_ICON_SVG;
     maxBtn.setAttribute(
@@ -262,8 +281,18 @@ export function mountRescueMission({
     );
     maxBtn.title = isMaximized ? "Perkecil kanvas (Esc)" : "Perbesar kanvas";
     resize();
-    requestAnimationFrame(resize);
+    requestAnimationFrame(resetMaximizedViewport);
   }
+
+  const onStageTouchMove = (e) => {
+    if (isMaximized) e.preventDefault();
+  };
+  stageEl.addEventListener("touchmove", onStageTouchMove, { passive: false });
+  const onVisualViewportChange = () => {
+    if (isMaximized) resetMaximizedViewport();
+  };
+  window.visualViewport?.addEventListener?.("resize", onVisualViewportChange);
+  window.visualViewport?.addEventListener?.("scroll", onVisualViewportChange);
 
   function applyQualityTier(choice) {
     if (!engine) return;
@@ -668,6 +697,8 @@ export function mountRescueMission({
     `;
     if (!victoryDialog.open) {
       victoryDialog.showModal();
+      againBtn.focus({ preventScroll: true });
+      if (isMaximized) requestAnimationFrame(resetMaximizedViewport);
     }
   }
 
@@ -1077,6 +1108,9 @@ export function mountRescueMission({
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onBlur);
       window.removeEventListener("oa:quality-change", onQualityChange);
+      window.visualViewport?.removeEventListener?.("resize", onVisualViewportChange);
+      window.visualViewport?.removeEventListener?.("scroll", onVisualViewportChange);
+      stageEl.removeEventListener("touchmove", onStageTouchMove);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       resetInputs();
       setStageMaximized(false);

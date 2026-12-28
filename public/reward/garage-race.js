@@ -150,7 +150,7 @@ export function mountGarageRace({
           <div class="rw-finish-rank" id="rwFinishRank">🏆 Juara #1!</div>
           <div class="rw-finish-stats" id="rwFinishStats"></div>
           <div class="rw-finish-actions">
-            <button type="button" class="oa-btn" id="rwFinishAgainBtn" autofocus>🏁 Balap Lagi</button>
+            <button type="button" class="oa-btn" id="rwFinishAgainBtn">🏁 Balap Lagi</button>
             <button type="button" class="oa-gh" id="rwFinishGarageBtn">🔧 Ke Garasi</button>
           </div>
         </div>
@@ -345,6 +345,7 @@ export function mountGarageRace({
   let lastCountdownStep = 0;
   let hasShownSpinTip = false;
   let isStageMaximized = false;
+  let savedScrollY = 0;
   const desktopMq =
     typeof window.matchMedia === "function"
       ? window.matchMedia("(hover: hover) and (pointer: fine)")
@@ -359,11 +360,28 @@ export function mountGarageRace({
     }
   }
 
+  function resetMaximizedViewport() {
+    if (!isStageMaximized) return;
+    if (window.scrollY !== 0 || window.scrollX !== 0) {
+      window.scrollTo(0, 0);
+    }
+    resize();
+  }
+
   function setStageMaximized(next) {
     const want = Boolean(next);
     if (isStageMaximized === want) return;
     isStageMaximized = want;
     stageEl.classList.toggle("is-maximized", isStageMaximized);
+    document.documentElement.classList.toggle("rw-stage-locked", isStageMaximized);
+    document.body.classList.toggle("rw-stage-locked", isStageMaximized);
+    if (isStageMaximized) {
+      savedScrollY = window.scrollY || 0;
+      window.scrollTo(0, 0);
+    } else if (savedScrollY > 0) {
+      window.scrollTo(0, savedScrollY);
+      savedScrollY = 0;
+    }
     stageMaxBtn.setAttribute("aria-pressed", String(isStageMaximized));
     stageMaxBtn.innerHTML = isStageMaximized ? MIN_ICON_SVG : MAX_ICON_SVG;
     stageMaxBtn.setAttribute(
@@ -372,8 +390,18 @@ export function mountGarageRace({
     );
     stageMaxBtn.title = isStageMaximized ? "Perkecil kanvas (Esc)" : "Perbesar kanvas";
     resize();
-    requestAnimationFrame(resize);
+    requestAnimationFrame(resetMaximizedViewport);
   }
+
+  const onStageTouchMove = (e) => {
+    if (isStageMaximized) e.preventDefault();
+  };
+  stageEl.addEventListener("touchmove", onStageTouchMove, { passive: false });
+  const onVisualViewportChange = () => {
+    if (isStageMaximized) resetMaximizedViewport();
+  };
+  window.visualViewport?.addEventListener?.("resize", onVisualViewportChange);
+  window.visualViewport?.addEventListener?.("scroll", onVisualViewportChange);
 
   syncSpinControlMode();
   const onDesktopMqChange = () => syncSpinControlMode();
@@ -886,6 +914,8 @@ export function mountGarageRace({
     `;
     if (!finishDialog.open) {
       finishDialog.showModal();
+      finishAgainBtn.focus({ preventScroll: true });
+      if (isStageMaximized) requestAnimationFrame(resetMaximizedViewport);
     }
   }
 
@@ -2188,6 +2218,9 @@ export function mountGarageRace({
       window.removeEventListener("keyup", onKeyUp);
       window.removeEventListener("blur", onWindowBlur);
       window.removeEventListener("oa:quality-change", onQualityChange);
+      window.visualViewport?.removeEventListener?.("resize", onVisualViewportChange);
+      window.visualViewport?.removeEventListener?.("scroll", onVisualViewportChange);
+      stageEl.removeEventListener("touchmove", onStageTouchMove);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       document.removeEventListener("gesturestart", preventRaceGesture);
       document.removeEventListener("gesturechange", preventRaceGesture);

@@ -26,9 +26,15 @@ const timerBadge = $("rwTimerBadge");
 const qualitySelect = $("rwQualitySelect");
 if (qualitySelect) {
   qualitySelect.value = getSavedQualityChoice();
+  const snapAfterPicker = () => {
+    requestAnimationFrame(() => window.scrollTo(0, window.scrollY));
+  };
   qualitySelect.addEventListener("change", () => {
     setSavedQualityChoice(qualitySelect.value);
+    qualitySelect.blur();
+    snapAfterPicker();
   });
+  qualitySelect.addEventListener("blur", snapAfterPicker);
 }
 const tabGarageBtn = $("rwMainTabGarage");
 const tabRescueBtn = $("rwMainTabRescue");
