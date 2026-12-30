@@ -130,43 +130,43 @@ export function createSceneKit(THREE, { scene, pbr = null, preset = null } = {})
       // Automotive clearcoat metallic PBR paint
       m = new THREE.MeshPhysicalMaterial({
         color: c,
-        roughness: 0.24,
-        metalness: 0.36,
-        clearcoat: activeUseClearcoat ? 0.92 : 0.0,
-        clearcoatRoughness: 0.08,
-        envMapIntensity: 1.35
+        roughness: 0.25,
+        metalness: 0.34,
+        clearcoat: activeUseClearcoat ? 0.88 : 0.0,
+        clearcoatRoughness: 0.09,
+        envMapIntensity: 1.05
       });
-      m.userData._clearcoatTarget = 0.92;
+      m.userData._clearcoatTarget = 0.88;
     } else if (opt === "chrome") {
       m = new THREE.MeshStandardMaterial({
         color: c,
-        roughness: 0.14,
-        metalness: 0.92,
-        envMapIntensity: 1.65
+        roughness: 0.16,
+        metalness: 0.9,
+        envMapIntensity: 1.25
       });
     } else if (opt === "glass") {
       m = new THREE.MeshPhysicalMaterial({
         color: c,
-        roughness: 0.06,
+        roughness: 0.07,
         metalness: 0.18,
-        clearcoat: activeUseClearcoat ? 1.0 : 0.0,
-        clearcoatRoughness: 0.04,
-        envMapIntensity: 1.85
+        clearcoat: activeUseClearcoat ? 0.95 : 0.0,
+        clearcoatRoughness: 0.05,
+        envMapIntensity: 1.35
       });
-      m.userData._clearcoatTarget = 1.0;
+      m.userData._clearcoatTarget = 0.95;
     } else if (opt === "rubber") {
       m = new THREE.MeshStandardMaterial({
         color: c,
         roughness: 0.92,
         metalness: 0.03,
-        envMapIntensity: 0.55
+        envMapIntensity: 0.5
       });
     } else if (opt === "glow") {
-      // HDR emissive luminance (>1.0) drives UnrealBloomPass selectively
+      // HDR emissive luminance (>1.5) drives selective UnrealBloomPass cleanly above sky/daylight
       m = new THREE.MeshStandardMaterial({
         color: c,
         emissive: c,
-        emissiveIntensity: 2.3,
+        emissiveIntensity: 2.8,
         roughness: 0.22,
         metalness: 0.0,
         toneMapped: false

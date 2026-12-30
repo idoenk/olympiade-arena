@@ -54,11 +54,11 @@ const WetSSRShader = {
         return;
       }
 
-      // Perspective corridor mask concentrated on road surface (avoids bleeding onto side HUD/sky)
+      // Perspective corridor mask concentrated tightly on the road asphalt
       float distFromHorizon = clamp((uHorizonY - vUv.y) / max(0.05, uHorizonY), 0.0, 1.0);
-      float roadHalfW = mix(0.18, 0.52, pow(distFromHorizon, 0.72));
+      float roadHalfW = mix(0.14, 0.35, pow(distFromHorizon, 0.72));
       float centerDist = abs(vUv.x - 0.5);
-      float corridor = 1.0 - smoothstep(roadHalfW * 0.55, roadHalfW * 1.12, centerDist);
+      float corridor = 1.0 - smoothstep(roadHalfW * 0.55, roadHalfW * 1.05, centerDist);
 
       // Don't reflect onto already super-bright headlights/car tailglow or dark center car silhouette
       float luma = dot(base.rgb, vec3(0.2126, 0.7152, 0.0722));
@@ -73,21 +73,19 @@ const WetSSRShader = {
 
       // Mirror vertical coordinate across horizon with grazing stretch
       float mirrorY = clamp(uHorizonY + (uHorizonY - vUv.y) * 1.08, 0.02, 0.98);
-      vec3 refl = vec3(0.0);
-      // 4-tap vertically streaked wet-asphalt reflection (authentic stretched street-light reflections!)
-      refl += texture2D(tDiffuse, vec2(clamp(vUv.x + ripple, 0.01, 0.99), mirrorY)).rgb * 0.34;
-      refl += texture2D(tDiffuse, vec2(clamp(vUv.x - ripple * 0.8, 0.01, 0.99), clamp(mirrorY + 0.045, 0.02, 0.98))).rgb * 0.30;
-      refl += texture2D(tDiffuse, vec2(clamp(vUv.x + ripple * 1.4, 0.01, 0.99), clamp(mirrorY + 0.10, 0.02, 0.98))).rgb * 0.22;
-      refl += texture2D(tDiffuse, vec2(clamp(vUv.x, 0.01, 0.99), clamp(mirrorY + 0.17, 0.02, 0.98))).rgb * 0.14;
+      // Clamp HDR samples so bright sky/horizon never creates milky haze or triggers road bloom
+      vec3 s0 = min(texture2D(tDiffuse, vec2(clamp(vUv.x + ripple, 0.01, 0.99), mirrorY)).rgb, vec3(1.15));
+      vec3 s1 = min(texture2D(tDiffuse, vec2(clamp(vUv.x - ripple * 0.8, 0.01, 0.99), clamp(mirrorY + 0.045, 0.02, 0.98))).rgb, vec3(1.15));
+      vec3 s2 = min(texture2D(tDiffuse, vec2(clamp(vUv.x + ripple * 1.4, 0.01, 0.99), clamp(mirrorY + 0.10, 0.02, 0.98))).rgb, vec3(1.15));
+      vec3 s3 = min(texture2D(tDiffuse, vec2(clamp(vUv.x, 0.01, 0.99), clamp(mirrorY + 0.17, 0.02, 0.98))).rgb, vec3(1.15));
+      vec3 refl = s0 * 0.36 + s1 * 0.30 + s2 * 0.21 + s3 * 0.13;
 
-      // Fresnel-like wet asphalt blend: stronger on dark asphalt & bright reflected light sources
+      // Dark-surface selective wet reflection: preserves asphalt grain & dark contrast without washing out
       float reflLuma = dot(refl, vec3(0.2126, 0.7152, 0.0722));
-      float fresnel = mix(0.22, 0.62, 1.0 - distFromHorizon);
-      float strength = uWetStrength * mask * fresnel * (0.45 + 0.85 * smoothstep(0.25, 1.4, reflLuma));
-      // Preserve dark asphalt depth while popping bright reflections
-      vec3 mixed = mix(base.rgb, max(base.rgb * 0.75 + refl * 0.88, refl * 0.95), clamp(strength, 0.0, 0.68));
-      // Subtle specular streak highlight
-      mixed += refl * smoothstep(0.75, 2.0, reflLuma) * uWetStrength * mask * 0.26 * (1.0 - smoothstep(0.8, 2.0, luma));
+      float darkRoadMask = 1.0 - smoothstep(0.32, 0.85, luma);
+      float fresnel = mix(0.14, 0.42, 1.0 - distFromHorizon);
+      float strength = uWetStrength * mask * fresnel * darkRoadMask * (0.35 + 0.65 * smoothstep(0.18, 1.0, reflLuma));
+      vec3 mixed = mix(base.rgb, base.rgb * 0.72 + refl * 0.68, clamp(strength, 0.0, 0.46));
 
       gl_FragColor = vec4(mixed, base.a);
     }
@@ -95,22 +93,22 @@ const WetSSRShader = {
 };
 
 /**
- * Heavy Street Racing Drama Final FX Pass:
- * 1. Radial Edge Speed Motion Blur (active from normal cruise speed, intense on Nitro)
- * 2. Subtle Chromatic Aberration during high-speed / Nitro boost
- * 3. Filmic Color Grading (contrast, saturation, biome shadow/highlight split-tone, vignette, micro-grain)
+ * Crisp Cinematic Post-FX Pass:
+ * 1. Edge-weighted Radial Speed Motion Blur (subtle at cruise, dynamic on high speed / Nitro)
+ * 2. Subtle Chromatic Aberration during Nitro boost
+ * 3. Balanced Filmic Color Grading (preserves micro-detail and shadow/highlight separation without blowout)
  */
 const StreetCinematicShader = {
   uniforms: {
     tDiffuse: { value: null },
     uBlurAmount: { value: 0.0 },
     uChromaAmount: { value: 0.0 },
-    uVignette: { value: 0.36 },
-    uContrast: { value: 1.12 },
-    uSaturation: { value: 1.14 },
+    uVignette: { value: 0.22 },
+    uContrast: { value: 1.06 },
+    uSaturation: { value: 1.08 },
     uShadowTint: { value: new THREE.Color(0x0c192c) },
     uHighlightTint: { value: new THREE.Color(0xfff1dc) },
-    uTintStrength: { value: 0.18 },
+    uTintStrength: { value: 0.08 },
     uTime: { value: 0.0 }
   },
   vertexShader: /* glsl */ `
@@ -142,51 +140,44 @@ const StreetCinematicShader = {
       vec2 dir = vUv - center;
       float dist = length(dir);
 
-      // Edge-weighted radial speed motion blur (keeps center car & track ahead sharp!)
-      float edgeWeight = smoothstep(0.16, 0.72, dist);
+      // Edge-weighted radial speed motion blur (keeps car, road grain & obstacles ahead crystal sharp)
+      float edgeWeight = smoothstep(0.26, 0.78, dist);
       vec3 col = vec3(0.0);
 
       if (uBlurAmount > 0.002) {
-        vec2 stepVec = dir * (uBlurAmount * edgeWeight * 0.068);
-        // 7-tap radial streak
-        col += texture2D(tDiffuse, vUv).rgb * 0.28;
-        col += texture2D(tDiffuse, clamp(vUv - stepVec * 0.25, 0.002, 0.998)).rgb * 0.20;
-        col += texture2D(tDiffuse, clamp(vUv - stepVec * 0.55, 0.002, 0.998)).rgb * 0.16;
-        col += texture2D(tDiffuse, clamp(vUv - stepVec * 0.90, 0.002, 0.998)).rgb * 0.12;
-        col += texture2D(tDiffuse, clamp(vUv - stepVec * 1.30, 0.002, 0.998)).rgb * 0.10;
-        col += texture2D(tDiffuse, clamp(vUv - stepVec * 1.75, 0.002, 0.998)).rgb * 0.08;
-        col += texture2D(tDiffuse, clamp(vUv - stepVec * 2.25, 0.002, 0.998)).rgb * 0.06;
+        vec2 stepVec = dir * (uBlurAmount * edgeWeight * 0.048);
+        col += texture2D(tDiffuse, vUv).rgb * 0.34;
+        col += texture2D(tDiffuse, clamp(vUv - stepVec * 0.30, 0.002, 0.998)).rgb * 0.22;
+        col += texture2D(tDiffuse, clamp(vUv - stepVec * 0.65, 0.002, 0.998)).rgb * 0.16;
+        col += texture2D(tDiffuse, clamp(vUv - stepVec * 1.05, 0.002, 0.998)).rgb * 0.12;
+        col += texture2D(tDiffuse, clamp(vUv - stepVec * 1.50, 0.002, 0.998)).rgb * 0.09;
+        col += texture2D(tDiffuse, clamp(vUv - stepVec * 2.00, 0.002, 0.998)).rgb * 0.07;
       } else {
         col = texture2D(tDiffuse, vUv).rgb;
       }
 
-      // Subtle nitro / high-speed chromatic aberration at frame edges
+      // Subtle nitro chromatic aberration at outer frame edges only
       if (uChromaAmount > 0.0005) {
-        vec2 cOff = dir * (uChromaAmount * edgeWeight * 0.016);
+        vec2 cOff = dir * (uChromaAmount * edgeWeight * 0.011);
         float r = texture2D(tDiffuse, clamp(vUv + cOff, 0.002, 0.998)).r;
         float b = texture2D(tDiffuse, clamp(vUv - cOff, 0.002, 0.998)).b;
-        col.r = mix(col.r, r, 0.65);
-        col.b = mix(col.b, b, 0.65);
+        col.r = mix(col.r, r, 0.55);
+        col.b = mix(col.b, b, 0.55);
       }
 
-      // Filmic color grading (in linear HDR space before OutputPass ACES tone mapping)
+      // Subtle linear color grading without clipping highlights
       float luma = dot(col, vec3(0.2126, 0.7152, 0.0722));
-      // Saturation boost
       col = mix(vec3(luma), col, uSaturation);
-      // Contrast pivot around middle grey (0.18 in linear space)
       col = max(vec3(0.0), (col - 0.18) * uContrast + 0.18);
-      // Cinema shadow/highlight split-toning
-      float shadowMask = 1.0 - smoothstep(0.0, 0.42, luma);
-      float hiMask = smoothstep(0.35, 1.35, luma);
-      col = mix(col, col * (0.75 + uShadowTint * 0.75), shadowMask * uTintStrength);
-      col = mix(col, col * (0.85 + uHighlightTint * 0.35), hiMask * uTintStrength);
+      float shadowMask = 1.0 - smoothstep(0.0, 0.35, luma);
+      col = mix(col, col * (0.88 + uShadowTint * 0.28), shadowMask * uTintStrength);
 
-      // Dramatic street-racing vignette
-      float vig = 1.0 - smoothstep(0.34, 0.96, dist) * uVignette;
+      // Gentle edge vignette
+      float vig = 1.0 - smoothstep(0.46, 1.02, dist) * uVignette;
       col *= vig;
 
-      // Ultra-subtle film micro-grain to eliminate sky/fog banding
-      float g = (randGrain(vUv * 420.0 + fract(uTime * 3.7)) - 0.5) * 0.012;
+      // Subtle anti-banding dither
+      float g = (randGrain(vUv * 420.0 + fract(uTime * 3.7)) - 0.5) * 0.006;
       col = max(vec3(0.0), col + g);
 
       gl_FragColor = vec4(col, 1.0);
@@ -196,124 +187,124 @@ const StreetCinematicShader = {
 
 export const BIOME_COLOR_GRADES = {
   garage: {
-    bloomStrength: 0.28,
-    bloomRadius: 0.4,
-    bloomThreshold: 0.9,
-    contrast: 1.12,
-    saturation: 1.12,
-    vignette: 0.34,
+    bloomStrength: 0.2,
+    bloomRadius: 0.3,
+    bloomThreshold: 1.4,
+    contrast: 1.07,
+    saturation: 1.08,
+    vignette: 0.22,
     shadowTint: 0x161233,
     highlightTint: 0xffe9c2,
-    tintStrength: 0.16,
-    exposure: 1.06
+    tintStrength: 0.08,
+    exposure: 0.96
   },
   jungle: {
-    bloomStrength: 0.44,
-    bloomRadius: 0.5,
-    bloomThreshold: 0.86,
-    contrast: 1.14,
-    saturation: 1.16,
-    vignette: 0.32,
+    bloomStrength: 0.18,
+    bloomRadius: 0.26,
+    bloomThreshold: 1.48,
+    contrast: 1.06,
+    saturation: 1.1,
+    vignette: 0.18,
     shadowTint: 0x0b261e,
     highlightTint: 0xffeec2,
-    tintStrength: 0.18,
-    exposure: 1.04
+    tintStrength: 0.07,
+    exposure: 0.97
   },
   desert: {
-    bloomStrength: 0.52,
-    bloomRadius: 0.55,
-    bloomThreshold: 0.84,
-    contrast: 1.16,
-    saturation: 1.15,
-    vignette: 0.36,
+    bloomStrength: 0.2,
+    bloomRadius: 0.28,
+    bloomThreshold: 1.48,
+    contrast: 1.07,
+    saturation: 1.1,
+    vignette: 0.2,
     shadowTint: 0x2a1410,
     highlightTint: 0xffd59a,
-    tintStrength: 0.22,
-    exposure: 1.05
+    tintStrength: 0.09,
+    exposure: 0.95
   },
   beach: {
-    bloomStrength: 0.46,
-    bloomRadius: 0.5,
-    bloomThreshold: 0.88,
-    contrast: 1.12,
-    saturation: 1.18,
-    vignette: 0.28,
+    bloomStrength: 0.18,
+    bloomRadius: 0.26,
+    bloomThreshold: 1.5,
+    contrast: 1.05,
+    saturation: 1.1,
+    vignette: 0.16,
     shadowTint: 0x082a42,
     highlightTint: 0xfff5d6,
-    tintStrength: 0.16,
-    exposure: 1.04
+    tintStrength: 0.06,
+    exposure: 0.95
   },
   volcano: {
-    bloomStrength: 0.82,
-    bloomRadius: 0.62,
-    bloomThreshold: 0.72,
-    contrast: 1.2,
-    saturation: 1.22,
-    vignette: 0.44,
+    bloomStrength: 0.38,
+    bloomRadius: 0.36,
+    bloomThreshold: 1.25,
+    contrast: 1.1,
+    saturation: 1.14,
+    vignette: 0.26,
     shadowTint: 0x1c080a,
     highlightTint: 0xff9b54,
-    tintStrength: 0.25,
-    exposure: 1.06
+    tintStrength: 0.1,
+    exposure: 0.96
   },
   castle: {
-    bloomStrength: 0.78,
-    bloomRadius: 0.6,
-    bloomThreshold: 0.72,
-    contrast: 1.18,
-    saturation: 1.18,
-    vignette: 0.44,
+    bloomStrength: 0.36,
+    bloomRadius: 0.36,
+    bloomThreshold: 1.25,
+    contrast: 1.09,
+    saturation: 1.12,
+    vignette: 0.26,
     shadowTint: 0x14082b,
     highlightTint: 0xd9c2ff,
-    tintStrength: 0.24,
-    exposure: 1.12
-  },
-  snow: {
-    bloomStrength: 0.45,
-    bloomRadius: 0.5,
-    bloomThreshold: 0.88,
-    contrast: 1.13,
-    saturation: 1.12,
-    vignette: 0.3,
-    shadowTint: 0x0c2142,
-    highlightTint: 0xe6f4ff,
-    tintStrength: 0.18,
+    tintStrength: 0.1,
     exposure: 1.0
   },
+  snow: {
+    bloomStrength: 0.16,
+    bloomRadius: 0.25,
+    bloomThreshold: 1.55,
+    contrast: 1.06,
+    saturation: 1.06,
+    vignette: 0.16,
+    shadowTint: 0x0c2142,
+    highlightTint: 0xe6f4ff,
+    tintStrength: 0.07,
+    exposure: 0.88
+  },
   city: {
-    bloomStrength: 0.88,
-    bloomRadius: 0.62,
-    bloomThreshold: 0.7,
-    contrast: 1.22,
-    saturation: 1.24,
-    vignette: 0.45,
+    bloomStrength: 0.42,
+    bloomRadius: 0.38,
+    bloomThreshold: 1.22,
+    contrast: 1.12,
+    saturation: 1.15,
+    vignette: 0.26,
     shadowTint: 0x081a38,
     highlightTint: 0xff9ad5,
-    tintStrength: 0.24,
-    exposure: 1.14
+    tintStrength: 0.1,
+    exposure: 1.02
   },
   crystal: {
-    bloomStrength: 0.9,
-    bloomRadius: 0.65,
-    bloomThreshold: 0.68,
-    contrast: 1.2,
-    saturation: 1.24,
-    vignette: 0.44,
+    bloomStrength: 0.42,
+    bloomRadius: 0.38,
+    bloomThreshold: 1.22,
+    contrast: 1.1,
+    saturation: 1.14,
+    vignette: 0.26,
     shadowTint: 0x190838,
     highlightTint: 0xf5b8ff,
-    tintStrength: 0.24,
-    exposure: 1.12
+    tintStrength: 0.1,
+    exposure: 1.0
   },
   rescue: {
-    bloomStrength: 0.56,
-    bloomRadius: 0.52,
-    bloomThreshold: 0.82,
-    contrast: 1.14,
-    saturation: 1.15,
-    vignette: 0.32,
+    bloomStrength: 0.22,
+    bloomRadius: 0.28,
+    bloomThreshold: 1.45,
+    contrast: 1.06,
+    saturation: 1.08,
+    vignette: 0.18,
     shadowTint: 0x0e1d30,
     highlightTint: 0xffe8c4,
-    tintStrength: 0.17,
-    exposure: 1.05
+    tintStrength: 0.07,
+    exposure: 0.92
   }
 };
 
@@ -340,9 +331,9 @@ export function createPostPipeline(renderer, scene, camera, initialPreset) {
     wetPass = new ShaderPass(WetSSRShader);
     bloomPass = new UnrealBloomPass(
       new THREE.Vector2(Math.max(1, width), Math.max(1, height)),
-      0.55,
-      0.55,
-      0.78
+      0.22,
+      0.3,
+      1.45
     );
     gradePass = new ShaderPass(StreetCinematicShader);
     outputPass = new OutputPass();
@@ -357,20 +348,20 @@ export function createPostPipeline(renderer, scene, camera, initialPreset) {
 
   function applyGrade(gradeCfg) {
     currentGrade = gradeCfg || BIOME_COLOR_GRADES.garage;
-    renderer.toneMappingExposure = currentGrade.exposure ?? 1.06;
+    renderer.toneMappingExposure = currentGrade.exposure ?? 0.94;
     if (bloomPass) {
-      bloomPass.strength = currentGrade.bloomStrength ?? 0.55;
-      bloomPass.radius = currentGrade.bloomRadius ?? 0.52;
-      bloomPass.threshold = currentGrade.bloomThreshold ?? 0.8;
+      bloomPass.strength = currentGrade.bloomStrength ?? 0.22;
+      bloomPass.radius = currentGrade.bloomRadius ?? 0.3;
+      bloomPass.threshold = currentGrade.bloomThreshold ?? 1.45;
     }
     if (gradePass) {
       const u = gradePass.uniforms;
-      u.uContrast.value = currentGrade.contrast ?? 1.14;
-      u.uSaturation.value = currentGrade.saturation ?? 1.16;
-      u.uVignette.value = currentGrade.vignette ?? 0.36;
+      u.uContrast.value = currentGrade.contrast ?? 1.06;
+      u.uSaturation.value = currentGrade.saturation ?? 1.08;
+      u.uVignette.value = currentGrade.vignette ?? 0.2;
       u.uShadowTint.value.setHex(currentGrade.shadowTint ?? 0x0c192c);
       u.uHighlightTint.value.setHex(currentGrade.highlightTint ?? 0xfff1dc);
-      u.uTintStrength.value = currentGrade.tintStrength ?? 0.18;
+      u.uTintStrength.value = currentGrade.tintStrength ?? 0.08;
     }
   }
 
@@ -380,6 +371,8 @@ export function createPostPipeline(renderer, scene, camera, initialPreset) {
       ensureComposer();
       setSize(width, height);
       applyGrade(currentGrade);
+    } else {
+      renderer.toneMappingExposure = currentGrade.exposure ?? 0.94;
     }
   }
 
@@ -422,13 +415,15 @@ export function createPostPipeline(renderer, scene, camera, initialPreset) {
 
     bloomPass.enabled = Boolean(preset.bloom);
 
-    // Heavy Street Racing Drama: edge motion blur starts noticeably at normal speed & surges on Nitro
-    const blur = preset.motionBlur && inRace
-      ? Math.min(1.0, Math.max(0.0, speedNorm * 0.44 + nitroFactor * 0.56))
-      : 0.0;
-    const chroma = preset.motionBlur && inRace
-      ? Math.min(1.0, Math.max(0.0, (speedNorm - 0.55) * 0.4 + nitroFactor * 0.85))
-      : 0.0;
+    // Crisp speed motion blur: stays subtle during normal driving and surges cleanly during Nitro
+    const blur =
+      preset.motionBlur && inRace
+        ? Math.min(0.85, Math.max(0.0, (speedNorm - 0.35) * 0.36 + nitroFactor * 0.52))
+        : 0.0;
+    const chroma =
+      preset.motionBlur && inRace
+        ? Math.min(0.75, Math.max(0.0, nitroFactor * 0.72))
+        : 0.0;
 
     gradePass.enabled = Boolean(preset.colorGrade || preset.motionBlur);
     gradePass.uniforms.uBlurAmount.value = blur;

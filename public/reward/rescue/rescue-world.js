@@ -66,7 +66,7 @@ export function createRescueWorld(
     }
     if (roadMirror) roadMirror.visible = enableMirror;
     if (roadOverlay) {
-      roadOverlay.material.opacity = enableMirror ? 0.82 : 1.0;
+      roadOverlay.material.opacity = enableMirror ? 0.86 : 1.0;
       roadOverlay.material.transparent = enableMirror;
       roadOverlay.material.needsUpdate = true;
     }
@@ -82,20 +82,20 @@ export function createRescueWorld(
   function applyAtmosphere() {
     const preset = getPreset?.();
     const useEnvMap = preset?.useEnvMap !== false;
-    hemi.color.setHex(0xe8f5ff);
-    hemi.groundColor.setHex(0x3f6137);
-    hemi.intensity = useEnvMap ? 0.72 : 1.1;
-    sunL.color.setHex(0xfff2d6);
-    sunL.intensity = useEnvMap ? 2.15 : 2.3;
-    kit.setSunDirection?.(sunDirVec, 0xc2f564);
+    hemi.color.setHex(0xdceeff);
+    hemi.groundColor.setHex(0x32522b);
+    hemi.intensity = useEnvMap ? 0.54 : 0.95;
+    sunL.color.setHex(0xffefd0);
+    sunL.intensity = useEnvMap ? 1.55 : 1.9;
+    kit.setSunDirection?.(sunDirVec, 0xb2ee54);
     configureSunShadow(sunL, preset, { halfExtent: 40, near: 18, far: 250 });
 
-    scene.fog = new THREE.Fog(0xbad8eb, 110, 320);
+    scene.fog = new THREE.Fog(0x9dc4de, 260, 640);
 
     const useHDRI = Boolean(useEnvMap && preset?.useHDRI && pbr);
     if (skyMesh) skyMesh.visible = !useHDRI;
     if (!useHDRI) {
-      scene.background = new THREE.Color(0xbad8eb);
+      scene.background = new THREE.Color(0x9dc4de);
     }
 
     if (pbr) {
@@ -104,9 +104,9 @@ export function createRescueWorld(
         useEnvMap,
         useHDRI,
         asBackground: useHDRI,
-        envIntensity: 1.08,
-        bgIntensity: 0.96,
-        bgBlurriness: 0.02,
+        envIntensity: 0.72,
+        bgIntensity: 0.68,
+        bgBlurriness: 0.015,
         fallbackTop: 0x2563eb,
         fallbackBot: 0xc8ecff,
         fallbackSun: 0xfff5d8,
@@ -228,8 +228,8 @@ export function createRescueWorld(
           aoMap: wetMaps?.aoMap || null,
           aoMapIntensity: 0.72,
           roughness: 1.0,
-          metalness: 0.12,
-          envMapIntensity: 1.45
+          metalness: 0.10,
+          envMapIntensity: 1.00
         })
       : new THREE.MeshLambertMaterial({ map: roadDiff });
     track(roadGeo, roadMat, roadDiff);

@@ -493,7 +493,38 @@ export function createPBRAssetManager(renderer, { anisotropy: initialAniso = 4 }
         (hdrTex) => {
           hdrTex.mapping = THREE.EquirectangularReflectionMapping;
           const envRT = pmrem.fromEquirectangular(hdrTex);
-          const entry = { envMap: envRT.texture, envRT, bgTex: hdrTex, isHDRI: true };
+
+          // Build a soft-compressed sky background texture so blazing HDR sun/sky texels (10-100+)
+          // never trigger white bloom haze across the sky while keeping full HDR for PMREM IBL.
+          let bgTex = hdrTex;
+          try {
+            const img = hdrTex.image;
+            if (img && img.data && img.width && img.height && THREE.DataUtils) {
+              const src = img.data;
+              const isFloat = src instanceof Float32Array;
+              const dst = isFloat ? new Float32Array(src.length) : new Uint16Array(src.length);
+              for (let i = 0; i < src.length; i += 4) {
+                for (let c = 0; c < 3; c++) {
+                  const v = isFloat ? src[i + c] : THREE.DataUtils.fromHalfFloat(src[i + c]);
+                  // Soft Reinhard shoulder capping sky background below ~1.05 linear luminance
+                  const clamped = v > 0 ? (v / (1.0 + v * 0.92)) * 1.02 : 0;
+                  dst[i + c] = isFloat ? clamped : THREE.DataUtils.toHalfFloat(clamped);
+                }
+                dst[i + 3] = src[i + 3];
+              }
+              bgTex = new THREE.DataTexture(dst, img.width, img.height, hdrTex.format, hdrTex.type);
+              bgTex.mapping = THREE.EquirectangularReflectionMapping;
+              bgTex.colorSpace = hdrTex.colorSpace;
+              bgTex.magFilter = THREE.LinearFilter;
+              bgTex.minFilter = THREE.LinearFilter;
+              bgTex.needsUpdate = true;
+              hdrTex.dispose();
+            }
+          } catch {
+            bgTex = hdrTex;
+          }
+
+          const entry = { envMap: envRT.texture, envRT, bgTex, isHDRI: true };
           hdriCache.set(hdriName, entry);
           resolve(entry);
         },

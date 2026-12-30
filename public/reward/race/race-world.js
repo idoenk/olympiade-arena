@@ -283,8 +283,8 @@ export function createRaceWorld(
             aoMap: wetMaps?.aoMap || null,
             aoMapIntensity: 0.72,
             roughness: 1.0,
-            metalness: wetness > 0.35 ? 0.14 : 0.04,
-            envMapIntensity: wetness > 0.35 ? 1.55 : 0.85,
+            metalness: wetness > 0.35 ? 0.1 : 0.03,
+            envMapIntensity: wetness > 0.35 ? 1.05 : 0.7,
             side: THREE.DoubleSide
           })
         : new THREE.MeshLambertMaterial({ map: roadDiff, side: THREE.DoubleSide });
@@ -588,8 +588,8 @@ export function createRaceWorld(
     configureSunShadow(sunL, preset, { halfExtent: 38, near: 20, far: 260 });
 
     const weatherOn = isWeatherEnabled();
-    const fogNear = weatherOn && cfg.weather?.fogNear ? cfg.weather.fogNear : 210;
-    const fogFar = weatherOn && cfg.weather?.fogFar ? cfg.weather.fogFar : 1350;
+    const fogNear = weatherOn && cfg.weather?.fogNear ? cfg.weather.fogNear : 440;
+    const fogFar = weatherOn && cfg.weather?.fogFar ? cfg.weather.fogFar : 1900;
     if (
       !scene.fog ||
       scene.fog.color.getHex() !== cfg.fog ||
@@ -677,7 +677,8 @@ export function createRaceWorld(
     // Photographic PBR terrain ground (#1 Photo Texture, #2 Normal, #3 Roughness, #4 AO)
     const useFullPBR = getPreset?.()?.useNormalRoughMaps !== false;
     const gSet = pbr ? pbr.getPBRSet(cfg.groundTex || "grass", { repeatX: 160, repeatY: 160 }) : null;
-    const gCol = gSet ? new THREE.Color(cfg.ground).lerp(new THREE.Color(0xffffff), 0.52) : cfg.ground;
+    const gLerp = cfg.isNight ? 0.14 : 0.36;
+    const gCol = gSet ? new THREE.Color(cfg.ground).lerp(new THREE.Color(0xffffff), gLerp) : cfg.ground;
     const groundMat = useFullPBR
       ? new THREE.MeshStandardMaterial({
           color: gCol,
@@ -689,7 +690,7 @@ export function createRaceWorld(
           aoMapIntensity: 0.72,
           roughness: cfg.groundTex === "snow" ? 0.58 : 0.92,
           metalness: 0.02,
-          envMapIntensity: 0.8
+          envMapIntensity: cfg.isNight ? 0.42 : 0.65
         })
       : new THREE.MeshLambertMaterial({ color: gCol, map: gSet?.map || null });
     const ground = new THREE.Mesh(new THREE.PlaneGeometry(5000, 5000), groundMat);

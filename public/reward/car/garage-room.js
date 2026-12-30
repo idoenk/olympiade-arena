@@ -59,7 +59,7 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL, pbr = null, ge
     }
     if (floorMirror) floorMirror.visible = enableMirror;
     if (floorOverlay) {
-      floorOverlay.material.opacity = enableMirror ? 0.68 : 1.0;
+      floorOverlay.material.opacity = enableMirror ? 0.76 : 1.0;
       floorOverlay.material.transparent = enableMirror;
       floorOverlay.material.needsUpdate = true;
     }
@@ -69,15 +69,15 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL, pbr = null, ge
     const preset = getPreset?.();
     hemi.color.setHex(0xfff4e0);
     hemi.groundColor.setHex(0x23203d);
-    hemi.intensity = preset?.useEnvMap === false ? 1.15 : 0.78;
+    hemi.intensity = preset?.useEnvMap === false ? 1.05 : 0.56;
     sunL.color.setHex(0xfff5e4);
-    sunL.intensity = preset?.useEnvMap === false ? 1.9 : 1.65;
+    sunL.intensity = preset?.useEnvMap === false ? 1.65 : 1.25;
     sunL.position.set(10, 16, 12);
     sunL.target.position.set(0, 1.0, 0);
     sunL.target.updateMatrixWorld();
     configureSunShadow(sunL, preset, { halfExtent: 16, near: 2, far: 48 });
 
-    scene.fog = new THREE.Fog(0x141326, 22, 62);
+    scene.fog = new THREE.Fog(0x141326, 30, 82);
     scene.background = new THREE.Color(0x141326);
 
     if (pbr) {
@@ -86,7 +86,7 @@ export function createGarageRoom(THREE, kit, { scene, hemi, sunL, pbr = null, ge
         useEnvMap: preset?.useEnvMap !== false,
         useHDRI: Boolean(preset?.useHDRI),
         asBackground: false,
-        envIntensity: 1.35,
+        envIntensity: 0.92,
         fallbackTop: 0x3b3564,
         fallbackBot: 0x16132b,
         fallbackSun: 0xfff5e0,
