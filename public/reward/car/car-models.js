@@ -5,8 +5,30 @@
  * Reusable across Garage, Circuit Race, and Rescue Mission modes.
  */
 
+import { canvasTex } from "./catalog.js";
+
 export function createCarFactory(THREE, kit) {
   const { GEO, SHADOW_MAT, mat, mk } = kit;
+  let sharedBeamTex = null;
+
+  function getHeadlightBeamTex() {
+    if (sharedBeamTex) return sharedBeamTex;
+    sharedBeamTex = canvasTex(
+      32,
+      128,
+      (x, w, h) => {
+        const g = x.createLinearGradient(0, 0, 0, h);
+        g.addColorStop(0.0, "rgba(255, 245, 192, 0.0)");
+        g.addColorStop(0.45, "rgba(255, 245, 192, 0.35)");
+        g.addColorStop(0.92, "rgba(255, 248, 215, 0.85)");
+        g.addColorStop(1.0, "rgba(255, 255, 240, 0.0)");
+        x.fillStyle = g;
+        x.fillRect(0, 0, w, h);
+      },
+      THREE
+    );
+    return sharedBeamTex;
+  }
 
   function makeCar(cfg, { flames = false, shadow = true, headlights = false } = {}) {
     const style = cfg.body || "racer";
@@ -323,11 +345,12 @@ export function createCarFactory(THREE, kit) {
     if (headlights) {
       headlightMat = new THREE.MeshBasicMaterial({
         color: 0xfff5c0,
+        map: getHeadlightBeamTex(),
         transparent: true,
         opacity: 0,
         depthWrite: false,
         blending: THREE.AdditiveBlending,
-        side: THREE.DoubleSide
+        side: THREE.FrontSide
       });
       for (const sx of [-0.68, 0.68]) {
         const beam = new THREE.Mesh(GEO.cone, headlightMat);

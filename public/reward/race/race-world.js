@@ -283,8 +283,8 @@ export function createRaceWorld(
             aoMap: wetMaps?.aoMap || null,
             aoMapIntensity: 0.72,
             roughness: 1.0,
-            metalness: wetness > 0.35 ? 0.1 : 0.03,
-            envMapIntensity: wetness > 0.35 ? 1.05 : 0.7,
+            metalness: cfg.isNight ? 0.06 : wetness > 0.35 ? 0.1 : 0.03,
+            envMapIntensity: cfg.isNight ? 0.55 : wetness > 0.35 ? 1.0 : 0.7,
             side: THREE.DoubleSide
           })
         : new THREE.MeshLambertMaterial({ map: roadDiff, side: THREE.DoubleSide });
@@ -392,14 +392,13 @@ export function createRaceWorld(
         shell.userData.ownTex = true;
         grp.add(shell);
 
-        // HDR Emissive overhead ceiling light strip inside tunnel (blooms & reflects in wet road!)
+        // Controlled overhead ceiling light strip inside tunnel (soft glow without blinding glare)
         const lightTex = makeTunnelLightTex(tun.style);
         const lightMat = new THREE.MeshStandardMaterial({
           map: lightTex,
           emissive: 0xffffff,
           emissiveMap: lightTex,
-          emissiveIntensity: 2.2,
-          toneMapped: false,
+          emissiveIntensity: 1.45,
           side: THREE.DoubleSide
         });
         const strip = new THREE.Mesh(
@@ -422,8 +421,7 @@ export function createRaceWorld(
         const portalMat = new THREE.MeshStandardMaterial({
           color: portalColor,
           emissive: portalColor,
-          emissiveIntensity: 2.4,
-          toneMapped: false,
+          emissiveIntensity: 1.55,
           side: THREE.DoubleSide
         });
         for (const edgeIdx of [iStart, Math.max(iStart, iEnd - 2)]) {
@@ -444,7 +442,7 @@ export function createRaceWorld(
         const p = this.P[i];
         const h = p.y - 0.6;
         bt.add("cylLo", cfg.pillar, pillarOpt, p.x, h / 2, p.z, 1.1, h, 1.1);
-        // Streetlights on highway edges for City / Castle / Crystal night drama (reflects in wet road + blooms!)
+        // Streetlights on highway edges for City / Castle / Crystal night drama (crisp LED glow)
         if (cfg.isNight && i % 48 === 0 && !this.isNearTunnel((i / N) * this.L, 12)) {
           const s = this.S[i];
           const lampCol =
@@ -458,7 +456,7 @@ export function createRaceWorld(
           for (const sgn of [-1, 1]) {
             const lp = p.clone().addScaledVector(s, sgn * (hw + 0.45));
             bt.add("cylLo", 0x334155, "chrome", lp.x, lp.y + 4.4, lp.z, 0.16, 8.8, 0.16);
-            bt.add("box", lampCol, "glow", lp.x - s.x * sgn * 1.1, lp.y + 8.6, lp.z - s.z * sgn * 1.1, 1.8, 0.24, 0.45);
+            bt.add("box", lampCol, "glow", lp.x - s.x * sgn * 1.1, lp.y + 8.6, lp.z - s.z * sgn * 1.1, 1.15, 0.14, 0.3);
           }
         }
       }
@@ -688,9 +686,9 @@ export function createRaceWorld(
           roughnessMap: gSet?.roughnessMap || null,
           aoMap: gSet?.aoMap || null,
           aoMapIntensity: 0.72,
-          roughness: cfg.groundTex === "snow" ? 0.58 : 0.92,
+          roughness: cfg.groundTex === "snow" ? 0.58 : cfg.isNight ? 0.96 : 0.92,
           metalness: 0.02,
-          envMapIntensity: cfg.isNight ? 0.42 : 0.65
+          envMapIntensity: cfg.isNight ? 0.18 : 0.65
         })
       : new THREE.MeshLambertMaterial({ color: gCol, map: gSet?.map || null });
     const ground = new THREE.Mesh(new THREE.PlaneGeometry(5000, 5000), groundMat);
@@ -856,7 +854,7 @@ export function createRaceWorld(
         B.add("dod", 0xbae6fd, pbr ? "rock" : "flat", p[0], r * 0.45, p[1], r, r * 0.75, r);
       }
     } else if (biomeId === "city") {
-      // Textured lit night skyscrapers + neon crown trims (reflects in wet rain asphalt + blooms!)
+      // Textured lit night skyscrapers + crisp neon crown trims (vivid without blinding bloom)
       const neonAccents = [0x00e5ff, 0xec407a, 0xffd23f, 0x38bdf8];
       const facadeMats = pbr
         ? [
@@ -864,7 +862,7 @@ export function createRaceWorld(
               map: pbr.getBuildingFacadeTex({ isNight: true, accentHex: "#38f2ff", seed: 11 }),
               emissive: 0xffffff,
               emissiveMap: pbr.getBuildingFacadeTex({ isNight: true, accentHex: "#38f2ff", seed: 11 }),
-              emissiveIntensity: 0.75,
+              emissiveIntensity: 0.55,
               roughness: 0.32,
               metalness: 0.45
             }),
@@ -872,7 +870,7 @@ export function createRaceWorld(
               map: pbr.getBuildingFacadeTex({ isNight: true, accentHex: "#ff6fa8", seed: 29 }),
               emissive: 0xffffff,
               emissiveMap: pbr.getBuildingFacadeTex({ isNight: true, accentHex: "#ff6fa8", seed: 29 }),
-              emissiveIntensity: 0.75,
+              emissiveIntensity: 0.55,
               roughness: 0.32,
               metalness: 0.45
             })
@@ -891,8 +889,8 @@ export function createRaceWorld(
           B.add("box", i % 2 === 0 ? 0x1e293b : 0x172038, "flat", x, bh / 2, z, bw, bh, bd);
         }
         const accent = neonAccents[i % neonAccents.length];
-        B.add("box", accent, "glow", x, bh - 2.2, z, bw + 0.5, 1.4, bd + 0.5);
-        B.add("box", accent, "glow", x, bh * 0.55, z, bw + 0.35, 1.0, bd + 0.35);
+        B.add("box", accent, "neon", x, bh - 2.2, z, bw + 0.4, 0.9, bd + 0.4);
+        B.add("box", accent, "neon", x, bh * 0.55, z, bw + 0.3, 0.6, bd + 0.3);
       }
     } else if (biomeId === "crystal") {
       const cryColors = [0xe879f9, 0x38f2ff, 0xa855f7, 0xf472b6];
@@ -903,7 +901,7 @@ export function createRaceWorld(
         const h = rand(10, 26);
         const w = rand(2.2, 5.2);
         const colHex = cryColors[i % cryColors.length];
-        B.add("oct", colHex, "glow", x, h * 0.5, z, w, h, w, rand(-0.22, 0.22), rnd() * 3, rand(-0.22, 0.22));
+        B.add("oct", colHex, "neon", x, h * 0.5, z, w, h, w, rand(-0.22, 0.22), rnd() * 3, rand(-0.22, 0.22));
       }
       for (let i = 0; i < 24; i++) {
         const p = spot(42);

@@ -235,28 +235,28 @@ export const BIOME_COLOR_GRADES = {
     exposure: 0.95
   },
   volcano: {
-    bloomStrength: 0.38,
-    bloomRadius: 0.36,
-    bloomThreshold: 1.25,
-    contrast: 1.1,
-    saturation: 1.14,
-    vignette: 0.26,
-    shadowTint: 0x1c080a,
-    highlightTint: 0xff9b54,
-    tintStrength: 0.1,
-    exposure: 0.96
-  },
-  castle: {
-    bloomStrength: 0.36,
-    bloomRadius: 0.36,
-    bloomThreshold: 1.25,
+    bloomStrength: 0.2,
+    bloomRadius: 0.22,
+    bloomThreshold: 1.46,
     contrast: 1.09,
     saturation: 1.12,
-    vignette: 0.26,
+    vignette: 0.24,
+    shadowTint: 0x1c080a,
+    highlightTint: 0xff9b54,
+    tintStrength: 0.09,
+    exposure: 0.95
+  },
+  castle: {
+    bloomStrength: 0.17,
+    bloomRadius: 0.2,
+    bloomThreshold: 1.48,
+    contrast: 1.08,
+    saturation: 1.1,
+    vignette: 0.24,
     shadowTint: 0x14082b,
     highlightTint: 0xd9c2ff,
-    tintStrength: 0.1,
-    exposure: 1.0
+    tintStrength: 0.09,
+    exposure: 0.97
   },
   snow: {
     bloomStrength: 0.16,
@@ -271,28 +271,28 @@ export const BIOME_COLOR_GRADES = {
     exposure: 0.88
   },
   city: {
-    bloomStrength: 0.42,
-    bloomRadius: 0.38,
-    bloomThreshold: 1.22,
-    contrast: 1.12,
-    saturation: 1.15,
-    vignette: 0.26,
+    bloomStrength: 0.16,
+    bloomRadius: 0.18,
+    bloomThreshold: 1.5,
+    contrast: 1.1,
+    saturation: 1.12,
+    vignette: 0.24,
     shadowTint: 0x081a38,
     highlightTint: 0xff9ad5,
-    tintStrength: 0.1,
-    exposure: 1.02
+    tintStrength: 0.09,
+    exposure: 0.96
   },
   crystal: {
-    bloomStrength: 0.42,
-    bloomRadius: 0.38,
-    bloomThreshold: 1.22,
-    contrast: 1.1,
-    saturation: 1.14,
-    vignette: 0.26,
+    bloomStrength: 0.18,
+    bloomRadius: 0.2,
+    bloomThreshold: 1.48,
+    contrast: 1.09,
+    saturation: 1.12,
+    vignette: 0.24,
     shadowTint: 0x190838,
     highlightTint: 0xf5b8ff,
-    tintStrength: 0.1,
-    exposure: 1.0
+    tintStrength: 0.09,
+    exposure: 0.97
   },
   rescue: {
     bloomStrength: 0.22,

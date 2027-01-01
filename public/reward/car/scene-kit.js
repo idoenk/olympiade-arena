@@ -102,8 +102,8 @@ export function createSceneKit(THREE, { scene, pbr = null, preset = null } = {})
           shininess: opt === "glass" ? 130 : opt === "chrome" ? 110 : 85,
           specular: opt === "chrome" ? 0xcbd5e1 : 0x777777
         });
-      } else if (opt === "glow") {
-        m = new THREE.MeshBasicMaterial({ color: c, toneMapped: false });
+      } else if (opt === "glow" || opt === "neon") {
+        m = new THREE.MeshBasicMaterial({ color: c });
       } else if (opt === "flat") {
         m = new THREE.MeshPhongMaterial({ color: c, flatShading: true, shininess: 14, specular: 0x222222 });
       } else if (opt === "foliage") {
@@ -161,15 +161,23 @@ export function createSceneKit(THREE, { scene, pbr = null, preset = null } = {})
         metalness: 0.03,
         envMapIntensity: 0.5
       });
-    } else if (opt === "glow") {
-      // HDR emissive luminance (>1.5) drives selective UnrealBloomPass cleanly above sky/daylight
+    } else if (opt === "neon") {
+      // Vivid lit architectural neon trim that stays crisp below selective bloom threshold
       m = new THREE.MeshStandardMaterial({
         color: c,
         emissive: c,
-        emissiveIntensity: 2.8,
+        emissiveIntensity: 1.05,
+        roughness: 0.28,
+        metalness: 0.0
+      });
+    } else if (opt === "glow") {
+      // Controlled HDR emissive luminance for subtle selective bloom without blinding halos
+      m = new THREE.MeshStandardMaterial({
+        color: c,
+        emissive: c,
+        emissiveIntensity: 1.8,
         roughness: 0.22,
-        metalness: 0.0,
-        toneMapped: false
+        metalness: 0.0
       });
     } else if (opt === "flat") {
       m = new THREE.MeshStandardMaterial({
@@ -319,7 +327,7 @@ export function createSceneKit(THREE, { scene, pbr = null, preset = null } = {})
     const m = new THREE.Mesh(typeof g === "string" ? GEO[g] : g, material);
     m.scale.set(sx, sy === undefined ? sx : sy, sz === undefined ? sx : sz);
     m.position.set(x || 0, y || 0, z || 0);
-    const isGlowOrShadow = opt === "glow" || material === SHADOW_MAT || material.emissiveIntensity > 1.2;
+    const isGlowOrShadow = opt === "glow" || opt === "neon" || material === SHADOW_MAT || material.emissiveIntensity > 1.0;
     m.castShadow = !isGlowOrShadow;
     m.receiveShadow = !isGlowOrShadow;
     if (parent) parent.add(m);
@@ -457,7 +465,7 @@ export function createSceneKit(THREE, { scene, pbr = null, preset = null } = {})
           material = mat(+split[0], opt || undefined);
         }
         const mesh = new THREE.Mesh(bg, material);
-        const isGlow = opt === "glow" || material.emissiveIntensity > 1.2;
+        const isGlow = opt === "glow" || opt === "neon" || material.emissiveIntensity > 1.0;
         mesh.castShadow = castShadow && !isGlow;
         mesh.receiveShadow = receiveShadow && !isGlow;
         mesh.userData.own = true;

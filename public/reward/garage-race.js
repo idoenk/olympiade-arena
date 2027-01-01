@@ -1470,8 +1470,8 @@ export function mountGarageRace({
 
   function updatePlayerHeadlights(tunnelFac) {
     if (!P.car?.userData?.headlightMat) return;
-    const baseNight = activeBiomeCfg?.isNight ? 0.13 : 0;
-    const op = Math.max(baseNight, tunnelFac * 0.26);
+    const baseNight = activeBiomeCfg?.isNight ? 0.085 : 0;
+    const op = Math.max(baseNight, tunnelFac * 0.17);
     P.car.userData.headlightMat.opacity = op;
     const show = op > 0.01;
     for (const b of P.car.userData.headlightBeams || []) {
